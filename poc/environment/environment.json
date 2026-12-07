@@ -1,0 +1,2041 @@
+{
+  "schema_version": "0.1",
+  "task_id": "T01-001",
+  "observed_at_jst": "2026-12-07T13:02:29.2099918+09:00",
+  "data_classification": "local_environment_metadata_only",
+  "runtime": {
+    "node": "v24.22.1",
+    "git": "git version 2.52.0.windows.1",
+    "powershell": "7.6.10",
+    "commands": [
+      {
+        "Name": "node.exe",
+        "Source": "C:\\Program Files\\Volta\\node.exe"
+      },
+      {
+        "Name": "git.exe",
+        "Source": "C:\\Program Files\\Git\\cmd\\git.exe"
+      },
+      {
+        "Name": "python.exe",
+        "Source": "C:\\Users\\takas\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+      },
+      {
+        "Name": "python3.exe",
+        "Source": "C:\\Users\\takas\\AppData\\Local\\Microsoft\\WindowsApps\\python3.exe"
+      },
+      {
+        "Name": "uv.exe",
+        "Source": "C:\\Users\\takas\\.local\\bin\\uv.exe"
+      },
+      {
+        "Name": "mise.exe",
+        "Source": "C:\\Users\\takas\\AppData\\Local\\Microsoft\\WinGet\\Links\\mise.exe"
+      }
+    ],
+    "candidate_runtime_execution_verified": false,
+    "reason": "Node/Gitのみ版取得。他候補は所在だけ、導入なし"
+  },
+  "workspace": {
+    "root": "C:\\Users\\takas\\llmPlugin\\pptstack",
+    "head": "abdf8ab5a1c9d2d897aee07fc24e7318a90c2a39",
+    "branch": "master",
+    "remote_names": [
+      "origin"
+    ],
+    "core_autocrlf": "true",
+    "document_write_verified": true,
+    "outside_write_permitted": false,
+    "admin_rights": null,
+    "admin_rights_reason": "権限変更・管理者操作の能力試験は対象外"
+  },
+  "W1": {
+    "status": "metadata_collected_execution_unverified",
+    "os": {
+      "caption": "Microsoft Windows 11 Home",
+      "version": "10.0.26300",
+      "build": "26300",
+      "architecture": "64-bit",
+      "total_visible_memory_kib": 33009656,
+      "source": "通常権限CIMはアクセス拒否。許可された読取専用Get-CimInstanceの実測出力",
+      "registry_display_version": "26H2",
+      "registry_ubr": 9974
+    },
+    "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+    "office": {
+      "VersionToReport": "16.0.20625.20174",
+      "ClientVersionToReport": "16.0.20625.20174",
+      "Platform": "x64",
+      "ProductReleaseIds": "O365HomePremRetail",
+      "UpdateChannel": "http://officecdn.microsoft.com/pr/492350f6-3a01-4f97-b9c0-c7c6ddf67d60",
+      "exe_path": "C:\\Program Files\\Microsoft Office\\Root\\Office16\\POWERPNT.EXE",
+      "exe_exists": true,
+      "file_version": "16.0.20625.20174",
+      "product_version": "16.0.20625.20174",
+      "language_resources": {
+        "HKCU:\\Software\\Microsoft\\Office\\16.0\\Common\\LanguageResources/UILanguage": null,
+        "HKCU:\\Software\\Microsoft\\Office\\16.0\\Common\\LanguageResources/InstallLanguage": null
+      }
+    },
+    "fonts": [
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial (TrueType)",
+        "file": "arial.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Black (TrueType)",
+        "file": "ariblk.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Bold (TrueType)",
+        "file": "arialbd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Bold Italic (TrueType)",
+        "file": "arialbi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Italic (TrueType)",
+        "file": "ariali.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bahnschrift (TrueType)",
+        "file": "bahnschrift.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calibri (TrueType)",
+        "file": "calibri.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calibri Bold (TrueType)",
+        "file": "calibrib.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calibri Bold Italic (TrueType)",
+        "file": "calibriz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calibri Italic (TrueType)",
+        "file": "calibrii.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calibri Light (TrueType)",
+        "file": "calibril.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calibri Light Italic (TrueType)",
+        "file": "calibrili.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Cambria & Cambria Math (TrueType)",
+        "file": "cambria.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Cambria Bold (TrueType)",
+        "file": "cambriab.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Cambria Bold Italic (TrueType)",
+        "file": "cambriaz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Cambria Italic (TrueType)",
+        "file": "cambriai.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Candara (TrueType)",
+        "file": "candara.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Candara Bold (TrueType)",
+        "file": "candarab.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Candara Bold Italic (TrueType)",
+        "file": "candaraz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Candara Italic (TrueType)",
+        "file": "candarai.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Candara Light (TrueType)",
+        "file": "candaral.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Candara Light Italic (TrueType)",
+        "file": "candarali.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Comic Sans MS (TrueType)",
+        "file": "comic.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Comic Sans MS Bold (TrueType)",
+        "file": "comicbd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Comic Sans MS Bold Italic (TrueType)",
+        "file": "comicz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Comic Sans MS Italic (TrueType)",
+        "file": "comici.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Consolas (TrueType)",
+        "file": "consola.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Consolas Bold (TrueType)",
+        "file": "consolab.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Consolas Bold Italic (TrueType)",
+        "file": "consolaz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Consolas Italic (TrueType)",
+        "file": "consolai.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Constantia (TrueType)",
+        "file": "constan.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Constantia Bold (TrueType)",
+        "file": "constanb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Constantia Bold Italic (TrueType)",
+        "file": "constanz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Constantia Italic (TrueType)",
+        "file": "constani.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Corbel (TrueType)",
+        "file": "corbel.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Corbel Bold (TrueType)",
+        "file": "corbelb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Corbel Bold Italic (TrueType)",
+        "file": "corbelz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Corbel Italic (TrueType)",
+        "file": "corbeli.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Corbel Light (TrueType)",
+        "file": "corbell.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Corbel Light Italic (TrueType)",
+        "file": "corbelli.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Courier New (TrueType)",
+        "file": "cour.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Courier New Bold (TrueType)",
+        "file": "courbd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Courier New Bold Italic (TrueType)",
+        "file": "courbi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Courier New Italic (TrueType)",
+        "file": "couri.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Ebrima (TrueType)",
+        "file": "ebrima.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Ebrima Bold (TrueType)",
+        "file": "ebrimabd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Medium (TrueType)",
+        "file": "framd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Medium Italic (TrueType)",
+        "file": "framdit.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gabriola (TrueType)",
+        "file": "Gabriola.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gadugi (TrueType)",
+        "file": "gadugi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gadugi Bold (TrueType)",
+        "file": "gadugib.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Georgia (TrueType)",
+        "file": "georgia.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Georgia Bold (TrueType)",
+        "file": "georgiab.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Georgia Bold Italic (TrueType)",
+        "file": "georgiaz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Georgia Italic (TrueType)",
+        "file": "georgiai.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Impact (TrueType)",
+        "file": "impact.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Ink Free (TrueType)",
+        "file": "Inkfree.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Javanese Text (TrueType)",
+        "file": "javatext.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Leelawadee UI (TrueType)",
+        "file": "leelawui.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Leelawadee UI Bold (TrueType)",
+        "file": "leelauib.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Leelawadee UI Semilight (TrueType)",
+        "file": "leeluisl.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Console (TrueType)",
+        "file": "lucon.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Unicode (TrueType)",
+        "file": "l_10646.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Malgun Gothic (TrueType)",
+        "file": "malgun.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Malgun Gothic Bold (TrueType)",
+        "file": "malgunbd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Malgun Gothic SemiLight (TrueType)",
+        "file": "malgunsl.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft Himalaya (TrueType)",
+        "file": "himalaya.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft JhengHei & Microsoft JhengHei UI (TrueType)",
+        "file": "msjh.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft JhengHei Bold & Microsoft JhengHei UI Bold (TrueType)",
+        "file": "msjhbd.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft JhengHei Light & Microsoft JhengHei UI Light (TrueType)",
+        "file": "msjhl.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft New Tai Lue (TrueType)",
+        "file": "ntailu.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft New Tai Lue Bold (TrueType)",
+        "file": "ntailub.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft PhagsPa (TrueType)",
+        "file": "phagspa.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft PhagsPa Bold (TrueType)",
+        "file": "phagspab.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft Sans Serif (TrueType)",
+        "file": "micross.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft Tai Le (TrueType)",
+        "file": "taile.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft Tai Le Bold (TrueType)",
+        "file": "taileb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft YaHei & Microsoft YaHei UI (TrueType)",
+        "file": "msyh.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft YaHei Bold & Microsoft YaHei UI Bold (TrueType)",
+        "file": "msyhbd.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft YaHei Light & Microsoft YaHei UI Light (TrueType)",
+        "file": "msyhl.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft Yi Baiti (TrueType)",
+        "file": "msyi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MingLiU-ExtB & PMingLiU-ExtB & MingLiU_HKSCS-ExtB (TrueType)",
+        "file": "mingliub.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Modern (All res)",
+        "file": "modern.fon"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Mongolian Baiti (TrueType)",
+        "file": "monbaiti.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Gothic & MS UI Gothic & MS PGothic (TrueType)",
+        "file": "msgothic.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MV Boli (TrueType)",
+        "file": "mvboli.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Myanmar Text (TrueType)",
+        "file": "mmrtext.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Myanmar Text Bold (TrueType)",
+        "file": "mmrtextb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Nirmala UI & Nirmala UI Bold & Nirmala UI Semilight & Nirmala Text & Nirmala Text Bold & Nirmala Text Semilight (TrueType)",
+        "file": "Nirmala.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Palatino Linotype (TrueType)",
+        "file": "pala.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Palatino Linotype Bold (TrueType)",
+        "file": "palab.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Palatino Linotype Bold Italic (TrueType)",
+        "file": "palabi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Palatino Linotype Italic (TrueType)",
+        "file": "palai.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Roman (All res)",
+        "file": "roman.fon"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Sans Serif Collection (TrueType)",
+        "file": "SansSerifCollection.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Script (All res)",
+        "file": "script.fon"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe Fluent Icons (TrueType)",
+        "file": "SegoeIcons.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe MDL2 Assets (TrueType)",
+        "file": "segmdl2.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe Print (TrueType)",
+        "file": "segoepr.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe Print Bold (TrueType)",
+        "file": "segoeprb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe Script (TrueType)",
+        "file": "segoesc.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe Script Bold (TrueType)",
+        "file": "segoescb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI (TrueType)",
+        "file": "segoeui.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Black (TrueType)",
+        "file": "seguibl.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Black Italic (TrueType)",
+        "file": "seguibli.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Bold (TrueType)",
+        "file": "segoeuib.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Bold Italic (TrueType)",
+        "file": "segoeuiz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Emoji (TrueType)",
+        "file": "seguiemj.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Historic (TrueType)",
+        "file": "seguihis.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Italic (TrueType)",
+        "file": "segoeuii.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Light (TrueType)",
+        "file": "segoeuil.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Light Italic (TrueType)",
+        "file": "seguili.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Semibold (TrueType)",
+        "file": "seguisb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Semibold Italic (TrueType)",
+        "file": "seguisbi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Semilight (TrueType)",
+        "file": "segoeuisl.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Semilight Italic (TrueType)",
+        "file": "seguisli.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Symbol (TrueType)",
+        "file": "seguisym.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Segoe UI Variable (TrueType)",
+        "file": "SegUIVar.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "SimSun & NSimSun (TrueType)",
+        "file": "simsun.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "SimSun-ExtB (TrueType)",
+        "file": "simsunb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Sitka Text (TrueType)",
+        "file": "SitkaVF.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Sitka Text Italic (TrueType)",
+        "file": "SitkaVF-Italic.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Sylfaen (TrueType)",
+        "file": "sylfaen.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Symbol (TrueType)",
+        "file": "symbol.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tahoma (TrueType)",
+        "file": "tahoma.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tahoma Bold (TrueType)",
+        "file": "tahomabd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Times New Roman (TrueType)",
+        "file": "times.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Times New Roman Bold (TrueType)",
+        "file": "timesbd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Times New Roman Bold Italic (TrueType)",
+        "file": "timesbi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Times New Roman Italic (TrueType)",
+        "file": "timesi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Trebuchet MS (TrueType)",
+        "file": "trebuc.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Trebuchet MS Bold (TrueType)",
+        "file": "trebucbd.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Trebuchet MS Bold Italic (TrueType)",
+        "file": "trebucbi.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Trebuchet MS Italic (TrueType)",
+        "file": "trebucit.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Verdana (TrueType)",
+        "file": "verdana.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Verdana Bold (TrueType)",
+        "file": "verdanab.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Verdana Bold Italic (TrueType)",
+        "file": "verdanaz.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Verdana Italic (TrueType)",
+        "file": "verdanai.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Webdings (TrueType)",
+        "file": "webdings.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Wingdings (TrueType)",
+        "file": "wingding.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Yu Gothic Bold & Yu Gothic UI Semibold & Yu Gothic UI Bold (TrueType)",
+        "file": "YuGothB.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Yu Gothic Light & Yu Gothic UI Light (TrueType)",
+        "file": "YuGothL.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Yu Gothic Medium & Yu Gothic UI Regular (TrueType)",
+        "file": "YuGothM.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Yu Gothic Regular & Yu Gothic UI Semilight (TrueType)",
+        "file": "YuGothR.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Courier 10,12,15",
+        "file": "COURE.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Courier 10,12,15 (120)",
+        "file": "COURF.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Serif 8,10,12,14,18,24",
+        "file": "SERIFE.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Serif 8,10,12,14,18,24 (120)",
+        "file": "SERIFF.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Sans Serif 8,10,12,14,18,24",
+        "file": "SSERIFE.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Sans Serif 8,10,12,14,18,24 (120)",
+        "file": "SSERIFF.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Small Fonts",
+        "file": "JSMALLE.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Small Fonts (120)",
+        "file": "JSMALLF.FON"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "BIZ UDGothic & BIZ UDPGothic (TrueType);",
+        "file": "BIZ-UDGothicR.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "BIZ UDGothic Bold & BIZ UDPGothic Bold (TrueType);",
+        "file": "BIZ-UDGothicB.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "BIZ UDMincho Medium & BIZ UDPMincho Medium (TrueType);",
+        "file": "BIZ-UDMinchoM.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Meiryo & Meiryo Italic & Meiryo UI & Meiryo UI Italic (TrueType)",
+        "file": "meiryo.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Meiryo Bold & Meiryo Bold Italic & Meiryo UI Bold & Meiryo UI Bold Italic (TrueType)",
+        "file": "meiryob.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Mincho & MS PMincho (TrueType)",
+        "file": "msmincho.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "UD Digi Kyokasho N & UD Digi Kyokasho NP & UD Digi Kyokasho NK (TrueType)",
+        "file": "UDDigiKyokashoN-R.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "UD Digi Kyokasho N Bold & UD Digi Kyokasho NP Bold & UD Digi Kyokasho NK Bold (TrueType)",
+        "file": "UDDigiKyokashoN-B.ttc"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Yu Mincho (TrueType)",
+        "file": "yumin.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Yu Mincho Demibold (TrueType)",
+        "file": "yumindb.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Yu Mincho Light (TrueType)",
+        "file": "yuminl.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Noto Sans JP (TrueType)",
+        "file": "NotoSansJP-VF.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Noto Serif JP (TrueType)",
+        "file": "NotoSerifJP-VF.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "SimSun-ExtG (TrueType)",
+        "file": "SimsunExtG.ttf"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Agency FB Bold (TrueType)",
+        "file": "AGENCYB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Agency FB (TrueType)",
+        "file": "AGENCYR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Algerian (TrueType)",
+        "file": "ALGER.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Book Antiqua Bold (TrueType)",
+        "file": "ANTQUAB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Book Antiqua Bold Italic (TrueType)",
+        "file": "ANTQUABI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Book Antiqua Italic (TrueType)",
+        "file": "ANTQUAI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Narrow (TrueType)",
+        "file": "ARIALN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Narrow Bold (TrueType)",
+        "file": "ARIALNB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Narrow Bold Italic (TrueType)",
+        "file": "ARIALNBI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Narrow Italic (TrueType)",
+        "file": "ARIALNI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Arial Rounded MT Bold (TrueType)",
+        "file": "ARLRDBD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Baskerville Old Face (TrueType)",
+        "file": "BASKVILL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bauhaus 93 (TrueType)",
+        "file": "BAUHS93.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bell MT (TrueType)",
+        "file": "BELL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bell MT Bold (TrueType)",
+        "file": "BELLB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bell MT Italic (TrueType)",
+        "file": "BELLI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bernard MT Condensed (TrueType)",
+        "file": "BERNHC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Book Antiqua (TrueType)",
+        "file": "BKANT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Bold (TrueType)",
+        "file": "BOD_B.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Bold Italic (TrueType)",
+        "file": "BOD_BI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Black Italic (TrueType)",
+        "file": "BOD_BLAI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Black (TrueType)",
+        "file": "BOD_BLAR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Condensed Bold (TrueType)",
+        "file": "BOD_CB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Condensed Bold Italic (TrueType)",
+        "file": "BOD_CBI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Condensed Italic (TrueType)",
+        "file": "BOD_CI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Condensed (TrueType)",
+        "file": "BOD_CR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Italic (TrueType)",
+        "file": "BOD_I.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT Poster Compressed (TrueType)",
+        "file": "BOD_PSTC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bodoni MT (TrueType)",
+        "file": "BOD_R.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bookman Old Style (TrueType)",
+        "file": "BOOKOS.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bookman Old Style Bold (TrueType)",
+        "file": "BOOKOSB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bookman Old Style Bold Italic (TrueType)",
+        "file": "BOOKOSBI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bookman Old Style Italic (TrueType)",
+        "file": "BOOKOSI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bradley Hand ITC (TrueType)",
+        "file": "BRADHITC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Britannic Bold (TrueType)",
+        "file": "BRITANIC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Berlin Sans FB Bold (TrueType)",
+        "file": "BRLNSB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Berlin Sans FB Demi Bold (TrueType)",
+        "file": "BRLNSDB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Berlin Sans FB (TrueType)",
+        "file": "BRLNSR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Broadway (TrueType)",
+        "file": "BROADW.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Brush Script MT Italic (TrueType)",
+        "file": "BRUSHSCI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Bookshelf Symbol 7 (TrueType)",
+        "file": "BSSYM7.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Californian FB Bold (TrueType)",
+        "file": "CALIFB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Californian FB Italic (TrueType)",
+        "file": "CALIFI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Californian FB (TrueType)",
+        "file": "CALIFR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calisto MT (TrueType)",
+        "file": "CALIST.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calisto MT Bold (TrueType)",
+        "file": "CALISTB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calisto MT Bold Italic (TrueType)",
+        "file": "CALISTBI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Calisto MT Italic (TrueType)",
+        "file": "CALISTI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Castellar (TrueType)",
+        "file": "CASTELAR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Schoolbook (TrueType)",
+        "file": "CENSCBK.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Centaur (TrueType)",
+        "file": "CENTAUR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century (TrueType)",
+        "file": "CENTURY.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Chiller (TrueType)",
+        "file": "CHILLER.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Colonna MT (TrueType)",
+        "file": "COLONNA.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Cooper Black (TrueType)",
+        "file": "COOPBL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Copperplate Gothic Bold (TrueType)",
+        "file": "COPRGTB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Copperplate Gothic Light (TrueType)",
+        "file": "COPRGTL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Curlz MT (TrueType)",
+        "file": "CURLZ___.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Dubai Bold (TrueType)",
+        "file": "DUBAI-BOLD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Dubai Light (TrueType)",
+        "file": "DUBAI-LIGHT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Dubai Medium (TrueType)",
+        "file": "DUBAI-MEDIUM.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Dubai Regular (TrueType)",
+        "file": "DUBAI-REGULAR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Elephant (TrueType)",
+        "file": "ELEPHNT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Elephant Italic (TrueType)",
+        "file": "ELEPHNTI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Engravers MT (TrueType)",
+        "file": "ENGR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Eras Bold ITC (TrueType)",
+        "file": "ERASBD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Eras Demi ITC (TrueType)",
+        "file": "ERASDEMI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Eras Light ITC (TrueType)",
+        "file": "ERASLGHT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Eras Medium ITC (TrueType)",
+        "file": "ERASMD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Felix Titling (TrueType)",
+        "file": "FELIXTI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Forte (TrueType)",
+        "file": "FORTE.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Book (TrueType)",
+        "file": "FRABK.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Book Italic (TrueType)",
+        "file": "FRABKIT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Demi (TrueType)",
+        "file": "FRADM.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Demi Cond (TrueType)",
+        "file": "FRADMCN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Demi Italic (TrueType)",
+        "file": "FRADMIT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Heavy (TrueType)",
+        "file": "FRAHV.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Heavy Italic (TrueType)",
+        "file": "FRAHVIT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Franklin Gothic Medium Cond (TrueType)",
+        "file": "FRAMDCN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Freestyle Script (TrueType)",
+        "file": "FREESCPT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "French Script MT (TrueType)",
+        "file": "FRSCRIPT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Footlight MT Light (TrueType)",
+        "file": "FTLTLT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Garamond (TrueType)",
+        "file": "GARA.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Garamond Bold (TrueType)",
+        "file": "GARABD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Garamond Italic (TrueType)",
+        "file": "GARAIT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gigi (TrueType)",
+        "file": "GIGI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans MT Bold Italic (TrueType)",
+        "file": "GILBI___.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans MT Bold (TrueType)",
+        "file": "GILB____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans MT Condensed (TrueType)",
+        "file": "GILC____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans MT Italic (TrueType)",
+        "file": "GILI____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans Ultra Bold Condensed (TrueType)",
+        "file": "GILLUBCD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans Ultra Bold (TrueType)",
+        "file": "GILSANUB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans MT (TrueType)",
+        "file": "GIL_____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gloucester MT Extra Condensed (TrueType)",
+        "file": "GLECB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Gill Sans MT Ext Condensed Bold (TrueType)",
+        "file": "GLSNECB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Gothic (TrueType)",
+        "file": "GOTHIC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Gothic Bold (TrueType)",
+        "file": "GOTHICB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Gothic Bold Italic (TrueType)",
+        "file": "GOTHICBI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Gothic Italic (TrueType)",
+        "file": "GOTHICI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Goudy Old Style (TrueType)",
+        "file": "GOUDOS.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Goudy Old Style Bold (TrueType)",
+        "file": "GOUDOSB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Goudy Old Style Italic (TrueType)",
+        "file": "GOUDOSI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Goudy Stout (TrueType)",
+        "file": "GOUDYSTO.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Harlow Solid Italic (TrueType)",
+        "file": "HARLOWSI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Harrington (TrueType)",
+        "file": "HARNGTON.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Haettenschweiler (TrueType)",
+        "file": "HATTEN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG正楷書体-PRO (TrueType)",
+        "file": "HGRSKP.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG丸ｺﾞｼｯｸM-PRO (TrueType)",
+        "file": "HGRSMP.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "High Tower Text (TrueType)",
+        "file": "HTOWERT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "High Tower Text Italic (TrueType)",
+        "file": "HTOWERTI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Imprint MT Shadow (TrueType)",
+        "file": "IMPRISHA.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Informal Roman (TrueType)",
+        "file": "INFROMAN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Blackadder ITC (TrueType)",
+        "file": "ITCBLKAD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Edwardian Script ITC (TrueType)",
+        "file": "ITCEDSCR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Kristen ITC (TrueType)",
+        "file": "ITCKRIST.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Jokerman (TrueType)",
+        "file": "JOKERMAN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Juice ITC (TrueType)",
+        "file": "JUICE___.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Kunstler Script (TrueType)",
+        "file": "KUNSTLER.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Wide Latin (TrueType)",
+        "file": "LATINWD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Bright (TrueType)",
+        "file": "LBRITE.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Bright Demibold (TrueType)",
+        "file": "LBRITED.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Bright Demibold Italic (TrueType)",
+        "file": "LBRITEDI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Bright Italic (TrueType)",
+        "file": "LBRITEI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Calligraphy Italic (TrueType)",
+        "file": "LCALLIG.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Leelawadee (TrueType)",
+        "file": "LEELAWAD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Leelawadee Bold (TrueType)",
+        "file": "LEELAWDB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Fax Regular (TrueType)",
+        "file": "LFAX.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Fax Demibold (TrueType)",
+        "file": "LFAXD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Fax Demibold Italic (TrueType)",
+        "file": "LFAXDI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Fax Italic (TrueType)",
+        "file": "LFAXI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Handwriting Italic (TrueType)",
+        "file": "LHANDW.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Regular (TrueType)",
+        "file": "LSANS.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Demibold Roman (TrueType)",
+        "file": "LSANSD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Demibold Italic (TrueType)",
+        "file": "LSANSDI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Italic (TrueType)",
+        "file": "LSANSI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Typewriter Regular (TrueType)",
+        "file": "LTYPE.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Typewriter Bold (TrueType)",
+        "file": "LTYPEB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Typewriter Bold Oblique (TrueType)",
+        "file": "LTYPEBO.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Lucida Sans Typewriter Oblique (TrueType)",
+        "file": "LTYPEO.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Magneto Bold (TrueType)",
+        "file": "MAGNETOB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Maiandra GD (TrueType)",
+        "file": "MAIAN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Matura MT Script Capitals (TrueType)",
+        "file": "MATURASC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Mistral (TrueType)",
+        "file": "MISTRAL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Modern No. 20 (TrueType)",
+        "file": "MOD20.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft Uighur Bold (TrueType)",
+        "file": "MSUIGHUB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Microsoft Uighur (TrueType)",
+        "file": "MSUIGHUR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Monotype Corsiva (TrueType)",
+        "file": "MTCORSVA.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MT Extra (TrueType)",
+        "file": "MTEXTRA.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Niagara Engraved (TrueType)",
+        "file": "NIAGENG.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Niagara Solid (TrueType)",
+        "file": "NIAGSOL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "OCR A Extended (TrueType)",
+        "file": "OCRAEXT.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "OCRB (TrueType)",
+        "file": "OCRB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Old English Text MT (TrueType)",
+        "file": "OLDENGL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Onyx (TrueType)",
+        "file": "ONYX.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Outlook (TrueType)",
+        "file": "OUTLOOK.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Palace Script MT (TrueType)",
+        "file": "PALSCRI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Papyrus (TrueType)",
+        "file": "PAPYRUS.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Parchment (TrueType)",
+        "file": "PARCHM.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Perpetua Bold Italic (TrueType)",
+        "file": "PERBI___.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Perpetua Bold (TrueType)",
+        "file": "PERB____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Perpetua Italic (TrueType)",
+        "file": "PERI____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Perpetua Titling MT Bold (TrueType)",
+        "file": "PERTIBD.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Perpetua Titling MT Light (TrueType)",
+        "file": "PERTILI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Perpetua (TrueType)",
+        "file": "PER_____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Playbill (TrueType)",
+        "file": "PLAYBILL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Poor Richard (TrueType)",
+        "file": "POORICH.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Pristina (TrueType)",
+        "file": "PRISTINA.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rage Italic (TrueType)",
+        "file": "RAGE.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Ravie (TrueType)",
+        "file": "RAVIE.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Reference Sans Serif (TrueType)",
+        "file": "REFSAN.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "MS Reference Specialty (TrueType)",
+        "file": "REFSPCL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rockwell Condensed Bold (TrueType)",
+        "file": "ROCCB___.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rockwell Condensed (TrueType)",
+        "file": "ROCC____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rockwell (TrueType)",
+        "file": "ROCK.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rockwell Bold (TrueType)",
+        "file": "ROCKB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rockwell Bold Italic (TrueType)",
+        "file": "ROCKBI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rockwell Extra Bold (TrueType)",
+        "file": "ROCKEB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Rockwell Italic (TrueType)",
+        "file": "ROCKI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Schoolbook Bold (TrueType)",
+        "file": "SCHLBKB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Schoolbook Bold Italic (TrueType)",
+        "file": "SCHLBKBI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Century Schoolbook Italic (TrueType)",
+        "file": "SCHLBKI.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Script MT Bold (TrueType)",
+        "file": "SCRIPTBL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Showcard Gothic (TrueType)",
+        "file": "SHOWG.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Snap ITC (TrueType)",
+        "file": "SNAP____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Stencil (TrueType)",
+        "file": "STENCIL.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tw Cen MT Bold Italic (TrueType)",
+        "file": "TCBI____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tw Cen MT Bold (TrueType)",
+        "file": "TCB_____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tw Cen MT Condensed Bold (TrueType)",
+        "file": "TCCB____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tw Cen MT Condensed Extra Bold (TrueType)",
+        "file": "TCCEB.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tw Cen MT Condensed (TrueType)",
+        "file": "TCCM____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tw Cen MT Italic (TrueType)",
+        "file": "TCMI____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tw Cen MT (TrueType)",
+        "file": "TCM_____.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Tempus Sans ITC (TrueType)",
+        "file": "TEMPSITC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Viner Hand ITC (TrueType)",
+        "file": "VINERITC.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Vivaldi Italic (TrueType)",
+        "file": "VIVALDII.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Vladimir Script (TrueType)",
+        "file": "VLADIMIR.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Wingdings 2 (TrueType)",
+        "file": "WINGDNG2.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "Wingdings 3 (TrueType)",
+        "file": "WINGDNG3.TTF"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HGｺﾞｼｯｸE & HGPｺﾞｼｯｸE & HGSｺﾞｼｯｸE (TrueType)",
+        "file": "HGRGE.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HGｺﾞｼｯｸM & HGPｺﾞｼｯｸM & HGSｺﾞｼｯｸM (TrueType)",
+        "file": "HGRGM.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG行書体 & HGP行書体 & HGS行書体 (TrueType)",
+        "file": "HGRGY.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG教科書体 & HGP教科書体 & HGS教科書体 (TrueType)",
+        "file": "HGRKK.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG明朝B & HGP明朝B & HGS明朝B (TrueType)",
+        "file": "HGRMB.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG明朝E & HGP明朝E & HGS明朝E (TrueType)",
+        "file": "HGRME.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG創英角ﾎﾟｯﾌﾟ体 & HGP創英角ﾎﾟｯﾌﾟ体 & HGS創英角ﾎﾟｯﾌﾟ体 (TrueType)",
+        "file": "HGRPP1.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG創英ﾌﾟﾚｾﾞﾝｽEB & HGP創英ﾌﾟﾚｾﾞﾝｽEB & HGS創英ﾌﾟﾚｾﾞﾝｽEB (TrueType)",
+        "file": "HGRPRE.TTC"
+      },
+      {
+        "registry": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+        "name": "HG創英角ｺﾞｼｯｸUB & HGP創英角ｺﾞｼｯｸUB & HGS創英角ｺﾞｼｯｸUB (TrueType)",
+        "file": "HGRSGU.TTC"
+      }
+    ],
+    "fonts_status": "registry_inventory_only_rendering_unverified",
+    "display": {
+      "stored_applied_dpi": 96,
+      "effective_monitor_dpi": null,
+      "effective_scale_percent": null,
+      "reason": "レジストリ保存値は取得。実際の画面/モニターの倍率は未確認"
+    },
+    "process_culture": "ja-JP",
+    "process_ui_culture": "ja-JP",
+    "normal_launch_verified": null,
+    "license_verified": null,
+    "normal_launch_license_reason": "アプリ起動・資料操作は未実施。利用者の通常画面で確認が必要",
+    "initial_powerpoint_process_count": 0
+  },
+  "C1": {
+    "status": "installed_and_running_metadata_only",
+    "vscode": {
+      "path": "C:\\Users\\takas\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "version": "1.149.0"
+    },
+    "codex_extensions": [
+      {
+        "name": "chatgpt",
+        "publisher": "openai",
+        "version": "26.1201.41126",
+        "path": "C:\\Users\\takas\\.vscode\\extensions\\openai.chatgpt-26.1201.41126-win32-x64"
+      }
+    ],
+    "observed_executables": [
+      {
+        "path": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1123.13983.0_x64__2p2nqsd0c76g0\\app\\ChatGPT.exe",
+        "product_name": "Codex",
+        "product_version": "158.0.8127.89",
+        "file_version": "158.0.8127.89",
+        "version_interpretation": "binary ProductVersion from FileVersionInfo; app package version recorded separately; not the target ChatGPT desktop"
+      },
+      {
+        "path": "C:\\Users\\takas\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "product_name": "Visual Studio Code",
+        "product_version": "1.149.0",
+        "file_version": "1.149.0"
+      },
+      {
+        "path": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1123.13983.0_x64__2p2nqsd0c76g0\\app\\resources\\codex.exe",
+        "product_name": null,
+        "product_version": null,
+        "file_version": null,
+        "version_reason": "FileVersionInfoで版が得られなかった。CLI --versionは未実施"
+      },
+      {
+        "path": "c:\\Users\\takas\\.vscode\\extensions\\openai.chatgpt-26.1201.41126-win32-x64\\bin\\windows-x86_64\\codex.exe",
+        "product_name": null,
+        "product_version": null,
+        "file_version": null,
+        "version_reason": "FileVersionInfoで版が得られなかった。CLI --versionは未実施"
+      }
+    ],
+    "request_origin": null,
+    "request_origin_reason": "複数のCodex実行経路が観測され、この要求の起動元をプロセス一覧だけで断定しない",
+    "local_document_tools_observed": [
+      "exec_command",
+      "apply_patch",
+      "Node.js task-management CLI"
+    ],
+    "engine_invocation_verified": false,
+    "codex_desktop_package": {
+      "name": "OpenAI.Codex",
+      "version": "26.1123.13983.0",
+      "source": "実際に観測した実行ファイルのWindowsAppsパッケージパス。About画面は未確認"
+    }
+  },
+  "C2": {
+    "status": "target_app_not_verified",
+    "name": null,
+    "version": null,
+    "available_tools": null,
+    "connection_method": null,
+    "contract_conditions": null,
+    "reason": "ChatGPT名のプロセスにはOpenAI.Codexパッケージ由来がある。Get-AppxPackageのOpenAI名クエリは結果0件で、対象ChatGPTデスクトップの不在/版/接続能力は断定できない。対象アプリ画面で別途確認",
+    "generation_roundtrip_verified": false
+  },
+  "W2": {
+    "status": "not_secured",
+    "office_build": null,
+    "reason": "別Officeビルドの独立環境を確保・確認していない"
+  },
+  "M1": {
+    "status": "future_not_tested",
+    "reason": "macOS実機は将来。共通境界の設計案だけを扱う"
+  },
+  "launches_performed": 0,
+  "poc_runs_performed": 0,
+  "fixture_data_created": false,
+  "secrets_collected": false
+}

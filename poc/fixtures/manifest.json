@@ -1,0 +1,693 @@
+{
+  "schema_version": "0.1",
+  "task_id": "T01-001",
+  "source_files": [
+    {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "file": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "file": "docs/sources/技術選定判定基準.md",
+      "sha256": "ccbf0d83f52a1e2024aa70ad1e5a84c14dcb96101ebf4f843818888db5e485e7"
+    },
+    {
+      "file": "docs/requirements/requirements.yaml",
+      "sha256": "7f42b71c5e254a87af35cb2f1ac0cdac8f4a06bdd1fd98b38bceb8a436b7ccff"
+    },
+    {
+      "file": "docs/development/environment-and-git.md",
+      "sha256": "6afa0f88f258dcd2f37e53e6957d12ec40a30315fb2f8c052756a047c2b2d964"
+    },
+    {
+      "file": "docs/development/evidence-policy.md",
+      "sha256": "64ad34f836b49fa0faab88008b8f517a1ea2b05c7a0af6a62b0865177c2ff4c2"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "FX01",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX01 `minimal/design.json` | 日本語3枚。表紙、比較図、数値表。タイトル「架空システム導入案」、導入費500万円、年間効果200万円、単純回収2.5年。スライド・図形の論理ID、承認メッセージ、出典`synthetic`を定義 |"
+      },
+      "original_planned_path": "minimal/design.json",
+      "specification": "日本語3枚。表紙、比較図、数値表。タイトル「架空システム導入案」、導入費500万円、年間効果200万円、単純回収2.5年。スライド・図形の論理ID、承認メッセージ、出典`synthetic`を定義 |",
+      "creation_owners": [
+        "T01-002"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX01/design.json",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX01/",
+      "expected_creation_method": "PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC01",
+        "PoC02"
+      ],
+      "manual_action_id": "MAN-FX01",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX02",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX02 `templates/A.pptx,B.pptx,C.pptx` | A＝16:9、B＝4:3、C＝独自サイズ。各2マスタ×3レイアウト。テーマ配色・日本語書体、ロゴ図形、フッター、番号、背景、通常／独自プレースホルダー、直書きタイトルを含む。領域対応正解を人が作る |"
+      },
+      "original_planned_path": "templates/A.pptx,B.pptx,C.pptx",
+      "specification": "A＝16:9、B＝4:3、C＝独自サイズ。各2マスタ×3レイアウト。テーマ配色・日本語書体、ロゴ図形、フッター、番号、背景、通常／独自プレースホルダー、直書きタイトルを含む。領域対応正解を人が作る |",
+      "creation_owners": [
+        "T01-004"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX02/A.pptx",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX02/B.pptx",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX02/C.pptx",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX02/",
+      "expected_creation_method": "PowerPoint通常操作で初期PPTXを作成・目視確認し、観測対象と期待関係を独立台帳化",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC03",
+        "PoC05",
+        "PoC08",
+        "PoC13"
+      ],
+      "manual_action_id": "MAN-FX02",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX03",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX03 `reuse/source.pptx` | 12枚。文章、画像、SVG、表、グラフ＋埋め込みブック、入れ子グループ、接続線、リンク、ノート、SmartArt、簡単なアニメーション、メディアを含む。各要素を台帳化。外部リンクは実通信しない架空URI |"
+      },
+      "original_planned_path": "reuse/source.pptx",
+      "specification": "12枚。文章、画像、SVG、表、グラフ＋埋め込みブック、入れ子グループ、接続線、リンク、ノート、SmartArt、簡単なアニメーション、メディアを含む。各要素を台帳化。外部リンクは実通信しない架空URI |",
+      "creation_owners": [
+        "T01-009"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX03/source.pptx",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX03/",
+      "expected_creation_method": "PowerPoint通常操作で初期PPTXを作成・目視確認し、観測対象と期待関係を独立台帳化",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC04",
+        "PoC05",
+        "PoC08"
+      ],
+      "manual_action_id": "MAN-FX03",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX04",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX04 `identity/base.pptx,edits.yaml` | 8枚・80オブジェクト。文字変更、書式、移動、拡縮、回転、Z順、追加、削除、複製、グループ化／解除、スライド並替、別名保存、他資料へのコピー、タグ欠落、ID重複を別ケース化。操作前後の対応正解を記録 |"
+      },
+      "original_planned_path": "identity/base.pptx,edits.yaml",
+      "specification": "8枚・80オブジェクト。文字変更、書式、移動、拡縮、回転、Z順、追加、削除、複製、グループ化／解除、スライド並替、別名保存、他資料へのコピー、タグ欠落、ID重複を別ケース化。操作前後の対応正解を記録 |",
+      "creation_owners": [
+        "T01-005"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX04/base.pptx",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX04/edits.yaml",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX04/",
+      "expected_creation_method": "通常PowerPoint操作による編集前後の独立対応・保護/競合正解を先に人手記録",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC10",
+        "PoC11"
+      ],
+      "manual_action_id": "MAN-FX04",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX05",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX05 `protection/` | FX04コピー。内容のみ／配置のみ／全属性／スライド全体保護の4範囲。基準版・PPTX手動編集版・設計書編集版を用意し、同属性競合、別属性変更、削除対更新、未保存変更、外部更新を含める |"
+      },
+      "original_planned_path": "protection/",
+      "specification": "FX04コピー。内容のみ／配置のみ／全属性／スライド全体保護の4範囲。基準版・PPTX手動編集版・設計書編集版を用意し、同属性競合、別属性変更、削除対更新、未保存変更、外部更新を含める |",
+      "creation_owners": [
+        "T01-006",
+        "T01-007"
+      ],
+      "ownership_notes": "T01-006: base/three-way初期作成。T01-007: protection追加。既存三者セットは保全",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX05/base/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX05/three-way/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX05/protection/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX05/",
+      "expected_creation_method": "通常PowerPoint操作による編集前後の独立対応・保護/競合正解を先に人手記録",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC11",
+        "PoC12",
+        "PoC17",
+        "X03"
+      ],
+      "manual_action_id": "MAN-FX05",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX06",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX06 `diagrams/catalog.json` | 下記37種それぞれ通常1例・高密度1例、計74例。さらに独自1種・自由図解1種・複合配置2例。ノード・エッジ・意味色・脚注・ピクトグラムを指定。期待する要素数・接続先・編集対象を列挙 |"
+      },
+      "original_planned_path": "diagrams/catalog.json",
+      "specification": "下記37種それぞれ通常1例・高密度1例、計74例。さらに独自1種・自由図解1種・複合配置2例。ノード・エッジ・意味色・脚注・ピクトグラムを指定。期待する要素数・接続先・編集対象を列挙 |",
+      "creation_owners": [
+        "T01-011"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX06/catalog.json",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX06/",
+      "expected_creation_method": "PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC06",
+        "PoC07",
+        "PoC08",
+        "X02"
+      ],
+      "manual_action_id": "MAN-FX06",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX07",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX07 `charts/data.csv` | 月1〜6、計画100/120/110/130/140/150、実績90/125/105/135/138/160。合計750/753、差3。散布図(1,2),(2,4),(3,5)、WF開始100,+20,-10,終110。ヒストグラム原データ0,1,1,2,3,4,5,5、区間[0,2),[2,4),[4,6]、件数3/2/3。ゼロ・負数・欠損・長ラベル、結合セル表も用意 |"
+      },
+      "original_planned_path": "charts/data.csv",
+      "specification": "月1〜6、計画100/120/110/130/140/150、実績90/125/105/135/138/160。合計750/753、差3。散布図(1,2),(2,4),(3,5)、WF開始100,+20,-10,終110。ヒストグラム原データ0,1,1,2,3,4,5,5、区間[0,2),[2,4),[4,6]、件数3/2/3。ゼロ・負数・欠損・長ラベル、結合セル表も用意 |",
+      "creation_owners": [
+        "T01-012"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX07/data.csv",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX07/",
+      "expected_creation_method": "元CSVから別計算で750/753/差3、更新763/差13、WF110、ヒストグラム3/2/3を固定",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC07",
+        "PoC08"
+      ],
+      "manual_action_id": "MAN-FX07",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX08",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX08 `qa/text-cases.json` | 100領域：文字切れ50、正常50。日本語禁則、英数混在、長URL、改行、箇条書き、縦書き、回転、表セル、グループ内、フォント置換、収容境界±1ptを含む。人が実描画で正解を付ける |"
+      },
+      "original_planned_path": "qa/text-cases.json",
+      "specification": "100領域：文字切れ50、正常50。日本語禁則、英数混在、長URL、改行、箇条書き、縦書き、回転、表セル、グループ内、フォント置換、収容境界±1ptを含む。人が実描画で正解を付ける |",
+      "creation_owners": [
+        "T01-016"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX08/text-cases.json",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX08/",
+      "expected_creation_method": "PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC15"
+      ],
+      "manual_action_id": "MAN-FX08",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX09",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX09 `qa/overlap-cases.json` | 100組：意図しない重なり50、正常50。包含、背景、意図した矢印交差、注釈、透明図形、回転、接触だけ、グループ内、スライド外ワッペンを含む。許可重なりを別リスト化 |"
+      },
+      "original_planned_path": "qa/overlap-cases.json",
+      "specification": "100組：意図しない重なり50、正常50。包含、背景、意図した矢印交差、注釈、透明図形、回転、接触だけ、グループ内、スライド外ワッペンを含む。許可重なりを別リスト化 |",
+      "creation_owners": [
+        "T01-017"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX09/overlap-cases.json",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX09/",
+      "expected_creation_method": "PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC16"
+      ],
+      "manual_action_id": "MAN-FX09",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX10",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX10 `qa/visual-set/` | 開発用20枚と未見評価用40枚を分離。評価用は欠陥あり20／なし20、計40欠陥（低コントラスト、密集、ラベル欠け、単位欠落、過剰強調等）。2名が独立採点し不一致は裁定。正解はAIへ渡さない |"
+      },
+      "original_planned_path": "qa/visual-set/",
+      "specification": "開発用20枚と未見評価用40枚を分離。評価用は欠陥あり20／なし20、計40欠陥（低コントラスト、密集、ラベル欠け、単位欠落、過剰強調等）。2名が独立採点し不一致は裁定。正解はAIへ渡さない |",
+      "creation_owners": [
+        "T01-018"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX10/development/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX10/evaluation/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX10/",
+      "expected_creation_method": "開発20と未見評価40を分離し、2名独立採点→不一致裁定。評価正解をAIへ渡さない",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC09"
+      ],
+      "manual_action_id": "MAN-FX10",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX11",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX11 `notes/` | 同じ3枚にB/C/Dのノート仕様。既存ノート、空ノート、日本語長文、出典・TBD・想定Q&A。期待文と必須情報一覧を保存 |"
+      },
+      "original_planned_path": "notes/",
+      "specification": "同じ3枚にB/C/Dのノート仕様。既存ノート、空ノート、日本語長文、出典・TBD・想定Q&A。期待文と必須情報一覧を保存 |",
+      "creation_owners": [
+        "T01-014"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX11/notes-spec.json",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX11/",
+      "expected_creation_method": "PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC14"
+      ],
+      "manual_action_id": "MAN-FX11",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX12",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX12 `imports/no-design.pptx` | 設計書・タグなし12枚。編集可能要素9枚、画像だけ2枚、構成が曖昧な1枚。事実・主張・根拠・出典の人手正解。説明不能な意図は「不明」が正解 |"
+      },
+      "original_planned_path": "imports/no-design.pptx",
+      "specification": "設計書・タグなし12枚。編集可能要素9枚、画像だけ2枚、構成が曖昧な1枚。事実・主張・根拠・出典の人手正解。説明不能な意図は「不明」が正解 |",
+      "creation_owners": [
+        "T01-020"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX12/no-design.pptx",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX12/",
+      "expected_creation_method": "PowerPoint通常操作で初期PPTXを作成・目視確認し、観測対象と期待関係を独立台帳化",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC18"
+      ],
+      "manual_action_id": "MAN-FX12",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX13",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX13 `integration/` | P01〜P07の架空依頼7件。情報十分／不足／検索禁止／入力内の偽指示、承認範囲A/B/C、品質A/B/C、ノートB/C/Dの設定が衝突しないケースを用意。依存グラフと変更正解も保存 |"
+      },
+      "original_planned_path": "integration/",
+      "specification": "P01〜P07の架空依頼7件。情報十分／不足／検索禁止／入力内の偽指示、承認範囲A/B/C、品質A/B/C、ノートB/C/Dの設定が衝突しないケースを用意。依存グラフと変更正解も保存 |",
+      "creation_owners": [
+        "T01-019"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX13/requests.json",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX13/dependency-expected.json",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX13/",
+      "expected_creation_method": "PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "PoC17",
+        "X01",
+        "X02",
+        "X03"
+      ],
+      "manual_action_id": "MAN-FX13",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    },
+    {
+      "id": "FX14",
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "## 5. フィクスチャ仕様（すべて作成予定）",
+        "line_start": 83,
+        "line_end": 107,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "| FX14 `load/` | FX06の内容を10/30/100枚に展開。固有IDを振り直し、文字量・図形数・画像サイズを固定。性能測定はこのデータを基準にする |"
+      },
+      "original_planned_path": "load/",
+      "specification": "FX06の内容を10/30/100枚に展開。固有IDを振り直し、文字量・図形数・画像サイズを固定。性能測定はこのデータを基準にする |",
+      "creation_owners": [
+        "T01-021"
+      ],
+      "ownership_notes": "台帳fixture_ownershipの担当。ネイティブ原本/独立正解の手作業は別記",
+      "planned_files": [
+        {
+          "path": "poc/fixtures/FX14/10/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX14/30/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        },
+        {
+          "path": "poc/fixtures/FX14/100/",
+          "status": "not_created",
+          "sha256": null,
+          "size_bytes": null
+        }
+      ],
+      "expected_path": "poc/expected/FX14/",
+      "expected_creation_method": "PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する",
+      "expected_status": "not_created",
+      "confirmation_status": "pending",
+      "confirmed_by": null,
+      "created": false,
+      "sha256": null,
+      "used_by": [
+        "X04"
+      ],
+      "manual_action_id": "MAN-FX14",
+      "data_classification": "synthetic_only",
+      "seed": {
+        "value": 42,
+        "status": "PLAN proposal, not used yet"
+      },
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+    }
+  ],
+  "physical_fixture_data_created": false
+}

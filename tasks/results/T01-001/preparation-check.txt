@@ -1,0 +1,1 @@
+PASS: 22 targets, 14 fixtures, 150 proposed criteria, all source/owner/ref checks; preparation only

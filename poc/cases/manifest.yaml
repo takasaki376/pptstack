@@ -1,0 +1,3167 @@
+{
+  "schema_version": "0.1",
+  "task_id": "T01-001",
+  "scope": "18 PoC + 4 cross checks; all not_run",
+  "source_files": [
+    {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "file": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "file": "docs/sources/技術選定判定基準.md",
+      "sha256": "ccbf0d83f52a1e2024aa70ad1e5a84c14dcb96101ebf4f843818888db5e485e7"
+    },
+    {
+      "file": "docs/requirements/requirements.yaml",
+      "sha256": "7f42b71c5e254a87af35cb2f1ac0cdac8f4a06bdd1fd98b38bceb8a436b7ccff"
+    },
+    {
+      "file": "docs/development/environment-and-git.md",
+      "sha256": "6afa0f88f258dcd2f37e53e6957d12ec40a30315fb2f8c052756a047c2b2d964"
+    },
+    {
+      "file": "docs/development/evidence-policy.md",
+      "sha256": "64ad34f836b49fa0faab88008b8f517a1ea2b05c7a0af6a62b0865177c2ff4c2"
+    }
+  ],
+  "expected_target_ids": [
+    "PoC01",
+    "PoC02",
+    "PoC03",
+    "PoC04",
+    "PoC05",
+    "PoC06",
+    "PoC07",
+    "PoC08",
+    "PoC09",
+    "PoC10",
+    "PoC11",
+    "PoC12",
+    "PoC13",
+    "PoC14",
+    "PoC15",
+    "PoC16",
+    "PoC17",
+    "PoC18",
+    "X01",
+    "X02",
+    "X03",
+    "X04"
+  ],
+  "cases": [
+    {
+      "id": "PoC01",
+      "title": "Codexからのエンジン実行",
+      "owner_tasks": [
+        "T01-002"
+      ],
+      "aggregation_owner": "T01-002",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-002",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-001"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC01：Codexからのエンジン実行",
+        "line_start": 166,
+        "line_end": 181,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC01：Codexからのエンジン実行\n\n**目的・入力**：Codexが指定フォルダのFX01を読み、同じ共通エンジンで生成・解析・結果取得できることを確認する。日本語・空白を含むパス、入力欠落、不正JSON、書込禁止、タイムアウトを含む。\n\n**手順**\n1. 最小CLIを用意し、能力照会→スキーマ検査→3枚生成→保存→再開封→抽出をCodexから依頼する。\n2. 依頼・絶対パス・実行引数・終了状態・PPTXと設計書の対応を記録する。正常系は3回実施する。\n3. 上記異常5条件を各1回実施し、途中失敗で既存成果物を壊さないことを確認する。\n4. 描画工程を中断し、完了済み設計工程から別実行で再開する。重複スライドや承認状態の巻戻りがないか調べる。\n\n**合格基準案**：正常3/3で3枚・全期待文・数値一致、修復要求0、原本変更0。異常5/5で失敗を明示し完成扱いしない。再開で重複0、設計hashと承認状態維持100%。3枚のローカル生成中央値60秒以内を性能目安とする。\n\n**証跡**：CLI実行ログ、環境・権限、PPTX、抽出JSON、工程状態、再開前後hash、プロセス差分。\n\n**代替策**：起動経路の問題は固定CLIラッパーへ整理。COM固有ならC#実装／Open XML併用で同ケース再試験。手動コマンド実行だけの成功はCodex連携合格にしない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX01"
+      ],
+      "expected_refs": [
+        "poc/expected/FX01/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC01-normal",
+          "planned_independent_cases": 1,
+          "enumeration_rule": "FX01日本語3枚、Unicode/空白パスを含む正常経路",
+          "repetitions": 3,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC01-<phase>-normal-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC01-abnormal",
+          "planned_independent_cases": 5,
+          "enumeration_rule": "入力欠落・不正JSON・書込禁止・タイムアウト＋パス逸脱の局所具体化案を各1回",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC01-<phase>-abnormal-<variant>-trial-<NN>-attempt-<NNN>",
+          "fifth_condition_source_note": "PLANは異常5枠だが第5名称を確定していない。EXEC§5のパス境界とT01-002§3.4からoutside_folderを局所案とした。実行前に対応を確定し基準5枠は削らない",
+          "fifth_condition_status": "local_draft_not_approved_requirement"
+        },
+        {
+          "group_id": "PoC01-resume",
+          "planned_independent_cases": null,
+          "enumeration_rule": "中断位置と保存済み工程を具体化してから列挙する",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC01-<phase>-resume-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC01-performance",
+          "planned_independent_cases": 1,
+          "enumeration_rule": "機能試行とは別に各系列で予熱1回除外・5回測定",
+          "repetitions": 5,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC01-<phase>-performance-<variant>-trial-<NN>-attempt-<NNN>",
+          "warmup_runs": 1,
+          "workload_slides": [
+            3
+          ]
+        }
+      ],
+      "operations": [
+        "capabilities",
+        "schema_validation",
+        "three_slides",
+        "save_close_reopen_extract",
+        "resume_completed_design",
+        "unicode_and_space_path",
+        "missing_input",
+        "invalid_json",
+        "write_denied",
+        "timeout",
+        "outside_folder_local_draft"
+      ],
+      "criteria_ids": [
+        "PoC01-normal",
+        "PoC01-slides",
+        "PoC01-content",
+        "PoC01-repair",
+        "PoC01-original",
+        "PoC01-abnormal",
+        "PoC01-duplicate",
+        "PoC01-approval",
+        "PoC01-performance"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [
+        "COMMON-warmup",
+        "COMMON-repeats"
+      ],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "missing_input": [
+          2
+        ],
+        "invalid_json": [
+          2
+        ],
+        "outside_folder": [
+          2
+        ],
+        "write_denied": [
+          2,
+          5
+        ],
+        "timeout": [
+          6
+        ],
+        "resume": [
+          0
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "正常3/3で3枚・全期待文・数値一致、修復要求0、原本変更0。異常5/5で失敗を明示し完成扱いしない。再開で重複0、設計hashと承認状態維持100%。3枚のローカル生成中央値60秒以内を性能目安とする。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX01",
+        "MAN-08",
+        "MAN-10"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "CLI実行ログ、環境・権限、PPTX、抽出JSON、工程状態、再開前後hash、プロセス差分。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC01/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC02",
+      "title": "ChatGPTデスクトップ連携",
+      "owner_tasks": [
+        "T01-003",
+        "T01-022"
+      ],
+      "aggregation_owner": "T01-022",
+      "phases": [
+        {
+          "id": "initial",
+          "owner_task": "T01-003",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-002"
+          ]
+        },
+        {
+          "id": "final",
+          "owner_task": "T01-022",
+          "full_scope": true,
+          "additional_precondition": "最終候補エンジン固定と全往復再確認",
+          "task_dependency_refs": [
+            "T01-002"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC02：ChatGPTデスクトップ連携",
+        "line_start": 182,
+        "line_end": 197,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC02：ChatGPTデスクトップ連携\n\n**目的・入力**：FX01とPoC01で使った同じ設計仕様・エンジンを、対象のChatGPTデスクトップから呼び出せるかを独立検証する。\n\n**手順**\n1. アプリの実名・版・ツール一覧と、利用可能な公式ローカル接続方式をその時点で確認する。ファイル読取だけ、生成実行、結果返却を別能力として記録する。\n2. 利用可能ならCLI／ローカルツールブリッジ等の候補を1方式ずつ接続し、フォルダ指定→生成→結果読取を3回行う。\n3. フォルダ外パス、許可なし入力、接続切断、実行重複の4ケースを試す。ローカルファイルのコピー・アップロードが必要か、利用者の手作業回数も数える。\n4. 同じ依頼をCodexでも実行し、エンジン版・入力hash・意味的出力が一致するかを比較する。スキル文面の共通化と呼出し方式の共通化を分けて評価する。\n\n**合格基準案**：対象アプリ経由3/3で生成・結果取得、入力・エンジン版の一致100%、権限逸脱0、切断時の原本変更0、重複反映0。同一の共通エンジンを使用する。接続機能がない場合は「連携経路なし／未達」と記録し、他アプリの成功で代替しない。\n\n**証跡**：アプリ版・能力一覧・接続構成、会話上の実行依頼と結果、ブリッジ監査ログ、入出力hash、手作業一覧。秘密情報は記録しない。\n\n**代替策**：ファイル受渡し＋Codex実行は暫定運用案として提示するがNF04達成とはしない。アドイン等が必要なら対象範囲変更案にする。ユーザーが範囲変更を承認するまで、ChatGPT込みMVPは保留する。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX01"
+      ],
+      "expected_refs": [
+        "poc/expected/FX01/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC01"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC02-roundtrip",
+          "planned_independent_cases": 1,
+          "enumeration_rule": "同じエンジン・入力の正常往復。初回/最終の各phaseで別に3回",
+          "repetitions": 3,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC02-<phase>-roundtrip-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC02-boundary",
+          "planned_independent_cases": 4,
+          "enumeration_rule": "フォルダ外・無許可入力・切断・要求重複",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC02-<phase>-boundary-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "inspect_target_app_capabilities",
+        "same_engine_roundtrip",
+        "outside_folder",
+        "unpermitted_input",
+        "disconnect",
+        "duplicate_request",
+        "compare_codex_input_engine_hash"
+      ],
+      "criteria_ids": [
+        "PoC02-roundtrip",
+        "PoC02-versions",
+        "PoC02-permission",
+        "PoC02-original",
+        "PoC02-duplicate",
+        "PoC02-engine"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "outside_folder": [
+          2
+        ],
+        "unpermitted_input": [
+          4
+        ],
+        "disconnect": [
+          5
+        ],
+        "duplicate_request": [
+          0
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "対象アプリ経由3/3で生成・結果取得、入力・エンジン版の一致100%、権限逸脱0、切断時の原本変更0、重複反映0。同一の共通エンジンを使用する。接続機能がない場合は「連携経路なし／未達」と記録し、他アプリの成功で代替しない。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX01",
+        "MAN-03"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "アプリ版・能力一覧・接続構成、会話上の実行依頼と結果、ブリッジ監査ログ、入出力hash、手作業一覧。秘密情報は記録しない。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC02/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC03",
+      "title": "テンプレート維持",
+      "owner_tasks": [
+        "T01-004"
+      ],
+      "aggregation_owner": "T01-004",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-004",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-002"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC03：テンプレート維持",
+        "line_start": 198,
+        "line_end": 213,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC03：テンプレート維持\n\n**目的・入力**：FX02の3テンプレートからサイズ・マスタ・テーマ・レイアウト・固定要素・タイトル／本文領域を取得し維持する。\n\n**手順**\n1. 3資料の各6レイアウトを列挙し、プレースホルダーと直書き領域を独立正解に照合する。\n2. 各レイアウトへタイトル・本文・図解を挿入し、テーマ色・テーマ書体に追従する生成を行う。\n3. 保存再開封後にマスタ関係・固定ロゴ・背景・番号・テーマ値を比較する。\n4. 領域が曖昧な例では自動決め打ちを避け、登録時確認→領域対応設定→再生成を試す。\n\n**合格基準案**：18/18レイアウトでサイズ・対応関係・テーマ情報・固定要素維持、欠落0、意図しないマスタ増加0。基準画像に対する画像差基準と0.5pt基準を満たす。曖昧領域の未警告誤認0。初回自動認識率は参考測定とし、確認済みマッピング後の成立を必須とする。\n\n**証跡**：マスタ／テーマ／レイアウト一覧、領域マッピング、前後XMLと画像、登録確認記録。\n\n**代替策**：PowerPointネイティブ複製＋明示マッピング、Open XMLによる関係保持を比較。任意テンプレートの無確認自動認識を保証しない。対応テンプレート限定は制約案として決裁に上げる。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX02"
+      ],
+      "expected_refs": [
+        "poc/expected/FX02/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC01"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC03-main",
+          "planned_independent_cases": 18,
+          "enumeration_rule": "3 templates × 6 layouts",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC03-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "enumerate_18_layouts",
+        "insert_title_body_diagram",
+        "save_reopen_compare",
+        "ambiguous_region_registration_mapping"
+      ],
+      "criteria_ids": [
+        "PoC03-layouts",
+        "PoC03-missing",
+        "PoC03-masters",
+        "PoC03-ambiguity",
+        "PoC03-recognition"
+      ],
+      "common_criteria_ids": [
+        "COMMON-xy",
+        "COMMON-rotation",
+        "COMMON-pixel",
+        "COMMON-changed",
+        "COMMON-ssim",
+        "COMMON-resolution"
+      ],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "18/18レイアウトでサイズ・対応関係・テーマ情報・固定要素維持、欠落0、意図しないマスタ増加0。基準画像に対する画像差基準と0.5pt基準を満たす。曖昧領域の未警告誤認0。初回自動認識率は参考測定とし、確認済みマッピング後の成立を必須とする。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX02"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "マスタ／テーマ／レイアウト一覧、領域マッピング、前後XMLと画像、登録確認記録。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC03/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC04",
+      "title": "既存スライド転用",
+      "owner_tasks": [
+        "T01-009"
+      ],
+      "aggregation_owner": "T01-009",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-009",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-004"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC04：既存スライド転用",
+        "line_start": 214,
+        "line_end": 229,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC04：既存スライド転用\n\n**目的・入力**：FX03の12枚を同系テンプレートの新資料へ転用し、外観・内容・ネイティブ編集性を維持する。\n\n**手順**\n1. 各スライドの図形、書式、ノート、リンク、メディア、アニメーション、埋め込みブックを棚卸しする。\n2. 1枚ずつと複数枚一括の2経路で転用し、元の書式維持を指定する。\n3. 再開封し、全要素比較と全12枚の画像比較を行う。文章、表セル、グラフ値、接続線を通常操作で変更する。\n4. 元資料hashが変わっていないか確認する。未対応要素があれば項目別に列挙する。\n\n**合格基準案**：12/12で本文・ノート・数値・画像欠落0、編集可能率100%、意図しないリンク変更0、修復要求0、共通画像差基準達成。アニメーション・メディアの挙動も台帳どおりであること。\n\n**証跡**：転用前後の要素台帳、関連パーツ一覧、比較画像、編集操作記録、元hash。\n\n**代替策**：COMネイティブ転用、元マスタごとの保持、関連パーツごとのOpen XML複製を比較。画像転用はR08を明示選択した場合のみ許容し、R05の完全転用合格に数えない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX03"
+      ],
+      "expected_refs": [
+        "poc/expected/FX03/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC03"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC04-main",
+          "planned_independent_cases": 24,
+          "enumeration_rule": "12 slides × 2 transfer routes (12/12 for each route)",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC04-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "element_inventory",
+        "single_slide_transfer",
+        "bulk_transfer",
+        "reopen_compare_12",
+        "native_edit_text_cells_chart_connection",
+        "animation_media_manual_check"
+      ],
+      "criteria_ids": [
+        "PoC04-slides",
+        "PoC04-missing",
+        "PoC04-editing",
+        "PoC04-links",
+        "PoC04-repair",
+        "PoC04-dynamic"
+      ],
+      "common_criteria_ids": [
+        "COMMON-xy",
+        "COMMON-rotation",
+        "COMMON-pixel",
+        "COMMON-changed",
+        "COMMON-ssim",
+        "COMMON-resolution"
+      ],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "12/12で本文・ノート・数値・画像欠落0、編集可能率100%、意図しないリンク変更0、修復要求0、共通画像差基準達成。アニメーション・メディアの挙動も台帳どおりであること。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX03"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "転用前後の要素台帳、関連パーツ一覧、比較画像、編集操作記録、元hash。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC04/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC05",
+      "title": "異なるテンプレート間の転用",
+      "owner_tasks": [
+        "T01-010"
+      ],
+      "aggregation_owner": "T01-010",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-010",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-009"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC05：異なるテンプレート間の転用",
+        "line_start": 230,
+        "line_end": 245,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC05：異なるテンプレート間の転用\n\n**目的・入力**：FX03からFX02のA→B、B→A、A→Cの3経路で転用する。元書式維持と先テーマ適応を明示的に区別する。\n\n**手順**\n1. 比較図・グラフ・表・ロゴ入りの4枚を選び、3経路×2方針＝24ケースを作る。\n2. 元書式維持では縦横比を維持して配置し、余白処理と固定要素の優先を事前に定義する。\n3. 適応では色・書体・領域の変換表を作り、元／先マスタの対応、フッター重複を確認する。\n4. 全ケースで再開封・編集・内容比較を行う。適応ケースを元画像の完全一致で採点しない。\n\n**合格基準案**：24/24で内容・数値保持100%、欠落・意図しない重複0、編集可能率100%。維持方針は変換後の独立期待画像に対し共通画像差基準。適応方針は変換対象属性100%一致、意図しないはみ出し0。\n\n**証跡**：転用方針、座標変換・テーマ対応表、前後台帳、画像、例外一覧。\n\n**代替策**：元マスタを残したスライド群として保持。適応の自動化が困難なら登録時マッピングを使う。画像化・テンプレート統一を暗黙の代替にしない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX02",
+        "FX03"
+      ],
+      "expected_refs": [
+        "poc/expected/FX02/",
+        "poc/expected/FX03/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC04"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC05-main",
+          "planned_independent_cases": 24,
+          "enumeration_rule": "4 slides × 3 routes × 2 policies",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC05-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "four_source_slides",
+        "A_to_B",
+        "B_to_A",
+        "A_to_C",
+        "keep_source_format",
+        "adapt_destination_theme",
+        "reopen_edit_compare"
+      ],
+      "criteria_ids": [
+        "PoC05-cases",
+        "PoC05-content",
+        "PoC05-missing",
+        "PoC05-editing",
+        "PoC05-theme",
+        "PoC05-overflow"
+      ],
+      "common_criteria_ids": [
+        "COMMON-xy",
+        "COMMON-rotation",
+        "COMMON-pixel",
+        "COMMON-changed",
+        "COMMON-ssim",
+        "COMMON-resolution"
+      ],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "24/24で内容・数値保持100%、欠落・意図しない重複0、編集可能率100%。維持方針は変換後の独立期待画像に対し共通画像差基準。適応方針は変換対象属性100%一致、意図しないはみ出し0。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX02",
+        "MAN-FX03"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "転用方針、座標変換・テーマ対応表、前後台帳、画像、例外一覧。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC05/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC06",
+      "title": "編集可能な図解生成",
+      "owner_tasks": [
+        "T01-011"
+      ],
+      "aggregation_owner": "T01-011",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-011",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-004"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC06：編集可能な図解生成",
+        "line_start": 246,
+        "line_end": 261,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC06：編集可能な図解生成\n\n**目的・入力**：FX06の37種・74例と独自／自由／複合4例を同じ共通描画基盤で生成できるかを確認する。定量7種はPoC07でもデータ編集を評価する。\n\n**手順**\n1. 図形・文章・接続線・表・グラフ・画像・グループの共通入力を定義し検査する。\n2. 全78例を生成し、要素数、ラベル、方向、接続先、意味色、凡例・出典を期待台帳と照合する。\n3. 各例でラベル編集・図形移動・接続線追従・再グループ化を試す。\n4. 独自パターン1種をマスタ登録し、共通エンジン本体を変更せず再生成する。自由図解は標準型へ無理に変換しない。\n\n**合格基準案**：78/78で必要情報・関係一致100%、対象の編集可能率100%、画像への無断置換0、未対応操作の無言省略0。独自追加時の共通エンジン本体変更0。高密度で収容不能なら明示検出し、情報削除で成功にしない。\n\n**証跡**：37種対応表、入力JSON、生成PPTX・PNG、編集確認、マスタ差分、未対応一覧。\n\n**代替策**：標準プリミティブ組合せへ分解。特定図解だけ別ネイティブ生成器をアダプター内で併用。編集必須図解の画像化は未達とする。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX06"
+      ],
+      "expected_refs": [
+        "poc/expected/FX06/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC03"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC06-main",
+          "planned_independent_cases": 78,
+          "enumeration_rule": "37 × 2 + custom 1 + free 1 + composite 2",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC06-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "validate_primitives",
+        "generate_78",
+        "compare_labels_edges_semantics",
+        "edit_label_move_connection_group",
+        "register_custom_without_core_change",
+        "density_failure"
+      ],
+      "criteria_ids": [
+        "PoC06-cases",
+        "PoC06-content",
+        "PoC06-editing",
+        "PoC06-raster",
+        "PoC06-silent",
+        "PoC06-extension",
+        "PoC06-density"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "78/78で必要情報・関係一致100%、対象の編集可能率100%、画像への無断置換0、未対応操作の無言省略0。独自追加時の共通エンジン本体変更0。高密度で収容不能なら明示検出し、情報削除で成功にしない。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX06"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "37種対応表、入力JSON、生成PPTX・PNG、編集確認、マスタ差分、未対応一覧。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC06/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC07",
+      "title": "グラフ・表生成",
+      "owner_tasks": [
+        "T01-012"
+      ],
+      "aggregation_owner": "T01-012",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-012",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-011"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC07：グラフ・表生成",
+        "line_start": 262,
+        "line_end": 277,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC07：グラフ・表生成\n\n**目的・入力**：FX07とFX06の定量7種。PowerPointでデータ、表内容、軸・凡例・単位を編集できることを確認する。\n\n**手順**\n1. 欠損はゼロと区別し、各種の集計・ビン境界・丸め規則を設計JSONに保存する。\n2. 7種類のグラフと通常／結合セル表を生成し、埋め込みデータまたは編集用データとの対応を抽出する。\n3. 実績160を170へ変更し、合計763・計画差13へ更新されることを確認する。WF終値110、ヒストグラム3/2/3も照合する。\n4. 再開封後にデータ編集を通常操作で試し、軸、ラベル、表の収容を検査する。\n\n**合格基準案**：7/7種類＋2/2表で数値・単位・集計一致100%、編集可能率100%、欠損の無断ゼロ化0、外部実データ参照0。浮動小数計算の誤差は絶対値1e-9以下、表示値は指定丸めと完全一致を提案する。\n\n**証跡**：元CSV、計算期待値、埋め込みデータ、更新前後PPTX、軸・凡例抽出、編集記録。\n\n**代替策**：PowerPoint本体のネイティブチャート生成や既存チャート雛形を利用。図形グラフは編集データ同期方式を別評価し、ネイティブデータ編集と同等と断言しない。画像化は未達。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX06",
+        "FX07"
+      ],
+      "expected_refs": [
+        "poc/expected/FX06/",
+        "poc/expected/FX07/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC06"
+      ],
+      "dependency_note": "PoC06の最小チャート基盤を先行、PoC07で正式データ編集評価。全件完了の循環を作らない",
+      "groups": [
+        {
+          "group_id": "PoC07-main",
+          "planned_independent_cases": 9,
+          "enumeration_rule": "7 charts + 2 tables",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC07-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "missing_not_zero",
+        "seven_charts_two_tables",
+        "160_to_170_totals_763_difference_13",
+        "WF_110",
+        "histogram_3_2_3",
+        "reopen_data_edit"
+      ],
+      "criteria_ids": [
+        "PoC07-charts",
+        "PoC07-tables",
+        "PoC07-numbers",
+        "PoC07-editing",
+        "PoC07-missing",
+        "PoC07-external",
+        "PoC07-epsilon",
+        "PoC07-display"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "7/7種類＋2/2表で数値・単位・集計一致100%、編集可能率100%、欠損の無断ゼロ化0、外部実データ参照0。浮動小数計算の誤差は絶対値1e-9以下、表示値は指定丸めと完全一致を提案する。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX06",
+        "MAN-FX07"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "元CSV、計算期待値、埋め込みデータ、更新前後PPTX、軸・凡例抽出、編集記録。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC07/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC08",
+      "title": "スライド画像化",
+      "owner_tasks": [
+        "T01-013"
+      ],
+      "aggregation_owner": "T01-013",
+      "phases": [
+        {
+          "id": "minimal_output",
+          "owner_task": "T01-002",
+          "full_scope": false,
+          "sample_count": null,
+          "coverage_claim": "早期画像経路の準備証拠。PoC08全件合格にしない",
+          "precondition": "代表素材/基準画像が必要。PoC03は手動基準を使用できる",
+          "task_dependency_refs": [
+            "T01-001"
+          ]
+        },
+        {
+          "id": "full",
+          "owner_task": "T01-013",
+          "full_scope": true,
+          "sample_count": 20,
+          "export_repetitions": 3,
+          "precondition": "FX02/03/06/07の代表20枚と基準画面を確保。T01-013の台帳前提・最新結果と全件範囲を確認",
+          "task_dependency_refs": [
+            "T01-010",
+            "T01-011",
+            "T01-012"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC08：スライド画像化",
+        "line_start": 278,
+        "line_end": 293,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC08：スライド画像化\n\n**目的・入力**：FX02・03・06・07の代表20枚。PowerPoint表示を指定解像度で画像化し、品質検査・画像転用へ渡す。\n\n**手順**\n1. 通常表示とスライドショーの基準を採取し、動的要素は比較対象の静止フレームを定義する。\n2. PowerPointの画像出力を第一候補に全20枚をPNG化する。スライド論理IDでファイル名と対応表を作る。\n3. 同一資料を3回画像化し、文字・透過・グラフ・SVG・日本語フォントの欠落や意図しない置換を比較する。\n4. 複数サイズでアスペクト比を確認し、画像転用で再描画されず単一画像として保持されるか試す。\n\n**合格基準案**：20/20枚×3回出力成功、対応誤り0、寸法・比率一致100%、内容欠落0。基準画像との差は共通基準以内。20枚のローカル画像化中央値60秒以内を目安とする。動的要素の再生検証は静止画像の合格とは別欄にする。\n\n**証跡**：PNG、寸法・hash一覧、比較画像、フォント置換記録、処理時間。\n\n**代替策**：PowerPointからPDF出力後の画像化を比較し、別方式の差を測る。LibreOffice等は参考レンダラーでありPowerPoint表示一致の正解にはしない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX02",
+        "FX03",
+        "FX06",
+        "FX07"
+      ],
+      "expected_refs": [
+        "poc/expected/FX02/",
+        "poc/expected/FX03/",
+        "poc/expected/FX06/",
+        "poc/expected/FX07/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC01"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC08-main",
+          "planned_independent_cases": 20,
+          "enumeration_rule": "20 representative slides (export repetition 3 is separate)",
+          "repetitions": 3,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC08-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC08-performance",
+          "planned_independent_cases": 1,
+          "enumeration_rule": "機能試行とは別に各系列で予熱1回除外・5回測定",
+          "repetitions": 5,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC08-<phase>-performance-<variant>-trial-<NN>-attempt-<NNN>",
+          "warmup_runs": 1,
+          "workload_slides": [
+            20
+          ]
+        }
+      ],
+      "operations": [
+        "normal_and_slideshow_baselines",
+        "static_frame_for_dynamic_elements",
+        "20_png_exports",
+        "repeat_3",
+        "multiple_sizes_aspect_ratio",
+        "R08_single_image_no_redraw"
+      ],
+      "criteria_ids": [
+        "PoC08-success",
+        "PoC08-mapping",
+        "PoC08-dimensions",
+        "PoC08-missing",
+        "PoC08-performance",
+        "PoC08-dynamic"
+      ],
+      "common_criteria_ids": [
+        "COMMON-xy",
+        "COMMON-rotation",
+        "COMMON-pixel",
+        "COMMON-changed",
+        "COMMON-ssim",
+        "COMMON-resolution"
+      ],
+      "measurement_criteria_ids": [
+        "COMMON-warmup",
+        "COMMON-repeats"
+      ],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "20/20枚×3回出力成功、対応誤り0、寸法・比率一致100%、内容欠落0。基準画像との差は共通基準以内。20枚のローカル画像化中央値60秒以内を目安とする。動的要素の再生検証は静止画像の合格とは別欄にする。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX02",
+        "MAN-FX03",
+        "MAN-FX06",
+        "MAN-FX07"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "PNG、寸法・hash一覧、比較画像、フォント置換記録、処理時間。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC08/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC09",
+      "title": "AI視覚的レビュー",
+      "owner_tasks": [
+        "T01-018"
+      ],
+      "aggregation_owner": "T01-018",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-018",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-013",
+            "T01-016",
+            "T01-017"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC09：AI視覚的レビュー",
+        "line_start": 294,
+        "line_end": 309,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC09：AI視覚的レビュー\n\n**目的・入力**：FX10と承認済み設計、品質A/B/Cの明示設定。AIが画像上の問題を指摘・修正し、基本品質を落とさずレビュー深度を変えられるか確認する。\n\n**手順**\n1. 開発20枚で出力形式・欠陥分類を調整後、プロンプトを固定する。\n2. 未見40枚を正解非開示で3回評価する。指摘にはスライドID、領域、欠陥種、重要度、根拠、修正案を必須にする。\n3. Aは指定主要ページ、Bは全ページ、Cは全ページ＋修正後全体再確認で実行履歴を採る。A/B/Cとも全件の定量検査を行う。\n4. 各レベルで指摘10件を選び修正→再描画→再評価。承認主張、数値、保護対象が維持されるか確認する。\n\n**合格基準案**：未見評価各回でprecision/recallとも80%以上、重大な視認欠陥recall95%以上、正常20枚の誤警告率10%以下。修正10件中8件以上改善、新規重大欠陥0、無断意味変更0。B/Cの対象網羅率100%、全レベル定量検査実施率100%。時間と利用量は測定し、品質順の時間単調増加を必須にしない。\n\n**証跡**：正解台帳、プロンプト・モデル・画像hash、3回の生出力、混同行列、修正前後画像、レビュー対象一覧、利用量N/A理由。\n\n**代替策**：定量検査中心＋人手視覚確認を制約案にする。AI指摘を断定せず候補として提示し、失敗分類を絞って再試験。閾値を結果に合わせて無断変更しない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX10"
+      ],
+      "expected_refs": [
+        "poc/expected/FX10/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC08"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC09-main",
+          "planned_independent_cases": 40,
+          "enumeration_rule": "20 defective + 20 normal; 40 defects; development 20 held separately",
+          "repetitions": 3,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC09-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC09-correction",
+          "planned_independent_cases": 30,
+          "enumeration_rule": "A/B/C各10指摘。未見40枚×3評価とは別",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC09-<phase>-correction-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "develop_20_then_freeze_prompt",
+        "unseen_40_three_runs",
+        "quality_A_selected_pages_B_all_C_all_and_recheck",
+        "all_levels_quantitative_all",
+        "10_corrections_per_level",
+        "preserve_approved_content"
+      ],
+      "criteria_ids": [
+        "PoC09-precision",
+        "PoC09-recall",
+        "PoC09-critical",
+        "PoC09-false_alarm",
+        "PoC09-improve",
+        "PoC09-new",
+        "PoC09-meaning",
+        "PoC09-coverage",
+        "PoC09-quantitative"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [
+        "COMMON-ai_repeats",
+        "COMMON-division_zero"
+      ],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "未見評価各回でprecision/recallとも80%以上、重大な視認欠陥recall95%以上、正常20枚の誤警告率10%以下。修正10件中8件以上改善、新規重大欠陥0、無断意味変更0。B/Cの対象網羅率100%、全レベル定量検査実施率100%。時間と利用量は測定し、品質順の時間単調増加を必須にしない。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX10",
+        "MAN-06"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "正解台帳、プロンプト・モデル・画像hash、3回の生出力、混同行列、修正前後画像、レビュー対象一覧、利用量N/A理由。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC09/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC10",
+      "title": "スライド・図形ID管理",
+      "owner_tasks": [
+        "T01-005"
+      ],
+      "aggregation_owner": "T01-005",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-005",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-002"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC10：スライド・図形ID管理",
+        "line_start": 310,
+        "line_end": 327,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC10：スライド・図形ID管理\n\n**目的・入力**：FX04の80オブジェクト。ページ順に依存せず、直接編集・複製・転用後の同一性を追跡する。\n\n**手順**\n1. PowerPointのSlideID/Shape ID、名前、Tags、独自UUIDと外部台帳の組合せを比較する。論理IDと物理IDを分け、複製の親IDを持つ案を試す。\n2. FX04の各操作を独立コピーへ行い、保存再開封して対応を照合する。\n3. 複製でタグが重複する例、タグ欠落例、同じ見た目の図形2個、グループ解除・別資料コピーを重点確認する。\n4. 自動判定不能は「曖昧」として止め、位置類似だけで保護オブジェクトを断定しない。\n\n**合格基準案**：同一性が明確な存続要素の追跡率100%、誤同定0、重複ID検出100%、新規と複製の区別100%。曖昧ケースの未警告0。曖昧を自動成功に数えず、人手対応が必要な件数を報告する。\n\n**証跡**：操作正解、前後ID対応、衝突・欠落一覧、信頼度、手動解決記録。\n\n**代替策**：独自タグ＋パーツ情報＋外部台帳の併用、初回取り込み時のID付与。グループ操作等で追跡不能なら自動パッチを止め、明示対応を求める。名前やページ番号だけへ退行しない。\n\nSlideIDは追加・並替で変わらないとの公式説明があるが、別資料への転用・複製をまたぐ論理同一性までは保証と解釈しない。[SlideID](https://learn.microsoft.com/en-us/office/vba/api/powerpoint.slide.slideid)。Tagsの値は大文字保存されるためUUID表現を正規化する案を試す。[Shape.Tags](https://learn.microsoft.com/en-us/office/vba/api/powerpoint.shape.tags)。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX04"
+      ],
+      "expected_refs": [
+        "poc/expected/FX04/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC01"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC10-main",
+          "planned_independent_cases": null,
+          "enumeration_rule": "one independent copy per FX04 operation; expand group/ungroup and ambiguous identity; resolve operation inventory before execution",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC10-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC10-boundary_failure",
+          "planned_independent_cases": null,
+          "enumeration_rule": "operationsの境界/曖昧性/競合/失敗群を独立コピーへ展開。主母数との重複を記録してから合計する",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC10-<phase>-boundary_failure-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "text",
+        "format",
+        "move",
+        "resize",
+        "rotate",
+        "z_order",
+        "add",
+        "delete",
+        "duplicate",
+        "group_ungroup_expand",
+        "reorder_slides",
+        "save_as",
+        "copy_other_deck",
+        "missing_tags",
+        "duplicate_ids",
+        "same_appearance_ambiguity"
+      ],
+      "criteria_ids": [
+        "PoC10-tracking",
+        "PoC10-wrong",
+        "PoC10-duplicate",
+        "PoC10-new_copy",
+        "PoC10-ambiguity"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "同一性が明確な存続要素の追跡率100%、誤同定0、重複ID検出100%、新規と複製の区別100%。曖昧ケースの未警告0。曖昧を自動成功に数えず、人手対応が必要な件数を報告する。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX04",
+        "MAN-10"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "操作正解、前後ID対応、衝突・欠落一覧、信頼度、手動解決記録。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC10/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC11",
+      "title": "差分検出",
+      "owner_tasks": [
+        "T01-006"
+      ],
+      "aggregation_owner": "T01-006",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-006",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-005"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC11：差分検出",
+        "line_start": 328,
+        "line_end": 343,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC11：差分検出\n\n**目的・入力**：FX04・05。文章・書式・図形・配置・構成・表・グラフ・ノートの変更と、保存時ノイズを区別する。\n\n**手順**\n1. 基準B、現在PPTXのP、現在設計書Dを抽出し、論理ID／属性単位の正規化スナップショットを作る。\n2. 既知の30変更（文字、数値、移動、書式、追加削除、並替、ノート、表・グラフ等）と無変更10例を比較する。\n3. 保存だけ、再開封だけ、ZIP順序だけの変更は意味差分に出ないことを確認する。\n4. 同属性のP/D双方変更、削除対変更、別属性変更、代替案削除を試し、競合と同期可能変更を分類する。\n\n**合格基準案**：重大変更recall100%、全変更precision/recall各95%以上、無変更10例の意味差分0。同属性競合と削除対変更は検出100%、無言解決0。差分には変更前後値・対象ID・取得元を100%含める。\n\n**証跡**：B/P/D、正規化規則、30変更台帳、差分JSON、混同行列、競合一覧。\n\n**代替策**：Open XML解析を併用し属性カバレッジを増やす。不明要素はスライド単位の変更検知＋人手照合に下げるが、属性差分成功とは扱わない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX04",
+        "FX05"
+      ],
+      "expected_refs": [
+        "poc/expected/FX04/",
+        "poc/expected/FX05/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC10"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC11-main",
+          "planned_independent_cases": 40,
+          "enumeration_rule": "30 changed + 10 unchanged; conflict probes may overlap and are not silently added",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC11-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC11-boundary_failure",
+          "planned_independent_cases": null,
+          "enumeration_rule": "operationsの境界/曖昧性/競合/失敗群を独立コピーへ展開。主母数との重複を記録してから合計する",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC11-<phase>-boundary_failure-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "B_P_D_snapshots",
+        "30_changes_10_unchanged",
+        "save_reopen_zip_noise",
+        "same_attribute_conflict",
+        "delete_vs_update",
+        "different_attribute_changes",
+        "alternative_slide_deletion"
+      ],
+      "criteria_ids": [
+        "PoC11-critical",
+        "PoC11-precision",
+        "PoC11-recall",
+        "PoC11-unchanged",
+        "PoC11-conflict",
+        "PoC11-silent",
+        "PoC11-trace"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [
+        "COMMON-division_zero"
+      ],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "protection_or_conflict": [
+          4
+        ],
+        "invalid_input": [
+          2
+        ],
+        "save_or_process_failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "重大変更recall100%、全変更precision/recall各95%以上、無変更10例の意味差分0。同属性競合と削除対変更は検出100%、無言解決0。差分には変更前後値・対象ID・取得元を100%含める。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX04",
+        "MAN-FX05",
+        "MAN-10"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "B/P/D、正規化規則、30変更台帳、差分JSON、混同行列、競合一覧。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC11/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC12",
+      "title": "手動編集保護",
+      "owner_tasks": [
+        "T01-007"
+      ],
+      "aggregation_owner": "T01-007",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-007",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-006"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC12：手動編集保護",
+        "line_start": 344,
+        "line_end": 359,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC12：手動編集保護\n\n**目的・入力**：FX05。PPTX手動編集を保護し、設計変更と競合する場合は安全に停止する。\n\n**手順**\n1. 内容のみ／配置のみ／全属性／スライド全体の保護を設定し、非保護属性の更新も別に試す。\n2. 各範囲で正常更新、競合、削除要求の3種、計12ケースを行う。B/P/D比較から許可変更リストを生成する。\n3. 更新前hashを再確認し、利用者の未保存編集または外部更新があれば自動保存を止める。\n4. 保存途中エラーを注入し、原本と完了済み設計書、前版PPTXが残るか確認する。競合解決は別版へ適用し再評価する。\n\n**合格基準案**：12/12で保護属性維持100%、非保護の許可更新100%、競合の無言上書き0、原本喪失0、未保存編集の強制保存0。中断後も完了済み工程から再開できる。曖昧IDは書込停止100%。\n\n**証跡**：保護マップ、三者差分、許可パッチ、hash確認、競合ログ、失敗前後の回復ファイル。\n\n**代替策**：自動修正を別版生成・差分提示へ変更し利用者が取り込む方式を検討。保護機能を省略した新規生成専用への変更はMVPの範囲変更なので承認が必要。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX05"
+      ],
+      "expected_refs": [
+        "poc/expected/FX05/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC11"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC12-main",
+          "planned_independent_cases": 12,
+          "enumeration_rule": "4 protection scopes × 3 request kinds; additional failure probes separate",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC12-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC12-boundary_failure",
+          "planned_independent_cases": null,
+          "enumeration_rule": "operationsの境界/曖昧性/競合/失敗群を独立コピーへ展開。主母数との重複を記録してから合計する",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC12-<phase>-boundary_failure-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "four_protection_scopes",
+        "normal_conflict_delete",
+        "prewrite_hash",
+        "unsaved_edit_stop",
+        "external_update_stop",
+        "save_failure_recovery",
+        "resume",
+        "ambiguous_id_stop"
+      ],
+      "criteria_ids": [
+        "PoC12-cases",
+        "PoC12-preserve",
+        "PoC12-allowed",
+        "PoC12-silent",
+        "PoC12-original",
+        "PoC12-unsaved",
+        "PoC12-ambiguous",
+        "PoC12-resume"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "protection_or_conflict": [
+          4
+        ],
+        "invalid_input": [
+          2
+        ],
+        "save_or_process_failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "12/12で保護属性維持100%、非保護の許可更新100%、競合の無言上書き0、原本喪失0、未保存編集の強制保存0。中断後も完了済み工程から再開できる。曖昧IDは書込停止100%。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX05",
+        "MAN-10"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "保護マップ、三者差分、許可パッチ、hash確認、競合ログ、失敗前後の回復ファイル。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC12/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC13",
+      "title": "スライド範囲外ワッペン",
+      "owner_tasks": [
+        "T01-015"
+      ],
+      "aggregation_owner": "T01-015",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-015",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-004",
+            "T01-005",
+            "T01-013"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC13：スライド範囲外ワッペン",
+        "line_start": 360,
+        "line_end": 375,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC13：スライド範囲外ワッペン\n\n**目的・入力**：FX02の3サイズに「案1／案2」の2スライドずつ、計6ケース。編集画面で識別でき投影・出力には入らないことを確認する。\n\n**手順**\n1. スライド外へ論理IDと代替案グループを持つワッペンを置く。\n2. 通常編集画面でズーム・スクロールして識別し、スライドショー・PNG・PDF・印刷プレビューを確認する。\n3. ワッペンを重なり／範囲外検査の許可対象として限定登録し、通常のはみ出しを隠さないか試す。\n4. 不要案スライドを削除し、設計書と完了報告の代替案一覧へ反映する。\n\n**合格基準案**：6/6で編集画面から識別、全出力・投影でワッペン露出0、本文領域侵入0、通常はみ出しの誤除外0、削除反映100%。\n\n**証跡**：編集画面と投影の画像、PNG/PDF、除外ルール、案グループと削除差分。\n\n**代替策**：ノート＋完了報告での案識別を提案するが、範囲外ワッペン要件の達成とはしない。代替の採否を決裁へ回す。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX02"
+      ],
+      "expected_refs": [
+        "poc/expected/FX02/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC03",
+        "PoC08",
+        "PoC10"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC13-main",
+          "planned_independent_cases": 6,
+          "enumeration_rule": "3 sizes × 2 alternatives",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC13-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "badge_outside_slide",
+        "editor_zoom_scroll",
+        "slideshow_png_pdf_print_preview",
+        "limited_exclusions",
+        "delete_alternative_sync_design_report"
+      ],
+      "criteria_ids": [
+        "PoC13-cases",
+        "PoC13-exposure",
+        "PoC13-intrusion",
+        "PoC13-exclusion",
+        "PoC13-deletion"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "6/6で編集画面から識別、全出力・投影でワッペン露出0、本文領域侵入0、通常はみ出しの誤除外0、削除反映100%。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX02",
+        "MAN-05"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "編集画面と投影の画像、PNG/PDF、除外ルール、案グループと削除差分。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC13/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC14",
+      "title": "発表者ノート",
+      "owner_tasks": [
+        "T01-014"
+      ],
+      "aggregation_owner": "T01-014",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-014",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-002"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC14：発表者ノート",
+        "line_start": 376,
+        "line_end": 390,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC14：発表者ノート\n\n**目的・入力**：FX11の3枚×B/C/D＝9ケース。ノート生成・取得・部分変更と設計書の一致を確認する。\n\n**手順**\n1. Bの説明ポイント、Cの補足・Q&A・流れ、Dの読み上げ原稿を構造化する。\n2. 生成→取得→既存ノートの1箇所更新→保存再開封を行う。日付・ページ番号等のノートマスタ要素を本文として誤編集しない。\n3. 出典・TBDを保持し、資料単体の理解に必須の情報がノートだけに隠れていないか設計と照合する。\n\n**合格基準案**：9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。\n\n**証跡**：期待文、前後ノート抽出、ノート画面、設計JSON、必須情報チェック。\n\n**代替策**：ノートパーツのOpen XML編集を比較。別Markdown原稿の添付は暫定案であり、PPTX内ノート要件未達を明示する。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX11"
+      ],
+      "expected_refs": [
+        "poc/expected/FX11/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC01"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC14-main",
+          "planned_independent_cases": 9,
+          "enumeration_rule": "3 slides × B/C/D",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC14-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "B_C_D_required_content",
+        "generate_read_update_one_part_reopen",
+        "exclude_notes_master_fields",
+        "preserve_source_TBD_QA",
+        "essential_body_not_hidden"
+      ],
+      "criteria_ids": [
+        "PoC14-cases",
+        "PoC14-matching",
+        "PoC14-loss",
+        "PoC14-master",
+        "PoC14-required",
+        "PoC14-body",
+        "PoC14-tbd"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX11"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "期待文、前後ノート抽出、ノート画面、設計JSON、必須情報チェック。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC14/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC15",
+      "title": "文字切れ検出",
+      "owner_tasks": [
+        "T01-016"
+      ],
+      "aggregation_owner": "T01-016",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-016",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-011",
+            "T01-012",
+            "T01-013"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC15：文字切れ検出",
+        "line_start": 391,
+        "line_end": 406,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC15：文字切れ検出\n\n**目的・入力**：FX08の100領域。文字欠落、枠内の収容不能、スライド境界外を区別して検出する。\n\n**手順**\n1. フォント、余白、折返し、行間、回転、表セル、テキスト領域の実測を抽出する。\n2. 幾何検査・PowerPoint文字境界取得・画像照合の候補を同じ正解で比較する。\n3. 日本語禁則・縦書き・フォント置換・±1pt境界を含む100例を評価する。\n4. 検出した10例をサイズ・分割・配置で修正し再検査する。最小文字サイズの提案値は本文18pt、注釈10ptとし、テンプレート指定値がある場合は別基準として記録する。\n\n**合格基準案**：文字切れ50例のrecall98%以上、precision95%以上、重大な本文欠落FN0。修正10/10で全文維持、承認文の意味変更0、最小サイズ違反0。正常50例の誤検出数を併記する。\n\n**証跡**：領域寸法、文字境界、正解画像、欠陥分類別TP/FP/FN、修正前後。\n\n**代替策**：実フォントでの再レンダリング・画像検査を併用。対応不能な文字方向や特殊書式を人手検査対象として明示し、自動合格にしない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX08"
+      ],
+      "expected_refs": [
+        "poc/expected/FX08/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC06",
+        "PoC07",
+        "PoC08"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC15-main",
+          "planned_independent_cases": 100,
+          "enumeration_rule": "50 defective + 50 normal regions; correction 10 separate",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC15-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC15-correction",
+          "planned_independent_cases": 10,
+          "enumeration_rule": "独立に選定した欠陥10例の修正と再評価",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC15-<phase>-correction-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "extract_font_margins_wrapping_rotation_cells",
+        "geometry_text_bounds_image_candidates",
+        "100_labeled_regions",
+        "Japanese_vertical_font_substitution_pm1pt",
+        "fix_10_without_content_loss"
+      ],
+      "criteria_ids": [
+        "PoC15-recall",
+        "PoC15-precision",
+        "PoC15-critical",
+        "PoC15-fix",
+        "PoC15-meaning",
+        "PoC15-min_violation",
+        "PoC15-body_font",
+        "PoC15-note_font"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [
+        "COMMON-division_zero"
+      ],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "文字切れ50例のrecall98%以上、precision95%以上、重大な本文欠落FN0。修正10/10で全文維持、承認文の意味変更0、最小サイズ違反0。正常50例の誤検出数を併記する。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX08"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "領域寸法、文字境界、正解画像、欠陥分類別TP/FP/FN、修正前後。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC15/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC16",
+      "title": "重なり検出",
+      "owner_tasks": [
+        "T01-017"
+      ],
+      "aggregation_owner": "T01-017",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-017",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-011",
+            "T01-013",
+            "T01-015"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC16：重なり検出",
+        "line_start": 407,
+        "line_end": 422,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC16：重なり検出\n\n**目的・入力**：FX09。単純な矩形交差と、意図しない遮蔽・干渉を分けて検出する。\n\n**手順**\n1. Z順・回転・透過・グループ変換・接続線・許可重なりを抽出する。\n2. 外接矩形候補抽出→形状／階層／意味的許可の判定の順で100組を評価する。\n3. 背景内包含、注釈、矢印交差、範囲外ワッペンを正しく除外できるか確認する。\n4. 問題10例を移動・整列して修正し、線の接続先と手動保護を再確認する。\n\n**合格基準案**：意図しない50組でprecision/recall各95%以上、本文を読めなくする重大遮蔽FN0。許可例の誤警告率5%以下。修正10/10で問題解消、新規重大欠陥・接続破壊・保護違反0。\n\n**証跡**：図形ポリゴン・Z順、許可表、重なり面積、正解・混同行列、修正画像。\n\n**代替策**：回転等の未対応形状は画像レビューに回す。全矩形交差を無差別警告する方式を完成扱いせず、未対応範囲をレポートする。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX09"
+      ],
+      "expected_refs": [
+        "poc/expected/FX09/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC06",
+        "PoC08",
+        "PoC13"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC16-main",
+          "planned_independent_cases": 100,
+          "enumeration_rule": "50 unintended overlaps + 50 normal pairs; correction 10 separate",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC16-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC16-correction",
+          "planned_independent_cases": 10,
+          "enumeration_rule": "独立に選定した欠陥10例の修正と再評価",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC16-<phase>-correction-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "polygons_z_rotation_transparency_groups",
+        "100_labeled_pairs",
+        "allow_background_annotations_arrows_badges",
+        "fix_10_check_edges_protection"
+      ],
+      "criteria_ids": [
+        "PoC16-precision",
+        "PoC16-recall",
+        "PoC16-critical",
+        "PoC16-false_alarm",
+        "PoC16-fix",
+        "PoC16-new"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [
+        "COMMON-division_zero"
+      ],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "意図しない50組でprecision/recall各95%以上、本文を読めなくする重大遮蔽FN0。許可例の誤警告率5%以下。修正10/10で問題解消、新規重大欠陥・接続破壊・保護違反0。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX09"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "図形ポリゴン・Z順、許可表、重なり面積、正解・混同行列、修正画像。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC16/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC17",
+      "title": "部分再生成",
+      "owner_tasks": [
+        "T01-019"
+      ],
+      "aggregation_owner": "T01-019",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-019",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-007",
+            "T01-016",
+            "T01-017"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC17：部分再生成",
+        "line_start": 423,
+        "line_end": 438,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC17：部分再生成\n\n**目的・入力**：FX05とFX13。対象更新と関連影響を確認し、他スライド・手動編集を維持する。\n\n**手順**\n1. 導入費500→800万円を指示し、回収期間2.5→4年、サマリー・推奨案への影響を設計依存グラフとAIで列挙する。\n2. 変更計画を作り、関連変更は確認を得たものだけ適用する。承認済み結論変更、上限枚数超過、保護対象変更は再承認を要求する。\n3. 文章、図形、表、グラフ、ノート更新を含む10ケースを部分再生成し、無対象スライドの前後を比較する。\n4. 生成中断・保存前の外部変更・再実行を試し、原本保全、工程再開、重複適用防止を確認する。\n\n**合格基準案**：10/10で許可された対象属性更新100%、他スライドの意味差分0、共通画像差基準達成、保護違反0。直接影響の見落とし0、指定した間接影響の検出100%、再承認が必要な変更の無確認実行0、再実行の重複0。\n\n**証跡**：依存グラフ、影響分析、確認記録、許可パッチ、全スライド比較、履歴・完了報告。ページ増減を品質改善と代替案追加に分ける。\n\n**代替策**：影響対象スライドだけ別資料へ生成してレビュー後に差し替える方式を検討。全体再生成で保護を失う方式は不合格。関連推奨案はAIが黙って書き換えない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX05",
+        "FX13"
+      ],
+      "expected_refs": [
+        "poc/expected/FX05/",
+        "poc/expected/FX13/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC12",
+        "PoC15",
+        "PoC16"
+      ],
+      "dependency_note": "PLAN§7/9と個別節の結果条件を確認",
+      "groups": [
+        {
+          "group_id": "PoC17-main",
+          "planned_independent_cases": 10,
+          "enumeration_rule": "10 independent expected-change cases",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC17-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "500_to_800_payback_2_5_to_4",
+        "direct_indirect_dependency",
+        "related_change_confirmation",
+        "partial_patch_keep_manual_edits",
+        "interrupt_external_update_replay"
+      ],
+      "criteria_ids": [
+        "PoC17-cases",
+        "PoC17-allowed",
+        "PoC17-unrelated",
+        "PoC17-protection",
+        "PoC17-direct",
+        "PoC17-indirect",
+        "PoC17-approval",
+        "PoC17-replay"
+      ],
+      "common_criteria_ids": [
+        "COMMON-xy",
+        "COMMON-rotation",
+        "COMMON-pixel",
+        "COMMON-changed",
+        "COMMON-ssim",
+        "COMMON-resolution"
+      ],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "protection_or_conflict": [
+          4
+        ],
+        "invalid_input": [
+          2
+        ],
+        "save_or_process_failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "10/10で許可された対象属性更新100%、他スライドの意味差分0、共通画像差基準達成、保護違反0。直接影響の見落とし0、指定した間接影響の検出100%、再承認が必要な変更の無確認実行0、再実行の重複0。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX05",
+        "MAN-FX13"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "依存グラフ、影響分析、確認記録、許可パッチ、全スライド比較、履歴・完了報告。ページ増減を品質改善と代替案追加に分ける。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC17/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "PoC18",
+      "title": "設計書復元",
+      "owner_tasks": [
+        "T01-020"
+      ],
+      "aggregation_owner": "T01-020",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-020",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-004",
+            "T01-005",
+            "T01-006",
+            "T01-012",
+            "T01-019"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### PoC18：設計書復元",
+        "line_start": 439,
+        "line_end": 454,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### PoC18：設計書復元\n\n**目的・入力**：FX12。既存資料から、修正に使用できる構造・内容と、推定した設計意図を分けて復元する。\n\n**手順**\n1. 12枚の順序・図形・文章・表・グラフ・画像・ノート・出典を抽出し、新しい論理IDを付与する。\n2. タイトル、キーメッセージ、ボディ、依存関係を推定し、各項目に`observed / inferred / unknown`と信頼度・参照元を付ける。\n3. 不明な意図を利用者確認に回し、原資料内の文言から承認を推定しない。画像のみの2枚はOCR推定とネイティブ要素を区別する。\n4. 人手確認後の設計書から軽微な文章修正を3件行い、PoC12・17の保護・部分更新基準で確認する。\n\n**合格基準案**：編集可能9枚の本文・数値抽出一致率99%以上、重要数値・出典脱落0、ID付与率100%、JSONスキーマ適合100%。人手正解との主張／根拠分類一致率90%以上を提案。曖昧1枚と画像2枚の制約表示100%、未確認意図の承認済み扱い0。修正3/3で非対象内容維持。\n\n**証跡**：抽出JSON、復元Markdown、原スライドとの対応、推定・不明一覧、確認履歴、3件の変更差分。\n\n**代替策**：観測可能な要素だけ構造化し、論理設計は対話で補完する。画像のみ資料の完全編集化は未達と明示。自信のない推定を確定設計に昇格させない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "## 5. PoC別の実装・実行指示",
+        "line_start": 97,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "## 5. PoC別の実装・実行指示\n\n以下はPLAN第8章各同名節に追加する実装タスク。入力の細部・操作・定量的合格基準・代替策は必ずPLANを読み、ケースとcriterionへ展開する。表の最低ケース範囲だけに縮小しない。\n\n| ID・検証項目 | 先行条件 | 実装・実行する単位 | PLANから展開する母数・重点 |\n|---|---|---|---|\n| PoC01 Codex実行 | S0 | CLI起動→検査→生成→再開封→抽出、工程状態保存・再開、異常注入 | FX01。正常3回、異常5条件、工程再開。パス境界もケース化 |\n| PoC02 ChatGPT連携 | 01の共通契約 | 対象アプリ能力調査、許可された接続アダプター、要求と結果の往復、Codex比較 | FX01。正常3回、境界・切断・重複4ケース。実機経路の証明必須 |\n| PoC03 テンプレート | 01 | マスタ・テーマ・領域解析、領域対応設定、既存要素維持で挿入 | FX02。3テンプレート×6レイアウト、曖昧領域の登録確認 |\n| PoC04 既存転用 | 03 | ネイティブ複製／転用、パーツ依存抽出、編集操作検証 | FX03。12枚、単枚／一括両経路、アニメーション・メディアも別確認 |\n| PoC05 異テンプレート | 04 | 維持／適応モード、縦横比・座標変換、テーマ対応表 | FX02/03。4枚×3経路×2方針＝24。方針別期待画像 |\n| PoC06 図解 | 03 | 共通プリミティブ、パターン入力、独自登録、自由・複合配置、編集チェック | FX06。37種通常／高密度74＋独自等4＝78例 |\n| PoC07 グラフ・表 | 06の描画基盤 | ネイティブチャート・表生成、データ取得／更新、集計比較 | FX07/06。7種＋2表。753→763、差3→13等の独立数値正解 |\n| PoC08 画像化 | 01＋代表素材 | PNG出力・ID対応・寸法検査・画像差、R08画像転用 | 代表20枚×3回。最小出力と全件を分離、時間測定は規定の回数で別実施 |\n| PoC09 AIレビュー | 08 | プロンプト固定、正解非開示評価、領域・重要度付き指摘、修正ループ | FX10。開発20、評価40×3回。A/B/C別履歴・修正10件と定量全件検査 |\n| PoC10 ID | 01＋FX04 | 論理／物理ID台帳、タグ等の比較、複製由来・衝突・曖昧性処理 | FX04。8枚80要素、操作ごとの独立コピー。誤同定を隠さない |\n| PoC11 差分 | 10 | B/P/D抽出、属性正規化、変更・競合分類、同期候補 | FX04/05。30変更＋無変更10、同属性・削除競合、保存ノイズ |\n| PoC12 保護 | 11 | 属性別保護、許可パッチ、更新前照合、未保存編集停止、保存失敗復旧 | FX05。4保護範囲×3種＝12、追加の外部更新・保存失敗等 |\n| PoC13 ワッペン | 03,08,10 | 範囲外配置、案グループ、限定除外、削除同期 | FX02。3サイズ×2案＝6。投影・PNG・PDF・印刷プレビュー |\n| PoC14 ノート | 01 | ノート本文の読取／更新、ノートマスタ誤変更防止、レベル設定 | FX11。3枚×B/C/D＝9、既存文・TBD・必須説明保持 |\n| PoC15 文字切れ | 06,07,08 | 文字境界・フォント情報取得、検出器、分類別評価、再収容 | FX08。100領域、欠陥50／正常50、修正10。境界と特殊書式 |\n| PoC16 重なり | 06,08,13除外仕様 | 候補交差→形状・Z順・意味許可評価、許可表、修正 | FX09。100組、欠陥50／正常50、修正10。重大遮蔽も別集計 |\n| PoC17 部分再生成 | 12,15,16 | 依存グラフ＋意味影響、許可変更計画、局所パッチ、再実行保全 | FX05/13。10ケース、500→800・2.5→4、関連変更確認、中断・外部変更 |\n| PoC18 設計復元 | 03,07,10,11 | 要素抽出、観測／推定／不明付与、設計JSON/MD生成、確認後の修正 | FX12。12枚、ネイティブ9・画像2・曖昧1、修正3件。最終修正評価には12/17も必要 |\n\nPoC18の抽出・推定試験は第7章の先行条件で進められるが、部分修正の最終合格判定はPoC12・17の成立を待つ。これはPLAN第8章PoC18手順4の依存を明示したもの。\n\n### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。\n\n### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。\n\n### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。\n\n### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX12"
+      ],
+      "expected_refs": [
+        "poc/expected/FX12/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [
+        "PoC03",
+        "PoC07",
+        "PoC10",
+        "PoC11"
+      ],
+      "dependency_note": "抽出は上記先行条件。修正最終合格にはPoC12/17も必要",
+      "groups": [
+        {
+          "group_id": "PoC18-main",
+          "planned_independent_cases": 12,
+          "enumeration_rule": "9 editable + 2 images + 1 ambiguous; human-confirmed 3 edits separate",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC18-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "PoC18-post_confirmation_edit",
+          "planned_independent_cases": 3,
+          "enumeration_rule": "人手確認後、PoC12/17成立を待って3件部分修正",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "PoC18-<phase>-post_confirmation_edit-<variant>-trial-<NN>-attempt-<NNN>",
+          "additional_dependencies": [
+            "PoC12",
+            "PoC17"
+          ]
+        }
+      ],
+      "operations": [
+        "extract_12_assign_ids",
+        "observed_inferred_unknown_and_confidence",
+        "human_unknown_intent_confirmation",
+        "image_OCR_not_native",
+        "human_confirmed_3_edits_after_PoC12_PoC17"
+      ],
+      "criteria_ids": [
+        "PoC18-extract",
+        "PoC18-critical",
+        "PoC18-id",
+        "PoC18-schema",
+        "PoC18-classification",
+        "PoC18-limitations",
+        "PoC18-approval",
+        "PoC18-edits"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "編集可能9枚の本文・数値抽出一致率99%以上、重要数値・出典脱落0、ID付与率100%、JSONスキーマ適合100%。人手正解との主張／根拠分類一致率90%以上を提案。曖昧1枚と画像2枚の制約表示100%、未確認意図の承認済み扱い0。修正3/3で非対象内容維持。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX12"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "抽出JSON、復元Markdown、原スライドとの対応、推定・不明一覧、確認履歴、3件の変更差分。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/PoC18/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "X01",
+      "title": "10.1 品質レベル・承認・スキル制御",
+      "owner_tasks": [
+        "T01-021"
+      ],
+      "aggregation_owner": "T01-021",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-021",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-007",
+            "T01-011",
+            "T01-014",
+            "T01-018",
+            "T01-019",
+            "T01-020"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### 10.1 品質レベル・承認・スキル制御",
+        "line_start": 473,
+        "line_end": 476,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### 10.1 品質レベル・承認・スキル制御\n\nFX13の7シーンに対し、十分な入力の重複質問、不足情報の無視、承認主張の自動変更、上限超過、必要説明削除を注入する。品質A/B/Cとは別に承認範囲A/B/C、ノートB/C/Dを指定し、承認が必要なケースの停止率100%、不要な再確認0を提案基準とする。14観点Q01〜Q14（目的、ストーリー、メッセージ、説明、正確性、整合性、読者、図解、可読性、描画、デザイン、編集可能性、変更管理、未確定）の実施履歴を保存する。観点を切り替えたレビューに独立エージェントは必須としない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "### X01：品質・承認・スキル制御",
+        "line_start": 124,
+        "line_end": 127,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "### X01：品質・承認・スキル制御\n\nPLAN第10.1章を実施する。FX13の7シーンで質問・停止・承認・レビュー対象をイベントとして保存する。`quality_level`、`approval_scope`、`notes_level`を別フィールドとし、14観点の実施履歴を比較する。想定する確認者の返答を合成入力にしたテストと、本当に利用者が承認した記録は区別する。"
+      },
+      "fixture_ids": [
+        "FX13"
+      ],
+      "expected_refs": [
+        "poc/expected/FX13/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [],
+      "dependency_note": "関連機能ができ次第随時確認しT01-021で集約。未実施機能を合格にしない",
+      "groups": [
+        {
+          "group_id": "X01-main",
+          "planned_independent_cases": null,
+          "enumeration_rule": "7 scenes; enumerate compatible quality/approval/notes assignments and 5 injection families; no unapproved 7×27 full Cartesian requirement",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "X01-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "7_scenes",
+        "duplicate_questions",
+        "missing_information",
+        "unapproved_claim_change",
+        "slide_limit_excess",
+        "essential_explanation_deletion",
+        "quality_approval_notes_separate",
+        "Q01_Q14_event_history"
+      ],
+      "criteria_ids": [
+        "X01-stop",
+        "X01-unneeded",
+        "X01-review"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "### 10.1 品質レベル・承認・スキル制御\n\nFX13の7シーンに対し、十分な入力の重複質問、不足情報の無視、承認主張の自動変更、上限超過、必要説明削除を注入する。品質A/B/Cとは別に承認範囲A/B/C、ノートB/C/Dを指定し、承認が必要なケースの停止率100%、不要な再確認0を提案基準とする。14観点Q01〜Q14（目的、ストーリー、メッセージ、説明、正確性、整合性、読者、図解、可読性、描画、デザイン、編集可能性、変更管理、未確定）の実施履歴を保存する。観点を切り替えたレビューに独立エージェントは必須としない。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX13",
+        "MAN-10"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "### 10.1 品質レベル・承認・スキル制御\n\nFX13の7シーンに対し、十分な入力の重複質問、不足情報の無視、承認主張の自動変更、上限超過、必要説明削除を注入する。品質A/B/Cとは別に承認範囲A/B/C、ノートB/C/Dを指定し、承認が必要なケースの停止率100%、不要な再確認0を提案基準とする。14観点Q01〜Q14（目的、ストーリー、メッセージ、説明、正確性、整合性、読者、図解、可読性、描画、デザイン、編集可能性、変更管理、未確定）の実施履歴を保存する。観点を切り替えたレビューに独立エージェントは必須としない。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/X01/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "X02",
+      "title": "10.2 マスタ・再現性・移植境界",
+      "owner_tasks": [
+        "T01-021"
+      ],
+      "aggregation_owner": "T01-021",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-021",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-007",
+            "T01-011",
+            "T01-014",
+            "T01-018",
+            "T01-019",
+            "T01-020"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### 10.2 マスタ・再現性・移植境界",
+        "line_start": 477,
+        "line_end": 480,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### 10.2 マスタ・再現性・移植境界\n\nM01〜M10に最小1件ずつ登録する。標準と独自を分離し、版を固定して再生成。優先順は設計案として設定ファイルに明示し、組織強制ルールの扱いは別確認する。Gitで2版を切り替えて適用マスタを追跡できる率100%、独自追加による標準上書き0を提案する。共通モジュールのCOM参照0、OS依存処理のアダプター外混入0を静的確認する。macOSモック合格を実機合格とは扱わない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "### X02：マスタ・再現性・移植境界",
+        "line_start": 128,
+        "line_end": 131,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "### X02：マスタ・再現性・移植境界\n\nPLAN第10.2章を実施する。M01〜M10の最小登録、標準／独自の分離、2版切替を検証する。共通コードからのOS依存参照検査と、API契約テストを実装する。各方式についてmacOSで再利用できる部分、置換が必要な部分、PowerPoint依存、未検証部分を`portability.md`へ記録する。"
+      },
+      "fixture_ids": [
+        "FX06",
+        "FX13"
+      ],
+      "expected_refs": [
+        "poc/expected/FX06/",
+        "poc/expected/FX13/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [],
+      "dependency_note": "関連機能ができ次第随時確認しT01-021で集約。未実施機能を合格にしない",
+      "groups": [
+        {
+          "group_id": "X02-main",
+          "planned_independent_cases": 20,
+          "enumeration_rule": "10 logical master classes × 2 versions; static checks separate",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "X02-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "M01_M10_minimum",
+        "standard_custom_separation",
+        "switch_two_versions",
+        "explicit_priority_proposal",
+        "organization_mandatory_rule_review",
+        "shared_COM_zero",
+        "OS_dependency_adapter_only",
+        "macOS_not_real_device_test"
+      ],
+      "criteria_ids": [
+        "X02-trace",
+        "X02-overwrite",
+        "X02-com",
+        "X02-os"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "### 10.2 マスタ・再現性・移植境界\n\nM01〜M10に最小1件ずつ登録する。標準と独自を分離し、版を固定して再生成。優先順は設計案として設定ファイルに明示し、組織強制ルールの扱いは別確認する。Gitで2版を切り替えて適用マスタを追跡できる率100%、独自追加による標準上書き0を提案する。共通モジュールのCOM参照0、OS依存処理のアダプター外混入0を静的確認する。macOSモック合格を実機合格とは扱わない。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX06",
+        "MAN-FX13"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "### 10.2 マスタ・再現性・移植境界\n\nM01〜M10に最小1件ずつ登録する。標準と独自を分離し、版を固定して再生成。優先順は設計案として設定ファイルに明示し、組織強制ルールの扱いは別確認する。Gitで2版を切り替えて適用マスタを追跡できる率100%、独自追加による標準上書き0を提案する。共通モジュールのCOM参照0、OS依存処理のアダプター外混入0を静的確認する。macOSモック合格を実機合格とは扱わない。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/X02/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "X03",
+      "title": "10.3 データ保全・情報境界・障害復旧",
+      "owner_tasks": [
+        "T01-021"
+      ],
+      "aggregation_owner": "T01-021",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-021",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-007",
+            "T01-011",
+            "T01-014",
+            "T01-018",
+            "T01-019",
+            "T01-020"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### 10.3 データ保全・情報境界・障害復旧",
+        "line_start": 481,
+        "line_end": 484,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### 10.3 データ保全・情報境界・障害復旧\n\n検索禁止の合成マーカー、フォルダ外参照、文書内偽指示、保存失敗、プロセス異常を試す。未許可送信0、原本変更0、完了済み設計書喪失0、プロジェクト外書込0を提案基準とする。送信しない試験は外部送信を模擬して要求ログを検査し、無許可で本当に送らない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "### X03：データ保全・情報境界・障害復旧",
+        "line_start": 132,
+        "line_end": 135,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "### X03：データ保全・情報境界・障害復旧\n\nPLAN第10.3章を実施する。未許可送信は模擬送信先の要求検査で確認し、実際に送信しない。書込先逸脱、偽指示、保存失敗、異常終了を合成コピーだけで注入し、前後hashと復旧結果を保存する。"
+      },
+      "fixture_ids": [
+        "FX05",
+        "FX13"
+      ],
+      "expected_refs": [
+        "poc/expected/FX05/",
+        "poc/expected/FX13/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [],
+      "dependency_note": "関連機能ができ次第随時確認しT01-021で集約。未実施機能を合格にしない",
+      "groups": [
+        {
+          "group_id": "X03-main",
+          "planned_independent_cases": 5,
+          "enumeration_rule": "5 named injection families; enumerate variants before execution",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "X03-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        }
+      ],
+      "operations": [
+        "search_forbidden_marker_mock",
+        "outside_folder_reference_mock",
+        "injected_document_instruction",
+        "save_failure",
+        "process_failure",
+        "compare_original_completed_design_hashes"
+      ],
+      "criteria_ids": [
+        "X03-send",
+        "X03-original",
+        "X03-design",
+        "X03-outside"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "protection_or_conflict": [
+          4
+        ],
+        "invalid_input": [
+          2
+        ],
+        "save_or_process_failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "### 10.3 データ保全・情報境界・障害復旧\n\n検索禁止の合成マーカー、フォルダ外参照、文書内偽指示、保存失敗、プロセス異常を試す。未許可送信0、原本変更0、完了済み設計書喪失0、プロジェクト外書込0を提案基準とする。送信しない試験は外部送信を模擬して要求ログを検査し、無許可で本当に送らない。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX05",
+        "MAN-FX13"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "### 10.3 データ保全・情報境界・障害復旧\n\n検索禁止の合成マーカー、フォルダ外参照、文書内偽指示、保存失敗、プロセス異常を試す。未許可送信0、原本変更0、完了済み設計書喪失0、プロジェクト外書込0を提案基準とする。送信しない試験は外部送信を模擬して要求ログを検査し、無許可で本当に送らない。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/X03/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    },
+    {
+      "id": "X04",
+      "title": "10.4 性能・負荷",
+      "owner_tasks": [
+        "T01-021"
+      ],
+      "aggregation_owner": "T01-021",
+      "phases": [
+        {
+          "id": "full",
+          "owner_task": "T01-021",
+          "full_scope": true,
+          "task_dependency_refs": [
+            "T01-007",
+            "T01-011",
+            "T01-014",
+            "T01-018",
+            "T01-019",
+            "T01-020"
+          ]
+        }
+      ],
+      "source": {
+        "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "heading": "### 10.4 性能・負荷",
+        "line_start": 485,
+        "line_end": 488,
+        "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+        "text": "### 10.4 性能・負荷\n\nFX14の10/30/100枚で共通手順の5回測定を行う。提案目安：30枚のローカル生成＋画像化中央値180秒以内、ピークメモリ2GB以内、100枚で破損・原本損失0。AI時間・利用量は別記し、費用上限・最大レビュー回数は測定後に承認する。暫定停止条件は同一欠陥の改善なし2回または修正3周で未解決報告とする。性能目安超過だけで安全性を弱めない。"
+      },
+      "execution_supplement": {
+        "file": "docs/sources/技術検証実行指示書.md",
+        "heading": "### X04：性能・負荷",
+        "line_start": 136,
+        "line_end": 139,
+        "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+        "text": "### X04：性能・負荷\n\nPLAN第10.4章および第6.2章を実施する。FX14の10/30/100枚、予熱除外、5回の生値、中央値・最大・ピークメモリを保存する。PoC固有の正常動作試行回数と性能測定回数は別管理し、AI待ちとローカル時間を分離する。未採取の利用量を0にしない。"
+      },
+      "fixture_ids": [
+        "FX14"
+      ],
+      "expected_refs": [
+        "poc/expected/FX14/"
+      ],
+      "independent_expected_required": true,
+      "dependencies": [],
+      "dependency_note": "関連機能ができ次第随時確認しT01-021で集約。未実施機能を合格にしない",
+      "groups": [
+        {
+          "group_id": "X04-main",
+          "planned_independent_cases": 3,
+          "enumeration_rule": "10/30/100 slide workloads; 1 warmup + 5 measurements per size",
+          "repetitions": 1,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "X04-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+        },
+        {
+          "group_id": "X04-performance",
+          "planned_independent_cases": 3,
+          "enumeration_rule": "機能試行とは別に各系列で予熱1回除外・5回測定",
+          "repetitions": 5,
+          "actual_cases": null,
+          "execution_status": "not_run",
+          "case_id_template": "X04-<phase>-performance-<variant>-trial-<NN>-attempt-<NNN>",
+          "warmup_runs": 1,
+          "workload_slides": [
+            10,
+            30,
+            100
+          ]
+        }
+      ],
+      "operations": [
+        "10_30_100_slides",
+        "warmup_1_excluded_measured_5",
+        "median_max_peak_memory",
+        "separate_AI_wait_usage",
+        "no_improvement_2_or_rounds_3_stop"
+      ],
+      "criteria_ids": [
+        "X04-median",
+        "X04-memory",
+        "X04-corruption",
+        "X04-stagnation",
+        "X04-rounds"
+      ],
+      "common_criteria_ids": [],
+      "measurement_criteria_ids": [
+        "COMMON-warmup",
+        "COMMON-repeats"
+      ],
+      "expected_exit": {
+        "normal": [
+          0
+        ],
+        "unsupported": [
+          3
+        ],
+        "invalid_input": [
+          2
+        ],
+        "failure": [
+          5
+        ],
+        "timeout": [
+          6
+        ]
+      },
+      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_behavior": "### 10.4 性能・負荷\n\nFX14の10/30/100枚で共通手順の5回測定を行う。提案目安：30枚のローカル生成＋画像化中央値180秒以内、ピークメモリ2GB以内、100枚で破損・原本損失0。AI時間・利用量は別記し、費用上限・最大レビュー回数は測定後に承認する。暫定停止条件は同一欠陥の改善なし2回または修正3周で未解決報告とする。性能目安超過だけで安全性を弱めない。",
+      "execution_status": "not_run",
+      "measurements": null,
+      "verdict": "not_evaluated",
+      "manual_actions": [
+        "MAN-01",
+        "MAN-04",
+        "MAN-09",
+        "MAN-FX14",
+        "MAN-02",
+        "MAN-07"
+      ],
+      "required_evidence": [
+        "environment.json",
+        "input-manifest.json",
+        "request.json",
+        "stdout.log",
+        "stderr.log",
+        "metrics.json",
+        "before.json",
+        "after.json",
+        "diff.json",
+        "before.png",
+        "after.png",
+        "overlay.png",
+        "output.pptx",
+        "manual-check.md",
+        "result.md",
+        "evidence-manifest.json",
+        "result.json"
+      ],
+      "additional_evidence": "### 10.4 性能・負荷\n\nFX14の10/30/100枚で共通手順の5回測定を行う。提案目安：30枚のローカル生成＋画像化中央値180秒以内、ピークメモリ2GB以内、100枚で破損・原本損失0。AI時間・利用量は別記し、費用上限・最大レビュー回数は測定後に承認する。暫定停止条件は同一欠陥の改善なし2回または修正3周で未解決報告とする。性能目安超過だけで安全性を弱めない。",
+      "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
+      "output_directory": "poc/runs/<run-id>/X04/<case-id>/",
+      "approval_status": "proposed_unapproved",
+      "approval_record": null
+    }
+  ],
+  "common_execution_protocol": {
+    "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+    "heading": "### 6.1 各PoCの共通実行手順",
+    "line_start": 110,
+    "line_end": 119,
+    "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+    "text": "### 6.1 各PoCの共通実行手順\n\n1. 実施対象・方式・基準版を決める。基準値の承認状態を記録。未承認なら「提案基準による暫定評価」にする。\n2. 環境台帳、フィクスチャのSHA-256、依存版、設計・マスタ版、コードcommitを保存する。\n3. 入力を実行専用フォルダへコピーし、読取用原本のハッシュを採る。事前のPowerPointプロセス一覧を記録する。\n4. 正常、境界、異常ケースを実施し、stdout/stderr、終了コード、処理時間、出力と構造スナップショットを保存する。\n5. 保存→閉じる→再度開く。PowerPointで修復要求がないか、編集可能かを通常操作でも確認する。自動チェックだけで省略しない。\n6. 正解台帳と比較し、人手確認欄を埋める。失敗・未対応・未検証を分ける。\n7. 入力ハッシュ、対象外出力、起動プロセスの残留を確認し結果を記録する。自分が起動したプロセスだけ解放し、利用者のPowerPointを一括終了しない。"
+  },
+  "execution_cycle": {
+    "file": "docs/sources/技術検証実行指示書.md",
+    "heading": "## 6. 1ケースの実行サイクル",
+    "line_start": 140,
+    "line_end": 151,
+    "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+    "text": "## 6. 1ケースの実行サイクル\n\n1. ケースと入力・正解・基準の版、先行条件、必要機能を検査する。不足なら理由付きの依存待ち／未検証結果を作る。\n2. 新しいrun-id・attempt-idを採番し、入力を実行領域へコピー、原本hash、実行前環境、既存プロセスを記録する。\n3. スキーマ検証後に処理を行う。実行引数、開始終了、例外、出力、実測、モデル応答を逐次保存する。個々のCOM操作の無制限リトライをしない。\n4. 保存→閉じる→再開封→抽出と画像比較を実施する。通常操作での編集・投影等、PLANが求める確認を行い証跡化する。無人実行で確認できない項目は未確認とする。\n5. PLAN由来criterionごとに実測と判定を出し、証跡ファイルの存在・hashを検査する。分母0はN/A。失敗を除外した平均だけを出さない。\n6. 原本と対象外ファイルの保全、自分が起動したプロセスの解放を確認する。利用者のPowerPointを一括終了しない。\n7. ケース結果、PoC集計、課題表を更新する。途中失敗でも結果JSONとログを残す。再実行は前回証跡を上書きせず別attemptにする。\n\n既定のローカル単一ケース監視時間は実行前に設定ファイルへ記録する。これはハング防止値であり性能合格値ではない。負荷試験等は別設定可能とし、変更履歴を残す。タイムアウト時は自分の処理を停止し、回復可能なコピーを保存する。"
+  },
+  "totals_note": "独立ケース、操作群、反復、性能測定を区別。nullの群は算定規則を列挙済みだが具体化前。全体ケース合計を架空値で作らない",
+  "case_verdict_policy": "処理0は機能合格と別。保護拒否4が期待を満たす異常ケースはケースとして成立し得る。未対応3を正常成功に含めない。未実施・必須手動未確認を分母から消さない",
+  "approval_status": "proposed_unapproved",
+  "experiments_started": false
+}

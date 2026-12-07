@@ -10,8 +10,7 @@ depends_onは作業前提、observesは結果参照、required_decisionsは明�
 
 | タスク | 開始可否 | 不足・確認事項 | observes | 固有開始条件 |
 |---|---|---|---|---|
-| [T01-001](<instructions/T01/T01-001.md>) | 確認待ち | 入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
-| [T01-002](<instructions/T01/T01-002.md>) | 確認待ち | 前提待ち:T01-001、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
+| [T01-002](<instructions/T01/T01-002.md>) | 確認待ち | 入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
 | [T01-003](<instructions/T01/T01-003.md>) | 確認待ち | 前提待ち:T01-002、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
 | [T01-004](<instructions/T01/T01-004.md>) | 確認待ち | 前提待ち:T01-002、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
 | [T01-005](<instructions/T01/T01-005.md>) | 確認待ち | 前提待ち:T01-002、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
@@ -33,7 +32,7 @@ depends_onは作業前提、observesは結果参照、required_decisionsは明�
 | T01-021 | 確認待ち | 指示書未詳細化、前提待ち:T01-007、前提待ち:T01-011、前提待ち:T01-014、前提待ち:T01-018、前提待ち:T01-019、前提待ち:T01-020、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
 | T01-022 | 確認待ち | 指示書未詳細化、前提待ち:T01-002、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち、固有開始条件の確認待ち | [T01-003](<instructions/T01/T01-003.md>)、T01-019、T01-020 | 最終版の候補エンジンが固定されている。初回未対応でも調査記録を入力に開始可能 |
 | T01-023 | 確認待ち | 指示書未詳細化、前提待ち:T01-008、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | T01-019、T01-020 | 個別指示の入力・環境・結果条件を確認 |
-| T01-024 | 確認待ち | 指示書未詳細化、前提待ち:T01-001、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち、固有開始条件の確認待ち | [T01-002](<instructions/T01/T01-002.md>)、[T01-003](<instructions/T01/T01-003.md>)、[T01-004](<instructions/T01/T01-004.md>)、[T01-005](<instructions/T01/T01-005.md>)、[T01-006](<instructions/T01/T01-006.md>)、[T01-007](<instructions/T01/T01-007.md>)、T01-009、T01-010、T01-011、T01-012、T01-013、T01-014、T01-015、T01-016、T01-017、T01-018、T01-019、T01-020、[T01-008](<instructions/T01/T01-008.md>)、T01-021、T01-022、T01-023 | 観測対象すべての結果または未実施理由の記録がある。早期の下書き可、最終集約はその充足後 |
+| T01-024 | 確認待ち | 指示書未詳細化、入力版・結果条件・環境・作業範囲の確認待ち、固有開始条件の確認待ち | [T01-002](<instructions/T01/T01-002.md>)、[T01-003](<instructions/T01/T01-003.md>)、[T01-004](<instructions/T01/T01-004.md>)、[T01-005](<instructions/T01/T01-005.md>)、[T01-006](<instructions/T01/T01-006.md>)、[T01-007](<instructions/T01/T01-007.md>)、T01-009、T01-010、T01-011、T01-012、T01-013、T01-014、T01-015、T01-016、T01-017、T01-018、T01-019、T01-020、[T01-008](<instructions/T01/T01-008.md>)、T01-021、T01-022、T01-023 | 観測対象すべての結果または未実施理由の記録がある。早期の下書き可、最終集約はその充足後 |
 | T01-025 | 確認待ち | 指示書未詳細化、前提待ち:T01-024、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | T01-023 | 個別指示の入力・環境・結果条件を確認 |
 | T05-001 | 確認待ち | 指示書未詳細化、入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
 | T05-002 | 確認待ち | 指示書未詳細化、前提待ち:T05-001、予定・未割当入力あり、入力版・結果条件・環境・作業範囲の確認待ち | なし | 個別指示の入力・環境・結果条件を確認 |
@@ -117,8 +116,8 @@ depends_onは作業前提、observesは結果参照、required_decisionsは明�
 | [T00-003](<finish/T00-003.md>) | [T00-001](<finish/T00-001.md>) | なし |
 | [T00-004](<finish/T00-004.md>) | [T00-002](<finish/T00-002.md>)、[T00-003](<finish/T00-003.md>) | なし |
 | [T00-005](<finish/T00-005.md>) | [T00-003](<finish/T00-003.md>) | なし |
-| [T01-001](<instructions/T01/T01-001.md>) | [T00-002](<finish/T00-002.md>)、[T00-004](<finish/T00-004.md>)、[T00-005](<finish/T00-005.md>) | なし |
-| [T01-002](<instructions/T01/T01-002.md>) | [T01-001](<instructions/T01/T01-001.md>) | なし |
+| [T01-001](<finish/T01-001.md>) | [T00-002](<finish/T00-002.md>)、[T00-004](<finish/T00-004.md>)、[T00-005](<finish/T00-005.md>) | なし |
+| [T01-002](<instructions/T01/T01-002.md>) | [T01-001](<finish/T01-001.md>) | なし |
 | [T01-003](<instructions/T01/T01-003.md>) | [T01-002](<instructions/T01/T01-002.md>) | なし |
 | [T01-004](<instructions/T01/T01-004.md>) | [T01-002](<instructions/T01/T01-002.md>) | なし |
 | [T01-005](<instructions/T01/T01-005.md>) | [T01-002](<instructions/T01/T01-002.md>) | なし |
@@ -140,7 +139,7 @@ depends_onは作業前提、observesは結果参照、required_decisionsは明�
 | T01-021 | [T01-007](<instructions/T01/T01-007.md>)、T01-011、T01-014、T01-018、T01-019、T01-020 | なし |
 | T01-022 | [T01-002](<instructions/T01/T01-002.md>) | なし |
 | T01-023 | [T01-008](<instructions/T01/T01-008.md>) | なし |
-| T01-024 | [T01-001](<instructions/T01/T01-001.md>) | なし |
+| T01-024 | [T01-001](<finish/T01-001.md>) | なし |
 | T01-025 | T01-024 | なし |
 | T05-001 | [T00-002](<finish/T00-002.md>) | なし |
 | T05-002 | T05-001 | なし |
@@ -274,52 +273,52 @@ depends_onは作業前提、observesは結果参照、required_decisionsは明�
 | [T00-005](<finish/T00-005.md>) | `docs/planning/session-agreements.md` | 現存 | docs/planning/session-agreements.md／なし／ |
 | [T00-005](<finish/T00-005.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§3,6）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
 | [T00-005](<finish/T00-005.md>) | `tasks/results/T00-003/（latest_result）` | 現存 | tasks/results/T00-003/attempt-001.md／[T00-003](<finish/T00-003.md>)／latest_resultを解決 |
-| [T01-001](<instructions/T01/T01-001.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§§3,5,6,7,8,10,15）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
-| [T01-001](<instructions/T01/T01-001.md>) | `docs/sources/技術検証実行指示書.md（§§3〜8）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
-| [T01-001](<instructions/T01/T01-001.md>) | `docs/sources/技術選定判定基準.md` | 現存 | docs/sources/技術選定判定基準.md／なし／ |
-| [T01-001](<instructions/T01/T01-001.md>) | `docs/requirements/requirements.yaml` | 現存 | docs/requirements/requirements.yaml／なし／ |
-| [T01-001](<instructions/T01/T01-001.md>) | `docs/development/environment-and-git.md` | 現存 | docs/development/environment-and-git.md／なし／ |
-| [T01-001](<instructions/T01/T01-001.md>) | `docs/development/evidence-policy.md` | 現存 | docs/development/evidence-policy.md／なし／ |
-| [T01-001](<instructions/T01/T01-001.md>) | `tasks/task-index.yaml` | 現存 | tasks/task-index.yaml／なし／ |
-| [T01-001](<instructions/T01/T01-001.md>) | `tasks/results/T00-004/（latest_result）` | 現存 | tasks/results/T00-004/attempt-001.md／[T00-004](<finish/T00-004.md>)／latest_resultを解決 |
-| [T01-001](<instructions/T01/T01-001.md>) | `tasks/results/T00-005/（latest_result）` | 現存 | tasks/results/T00-005/attempt-001.md／[T00-005](<finish/T00-005.md>)／latest_resultを解決 |
+| [T01-001](<finish/T01-001.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§§3,5,6,7,8,10,15）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
+| [T01-001](<finish/T01-001.md>) | `docs/sources/技術検証実行指示書.md（§§3〜8）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
+| [T01-001](<finish/T01-001.md>) | `docs/sources/技術選定判定基準.md` | 現存 | docs/sources/技術選定判定基準.md／なし／ |
+| [T01-001](<finish/T01-001.md>) | `docs/requirements/requirements.yaml` | 現存 | docs/requirements/requirements.yaml／なし／ |
+| [T01-001](<finish/T01-001.md>) | `docs/development/environment-and-git.md` | 現存 | docs/development/environment-and-git.md／なし／ |
+| [T01-001](<finish/T01-001.md>) | `docs/development/evidence-policy.md` | 現存 | docs/development/evidence-policy.md／なし／ |
+| [T01-001](<finish/T01-001.md>) | `tasks/task-index.yaml` | 現存 | tasks/task-index.yaml／なし／ |
+| [T01-001](<finish/T01-001.md>) | `tasks/results/T00-004/（latest_result）` | 現存 | tasks/results/T00-004/attempt-001.md／[T00-004](<finish/T00-004.md>)／latest_resultを解決 |
+| [T01-001](<finish/T01-001.md>) | `tasks/results/T00-005/（latest_result）` | 現存 | tasks/results/T00-005/attempt-001.md／[T00-005](<finish/T00-005.md>)／latest_resultを解決 |
 | [T01-002](<instructions/T01/T01-002.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§5 FX01、§6、§8 PoC01、§12.2）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
 | [T01-002](<instructions/T01/T01-002.md>) | `docs/sources/技術検証実行指示書.md（§3 H01〜08、§6〜8）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
 | [T01-002](<instructions/T01/T01-002.md>) | `docs/sources/検証結果記録テンプレート.md` | 現存 | docs/sources/検証結果記録テンプレート.md／なし／ |
-| [T01-002](<instructions/T01/T01-002.md>) | `poc/config/criteria.yaml` | 予定成果物 | poc/config/criteria.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-002](<instructions/T01/T01-002.md>) | `poc/config/execution.yaml` | 予定成果物 | poc/config/execution.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-002](<instructions/T01/T01-002.md>) | `poc/cases/manifest.yaml` | 予定成果物 | poc/cases/manifest.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-002](<instructions/T01/T01-002.md>) | `poc/fixtures/manifest.json` | 予定成果物 | poc/fixtures/manifest.json／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-002](<instructions/T01/T01-002.md>) | `poc/environment/environment.json` | 予定成果物 | poc/environment/environment.json／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-002](<instructions/T01/T01-002.md>) | `tasks/results/T01-001/（latest_result）` | 予定成果物 | tasks/results/T01-001/／[T01-001](<instructions/T01/T01-001.md>)／最新結果は未作成 |
+| [T01-002](<instructions/T01/T01-002.md>) | `poc/config/criteria.yaml` | 現存 | poc/config/criteria.yaml／なし／ |
+| [T01-002](<instructions/T01/T01-002.md>) | `poc/config/execution.yaml` | 現存 | poc/config/execution.yaml／なし／ |
+| [T01-002](<instructions/T01/T01-002.md>) | `poc/cases/manifest.yaml` | 現存 | poc/cases/manifest.yaml／なし／ |
+| [T01-002](<instructions/T01/T01-002.md>) | `poc/fixtures/manifest.json` | 現存 | poc/fixtures/manifest.json／なし／ |
+| [T01-002](<instructions/T01/T01-002.md>) | `poc/environment/environment.json` | 現存 | poc/environment/environment.json／なし／ |
+| [T01-002](<instructions/T01/T01-002.md>) | `tasks/results/T01-001/（latest_result）` | 現存 | tasks/results/T01-001/attempt-001.md／[T01-001](<finish/T01-001.md>)／latest_resultを解決 |
 | [T01-003](<instructions/T01/T01-003.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§8 PoC02）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
 | [T01-003](<instructions/T01/T01-003.md>) | `docs/sources/技術検証実行指示書.md（PoC02・共通証跡）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
 | [T01-003](<instructions/T01/T01-003.md>) | `poc/README.md` | 予定成果物 | poc/README.md／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
-| [T01-003](<instructions/T01/T01-003.md>) | `poc/config/criteria.yaml` | 予定成果物 | poc/config/criteria.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-003](<instructions/T01/T01-003.md>) | `poc/cases/manifest.yaml` | 予定成果物 | poc/cases/manifest.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
+| [T01-003](<instructions/T01/T01-003.md>) | `poc/config/criteria.yaml` | 現存 | poc/config/criteria.yaml／なし／ |
+| [T01-003](<instructions/T01/T01-003.md>) | `poc/cases/manifest.yaml` | 現存 | poc/cases/manifest.yaml／なし／ |
 | [T01-003](<instructions/T01/T01-003.md>) | `poc/reports/PoC01.md` | 予定成果物 | poc/reports/PoC01.md／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
 | [T01-003](<instructions/T01/T01-003.md>) | `poc/src/runner/` | 予定成果物 | poc/src/runner/／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
 | [T01-003](<instructions/T01/T01-003.md>) | `poc/fixtures/FX01/` | 予定成果物 | poc/fixtures/FX01/／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
-| [T01-003](<instructions/T01/T01-003.md>) | `poc/environment/environment.json` | 予定成果物 | poc/environment/environment.json／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
+| [T01-003](<instructions/T01/T01-003.md>) | `poc/environment/environment.json` | 現存 | poc/environment/environment.json／なし／ |
 | [T01-003](<instructions/T01/T01-003.md>) | `tasks/results/T01-002/（latest_result）` | 予定成果物 | tasks/results/T01-002/／[T01-002](<instructions/T01/T01-002.md>)／最新結果は未作成 |
 | [T01-004](<instructions/T01/T01-004.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§5 FX02、§6、§8 PoC03）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
 | [T01-004](<instructions/T01/T01-004.md>) | `docs/sources/技術検証実行指示書.md（PoC03、§3.2）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
-| [T01-004](<instructions/T01/T01-004.md>) | `poc/config/criteria.yaml` | 予定成果物 | poc/config/criteria.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-004](<instructions/T01/T01-004.md>) | `poc/cases/manifest.yaml` | 予定成果物 | poc/cases/manifest.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
+| [T01-004](<instructions/T01/T01-004.md>) | `poc/config/criteria.yaml` | 現存 | poc/config/criteria.yaml／なし／ |
+| [T01-004](<instructions/T01/T01-004.md>) | `poc/cases/manifest.yaml` | 現存 | poc/cases/manifest.yaml／なし／ |
 | [T01-004](<instructions/T01/T01-004.md>) | `poc/reports/PoC01.md` | 予定成果物 | poc/reports/PoC01.md／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
 | [T01-004](<instructions/T01/T01-004.md>) | `poc/src/runner/` | 予定成果物 | poc/src/runner/／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
 | [T01-004](<instructions/T01/T01-004.md>) | `tasks/results/T01-002/（latest_result）` | 予定成果物 | tasks/results/T01-002/／[T01-002](<instructions/T01/T01-002.md>)／最新結果は未作成 |
 | [T01-005](<instructions/T01/T01-005.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§5 FX04、§8 PoC10）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
 | [T01-005](<instructions/T01/T01-005.md>) | `docs/sources/技術検証実行指示書.md（PoC10）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
-| [T01-005](<instructions/T01/T01-005.md>) | `poc/config/criteria.yaml` | 予定成果物 | poc/config/criteria.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-005](<instructions/T01/T01-005.md>) | `poc/cases/manifest.yaml` | 予定成果物 | poc/cases/manifest.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
+| [T01-005](<instructions/T01/T01-005.md>) | `poc/config/criteria.yaml` | 現存 | poc/config/criteria.yaml／なし／ |
+| [T01-005](<instructions/T01/T01-005.md>) | `poc/cases/manifest.yaml` | 現存 | poc/cases/manifest.yaml／なし／ |
 | [T01-005](<instructions/T01/T01-005.md>) | `poc/reports/PoC01.md` | 予定成果物 | poc/reports/PoC01.md／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
 | [T01-005](<instructions/T01/T01-005.md>) | `poc/src/runner/` | 予定成果物 | poc/src/runner/／[T01-002](<instructions/T01/T01-002.md>)／生産元完了後の実体なし |
 | [T01-005](<instructions/T01/T01-005.md>) | `tasks/results/T01-002/（latest_result）` | 予定成果物 | tasks/results/T01-002/／[T01-002](<instructions/T01/T01-002.md>)／最新結果は未作成 |
 | [T01-006](<instructions/T01/T01-006.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§5 FX04/05、§8 PoC11）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
 | [T01-006](<instructions/T01/T01-006.md>) | `docs/sources/技術検証実行指示書.md（PoC11）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
-| [T01-006](<instructions/T01/T01-006.md>) | `poc/config/criteria.yaml` | 予定成果物 | poc/config/criteria.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-006](<instructions/T01/T01-006.md>) | `poc/cases/manifest.yaml` | 予定成果物 | poc/cases/manifest.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
+| [T01-006](<instructions/T01/T01-006.md>) | `poc/config/criteria.yaml` | 現存 | poc/config/criteria.yaml／なし／ |
+| [T01-006](<instructions/T01/T01-006.md>) | `poc/cases/manifest.yaml` | 現存 | poc/cases/manifest.yaml／なし／ |
 | [T01-006](<instructions/T01/T01-006.md>) | `poc/fixtures/FX04/base.pptx` | 予定成果物 | poc/fixtures/FX04/base.pptx／[T01-005](<instructions/T01/T01-005.md>)／生産元完了後の実体なし |
 | [T01-006](<instructions/T01/T01-006.md>) | `poc/fixtures/FX04/edits.yaml` | 予定成果物 | poc/fixtures/FX04/edits.yaml／[T01-005](<instructions/T01/T01-005.md>)／生産元完了後の実体なし |
 | [T01-006](<instructions/T01/T01-006.md>) | `poc/expected/FX04/` | 予定成果物 | poc/expected/FX04/／[T01-005](<instructions/T01/T01-005.md>)／生産元完了後の実体なし |
@@ -327,8 +326,8 @@ depends_onは作業前提、observesは結果参照、required_decisionsは明�
 | [T01-006](<instructions/T01/T01-006.md>) | `tasks/results/T01-005/（latest_result）` | 予定成果物 | tasks/results/T01-005/／[T01-005](<instructions/T01/T01-005.md>)／最新結果は未作成 |
 | [T01-007](<instructions/T01/T01-007.md>) | `docs/sources/PowerPointプラグイン_技術検証計画書.md（§5 FX05、§8 PoC12）` | 現存 | docs/sources/PowerPointプラグイン_技術検証計画書.md／なし／ |
 | [T01-007](<instructions/T01/T01-007.md>) | `docs/sources/技術検証実行指示書.md（PoC12・保全）` | 現存 | docs/sources/技術検証実行指示書.md／なし／ |
-| [T01-007](<instructions/T01/T01-007.md>) | `poc/config/criteria.yaml` | 予定成果物 | poc/config/criteria.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
-| [T01-007](<instructions/T01/T01-007.md>) | `poc/cases/manifest.yaml` | 予定成果物 | poc/cases/manifest.yaml／[T01-001](<instructions/T01/T01-001.md>)／生産元完了後の実体なし |
+| [T01-007](<instructions/T01/T01-007.md>) | `poc/config/criteria.yaml` | 現存 | poc/config/criteria.yaml／なし／ |
+| [T01-007](<instructions/T01/T01-007.md>) | `poc/cases/manifest.yaml` | 現存 | poc/cases/manifest.yaml／なし／ |
 | [T01-007](<instructions/T01/T01-007.md>) | `poc/fixtures/FX05/base/` | 予定成果物 | poc/fixtures/FX05/base/／[T01-006](<instructions/T01/T01-006.md>)／生産元完了後の実体なし |
 | [T01-007](<instructions/T01/T01-007.md>) | `poc/fixtures/FX05/three-way/` | 予定成果物 | poc/fixtures/FX05/three-way/／[T01-006](<instructions/T01/T01-006.md>)／生産元完了後の実体なし |
 | [T01-007](<instructions/T01/T01-007.md>) | `poc/expected/FX05/diff/` | 予定成果物 | poc/expected/FX05/diff/／[T01-006](<instructions/T01/T01-006.md>)／生産元完了後の実体なし |
@@ -379,7 +378,7 @@ depends_onは作業前提、observesは結果参照、required_decisionsは明�
 | T01-021 | `T01-020: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 予定成果物 | ／T01-020／成果物内容・版・環境は未確認 |
 | T01-022 | `T01-002: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 予定成果物 | ／[T01-002](<instructions/T01/T01-002.md>)／成果物内容・版・環境は未確認 |
 | T01-023 | `T01-008: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 予定成果物 | ／[T01-008](<instructions/T01/T01-008.md>)／成果物内容・版・環境は未確認 |
-| T01-024 | `T01-001: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 予定成果物 | ／[T01-001](<instructions/T01/T01-001.md>)／成果物内容・版・環境は未確認 |
+| T01-024 | `T01-001: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 現存 | tasks/results/T01-001/attempt-001.md／[T01-001](<finish/T01-001.md>)／成果物内容・版・環境は未確認 |
 | T01-025 | `T01-024: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 予定成果物 | ／T01-024／成果物内容・版・環境は未確認 |
 | T05-001 | `T00-002: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 現存 | tasks/results/T00-002/attempt-001.md／[T00-002](<finish/T00-002.md>)／成果物内容・版・環境は未確認 |
 | T05-002 | `T05-001: 成果物と最新実行結果。観測だけの依存はobservesを参照` | 予定成果物 | ／T05-001／成果物内容・版・環境は未確認 |

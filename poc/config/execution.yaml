@@ -1,0 +1,121 @@
+{
+  "schema_version": "0.1",
+  "task_id": "T01-001",
+  "mode": "preparation_only",
+  "allow_experiments": false,
+  "formal_technology_selected": false,
+  "workspace": {
+    "root": "C:/Users/takas/llmPlugin/pptstack",
+    "allowed_poc_root": "poc/",
+    "run_output": "poc/runs/<run-id>/<PoC-ID-or-X-ID>/<case-id>/",
+    "work_output": "poc/work/",
+    "task_results": "tasks/results/<task-id>/attempt-NNN.md"
+  },
+  "candidates": [
+    {
+      "id": "com-python",
+      "technology": "PowerPoint COM + Python/pywin32",
+      "role": "PLAN第一候補",
+      "selected": false,
+      "runtime_version": null,
+      "dependency_lock": null,
+      "reason": "所在だけでは実体/pywin32稼働を確認できない"
+    },
+    {
+      "id": "com-csharp",
+      "technology": "PowerPoint COM + C# Interop",
+      "selected": false,
+      "runtime_version": null,
+      "dependency_lock": null
+    },
+    {
+      "id": "com-openxml",
+      "technology": "COM + Open XML SDK",
+      "selected": false,
+      "runtime_version": null,
+      "dependency_lock": null
+    },
+    {
+      "id": "python-pptx",
+      "technology": "python-pptx",
+      "selected": false,
+      "runtime_version": null,
+      "dependency_lock": null
+    },
+    {
+      "id": "office-js",
+      "technology": "Office.js",
+      "selected": false,
+      "runtime_version": null,
+      "dependency_lock": null
+    }
+  ],
+  "watchdog": {
+    "local_case_seconds": 300,
+    "load_case_seconds": 900,
+    "bridge_case_seconds": 600,
+    "status": "local_provisional_hang_prevention_only",
+    "source": "T01-001§3.7とEXEC§6の裁量設定。PLAN性能閾値ではない",
+    "automatic_retry_limit": 0,
+    "change_record_required": true
+  },
+  "trials": {
+    "functional": "cases/manifest.yamlの各group/phase",
+    "performance_warmup_excluded": 1,
+    "performance_measured_runs": 5,
+    "AI_unseen_evaluations": 3,
+    "seed_proposal": 42,
+    "not_executed": true
+  },
+  "review_stop": {
+    "no_improvement_same_defect": 2,
+    "max_correction_rounds": 3,
+    "status": "PLAN10.4 provisional",
+    "criteria": [
+      "X04-stagnation",
+      "X04-rounds"
+    ]
+  },
+  "exit_codes": {
+    "0": "実行正常。合否とは別",
+    "2": "入力不正",
+    "3": "機能未対応",
+    "4": "競合/保護停止",
+    "5": "実行失敗",
+    "6": "タイムアウト"
+  },
+  "execution_status_and_verdict_separate": true,
+  "powerpoint_writes": "serial_only",
+  "preserve_user_processes": true,
+  "real_data_allowed": false,
+  "external_send_allowed": false,
+  "storage": {
+    "root_proposal": "poc/runs/",
+    "actual_location_confirmed": false,
+    "retention_period": null,
+    "retention_start_rule": null,
+    "custodian": null,
+    "deletion_owner": null,
+    "sharing_scope": null,
+    "backup_verified": null,
+    "reason": "T00-005 STORE-01〜05を実施前に実値で記入。今回の担当・期限は未定"
+  },
+  "pre_run_gates": [
+    "指示された個別実行タスクの範囲・入力/正解の版とhash",
+    "W1通常起動・ライセンス・保存/再開封と通常編集の確認",
+    "候補ランタイムと依存版/導入権限の記録",
+    "独立正解の実在と必須人手確認",
+    "保存場所・期間・保管/削除担当・除外/実体保全の確認",
+    "外部連携時は対象アプリ・宛先別許可と能力の独立確認"
+  ],
+  "pending_decisions": {
+    "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+    "heading": "## 15. 文書レビュー・実施前の決定欄",
+    "line_start": 681,
+    "line_end": 696,
+    "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+    "text": "## 15. 文書レビュー・実施前の決定欄\n\n本書を用いた実検証の着手時に次を埋める。今回の文書作成を技術検証の承認・完了に読み替えない。\n\n| 決定事項 | 現状 | 決定内容・責任者・日付 |\n|---|---|---|\n| 各合格閾値・サンプル数・ゲート | 提案・未承認 | 未記入 |\n| 対応Windows／Office版 | 未決定 | 未記入 |\n| 初回実装言語・COM呼出し方式 | 未決定 | 未記入 |\n| ChatGPTデスクトップ連携候補 | 未検証 | 未記入 |\n| JSON／Markdown正本と同期規則 | 設計案 | 未記入 |\n| 情報提供・外部送信・証跡保存期限 | 合成データ前提 | 未記入 |\n| 判断責任者・実施担当・レビュー担当 | 未定 | 未記入 |\n\n**本書作成時の実績**：参照会話の要件確認、公式仕様の机上確認、計画文書の整合確認のみ。PowerPoint操作、エンジン連携、精度・性能、macOS互換性の実績はない。"
+  },
+  "environment_ref": "poc/environment/environment.json",
+  "manual_actions_ref": "poc/environment/manual-actions.md"
+}

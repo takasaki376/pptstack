@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "targets": 22,
+  "fixtures": 14,
+  "criteria": 150,
+  "independent_threshold_samples": 30,
+  "arithmetic_reference_checks": 6,
+  "all_criteria_proposed": true,
+  "all_fixtures_uncreated": true,
+  "poc_runs": 0,
+  "office_launches": 0,
+  "phase_and_owner_checks": "PASS",
+  "environment_partial_with_manual_gates": true
+}
