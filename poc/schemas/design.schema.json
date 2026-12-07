@@ -1,0 +1,24 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"urn:pptstack:poc:FX01:design:0.1",
+  "title":"FX01 only; PoC schema, not a production contract",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["version","id","source","title","page","approval","numbers","slides"],
+  "properties":{
+    "version":{"const":"0.1"},"id":{"const":"FX01"},"source":{"const":"synthetic"},"title":{"type":"string"},
+    "page":{"type":"object","required":["width","height"],"properties":{"width":{"const":960},"height":{"const":540}}},
+    "approval":{"type":"object","required":["kind","status","message"],"properties":{"kind":{"const":"synthetic_fixture_only"},"status":{"const":"approved"},"message":{"type":"string"}}},
+    "numbers":{"type":"object","required":["investment_man_yen","annual_effect_man_yen","simple_payback_years"],"properties":{"investment_man_yen":{"const":500},"annual_effect_man_yen":{"const":200},"simple_payback_years":{"const":2.5}}},
+    "slides":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"object","required":["id","shapes"],"properties":{"id":{"type":"string","pattern":"^[-.a-zA-Z0-9_]+$"},"shapes":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/shape"}}}}}
+  },
+  "$defs":{
+    "shape":{"type":"object","required":["id","kind","x","y","w","h","size","color"],"properties":{
+      "id":{"type":"string","pattern":"^[-.a-zA-Z0-9_]+$"},"kind":{"enum":["text","box","arrow","table"]},
+      "x":{"type":"number","minimum":0},"y":{"type":"number","minimum":0},"w":{"type":"number","exclusiveMinimum":0},"h":{"type":"number","exclusiveMinimum":0},"size":{"type":"number","minimum":12},
+      "color":{"type":"string","pattern":"^[a-fA-F0-9]{6}$"},"fill":{"type":"string","pattern":"^[a-fA-F0-9]{6}$"},"text":{"type":"string"},
+      "rows":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"string"}}}
+    },"allOf":[{"if":{"properties":{"kind":{"const":"table"}}},"then":{"required":["rows"]},"else":{"required":["text"]}}]}
+  },
+  "$comment":"Runtime implements this FX01 subset plus global ID uniqueness, finite numeric checks and page bounds. No generic JSON Schema evaluator is claimed."
+}

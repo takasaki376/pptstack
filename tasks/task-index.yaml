@@ -5,7 +5,7 @@
   "policy": "docs/planning/task-management-policy.md",
   "representation": "YAML 1.2のJSON記法。閲覧用一覧は台帳とdetailedのtask-contractから生成",
   "all_tasks_unexecuted": false,
-  "readiness": "詳細13件・概要89件。T00-001〜T00-005・T01-001 DONE、残り96件TODO。実行時に前提/入力/環境/必要承認を確認してREADYを算出。文書作成のみでREADY確定しない",
+  "readiness": "詳細13件・概要89件。T00-001〜T00-005・T01-001〜T01-002 DONE、残り95件TODO。実行時に前提/入力/環境/必要承認を確認してREADYを算出。",
   "outline_fields": "outlineは台帳の概要、detailedは指示書内task-contractが目的/入力/出力/要件/ACの正本。台帳にはcontract_refと版を置き二重手編集しない",
   "decision_note": "決定IDは予定識別子。提案も承認もまだ行っていない。承認が必要な後続は完了状態とは別にゲート判定する",
   "stages": [
@@ -254,14 +254,14 @@
       "type": "poc",
       "stage": "W1",
       "detail_level": "detailed",
-      "status": "TODO",
-      "instruction_path": "tasks/instructions/T01/T01-002.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-002.md",
       "instruction_exists": true,
       "depends_on": [
         "T01-001"
       ],
       "required_decisions": [],
-      "latest_result": null,
+      "latest_result": "tasks/results/T01-002/attempt-001.md",
       "poc_coverage": [
         "PoC01"
       ],
@@ -272,7 +272,7 @@
         "FX01"
       ],
       "completion_mode": "PoCの合否でなく、規定の実験・分析・必要代替試験・記録の完了",
-      "contract_ref": "tasks/instructions/T01/T01-002.md#task-contract",
+      "contract_ref": "tasks/finish/T01-002.md#task-contract",
       "instruction_version": "0.1"
     },
     {

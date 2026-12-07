@@ -1,0 +1,7 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"PoC completed-design checkpoint, not production state",
+  "type":"object",
+  "required":["version","completed_design","design_hash","approval_hash","original_input","expected_file"],
+  "properties":{"version":{"const":"0.1"},"completed_design":{"const":true},"design_hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"approval_hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"original_input":{"type":"string"},"expected_file":{"type":"string"}}
+}

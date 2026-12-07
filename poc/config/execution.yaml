@@ -1,8 +1,8 @@
 {
   "schema_version": "0.1",
   "task_id": "T01-001",
-  "mode": "preparation_only",
-  "allow_experiments": false,
+  "mode": "poc01_trial_authorized",
+  "allow_experiments": true,
   "formal_technology_selected": false,
   "workspace": {
     "root": "C:/Users/takas/llmPlugin/pptstack",
@@ -48,6 +48,15 @@
       "selected": false,
       "runtime_version": null,
       "dependency_lock": null
+    },
+    {
+      "id": "com-powershell",
+      "technology": "Node.js harness + Windows PowerShell 5.1 / PowerPoint COM",
+      "role": "installed-runtime PoC01 bootstrap trial only",
+      "selected": false,
+      "runtime_version": "5.1.26100.9818",
+      "dependencies": "Windows/Office built-in COM; no extra packages",
+      "formal_selection": false
     }
   ],
   "watchdog": {
@@ -91,14 +100,15 @@
   "external_send_allowed": false,
   "storage": {
     "root_proposal": "poc/runs/",
-    "actual_location_confirmed": false,
-    "retention_period": null,
-    "retention_start_rule": null,
-    "custodian": null,
-    "deletion_owner": null,
-    "sharing_scope": null,
+    "actual_location_confirmed": true,
+    "retention_period": "PoCの採用判断が完了するまで",
+    "retention_start_rule": "各runの作成時点から",
+    "custodian": "利用者",
+    "deletion_owner": "利用者（削除は別途確認）",
+    "sharing_scope": "local only; no external storage; all poc/runs excluded from Git",
     "backup_verified": null,
-    "reason": "T00-005 STORE-01〜05を実施前に実値で記入。今回の担当・期限は未定"
+    "reason": "T01-002会話で保存条件を利用者が了承。追加指示で全PoC証跡はGit対象外",
+    "actual_location": "poc/runs/"
   },
   "pre_run_gates": [
     "指示された個別実行タスクの範囲・入力/正解の版とhash",
@@ -117,5 +127,18 @@
     "text": "## 15. 文書レビュー・実施前の決定欄\n\n本書を用いた実検証の着手時に次を埋める。今回の文書作成を技術検証の承認・完了に読み替えない。\n\n| 決定事項 | 現状 | 決定内容・責任者・日付 |\n|---|---|---|\n| 各合格閾値・サンプル数・ゲート | 提案・未承認 | 未記入 |\n| 対応Windows／Office版 | 未決定 | 未記入 |\n| 初回実装言語・COM呼出し方式 | 未決定 | 未記入 |\n| ChatGPTデスクトップ連携候補 | 未検証 | 未記入 |\n| JSON／Markdown正本と同期規則 | 設計案 | 未記入 |\n| 情報提供・外部送信・証跡保存期限 | 合成データ前提 | 未記入 |\n| 判断責任者・実施担当・レビュー担当 | 未定 | 未記入 |\n\n**本書作成時の実績**：参照会話の要件確認、公式仕様の机上確認、計画文書の整合確認のみ。PowerPoint操作、エンジン連携、精度・性能、macOS互換性の実績はない。"
   },
   "environment_ref": "poc/environment/environment.json",
-  "manual_actions_ref": "poc/environment/manual-actions.md"
+  "manual_actions_ref": "poc/environment/manual-actions.md",
+  "authorized_targets": [
+    "PoC01"
+  ],
+  "poc01_authorization": {
+    "task": "T01-002",
+    "formal_technology_selection": false,
+    "storage_consent": "利用者回答「この条件で進める」",
+    "powerpoint_user_attested_licensed": true,
+    "powerpoint_attestation": "認証済みで通常利用できる",
+    "normal_ui_for_generated_artifact": "user_confirmed_and_saved_copy_reopened",
+    "ui_helper_error": "failed to start helper: 指定されたパスが見つかりません。 (os error 3); retry same error",
+    "normal_ui_confirmation_ref": "poc/runs/RUN-PoC01-final-20261207/manual-review/confirmation.json"
+  }
 }

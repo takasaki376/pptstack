@@ -1,16 +1,18 @@
 # 人手・環境未確保・実行前確認
 
-T01-001準備記録。全件pending、担当未定。実施・承認済みという意味ではない。準備はDONE可能だが依存する実験のREADYは別確認。
+T01-001の準備記録を基に、T01-002のPoC01に必要な範囲を更新。対象外項目は未確認のまま。正式技術採用・提案基準の承認とは別管理。
 
 環境台帳：[environment.json](environment.json)。保存条件：[execution.yaml](../config/execution.yaml)。基準：[criteria.yaml](../config/criteria.yaml)。
 
 ## MAN-01 W1通常起動・ライセンス・表示
 
-- 状態：pending／担当：未定／実施日時：未採取
+- 状態：PoC01充足：利用者が認証済み通常利用・生成3枚の修復警告なしと編集保存を確認。UI言語/DPI/倍率は未採取、他環境へ一般化しない／確認日：2026-12-07
 - 解決時点：T01-002以降のOffice実験前
 - 対象ファイル・画面：PowerPointのアカウント/製品情報と通常編集画面。既存資料へ操作せず空の起動画面を利用
 - 操作・期待値：ライセンス状態、起動可否、Office言語、実画面DPI/倍率・既存資料への非干渉を記録。準備時点は未確認
 - 証跡：担当/日時・対象版・確認結果を各runのmanual-check.mdとmanifestから参照する。
+
+- T01-002参照：[PoC01報告](../reports/PoC01.md)、[手動確認](../runs/RUN-PoC01-final-20261207/manual-review/confirmation.json)
 
 ## MAN-02 W2別Office環境
 
@@ -30,11 +32,13 @@ T01-001準備記録。全件pending、担当未定。実施・承認済みとい
 
 ## MAN-04 保存条件と情報許可
 
-- 状態：pending／担当：未定／実施日時：未採取
+- 状態：PoC01充足：利用者がローカルpoc/runs・採用判断完了まで・利用者保管削除判断・削除別確認・外部共有なしに合意。Git除外。バックアップ未確認／確認日：2026-12-07
 - 解決時点：各実験・実資料取込・送信前
 - 対象ファイル・画面：execution.yamlのstorage、T00-005 ENV/STORE表、許可の記録
 - 操作・期待値：保存先/期間/保管・削除担当、Git除外/実体保管、外部送信は別許可を実値で記録
 - 証跡：担当/日時・対象版・確認結果を各runのmanual-check.mdとmanifestから参照する。
+
+- T01-002参照：[PoC01報告](../reports/PoC01.md)、[手動確認](../runs/RUN-PoC01-final-20261207/manual-review/confirmation.json)
 
 ## MAN-05 ワッペン通常画面と投影
 
@@ -62,36 +66,44 @@ T01-001準備記録。全件pending、担当未定。実施・承認済みとい
 
 ## MAN-08 C1起動経路と実行権限
 
-- 状態：pending／担当：未定／実施日時：未採取
+- 状態：PoC01実起動確認済み：Codex実行ツール→Node→Windows PowerShell→COM。ホスト画面製品版・VS Code起動元の断定は未確認／確認日：2026-12-07
 - 解決時点：T01-002のCodex実行証明前
 - 対象ファイル・画面：実際に使うVS Code/Codexの版・作業ルート・権限と依頼画面
 - 操作・期待値：稼働プロセス/インストール版の観測と、この要求の起動元やエンジン呼出成功を区別
 - 証跡：担当/日時・対象版・確認結果を各runのmanual-check.mdとmanifestから参照する。
 
+- T01-002参照：[PoC01報告](../reports/PoC01.md)、[手動確認](../runs/RUN-PoC01-final-20261207/manual-review/confirmation.json)
+
 ## MAN-09 候補ランタイム/依存の固定
 
-- 状態：pending／担当：未定／実施日時：未採取
+- 状態：PoC01候補固定済み：Node v24.22.1、Windows PowerShell 5.1.26100.9818、Office 16.0.20625.20174 x64。外部依存/追加導入なし、正式選定ではない／確認日：2026-12-07
 - 解決時点：実装候補導入前
 - 対象ファイル・画面：候補の正確な版・依存定義/ロック・取得元/ライセンス・権限
 - 操作・期待値：管理用Nodeを本番採用としない。候補試用と正式選定を別管理。未導入なら導入計画を記録
 - 証跡：担当/日時・対象版・確認結果を各runのmanual-check.mdとmanifestから参照する。
 
+- T01-002参照：[PoC01報告](../reports/PoC01.md)、[手動確認](../runs/RUN-PoC01-final-20261207/manual-review/confirmation.json)
+
 ## MAN-10 PoC01異常5枠と操作群の具体化
 
-- 状態：pending／担当：未定／実施日時：未採取
+- 状態：PoC01のみ具体化・実施済み：欠落2/不正JSON2/書込禁止5/タイムアウト6/ルート外2。PoC10/11/12/X01操作群は未確認／確認日：2026-12-07
 - 解決時点：T01-002の異常実行前、およびPoC10/11/12/X01実行前
 - 対象ファイル・画面：cases/manifest.yamlのgroup・operations・expected_exit
 - 操作・期待値：PLANの母数を維持してケースを列挙。PoC01第5条件のパス境界案、未確定操作数、注入段階と期待コードを実行前に確定
 - 証跡：担当/日時・対象版・確認結果を各runのmanual-check.mdとmanifestから参照する。
 
+- T01-002参照：[PoC01報告](../reports/PoC01.md)、[手動確認](../runs/RUN-PoC01-final-20261207/manual-review/confirmation.json)
+
 ## MAN-FX01 FX01の作成・独立正解確認
 
-- 状態：not_created／確認者：未定／実施日時：未採取
+- 状態：PoC01確認済み：独立期待値を先に固定、自動抽出照合と利用者の通常表示・文字/表編集保存を確認。PoC02接続試験は未実施／確認日：2026-12-07
 - 作成担当タスク：T01-002
 - 対象ファイル：poc/fixtures/FX01/design.json／poc/expected/FX01/
 - 操作・期待値：PLANの入力仕様から生成エンジンに依存しない期待台帳を先に作成し、人手確認する。PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない
 - 元仕様：| FX01 `minimal/design.json` | 日本語3枚。表紙、比較図、数値表。タイトル「架空システム導入案」、導入費500万円、年間効果200万円、単純回収2.5年。スライド・図形の論理ID、承認メッセージ、出典`synthetic`を定義 |
 - 阻害：入力/正解/必須確認が揃うまで正式評価のREADYにしない。
+
+- T01-002参照：[PoC01報告](../reports/PoC01.md)、[手動確認](../runs/RUN-PoC01-final-20261207/manual-review/confirmation.json)
 
 ## MAN-FX02 FX02の作成・独立正解確認
 

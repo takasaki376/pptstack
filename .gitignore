@@ -1,0 +1,2 @@
+# User instruction: all PoC evidence stays local, without external storage/Git tracking.
+/poc/runs/

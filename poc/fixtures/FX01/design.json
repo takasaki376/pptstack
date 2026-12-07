@@ -1,0 +1,46 @@
+{
+  "version": "0.1",
+  "id": "FX01",
+  "source": "synthetic",
+  "title": "架空システム導入案",
+  "page": {"width": 960, "height": 540},
+  "approval": {
+    "kind": "synthetic_fixture_only",
+    "status": "approved",
+    "message": "年間効果を一定と仮定した単純回収は2.5年となる"
+  },
+  "numbers": {"investment_man_yen": 500, "annual_effect_man_yen": 200, "simple_payback_years": 2.5},
+  "slides": [
+    {
+      "id": "slide-cover",
+      "shapes": [
+        {"id":"cover.title","kind":"text","x":48,"y":92,"w":864,"h":66,"text":"架空システム導入案","size":36,"color":"17365D"},
+        {"id":"cover.message","kind":"text","x":48,"y":186,"w":864,"h":80,"text":"年間効果を一定と仮定した単純回収は2.5年となる","size":28,"color":"17365D"},
+        {"id":"cover.purpose","kind":"box","x":48,"y":320,"w":864,"h":100,"text":"合成データで生成・保存・再開・異常処理の経路を検証する","size":23,"color":"17365D","fill":"E8F0F8"},
+        {"id":"cover.source","kind":"text","x":48,"y":490,"w":810,"h":28,"text":"出所：synthetic／すべて架空の仮定値（実資料ではありません）","size":12,"color":"595959"},
+        {"id":"cover.page","kind":"text","x":872,"y":490,"w":40,"h":28,"text":"1","size":12,"color":"595959"}
+      ]
+    },
+    {
+      "id": "slide-compare",
+      "shapes": [
+        {"id":"compare.title","kind":"text","x":48,"y":42,"w":864,"h":78,"text":"業務の共通化を仮定し、手作業からシステム利用への変更を検証する","size":28,"color":"17365D"},
+        {"id":"compare.before","kind":"box","x":48,"y":178,"w":350,"h":210,"text":"現状\n手作業で入力・確認する\n担当者ごとに情報を管理する","size":24,"color":"17365D","fill":"F0F0F0"},
+        {"id":"compare.arrow","kind":"arrow","x":424,"y":248,"w":110,"h":58,"text":"","size":20,"color":"1976D2","fill":"1976D2"},
+        {"id":"compare.after","kind":"box","x":560,"y":178,"w":350,"h":210,"text":"導入後（仮定）\nシステムで入力・確認する\n共通の情報を参照する","size":24,"color":"17365D","fill":"E8F0F8"},
+        {"id":"compare.source","kind":"text","x":48,"y":490,"w":810,"h":28,"text":"出所：synthetic／比較図は検証用の架空例","size":12,"color":"595959"},
+        {"id":"compare.page","kind":"text","x":872,"y":490,"w":40,"h":28,"text":"2","size":12,"color":"595959"}
+      ]
+    },
+    {
+      "id": "slide-numbers",
+      "shapes": [
+        {"id":"numbers.title","kind":"text","x":48,"y":42,"w":864,"h":78,"text":"合成の費用と年間効果を固定し、計算値の保持を検証する","size":28,"color":"17365D"},
+        {"id":"numbers.table","kind":"table","x":96,"y":166,"w":768,"h":232,"rows":[["項目","仮定値・計算値"],["導入費","500万円"],["年間効果","200万円"],["単純回収期間","2.5年"]],"size":24,"color":"17365D"},
+        {"id":"numbers.formula","kind":"text","x":96,"y":418,"w":768,"h":38,"text":"計算式：500 ÷ 200 ＝ 2.5（年）","size":20,"color":"17365D"},
+        {"id":"numbers.source","kind":"text","x":48,"y":490,"w":810,"h":28,"text":"出所：synthetic／税・割引率・変動を含めない単純計算","size":12,"color":"595959"},
+        {"id":"numbers.page","kind":"text","x":872,"y":490,"w":40,"h":28,"text":"3","size":12,"color":"595959"}
+      ]
+    }
+  ]
+}

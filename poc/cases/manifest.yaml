@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "task_id": "T01-001",
-  "scope": "18 PoC + 4 cross checks; all not_run",
+  "scope": "18 PoC + 4 cross checks; PoC01 only executed by T01-002",
   "source_files": [
     {
       "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
@@ -101,8 +101,8 @@
           "planned_independent_cases": 1,
           "enumeration_rule": "FX01日本語3枚、Unicode/空白パスを含む正常経路",
           "repetitions": 3,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 3,
+          "execution_status": "completed",
           "case_id_template": "PoC01-<phase>-normal-<variant>-trial-<NN>-attempt-<NNN>"
         },
         {
@@ -110,19 +110,19 @@
           "planned_independent_cases": 5,
           "enumeration_rule": "入力欠落・不正JSON・書込禁止・タイムアウト＋パス逸脱の局所具体化案を各1回",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 3,
+          "execution_status": "completed",
           "case_id_template": "PoC01-<phase>-abnormal-<variant>-trial-<NN>-attempt-<NNN>",
           "fifth_condition_source_note": "PLANは異常5枠だが第5名称を確定していない。EXEC§5のパス境界とT01-002§3.4からoutside_folderを局所案とした。実行前に対応を確定し基準5枠は削らない",
-          "fifth_condition_status": "local_draft_not_approved_requirement"
+          "fifth_condition_status": "local_concretization_executed_not_requirement_approval"
         },
         {
           "group_id": "PoC01-resume",
           "planned_independent_cases": null,
-          "enumeration_rule": "中断位置と保存済み工程を具体化してから列挙する",
+          "enumeration_rule": "1枚目描画後に中断、完了設計から別ケースへ3枚生成。旧checkpoint/承認/原本hashと重複0を照合",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 1,
+          "execution_status": "completed",
           "case_id_template": "PoC01-<phase>-resume-<variant>-trial-<NN>-attempt-<NNN>"
         },
         {
@@ -130,8 +130,8 @@
           "planned_independent_cases": 1,
           "enumeration_rule": "機能試行とは別に各系列で予熱1回除外・5回測定",
           "repetitions": 5,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 5,
+          "execution_status": "completed",
           "case_id_template": "PoC01-<phase>-performance-<variant>-trial-<NN>-attempt-<NNN>",
           "warmup_runs": 1,
           "workload_slides": [
@@ -182,7 +182,6 @@
           2
         ],
         "write_denied": [
-          2,
           5
         ],
         "timeout": [
@@ -192,11 +191,21 @@
           0
         ]
       },
-      "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
+      "expected_exit_status": "T01-002で注入段階を具体化。readonly合成ファイルへの実書込拒否は5、ルート外パスは2",
       "expected_behavior": "正常3/3で3枚・全期待文・数値一致、修復要求0、原本変更0。異常5/5で失敗を明示し完成扱いしない。再開で重複0、設計hashと承認状態維持100%。3枚のローカル生成中央値60秒以内を性能目安とする。",
-      "execution_status": "not_run",
-      "measurements": null,
-      "verdict": "not_evaluated",
+      "execution_status": "completed",
+      "measurements": {
+        "normal_success": 3,
+        "normal_total": 3,
+        "abnormal_expected_refusals": 5,
+        "abnormal_total": 5,
+        "resume_duplicate_slides": 0,
+        "original_changes": 0,
+        "repair_requests": 0,
+        "performance_median_ms": 5954.335,
+        "performance_max_ms": 6153.6296
+      },
+      "verdict": "provisional_pass",
       "manual_actions": [
         "MAN-01",
         "MAN-04",
@@ -228,7 +237,15 @@
       "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
       "output_directory": "poc/runs/<run-id>/PoC01/<case-id>/",
       "approval_status": "proposed_unapproved",
-      "approval_record": null
+      "approval_record": null,
+      "result_ref": "poc/reports/PoC01.md",
+      "confirmation_ref": "poc/runs/RUN-PoC01-final-20261207/manual-review/confirmation.json",
+      "local_concretization": {
+        "task_id": "T01-002",
+        "reason": "PLANの異常5枠・EXECのパス境界要求を保持し、第5枠をoutside_folderに具体化。入力コピーは日本語/空白パス。正常・異常・再開・性能母数を縮小しない",
+        "adapter": "com-powershell",
+        "run_id": "RUN-PoC01-final-20261207"
+      }
     },
     {
       "id": "PoC02",
@@ -3163,5 +3180,5 @@
   "totals_note": "独立ケース、操作群、反復、性能測定を区別。nullの群は算定規則を列挙済みだが具体化前。全体ケース合計を架空値で作らない",
   "case_verdict_policy": "処理0は機能合格と別。保護拒否4が期待を満たす異常ケースはケースとして成立し得る。未対応3を正常成功に含めない。未実施・必須手動未確認を分母から消さない",
   "approval_status": "proposed_unapproved",
-  "experiments_started": false
+  "experiments_started": true
 }

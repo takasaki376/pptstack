@@ -6,7 +6,7 @@ MVPはWindows＋インストール済みPowerPoint。VS CodeのCodexとChatGPT�
 
 ## 現在の状態
 
-T00-001〜T00-005とT01-001を完了。開発・管理基盤に加え、18 PoC＋横断4項目、FX14件、基準・試行・環境の準備台帳を整備済み。全102タスク中DONE 6件、TODO 96件。詳細指示書13件、概要89件。PoC実験・FX実データ・正式設計・本番実装・実ランタイムの導入は未実施。Git管理済みで、今回Codexによるcommit・pushは行っていない。
+T00-001〜T00-005とT01-001〜T01-002を完了。全102タスク中DONE 7件、TODO 95件。詳細指示書13件、概要89件。FX01とPoC01最小CLIを実装し、正常3回・異常5条件・中断再開・通常PowerPoint編集保存を確認。提案基準に対して暫定合格。正式技術採用・本番実装は未実施。証跡はpoc/runsへローカル保存しGit除外。今回commit・pushは行っていない。
 
 ## 主要資料
 
@@ -30,12 +30,12 @@ manifestに同梱8資料の出所・SHA-256・サイズ・取得範囲を記録�
 
 このルートをVS Codeで開き、Codexに例えば次のように依頼する。
 
-> AGENTS.mdを読み、tasks/instructions/T01/T01-002.mdだけを実行してください。台帳の前提・入力・必要決定と最新結果を確認し、成果物・新しいattempt結果・当該進捗を保存してください。後続は実行せず終了してください。
+> AGENTS.mdを読み、tasks/instructions/T01/T01-003.mdだけを実行してください。台帳の前提・入力・必要決定と最新結果を確認し、成果物・新しいattempt結果・当該進捗を保存してください。後続は実行せず終了してください。
 
-完了指示書は[T00-001](tasks/finish/T00-001.md)・[T00-002](tasks/finish/T00-002.md)・[T00-003](tasks/finish/T00-003.md)・[T00-004](tasks/finish/T00-004.md)・[T00-005](tasks/finish/T00-005.md)・[T01-001](tasks/finish/T01-001.md)。次候補は[T01-002](tasks/instructions/T01/T01-002.md)であり、指定を受けてから開始条件を確認する。Officeの通常起動・ライセンス、候補ランタイム・FX実体/独立正解、人手確認、証跡の保存担当・期限等は実験前に充足が必要。outlineタスクは指示書の詳細化前に実行しない。
+完了指示書は[T00-001](tasks/finish/T00-001.md)・[T00-002](tasks/finish/T00-002.md)・[T00-003](tasks/finish/T00-003.md)・[T00-004](tasks/finish/T00-004.md)・[T00-005](tasks/finish/T00-005.md)・[T01-001](tasks/finish/T01-001.md)・[T01-002](tasks/finish/T01-002.md)。[PoC01報告](poc/reports/PoC01.md)／[実行方法](poc/README.md)／[T01-002結果](tasks/results/T01-002/attempt-001.md)。次候補は[T01-003](tasks/instructions/T01/T01-003.md)であり、対象ChatGPTアプリの能力・接続環境は別途確認が必要。後続は未実行。outlineタスクは指示書の詳細化前に実行しない。
 
 利用者の指示により、完了した指示書はtasks/finish/<ID>.mdへ移動する。結果記録はtasks/results/<ID>/に保持し、現在の指示書所在は台帳で解決する。原資料・導入時manifest・過去結果の旧パスは履歴として保全する。
 
 要件は38大分類、F下位129行（128行完結・F16-09切断）、7利用シーン・37図解・14レビュー観点などを出所と状態付きで整理した。再生成は `node docs/requirements/build-requirements.mjs`、整合検査は `node docs/requirements/build-requirements.mjs --check`。この補助処理は文書専用で、製品の採用言語を決めるものではない。
 
-結果はtasks/results/<ID>/attempt-NNN.mdへ新規保存し、通常は完了条件を満たせばDONEとする。重要な技術選定・仕様確定・要件変更は明示承認を別途記録する。旧一括プロンプトは参照資料。台帳更新後は `node tools/task-management/cli.mjs check`、`node tools/task-management/cli.mjs generate`、`node tools/task-management/cli.mjs generate --check` を実行する。製品・PoCの実行CLIは未実装。
+結果はtasks/results/<ID>/attempt-NNN.mdへ新規保存し、通常は完了条件を満たせばDONEとする。重要な技術選定・仕様確定・要件変更は明示承認を別途記録する。旧一括プロンプトは参照資料。台帳更新後は `node tools/task-management/cli.mjs check`、`node tools/task-management/cli.mjs generate`、`node tools/task-management/cli.mjs generate --check` を実行する。PoC01専用CLIは実装済み、製品CLIは未実装。

@@ -2037,5 +2037,24 @@
   "launches_performed": 0,
   "poc_runs_performed": 0,
   "fixture_data_created": false,
-  "secrets_collected": false
+  "secrets_collected": false,
+  "T01_002_observation": {
+    "date": "2026-12-07",
+    "scope": "PoC01 only; preparation observations above retained as historical snapshot",
+    "runtime": {
+      "node": "v24.22.1",
+      "powershell": "5.1.26100.9818",
+      "office": "16.0.20625.20174",
+      "architecture": "x64",
+      "external_packages": []
+    },
+    "licensed_and_normal_use": "user_attested",
+    "generated_file_normal_open_edit_save": "user_confirmed_and_inspected",
+    "codex_engine_invocation": "verified_exec_tool_to_node_to_powershell_COM",
+    "host_product_display_version": "not_observed",
+    "launch_evidence_ref": "poc/runs/RUN-PoC01-final-20261207/driver/suite.json",
+    "manual_ref": "poc/runs/RUN-PoC01-final-20261207/manual-review/confirmation.json",
+    "other_environments": "C2/W2/M1 unverified",
+    "formal_technology_selection": "not_approved"
+  }
 }

@@ -1,0 +1,7 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"PoC01 result 0.1",
+  "type":"object",
+  "required":["poc_id","run_id","case_id","execution_status","exit_code","measurements","verdict","input_preserved"],
+  "properties":{"poc_id":{"const":"PoC01"},"exit_code":{"enum":[0,2,3,4,5,6]},"execution_status":{"enum":["completed","failed","unsupported","stopped","timed_out"]},"measurements":{"type":["object","null"]},"input_preserved":{"type":["boolean","null"]},"verdict":{"type":"string"}}
+}

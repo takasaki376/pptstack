@@ -1,0 +1,16 @@
+{
+  "adapter_id": "com-powershell",
+  "version": "0.1",
+  "scope": "PoC01 candidate trial only",
+  "node": "v24.22.1",
+  "powershell": "5.1.26100.9818",
+  "powershell_path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+  "office": "16.0.20625.20174",
+  "office_architecture": "x64",
+  "com_progid": "PowerPoint.Application",
+  "external_packages": [],
+  "source": "preinstalled user environment; no download or execution policy modification",
+  "license": "PowerPoint licensed and normal operation attested by user; Node/PowerShell preinstalled",
+  "upgrade_policy": "Recorded validation baseline; revalidate after runtime or Office update",
+  "formal_selection": "not_approved"
+}
