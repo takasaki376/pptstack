@@ -1,0 +1,4 @@
+PASS: 102 tasks (13 detailed / 89 outline), 38 categories, 22 PoC/X, 0 warnings / generated 3 files
+PASS: 102 tasks (13 detailed / 89 outline), 38 categories, 22 PoC/X, 0 warnings / generated 3 files
+PASS: 102 tasks (13 detailed / 89 outline), 38 categories, 22 PoC/X, 0 warnings / generated files match
+SHA-256 identical across 2 generations for all 3 files

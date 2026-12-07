@@ -1,0 +1,55 @@
+{
+  "finished_at_jst": "2026-12-07T12:11:58+09:00",
+  "runtime": "v24.22.1",
+  "tests": 43,
+  "pass": 43,
+  "fail": 0,
+  "tasks": 102,
+  "detailed": 13,
+  "outline": 89,
+  "done": 4,
+  "todo": 98,
+  "top_level_requirements": 38,
+  "source_requirement_ids": 226,
+  "poc_and_cross_targets": 22,
+  "artifact_candidates": 63,
+  "unassigned_lower_requirements": 129,
+  "errors": 0,
+  "warnings": 0,
+  "other_task_rows_unchanged": 101,
+  "decisions_unchanged": true,
+  "source_files_preserved": 8,
+  "other_existing_files_preserved": 43,
+  "changed_existing_files": [
+    "AGENTS.md",
+    "README.md",
+    "tasks/dependencies.md",
+    "tasks/README.md",
+    "tasks/task-index.md",
+    "tasks/task-index.yaml",
+    {
+      "from": "tasks/instructions/T00/T00-004.md",
+      "to": "tasks/finish/T00-004.md",
+      "content_unchanged": true
+    }
+  ],
+  "generated_files": {
+    "tasks/task-index.md": "0f03362c6917b60799d4a29f2ed8b397889bb389c57215488cfc107bcae149fc",
+    "tasks/dependencies.md": "924dac144112ad5ba6a7e1dfbb8e66765492996325e395d6c969179a8e68c49d",
+    "docs/traceability.md": "41c06b7ecdc9d183a2349b50029bbb643231d6e46f22242b3bd38555c2445975"
+  },
+  "generated_twice_identically": true,
+  "generated_check_exit_code": 0,
+  "requirement_regression_check": "PASS",
+  "cli_exit_codes_tested": [
+    0,
+    1,
+    2
+  ],
+  "local_markdown_file_links_checked": 1642,
+  "broken_links": 0,
+  "link_limits": "local files; excludes anchors/external URLs/placeholders",
+  "application_or_poc_tests": "NOT_RUN",
+  "result": "PASS",
+  "git_diff_check": "PASS"
+}

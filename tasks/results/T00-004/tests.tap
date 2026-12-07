@@ -1,0 +1,268 @@
+TAP version 13
+# Subtest: 正常な詳細と下位要件の間接参照を区別する
+ok 1 - 正常な詳細と下位要件の間接参照を区別する
+  ---
+  duration_ms: 3.1859
+  type: 'test'
+  ...
+# Subtest: 重複ID
+ok 2 - 重複ID
+  ---
+  duration_ms: 0.521
+  type: 'test'
+  ...
+# Subtest: 存在しない作業依存
+ok 3 - 存在しない作業依存
+  ---
+  duration_ms: 0.2354
+  type: 'test'
+  ...
+# Subtest: 存在しないobserves
+ok 4 - 存在しないobserves
+  ---
+  duration_ms: 0.2953
+  type: 'test'
+  ...
+# Subtest: 存在しないinput_refs
+ok 5 - 存在しないinput_refs
+  ---
+  duration_ms: 0.2215
+  type: 'test'
+  ...
+# Subtest: 作業依存循環
+ok 6 - 作業依存循環
+  ---
+  duration_ms: 0.2196
+  type: 'test'
+  ...
+# Subtest: 必要決定・提案元を含む循環
+ok 7 - 必要決定・提案元を含む循環
+  ---
+  duration_ms: 0.3243
+  type: 'test'
+  ...
+# Subtest: observesの循環は開始依存の循環ではない
+ok 8 - observesの循環は開始依存の循環ではない
+  ---
+  duration_ms: 0.1924
+  type: 'test'
+  ...
+# Subtest: 契約ID不一致
+ok 9 - 契約ID不一致
+  ---
+  duration_ms: 0.1248
+  type: 'test'
+  ...
+# Subtest: 契約版不一致
+ok 10 - 契約版不一致
+  ---
+  duration_ms: 0.2062
+  type: 'test'
+  ...
+# Subtest: 契約必須配列の欠落
+ok 11 - 契約必須配列の欠落
+  ---
+  duration_ms: 0.1182
+  type: 'test'
+  ...
+# Subtest: 壊れたJSON契約を診断して停止する
+ok 12 - 壊れたJSON契約を診断して停止する
+  ---
+  duration_ms: 0.2457
+  type: 'test'
+  ...
+# Subtest: 重複または不完全なAC
+ok 13 - 重複または不完全なAC
+  ---
+  duration_ms: 0.1034
+  type: 'test'
+  ...
+# Subtest: detailedと台帳の契約二重管理
+ok 14 - detailedと台帳の契約二重管理
+  ---
+  duration_ms: 0.0797
+  type: 'test'
+  ...
+# Subtest: READY保存値と不正状態を拒否
+ok 15 - READY保存値と不正状態を拒否
+  ---
+  duration_ms: 0.075
+  type: 'test'
+  ...
+# Subtest: DONE結果の不在
+ok 16 - DONE結果の不在
+  ---
+  duration_ms: 0.0802
+  type: 'test'
+  ...
+# Subtest: DONEの移動忘れを検出し、移動済みなら正常
+ok 17 - DONEの移動忘れを検出し、移動済みなら正常
+  ---
+  duration_ms: 0.2425
+  type: 'test'
+  ...
+# Subtest: DONE参照先ファイルの欠落
+ok 18 - DONE参照先ファイルの欠落
+  ---
+  duration_ms: 0.1317
+  type: 'test'
+  ...
+# Subtest: 結果本文の状態との不一致
+ok 19 - 結果本文の状態との不一致
+  ---
+  duration_ms: 0.1088
+  type: 'test'
+  ...
+# Subtest: 正常DONE結果と未完了前提の区別
+ok 20 - 正常DONE結果と未完了前提の区別
+  ---
+  duration_ms: 0.1037
+  type: 'test'
+  ...
+# Subtest: 未承認はTODOの確認待ち・実行済みならエラー
+ok 21 - 未承認はTODOの確認待ち・実行済みならエラー
+  ---
+  duration_ms: 0.2323
+  type: 'test'
+  ...
+# Subtest: 承認者などのないapprovedを拒否
+ok 22 - 承認者などのないapprovedを拒否
+  ---
+  duration_ms: 0.0972
+  type: 'test'
+  ...
+# Subtest: 台帳だけの承認・不一致の承認記録を拒否
+ok 23 - 台帳だけの承認・不一致の承認記録を拒否
+  ---
+  duration_ms: 0.1211
+  type: 'test'
+  ...
+# Subtest: 記録一致の承認を確認する
+ok 24 - 記録一致の承認を確認する
+  ---
+  duration_ms: 0.1525
+  type: 'test'
+  ...
+# Subtest: 必要決定と提案元の不在
+ok 25 - 必要決定と提案元の不在
+  ---
+  duration_ms: 0.0926
+  type: 'test'
+  ...
+# Subtest: outlineの未作成指示書は正常
+ok 26 - outlineの未作成指示書は正常
+  ---
+  duration_ms: 0.7261
+  type: 'test'
+  ...
+# Subtest: 予定成果物は欠落エラーにしない
+ok 27 - 予定成果物は欠落エラーにしない
+  ---
+  duration_ms: 0.2407
+  type: 'test'
+  ...
+# Subtest: 集合入力と生産される可変パスを予定として扱う
+ok 28 - 集合入力と生産される可変パスを予定として扱う
+  ---
+  duration_ms: 0.2229
+  type: 'test'
+  ...
+# Subtest: 未割当入力を警告する
+ok 29 - 未割当入力を警告する
+  ---
+  duration_ms: 0.1014
+  type: 'test'
+  ...
+# Subtest: 任意observes入力は欠落を許容
+ok 30 - 任意observes入力は欠落を許容
+  ---
+  duration_ms: 0.079
+  type: 'test'
+  ...
+# Subtest: 環境不明ではREADYにしない
+ok 31 - 環境不明ではREADYにしない
+  ---
+  duration_ms: 0.1122
+  type: 'test'
+  ...
+# Subtest: 確認記録があっても契約エラーならREADY不可
+ok 32 - 確認記録があっても契約エラーならREADY不可
+  ---
+  duration_ms: 0.0838
+  type: 'test'
+  ...
+# Subtest: BLOCKED解除・固有開始条件も別途確認
+ok 33 - BLOCKED解除・固有開始条件も別途確認
+  ---
+  duration_ms: 0.15
+  type: 'test'
+  ...
+# Subtest: 完了指示書の移動と旧パス解決
+ok 34 - 完了指示書の移動と旧パス解決
+  ---
+  duration_ms: 0.5963
+  type: 'test'
+  ...
+# Subtest: 順序未確定の出力競合を警告
+ok 35 - 順序未確定の出力競合を警告
+  ---
+  duration_ms: 0.1395
+  type: 'test'
+  ...
+# Subtest: 未割当PoC/Xと宣言不一致を検出
+ok 36 - 未割当PoC/Xと宣言不一致を検出
+  ---
+  duration_ms: 0.2301
+  type: 'test'
+  ...
+# Subtest: 未割当大分類と存在しない要件ID
+ok 37 - 未割当大分類と存在しない要件ID
+  ---
+  duration_ms: 0.1151
+  type: 'test'
+  ...
+# Subtest: 壊れた要件行を構造診断する
+ok 38 - 壊れた要件行を構造診断する
+  ---
+  duration_ms: 0.0727
+  type: 'test'
+  ...
+# Subtest: 成果物候補の存在しない担当を検出
+ok 39 - 成果物候補の存在しない担当を検出
+  ---
+  duration_ms: 0.08
+  type: 'test'
+  ...
+# Subtest: 同じ投影からの生成が決定的でセルを壊さない
+ok 40 - 同じ投影からの生成が決定的でセルを壊さない
+  ---
+  duration_ms: 0.7143
+  type: 'test'
+  ...
+# Subtest: ルート外の相対パスを拒否
+ok 41 - ルート外の相対パスを拒否
+  ---
+  duration_ms: 0.2835
+  type: 'test'
+  ...
+# Subtest: 実台帳102件・PLAN22対象・38分類の検査と決定的生成
+ok 42 - 実台帳102件・PLAN22対象・38分類の検査と決定的生成
+  ---
+  duration_ms: 114.604
+  type: 'test'
+  ...
+# Subtest: CLIの検査/生成/再生成比較/陳腐化検出/終了コードを隔離環境で確認
+ok 43 - CLIの検査/生成/再生成比較/陳腐化検出/終了コードを隔離環境で確認
+  ---
+  duration_ms: 753.2864
+  type: 'test'
+  ...
+1..43
+# tests 43
+# suites 0
+# pass 43
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 962.6038

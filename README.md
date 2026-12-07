@@ -6,7 +6,7 @@ MVPはWindows＋インストール済みPowerPoint。VS CodeのCodexとChatGPT�
 
 ## 現在の状態
 
-T00-001の資料導入を完了。全102タスク中DONE 1件、TODO 101件。詳細指示書13件、概要89件。PoC・正式設計・本番実装・実ランタイムの導入は未実施。Gitはこのルートで初期化のみ実施し、remote追加・commit・pushは行っていない。
+T00-001〜T00-005を完了。資料・要件・管理運用、台帳検査/一覧生成、開発環境・証跡保存の運用文書を整備済み。全102タスク中DONE 5件、TODO 97件。詳細指示書13件、概要89件。PoC・正式設計・本番実装・実ランタイムの導入は未実施。Git管理済みで、今回Codexによるcommit・pushは行っていない。
 
 ## 主要資料
 
@@ -17,6 +17,11 @@ T00-001の資料導入を完了。全102タスク中DONE 1件、TODO 101件。�
 - [資料manifest](docs/sources/manifest.yaml)／[旧新パス対応](docs/sources/path-mapping.md)
 - [取得範囲と不足](docs/planning/source-notes.md)／[引き継ぎ時点のhash一覧](handoff-manifest.json)
 - [T00-001の実行結果](tasks/results/T00-001/attempt-001.md)
+- [要件正本](docs/requirements/requirements.yaml)／[閲覧用要件](docs/requirements/requirements.md)／[不足・未確定事項](docs/requirements/open-items.md)
+- [T00-002の実行結果](tasks/results/T00-002/attempt-001.md)
+- [T00-003の実行結果](tasks/results/T00-003/attempt-001.md)
+- [タスク管理ツール](tools/task-management/README.md)／[要件・PoC対応表](docs/traceability.md)／[T00-004の実行結果](tasks/results/T00-004/attempt-001.md)
+- [開発環境・Git運用](docs/development/environment-and-git.md)／[証跡保存・情報許可](docs/development/evidence-policy.md)／[T00-005の実行結果](tasks/results/T00-005/attempt-001.md)
 
 manifestに同梱8資料の出所・SHA-256・サイズ・取得範囲を記録した。要件会話は先頭20,000文字のみで末尾が切れている。BR-001〜183全原文・一対一対応やE01〜26等の詳細は未収録。正式要件・承認を推測で補わない。引き継ぎmanifestは導入時の固定記録であり、管理更新後の台帳・一覧との差は実行結果を参照する。
 
@@ -24,8 +29,12 @@ manifestに同梱8資料の出所・SHA-256・サイズ・取得範囲を記録�
 
 このルートをVS Codeで開き、Codexに例えば次のように依頼する。
 
-> AGENTS.mdを読み、tasks/instructions/T00/T00-002.mdだけを実行してください。台帳の前提・入力・必要決定と最新結果を確認し、成果物・新しいattempt結果・当該進捗を保存してください。後続は実行せず終了してください。
+> AGENTS.mdを読み、tasks/instructions/T01/T01-001.mdだけを実行してください。台帳の前提・入力・必要決定と最新結果を確認し、成果物・新しいattempt結果・当該進捗を保存してください。後続は実行せず終了してください。
 
-今回の入口は[T00-001](tasks/instructions/T00/T00-001.md)。次候補は[T00-002](tasks/instructions/T00/T00-002.md)または[T00-003](tasks/instructions/T00/T00-003.md)であり、指定を受けてから各開始条件を確認する。outlineタスクは指示書の詳細化前に実行しない。
+完了指示書は[T00-001](tasks/finish/T00-001.md)・[T00-002](tasks/finish/T00-002.md)・[T00-003](tasks/finish/T00-003.md)・[T00-004](tasks/finish/T00-004.md)・[T00-005](tasks/finish/T00-005.md)。次候補は[T01-001](tasks/instructions/T01/T01-001.md)であり、指定を受けてから開始条件を確認する。Officeの起動・ライセンス・連携能力や、証跡の保存担当・期限等は別途確認が必要。outlineタスクは指示書の詳細化前に実行しない。
 
-結果はtasks/results/<ID>/attempt-NNN.mdへ新規保存し、通常は完了条件を満たせばDONEとする。重要な技術選定・仕様確定・要件変更は明示承認を別途記録する。旧一括プロンプトは参照資料。管理ツールはT00-004で導入予定のため現在は手作業で台帳と閲覧一覧を整合する。動作確認済みのセットアップ・実行CLIはまだない。
+利用者の指示により、完了した指示書はtasks/finish/<ID>.mdへ移動する。結果記録はtasks/results/<ID>/に保持し、現在の指示書所在は台帳で解決する。原資料・導入時manifest・過去結果の旧パスは履歴として保全する。
+
+要件は38大分類、F下位129行（128行完結・F16-09切断）、7利用シーン・37図解・14レビュー観点などを出所と状態付きで整理した。再生成は `node docs/requirements/build-requirements.mjs`、整合検査は `node docs/requirements/build-requirements.mjs --check`。この補助処理は文書専用で、製品の採用言語を決めるものではない。
+
+結果はtasks/results/<ID>/attempt-NNN.mdへ新規保存し、通常は完了条件を満たせばDONEとする。重要な技術選定・仕様確定・要件変更は明示承認を別途記録する。旧一括プロンプトは参照資料。台帳更新後は `node tools/task-management/cli.mjs check`、`node tools/task-management/cli.mjs generate`、`node tools/task-management/cli.mjs generate --check` を実行する。製品・PoCの実行CLIは未実装。

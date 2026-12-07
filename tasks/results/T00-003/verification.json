@@ -1,0 +1,118 @@
+{
+  "checked_at": "2026-12-07T02:55:44.245Z",
+  "task_count": 102,
+  "detailed": 13,
+  "outline": 89,
+  "done": 3,
+  "todo": 99,
+  "dependency_edges": 204,
+  "cycles": 0,
+  "decisions_unchanged": true,
+  "other_task_rows_unchanged": 101,
+  "original_sources_unchanged": 8,
+  "preserved_existing_files": 38,
+  "changed_files": [
+    "AGENTS.md",
+    "README.md",
+    "tasks/dependencies.md",
+    "tasks/README.md",
+    "tasks/task-index.md",
+    "tasks/task-index.yaml",
+    {
+      "from": "tasks/instructions/T00/T00-003.md",
+      "to": "tasks/finish/T00-003.md",
+      "content_unchanged": true
+    },
+    "tasks/templates/task-instruction-template.md",
+    "tasks/templates/task-result-template.md"
+  ],
+  "resolved_contracts": [
+    {
+      "id": "T00-001",
+      "instruction_path": "tasks/finish/T00-001.md",
+      "sha256": "93f12ab53a7f1fa4e0fc323de11184ab9b99085d3e7b1561b4f3c52b91fc2063",
+      "version": "0.1"
+    },
+    {
+      "id": "T00-002",
+      "instruction_path": "tasks/finish/T00-002.md",
+      "sha256": "496aae7b0eb0298b8e6d8cdcdddc5c55e4dcf8d54e3f4f935cdf382f9b1aa193",
+      "version": "0.1"
+    },
+    {
+      "id": "T00-003",
+      "instruction_path": "tasks/finish/T00-003.md",
+      "sha256": "cd5b20a30e2c26bfac1c414dbcff4944844421cadc8ee48bc7fcdd53c4e4c739",
+      "version": "0.1"
+    },
+    {
+      "id": "T00-004",
+      "instruction_path": "tasks/instructions/T00/T00-004.md",
+      "sha256": "707aad28fafabe0d19f1477f7927e47d483e17ddb07bbfe1a871a3f9729ec0a3",
+      "version": "0.1"
+    },
+    {
+      "id": "T00-005",
+      "instruction_path": "tasks/instructions/T00/T00-005.md",
+      "sha256": "7cc6bfb85fd553a038e825ce52a726968673140f6a9ac06dc67f7574984d75e6",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-001",
+      "instruction_path": "tasks/instructions/T01/T01-001.md",
+      "sha256": "62c3c14b5e6f6aaf4e8b99a370329afd0023aff3c05358df6c38bb15622eaa6b",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-002",
+      "instruction_path": "tasks/instructions/T01/T01-002.md",
+      "sha256": "b7c96a48b50358b438c32a33954a90ab86ce3e5fc4e6595750286a13a48a4699",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-003",
+      "instruction_path": "tasks/instructions/T01/T01-003.md",
+      "sha256": "b752c577492acc6e5b50af89e94146de17c862abb38d248524d674823b27b0a1",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-004",
+      "instruction_path": "tasks/instructions/T01/T01-004.md",
+      "sha256": "106b8a025894b2992e4fb96fb09c6c53672881a73b480153fb9729b6caa269a2",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-005",
+      "instruction_path": "tasks/instructions/T01/T01-005.md",
+      "sha256": "4e26ff7af5cf584c6574177c96132026fa9e335e89475225f79811e1771282ed",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-006",
+      "instruction_path": "tasks/instructions/T01/T01-006.md",
+      "sha256": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-007",
+      "instruction_path": "tasks/instructions/T01/T01-007.md",
+      "sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011",
+      "version": "0.1"
+    },
+    {
+      "id": "T01-008",
+      "instruction_path": "tasks/instructions/T01/T01-008.md",
+      "sha256": "77e9ae38384ce943c55ad694c670f1286c7bb44d084dc55103fdaaa90403a764",
+      "version": "0.1"
+    }
+  ],
+  "templates_checked": 3,
+  "template_types": 9,
+  "tooling_implemented": false,
+  "application_or_poc_tests": "NOT_RUN",
+  "result": "PASS",
+  "local_markdown_links_checked": 545,
+  "broken_local_links": 0,
+  "git_diff_check": "PASS",
+  "final_checked_at_jst": "2026-12-07T11:57:00.1620758+09:00"
+}

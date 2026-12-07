@@ -1,0 +1,58 @@
+{
+  "observed_at_jst": "2026-12-07T12:22:18.5406917+09:00",
+  "workspace": "C:\\Users\\takas\\llmPlugin\\pptstack",
+  "os_description": "Microsoft Windows 10.0.26300",
+  "os_architecture": "X64",
+  "powershell": "7.6.10",
+  "node": "v24.22.1",
+  "git": "git version 2.52.0.windows.1",
+  "git_branch": "master",
+  "git_head": "0abf26018f44a4938c04d5bb30ed2706faa075a5",
+  "remote_names": [
+    "origin"
+  ],
+  "core_autocrlf": "true",
+  "root_gitignore_exists": false,
+  "runtime_commands": [
+    {
+      "Name": "node.exe",
+      "Source": "C:\\Program Files\\Volta\\node.exe"
+    },
+    {
+      "Name": "git.exe",
+      "Source": "C:\\Program Files\\Git\\cmd\\git.exe"
+    },
+    {
+      "Name": "python.exe",
+      "Source": "C:\\Users\\takas\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+    },
+    {
+      "Name": "python3.exe",
+      "Source": "C:\\Users\\takas\\AppData\\Local\\Microsoft\\WindowsApps\\python3.exe"
+    },
+    {
+      "Name": "uv.exe",
+      "Source": "C:\\Users\\takas\\.local\\bin\\uv.exe"
+    },
+    {
+      "Name": "mise.exe",
+      "Source": "C:\\Users\\takas\\AppData\\Local\\Microsoft\\WinGet\\Links\\mise.exe"
+    }
+  ],
+  "powerpoint_app_path_registrations": [
+    {
+      "registry_path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\App Paths\\POWERPNT.EXE",
+      "registered_path": "C:\\Program Files\\Microsoft Office\\Root\\Office16\\POWERPNT.EXE",
+      "file_exists": true
+    },
+    {
+      "registry_path": "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\App Paths\\POWERPNT.EXE",
+      "registered_path": "C:\\Program Files\\Microsoft Office\\Root\\Office16\\POWERPNT.EXE",
+      "file_exists": true
+    }
+  ],
+  "office_launch_license_and_version": "NOT_VERIFIED",
+  "vscode_codex_and_chatgpt_desktop_capabilities": "NOT_VERIFIED",
+  "permission_scope": "Declared workspace-write; verified document writes only; no permission changes or app capability tests",
+  "dependency_files": []
+}

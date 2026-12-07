@@ -1,0 +1,47 @@
+{
+  "finished_at_jst": "2026-12-07T12:28:07+09:00",
+  "task_count": 102,
+  "detailed": 13,
+  "outline": 89,
+  "done": 5,
+  "todo": 97,
+  "management_errors": 0,
+  "management_warnings": 0,
+  "other_task_rows_unchanged": 101,
+  "decisions_unchanged": true,
+  "source_files_preserved": 8,
+  "other_existing_files_preserved": 56,
+  "changed_existing_files": [
+    "README.md",
+    "docs/traceability.md",
+    "tasks/dependencies.md",
+    "tasks/task-index.md",
+    "tasks/task-index.yaml",
+    {
+      "from": "tasks/instructions/T00/T00-005.md",
+      "to": "tasks/finish/T00-005.md",
+      "content_unchanged": true
+    }
+  ],
+  "environment_observation_check": "PASS",
+  "document_review": "PLAN sections 3 and 6, policy section 12, agreements and source path mapping reviewed",
+  "environment_gate_rows": 7,
+  "storage_gate_rows": 5,
+  "generated_files": {
+    "tasks/task-index.md": "7e7f92110d16ac54c248f00e31c270028e49ffcb190fd5a82886aff974b18bd7",
+    "tasks/dependencies.md": "b64ce489ad01bb02f61dce137ac80357e62a0c0556dcfe3f51b2deb84f6a226e",
+    "docs/traceability.md": "3dff9687cd640478599b2b35c2e1605dfd695a2c6444af09124f4390b7069429"
+  },
+  "two_generations_identical": true,
+  "generated_check_exit_code": 0,
+  "requirements_regression_check": "PASS",
+  "local_markdown_file_links_checked": 1672,
+  "broken_links": 0,
+  "link_limits": "local files only; excludes anchors/external URLs/placeholders",
+  "unit_tests": "NOT_RUN; documentation-only; existing management code preserved",
+  "office_and_poc_tests": "NOT_RUN",
+  "runtime_installs": "NOT_RUN",
+  "git_commit_push": "NOT_RUN",
+  "result": "PASS",
+  "git_diff_check": "PASS"
+}

@@ -1,11 +1,11 @@
 {
   "schema_version": "0.2",
-  "document_status": "initial_wave_detailed_plan",
+  "document_status": "operational_task_ledger",
   "created_at": "2026-12-07",
   "policy": "docs/planning/task-management-policy.md",
   "representation": "YAML 1.2のJSON記法。閲覧用一覧は台帳とdetailedのtask-contractから生成",
   "all_tasks_unexecuted": false,
-  "readiness": "詳細13件・概要89件。T00-001 DONE、残り101件TODO。実行時に前提/入力/環境/必要承認を確認してREADYを算出。文書作成のみでREADY確定しない",
+  "readiness": "詳細13件・概要89件。T00-001〜T00-005 DONE、残り97件TODO。実行時に前提/入力/環境/必要承認を確認してREADYを算出。文書作成のみでREADY確定しない",
   "outline_fields": "outlineは台帳の概要、detailedは指示書内task-contractが目的/入力/出力/要件/ACの正本。台帳にはcontract_refと版を置き二重手編集しない",
   "decision_note": "決定IDは予定識別子。提案も承認もまだ行っていない。承認が必要な後続は完了状態とは別にゲート判定する",
   "stages": [
@@ -136,7 +136,7 @@
       "stage": "W0",
       "detail_level": "detailed",
       "status": "DONE",
-      "instruction_path": "tasks/instructions/T00/T00-001.md",
+      "instruction_path": "tasks/finish/T00-001.md",
       "instruction_exists": true,
       "depends_on": [],
       "required_decisions": [],
@@ -146,7 +146,7 @@
         "本チャットの承認済み合意・添付・既存6文書・管理方針・今回の一覧",
         "後続でこのチャットが準備する初期個別指示書"
       ],
-      "contract_ref": "tasks/instructions/T00/T00-001.md#task-contract",
+      "contract_ref": "tasks/finish/T00-001.md#task-contract",
       "instruction_version": "0.1"
     },
     {
@@ -156,15 +156,15 @@
       "type": "preparation",
       "stage": "W0",
       "detail_level": "detailed",
-      "status": "TODO",
-      "instruction_path": "tasks/instructions/T00/T00-002.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T00-002.md",
       "instruction_exists": true,
       "depends_on": [
         "T00-001"
       ],
       "required_decisions": [],
-      "latest_result": null,
-      "contract_ref": "tasks/instructions/T00/T00-002.md#task-contract",
+      "latest_result": "tasks/results/T00-002/attempt-001.md",
+      "contract_ref": "tasks/finish/T00-002.md#task-contract",
       "instruction_version": "0.1"
     },
     {
@@ -174,16 +174,16 @@
       "type": "preparation",
       "stage": "W0",
       "detail_level": "detailed",
-      "status": "TODO",
-      "instruction_path": "tasks/instructions/T00/T00-003.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T00-003.md",
       "instruction_exists": true,
       "depends_on": [
         "T00-001"
       ],
       "required_decisions": [],
-      "latest_result": null,
-      "write_scope_note": "AGENTS.mdはT00-001の最小版を更新する。テンプレート案はこのチャットが後続で用意する",
-      "contract_ref": "tasks/instructions/T00/T00-003.md#task-contract",
+      "latest_result": "tasks/results/T00-003/attempt-001.md",
+      "write_scope_note": "AGENTS.mdはT00-001導入版を更新。既存templates 3様式を確認し意味不変の運用追記に限る",
+      "contract_ref": "tasks/finish/T00-003.md#task-contract",
       "instruction_version": "0.1"
     },
     {
@@ -193,16 +193,16 @@
       "type": "implementation",
       "stage": "W0",
       "detail_level": "detailed",
-      "status": "TODO",
-      "instruction_path": "tasks/instructions/T00/T00-004.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T00-004.md",
       "instruction_exists": true,
       "depends_on": [
         "T00-002",
         "T00-003"
       ],
       "required_decisions": [],
-      "latest_result": null,
-      "contract_ref": "tasks/instructions/T00/T00-004.md#task-contract",
+      "latest_result": "tasks/results/T00-004/attempt-001.md",
+      "contract_ref": "tasks/finish/T00-004.md#task-contract",
       "instruction_version": "0.1"
     },
     {
@@ -212,15 +212,15 @@
       "type": "preparation",
       "stage": "W0",
       "detail_level": "detailed",
-      "status": "TODO",
-      "instruction_path": "tasks/instructions/T00/T00-005.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T00-005.md",
       "instruction_exists": true,
       "depends_on": [
         "T00-003"
       ],
       "required_decisions": [],
-      "latest_result": null,
-      "contract_ref": "tasks/instructions/T00/T00-005.md#task-contract",
+      "latest_result": "tasks/results/T00-005/attempt-001.md",
+      "contract_ref": "tasks/finish/T00-005.md#task-contract",
       "instruction_version": "0.1"
     },
     {
