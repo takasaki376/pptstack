@@ -1,0 +1,16 @@
+{
+  "task_count": 102,
+  "detailed": 13,
+  "outline": 89,
+  "todo": 102,
+  "dependency_edges": 204,
+  "cycles_including_decisions": 0,
+  "missing_dependencies": 0,
+  "poc_and_cross_coverage": 22,
+  "requirement_categories": 38,
+  "artifact_candidates": 63,
+  "local_links_checked": 25,
+  "source_copies_unchanged": 6,
+  "application_or_poc_tests": "NOT_RUN",
+  "document_checks": "PASS"
+}

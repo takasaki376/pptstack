@@ -1,0 +1,299 @@
+{
+  "schema_version": "0.1",
+  "created_date": "2026-12-07",
+  "representation": "YAML 1.2のJSON記法",
+  "scope": "同梱8資料。外部原本の再取得・復元は未実施",
+  "handoff_manifest": "../../handoff-manifest.json",
+  "handoff_manifest_sha256": "512634403f54594527fb1c0228469dfd2b67af37e08835247681ae4cc7d400c4",
+  "input_integrity": "導入前のhandoff-manifest全36件で相対パス・サイズ・SHA-256一致",
+  "provenance_notes": "../planning/source-notes.md",
+  "missing": "BR-001〜183全原文と一対一対応、会話の省略詳細、E01〜26等の詳細は未収録。内容や承認を推測しない",
+  "inputs": [
+    {
+      "path": "AGENTS-draft.md",
+      "sha256": "be6418b992fd963d06b8d5d308c3c2aba619713a6132da632f8dc43eeb434a32",
+      "size_bytes": 4298,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "docs/planning/initial-wave-review.md",
+      "sha256": "92ceefd959d6a3821eff53a23f8f4b79600885b174437f7a0d0ed374cc7e46a2",
+      "size_bytes": 3684,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "docs/planning/initial-wave-validation.json",
+      "sha256": "96815e8669786d02fee9e1f5e049e37d3aa32296eeed8e07e75537d6d6de766c",
+      "size_bytes": 403,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "docs/planning/session-agreements.md",
+      "sha256": "7db612c531494432a1b6739b2cb2e2e817c583ed73b05033ea6e8eda7800690d",
+      "size_bytes": 1237,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "docs/planning/source-notes.md",
+      "sha256": "9ba5c939f1cb4431761f3fd36121ff28e181bf0fec37a26334a34d7de220b4fc",
+      "size_bytes": 1904,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "docs/planning/task-management-policy.md",
+      "sha256": "33094e4fd6e4b9cb615224c876ad28ffbf63bd600c061f5224ad233cd10f9fe4",
+      "size_bytes": 26106,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "docs/planning/task-plan-review.md",
+      "sha256": "18e151b4e4debd58dbb006d2fd8c2dc56055a49753af5d4974bbe4fa67e133fc",
+      "size_bytes": 12011,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "HANDOFF-README.md",
+      "sha256": "30bc6d42752223a8e683aef30ad4177fe07eac634cd029bcbab49250a04b6b3d",
+      "size_bytes": 3320,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/dependencies.md",
+      "sha256": "aecf4984830a655fad93ac6c06a4248264ad5874db9e56436d811c13f1344f32",
+      "size_bytes": 10263,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-001.md",
+      "sha256": "93f12ab53a7f1fa4e0fc323de11184ab9b99085d3e7b1561b4f3c52b91fc2063",
+      "size_bytes": 5563,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-002.md",
+      "sha256": "496aae7b0eb0298b8e6d8cdcdddc5c55e4dcf8d54e3f4f935cdf382f9b1aa193",
+      "size_bytes": 5711,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-003.md",
+      "sha256": "cd5b20a30e2c26bfac1c414dbcff4944844421cadc8ee48bc7fcdd53c4e4c739",
+      "size_bytes": 5259,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-004.md",
+      "sha256": "707aad28fafabe0d19f1477f7927e47d483e17ddb07bbfe1a871a3f9729ec0a3",
+      "size_bytes": 5686,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-005.md",
+      "sha256": "7cc6bfb85fd553a038e825ce52a726968673140f6a9ac06dc67f7574984d75e6",
+      "size_bytes": 4846,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-001.md",
+      "sha256": "62c3c14b5e6f6aaf4e8b99a370329afd0023aff3c05358df6c38bb15622eaa6b",
+      "size_bytes": 6549,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-002.md",
+      "sha256": "b7c96a48b50358b438c32a33954a90ab86ce3e5fc4e6595750286a13a48a4699",
+      "size_bytes": 7477,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-003.md",
+      "sha256": "b752c577492acc6e5b50af89e94146de17c862abb38d248524d674823b27b0a1",
+      "size_bytes": 6637,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-004.md",
+      "sha256": "106b8a025894b2992e4fb96fb09c6c53672881a73b480153fb9729b6caa269a2",
+      "size_bytes": 6362,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-005.md",
+      "sha256": "4e26ff7af5cf584c6574177c96132026fa9e335e89475225f79811e1771282ed",
+      "size_bytes": 6217,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-006.md",
+      "sha256": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537",
+      "size_bytes": 6139,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-007.md",
+      "sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011",
+      "size_bytes": 6265,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-008.md",
+      "sha256": "77e9ae38384ce943c55ad694c670f1286c7bb44d084dc55103fdaaa90403a764",
+      "size_bytes": 5353,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "42fbfea34140eeba0bb6d92dfdbbb8948579d3d3731e37835a6aa26cf39dde1c",
+      "size_bytes": 2569,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/task-index.md",
+      "sha256": "354459b91de7e7963ce78dfb69a952a88e8140066998a95cc7015515ce04cf7e",
+      "size_bytes": 44913,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/task-index.yaml",
+      "sha256": "d1a0924f65598ddbe710e822b4b19e9e392365fc8706c0d7b7fa9b4a53ec7c21",
+      "size_bytes": 166069,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/templates/task-instruction-template.md",
+      "sha256": "7aebe2d57fbd1e51dac97ee2e0cf4efc35ff159594a85233e30645f4b8005641",
+      "size_bytes": 2372,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/templates/task-result-template.md",
+      "sha256": "9fba2c75dbe15682ee832f955d37baad528312e7957868bfc91c479e122b2496",
+      "size_bytes": 1512,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    },
+    {
+      "path": "tasks/templates/task-type-checklists.md",
+      "sha256": "e636de67e937a7a2ee07716ec8949a0fc51acffa7267b5074a6cf187a7ac7093",
+      "size_bytes": 1827,
+      "origin": "引き継ぎキット0.2の導入前スナップショット",
+      "scope": "同梱ファイル全体。管理更新後の差分はattempt結果を参照"
+    }
+  ],
+  "sources": [
+    {
+      "original_name": "Codex_技術検証実行プロンプト.md",
+      "path": "docs/sources/Codex_技術検証実行プロンプト.md",
+      "version": "本文に明示なし",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "0ac21e1f1016ea9b1150d313bcdee9f52f07bf94444e6ec06989cdad2b932063",
+      "size_bytes": 5767,
+      "origin": "Workで作成済みの既存6文書。キット同梱コピー。元ファイルURL・元ファイルhashは未収録",
+      "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
+      "role": "旧S0〜S6一括入口。全体参照のみ、実行入口にしない"
+    },
+    {
+      "original_name": "PowerPointプラグイン_技術検証計画書.md",
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "version": "0.1",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+      "size_bytes": 61636,
+      "origin": "Workで作成済みの既存6文書。キット同梱コピー。元ファイルURL・元ファイルhashは未収録",
+      "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
+      "role": "PoC18＋横断4項目の計画。数値は未承認提案、実測ではない"
+    },
+    {
+      "original_name": "workshop-requirements-preview.md",
+      "path": "docs/sources/workshop-requirements-preview.md",
+      "version": "本文に明示なし",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "0392402f7d0477245f94ddcf8244bdf9c334bac3262376cc258de0b14ed93199",
+      "size_bytes": 42453,
+      "origin": "資料作成プラグイン設計／会話ID 6b158015-d284-83ec-b492-06feb80ff1bb／メッセージID c07b8ece-09f5-4a7c-ba09-18f38afb908a",
+      "acquisition_scope": "元統合回答の先頭20,000文字、truncated=true、F16末尾付近で切断。ファイルには取得注記も含むためファイル長とは異なる",
+      "role": "要件会話の取得済み部分原文。完全な要件定義書ではない"
+    },
+    {
+      "original_name": "開発引き継ぎ依頼_提供原文.md",
+      "path": "docs/sources/開発引き継ぎ依頼_提供原文.md",
+      "version": "本文に明示なし",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "e4cf0d93e59a3314285fdc69104b432479f26591adc2d66bd5150d7d7302954a",
+      "size_bytes": 39793,
+      "origin": "利用者が提供した全文。キット同梱コピー",
+      "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
+      "role": "利用者提供の引き継ぎ依頼全文。開発目的と主要方針"
+    },
+    {
+      "original_name": "技術検証実行指示書.md",
+      "path": "docs/sources/技術検証実行指示書.md",
+      "version": "0.1",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+      "size_bytes": 23267,
+      "origin": "Workで作成済みの既存6文書。キット同梱コピー。元ファイルURL・元ファイルhashは未収録",
+      "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
+      "role": "旧PoC実施指示案。個別タスクの参照用"
+    },
+    {
+      "original_name": "技術検証用リポジトリ構成.md",
+      "path": "docs/sources/技術検証用リポジトリ構成.md",
+      "version": "本文に明示なし",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "e8a07e6ce68554f7c73470107ef58e3e64589a51475184fe734d63214d76f6c8",
+      "size_bytes": 5846,
+      "origin": "Workで作成済みの既存6文書。キット同梱コピー。元ファイルURL・元ファイルhashは未収録",
+      "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
+      "role": "旧PoC専用構成案。path-mapping.mdで読み替える"
+    },
+    {
+      "original_name": "技術選定判定基準.md",
+      "path": "docs/sources/技術選定判定基準.md",
+      "version": "本文に明示なし",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "ccbf0d83f52a1e2024aa70ad1e5a84c14dcb96101ebf4f843818888db5e485e7",
+      "size_bytes": 6328,
+      "origin": "Workで作成済みの既存6文書。キット同梱コピー。元ファイルURL・元ファイルhashは未収録",
+      "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
+      "role": "未承認の選定ゲート・採点補足。採用済みではない"
+    },
+    {
+      "original_name": "検証結果記録テンプレート.md",
+      "path": "docs/sources/検証結果記録テンプレート.md",
+      "version": "本文に明示なし",
+      "date": "2026-12-07（キット収録日。各原資料の作成日を推定しない）",
+      "sha256": "7a1b21d358be64a4d2cff267670176769c881b48508295534d2495d25c922e58",
+      "size_bytes": 7690,
+      "origin": "Workで作成済みの既存6文書。キット同梱コピー。元ファイルURL・元ファイルhashは未収録",
+      "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
+      "role": "未記入のPoC結果様式。実績ではない"
+    }
+  ]
+}

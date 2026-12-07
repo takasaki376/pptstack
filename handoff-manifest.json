@@ -1,0 +1,191 @@
+{
+  "version": "0.2",
+  "created_date": "2026-12-07",
+  "document_only": true,
+  "task_count": 102,
+  "detailed_count": 13,
+  "original_source_note": "workshop-requirements-preview.md is a 20000-character truncated preview, not a complete transcript.",
+  "self_excluded": "handoff-manifest.json has no self-hash; the ZIP is also outside this manifest.",
+  "files": [
+    {
+      "path": "AGENTS-draft.md",
+      "size_bytes": 4298,
+      "sha256": "be6418b992fd963d06b8d5d308c3c2aba619713a6132da632f8dc43eeb434a32"
+    },
+    {
+      "path": "docs/planning/initial-wave-review.md",
+      "size_bytes": 3684,
+      "sha256": "92ceefd959d6a3821eff53a23f8f4b79600885b174437f7a0d0ed374cc7e46a2"
+    },
+    {
+      "path": "docs/planning/initial-wave-validation.json",
+      "size_bytes": 403,
+      "sha256": "96815e8669786d02fee9e1f5e049e37d3aa32296eeed8e07e75537d6d6de766c"
+    },
+    {
+      "path": "docs/planning/session-agreements.md",
+      "size_bytes": 1237,
+      "sha256": "7db612c531494432a1b6739b2cb2e2e817c583ed73b05033ea6e8eda7800690d"
+    },
+    {
+      "path": "docs/planning/source-notes.md",
+      "size_bytes": 1904,
+      "sha256": "9ba5c939f1cb4431761f3fd36121ff28e181bf0fec37a26334a34d7de220b4fc"
+    },
+    {
+      "path": "docs/planning/task-management-policy.md",
+      "size_bytes": 26106,
+      "sha256": "33094e4fd6e4b9cb615224c876ad28ffbf63bd600c061f5224ad233cd10f9fe4"
+    },
+    {
+      "path": "docs/planning/task-plan-review.md",
+      "size_bytes": 12011,
+      "sha256": "18e151b4e4debd58dbb006d2fd8c2dc56055a49753af5d4974bbe4fa67e133fc"
+    },
+    {
+      "path": "docs/sources/Codex_技術検証実行プロンプト.md",
+      "size_bytes": 5767,
+      "sha256": "0ac21e1f1016ea9b1150d313bcdee9f52f07bf94444e6ec06989cdad2b932063"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "size_bytes": 61636,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/workshop-requirements-preview.md",
+      "size_bytes": 42453,
+      "sha256": "0392402f7d0477245f94ddcf8244bdf9c334bac3262376cc258de0b14ed93199"
+    },
+    {
+      "path": "docs/sources/開発引き継ぎ依頼_提供原文.md",
+      "size_bytes": 39793,
+      "sha256": "e4cf0d93e59a3314285fdc69104b432479f26591adc2d66bd5150d7d7302954a"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "size_bytes": 23267,
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "docs/sources/技術検証用リポジトリ構成.md",
+      "size_bytes": 5846,
+      "sha256": "e8a07e6ce68554f7c73470107ef58e3e64589a51475184fe734d63214d76f6c8"
+    },
+    {
+      "path": "docs/sources/技術選定判定基準.md",
+      "size_bytes": 6328,
+      "sha256": "ccbf0d83f52a1e2024aa70ad1e5a84c14dcb96101ebf4f843818888db5e485e7"
+    },
+    {
+      "path": "docs/sources/検証結果記録テンプレート.md",
+      "size_bytes": 7690,
+      "sha256": "7a1b21d358be64a4d2cff267670176769c881b48508295534d2495d25c922e58"
+    },
+    {
+      "path": "HANDOFF-README.md",
+      "size_bytes": 3320,
+      "sha256": "30bc6d42752223a8e683aef30ad4177fe07eac634cd029bcbab49250a04b6b3d"
+    },
+    {
+      "path": "tasks/dependencies.md",
+      "size_bytes": 10263,
+      "sha256": "aecf4984830a655fad93ac6c06a4248264ad5874db9e56436d811c13f1344f32"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-001.md",
+      "size_bytes": 5563,
+      "sha256": "93f12ab53a7f1fa4e0fc323de11184ab9b99085d3e7b1561b4f3c52b91fc2063"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-002.md",
+      "size_bytes": 5711,
+      "sha256": "496aae7b0eb0298b8e6d8cdcdddc5c55e4dcf8d54e3f4f935cdf382f9b1aa193"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-003.md",
+      "size_bytes": 5259,
+      "sha256": "cd5b20a30e2c26bfac1c414dbcff4944844421cadc8ee48bc7fcdd53c4e4c739"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-004.md",
+      "size_bytes": 5686,
+      "sha256": "707aad28fafabe0d19f1477f7927e47d483e17ddb07bbfe1a871a3f9729ec0a3"
+    },
+    {
+      "path": "tasks/instructions/T00/T00-005.md",
+      "size_bytes": 4846,
+      "sha256": "7cc6bfb85fd553a038e825ce52a726968673140f6a9ac06dc67f7574984d75e6"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-001.md",
+      "size_bytes": 6549,
+      "sha256": "62c3c14b5e6f6aaf4e8b99a370329afd0023aff3c05358df6c38bb15622eaa6b"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-002.md",
+      "size_bytes": 7477,
+      "sha256": "b7c96a48b50358b438c32a33954a90ab86ce3e5fc4e6595750286a13a48a4699"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-003.md",
+      "size_bytes": 6637,
+      "sha256": "b752c577492acc6e5b50af89e94146de17c862abb38d248524d674823b27b0a1"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-004.md",
+      "size_bytes": 6362,
+      "sha256": "106b8a025894b2992e4fb96fb09c6c53672881a73b480153fb9729b6caa269a2"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-005.md",
+      "size_bytes": 6217,
+      "sha256": "4e26ff7af5cf584c6574177c96132026fa9e335e89475225f79811e1771282ed"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-006.md",
+      "size_bytes": 6139,
+      "sha256": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-007.md",
+      "size_bytes": 6265,
+      "sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-008.md",
+      "size_bytes": 5353,
+      "sha256": "77e9ae38384ce943c55ad694c670f1286c7bb44d084dc55103fdaaa90403a764"
+    },
+    {
+      "path": "tasks/README.md",
+      "size_bytes": 2569,
+      "sha256": "42fbfea34140eeba0bb6d92dfdbbb8948579d3d3731e37835a6aa26cf39dde1c"
+    },
+    {
+      "path": "tasks/task-index.md",
+      "size_bytes": 44913,
+      "sha256": "354459b91de7e7963ce78dfb69a952a88e8140066998a95cc7015515ce04cf7e"
+    },
+    {
+      "path": "tasks/task-index.yaml",
+      "size_bytes": 166069,
+      "sha256": "d1a0924f65598ddbe710e822b4b19e9e392365fc8706c0d7b7fa9b4a53ec7c21"
+    },
+    {
+      "path": "tasks/templates/task-instruction-template.md",
+      "size_bytes": 2372,
+      "sha256": "7aebe2d57fbd1e51dac97ee2e0cf4efc35ff159594a85233e30645f4b8005641"
+    },
+    {
+      "path": "tasks/templates/task-result-template.md",
+      "size_bytes": 1512,
+      "sha256": "9fba2c75dbe15682ee832f955d37baad528312e7957868bfc91c479e122b2496"
+    },
+    {
+      "path": "tasks/templates/task-type-checklists.md",
+      "size_bytes": 1827,
+      "sha256": "e636de67e937a7a2ee07716ec8949a0fc51acffa7267b5074a6cf187a7ac7093"
+    }
+  ]
+}
