@@ -5,7 +5,7 @@
   "policy": "docs/planning/task-management-policy.md",
   "representation": "YAML 1.2のJSON記法。閲覧用一覧は台帳とdetailedのtask-contractから生成",
   "all_tasks_unexecuted": false,
-  "readiness": "全121件（詳細19・概要102）、状態{\"DONE\":15,\"TODO\":106}。4PoCの詳細化は実行開始を意味せず、READYは入力/結果/環境/承認を確認して算出",
+  "readiness": "全122件（詳細22・概要100）。詳細化済みでも実行開始ではなく、READYは入力/結果/環境/承認を確認して算出。現在の状態は各tasks行を参照",
   "outline_fields": "outlineは台帳の概要、detailedは指示書内task-contractが目的/入力/出力/要件/ACの正本。台帳にはcontract_refと版を置き二重手編集しない",
   "decision_note": "決定IDは予定識別子。提案も承認もまだ行っていない。承認が必要な後続は完了状態とは別にゲート判定する",
   "stages": [
@@ -456,25 +456,14 @@
       "category": "T01",
       "type": "poc",
       "stage": "W2",
-      "detail_level": "outline",
+      "detail_level": "detailed",
       "status": "TODO",
       "instruction_path": "tasks/instructions/T01/T01-010.md",
-      "instruction_exists": false,
+      "instruction_exists": true,
       "depends_on": [
         "T01-009"
       ],
       "required_decisions": [],
-      "requirements": [
-        "F08",
-        "F09",
-        "F13"
-      ],
-      "purpose": "維持と適応を分け24ケースを評価",
-      "outputs": [
-        "poc/reports/PoC05.md",
-        "poc/runs/PoC05証跡集合"
-      ],
-      "completion": "PoC05のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
       "latest_result": null,
       "poc_coverage": [
         "PoC05"
@@ -495,7 +484,9 @@
         "docs/sources/PowerPointプラグイン_技術検証計画書.md",
         "docs/sources/技術検証実行指示書.md"
       ],
-      "release_target": "MVP-v1共通基盤"
+      "release_target": "MVP-v1共通基盤",
+      "instruction_version": "0.1",
+      "contract_ref": "tasks/instructions/T01/T01-010.md#task-contract"
     },
     {
       "id": "T01-011",
@@ -543,27 +534,14 @@
       "category": "T01",
       "type": "poc",
       "stage": "W2",
-      "detail_level": "outline",
+      "detail_level": "detailed",
       "status": "TODO",
       "instruction_path": "tasks/instructions/T01/T01-012.md",
-      "instruction_exists": false,
+      "instruction_exists": true,
       "depends_on": [
         "T01-011"
       ],
       "required_decisions": [],
-      "requirements": [
-        "F03",
-        "F07",
-        "F09",
-        "NF22"
-      ],
-      "purpose": "7グラフと2表を独立数値正解で評価",
-      "outputs": [
-        "poc/reports/PoC07.md",
-        "poc/runs/PoC07証跡集合",
-        "poc/fixtures/FX07/"
-      ],
-      "completion": "PoC07のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
       "latest_result": null,
       "poc_coverage": [
         "PoC07"
@@ -586,7 +564,9 @@
         "docs/sources/PowerPointプラグイン_技術検証計画書.md",
         "docs/sources/技術検証実行指示書.md"
       ],
-      "release_target": "MVP-v1共通基盤"
+      "release_target": "MVP-v1共通基盤",
+      "instruction_version": "0.1",
+      "contract_ref": "tasks/instructions/T01/T01-012.md#task-contract"
     },
     {
       "id": "T01-013",
@@ -5658,6 +5638,26 @@
       ],
       "required_decisions": [],
       "latest_result": "tasks/results/T00-007/attempt-001.md"
+    },
+    {
+      "id": "T00-008",
+      "title": "指定T01タスク2件の詳細化",
+      "category": "T00",
+      "type": "planning",
+      "stage": "W0",
+      "detail_level": "detailed",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T00-008.md",
+      "instruction_exists": true,
+      "instruction_version": "0.1",
+      "contract_ref": "tasks/finish/T00-008.md#task-contract",
+      "depends_on": [
+        "T01-009",
+        "T01-011",
+        "T00-004"
+      ],
+      "required_decisions": [],
+      "latest_result": "tasks/results/T00-008/attempt-001.md"
     }
   ],
   "artifact_candidates": [

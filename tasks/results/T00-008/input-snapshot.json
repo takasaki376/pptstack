@@ -1,0 +1,34 @@
+{
+  "at": "2026-12-09T22:21:04.476Z",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "tasks/task-index.yaml",
+      "sha256": "7e1d4ace0a4b3fbf63e30ca1f941dfa6079feda541c24b0a881c49aa71399a94"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "poc/reports/PoC04.md",
+      "sha256": "d0dcf2db9f68b7b909db4331834171bfb5287117f7d8e0d8bfe6c1decc6b6354"
+    },
+    {
+      "path": "poc/reports/PoC06.md",
+      "sha256": "0c24d99cfae8188772ac09c633e07ceb0eb0df31c8003793621c0596f52d7fc2"
+    }
+  ],
+  "scope": "planning only; no PoC or application execution"
+}

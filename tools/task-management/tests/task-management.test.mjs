@@ -71,7 +71,7 @@ test('壊れた要件行を構造診断する',()=>{const f=fixture();f.requirem
 test('成果物候補の存在しない担当を検出',()=>{const f=fixture();f.ledger.artifact_candidates=[{id:'A01',task_ids:['T00-999']}];has(f.run(),'ARTIFACT_TASK');});
 test('同じ投影からの生成が決定的でセルを壊さない',()=>{const f=fixture();f.contracts.get('T00-001').purpose='a|b\n<c>';const m=f.run();assert.deepEqual(render(m),render(m));assert.match(render(m)['tasks/task-index.md'],/a\\\|b<br>&lt;c&gt;/);assert.equal(Object.keys(render(m)).length,3);});
 test('ルート外の相対パスを拒否',()=>{const io=fileAccess(ROOT);assert.throws(()=>io.resolve('../outside'));assert.throws(()=>io.resolve('C:/Windows/file'));assert.equal(io.exists('../outside'),false);});
-test('実台帳121件・PLAN22対象・38分類の検査と決定的生成',()=>{const m=load(ROOT);assert.equal(m.summary.errors,0,JSON.stringify(m.diagnostics));assert.equal(m.summary.tasks,121);assert.equal(m.summary.detailed,19);assert.equal(m.summary.outline,102);assert.equal(m.summary.topLevel,38);assert.equal(m.summary.coverageTargets,22);assert.deepEqual(m.coverage.map(c=>c.id),TARGETS);assert.deepEqual(render(m),render(load(ROOT)));});
+test('実台帳122件・PLAN22対象・38分類の検査と決定的生成',()=>{const m=load(ROOT);assert.equal(m.summary.errors,0,JSON.stringify(m.diagnostics));assert.equal(m.summary.tasks,122);assert.equal(m.summary.detailed,22);assert.equal(m.summary.outline,100);assert.equal(m.summary.topLevel,38);assert.equal(m.summary.coverageTargets,22);assert.deepEqual(m.coverage.map(c=>c.id),TARGETS);assert.deepEqual(render(m),render(load(ROOT)));});
 test('CLIの検査/生成/再生成比較/陳腐化検出/終了コードを隔離環境で確認',()=>{
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'pptstack-task-management-'));
   const put=(p,data)=>{fs.mkdirSync(path.dirname(path.join(dir,p)),{recursive:true});fs.writeFileSync(path.join(dir,p),data);};

@@ -8453,9 +8453,9 @@
     }
   ],
   "task_reconciliation": {
-    "task_count": 121,
-    "detailed": 19,
-    "outline": 102,
+    "task_count": 122,
+    "detailed": 22,
+    "outline": 100,
     "categories": [
       "T00",
       "T01",
@@ -9812,6 +9812,11 @@
       },
       {
         "task_id": "T00-007",
+        "category": "T00",
+        "requirement_references": []
+      },
+      {
+        "task_id": "T00-008",
         "category": "T00",
         "requirement_references": []
       }

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "planning": "DONE",
+  "targets": [
+    "T01-010",
+    "T01-012"
+  ],
+  "target_status": "TODO",
+  "target_latest_result": null,
+  "other_original_rows_unchanged": 119,
+  "original_dependencies_preserved": true,
+  "experiments_started": false,
+  "management_tests": {
+    "passed": 43,
+    "failed": 0
+  },
+  "check": {
+    "passed": true,
+    "tasks": 122,
+    "detailed": 22,
+    "outline": 100,
+    "warnings": 0
+  },
+  "generate": true,
+  "generate_check": true,
+  "requirements_check": true,
+  "initial_check_failure": "Missing exact task-contract subheading; corrected to template format and all checks rerun successfully",
+  "commit_push": false
+}
