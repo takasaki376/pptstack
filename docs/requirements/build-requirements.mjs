@@ -12,6 +12,7 @@ const H = 'docs/sources/開発引き継ぎ依頼_提供原文.md';
 const N = 'docs/sources/PowerPointプラグイン_技術検証計画書.md';
 const A = 'docs/planning/session-agreements.md';
 const S = 'docs/planning/source-notes.md';
+const C = 'docs/requirements/direction-changes.json';
 const read = p => fs.readFileSync(path.join(root,p),'utf8').replace(/^\uFEFF/,'').replace(/\r\n/g,'\n');
 const hash = p => crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');
 const ref = (file,start,end=start,section=null) => ({file,line_start:start,line_end:end,section,acquisition_scope:file===P?'先頭20,000文字の部分取得内。F16末尾で切断':'同梱本文。外部原本の再取得なし'});
@@ -86,11 +87,15 @@ function build(){
     ['quality_level','品質レベル','6.3 品質レベル','4.7 品質管理',{A:'簡易',B:'標準',C:'高品質'},null,'選択肢は合意記録あり。Bという名称は標準だが既定値の正式合意ではない（PLAN1.1）',['F02-08','F10-01','NF17','NF18']],
     ['speaker_notes_level','発表者ノート','5.2 発表者ノート','4.8 発表者ノート',{B:'説明ポイント',C:'詳細説明・補足・想定質問',D:'読み上げ原稿'},null,'最初の依頼時に利用者が指示。既定値の記載なし',['F02-09','F09-07']]
   ].map(([local_key,title,ps,hs,options,def,source_status,related_ids])=>{const s=section(P,ps);return{local_key,title,options,default:def,content:s.content,source_status,sources:[s.source,section(H,hs).source],related_ids};});
+  const changes=JSON.parse(read(C));
+  requirements.push(...changes.requirements);
+  // Historical IDs and source text remain intact; the change layer states current scope.
+  for(const r of requirements.filter(r=>r.family!=='CR'))r.current_scope='原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない';
   const counts={};requirements.forEach(r=>{const k=r.id.includes('-')?'F-child':r.family;counts[k]=(counts[k]??0)+1;});
   const index=JSON.parse(read('tasks/task-index.yaml'));
   const taskRefs=index.tasks.map(t=>{let requirements=t.requirements??[];if(t.detail_level==='detailed')requirements=JSON.parse(read(t.instruction_path).match(/```json\s*([\s\S]*?)\s*```/)[1]).requirements??[];return{task_id:t.id,category:t.category,requirement_references:requirements};});
-  const inputs=[P,H,N,A,S,'docs/sources/manifest.yaml','docs/planning/task-management-policy.md','tasks/results/T00-001/attempt-001.md'];
-  return {version:'0.1',date:'2026-12-07',task:'T00-002',representation:'YAML 1.2のJSON記法',
+  const inputs=[P,H,N,A,S,C,changes.source,'docs/sources/manifest.yaml','docs/planning/task-management-policy.md','tasks/results/T00-001/attempt-001.md'];
+  return {version:'0.2',date:'2026-12-07',task:'T00-006',representation:'YAML 1.2のJSON記法',
     policy:'取得済み範囲の整理。原統合回答・PLANの記録を新規明示承認とみなさない。技術採用・設計・機能検証は未実施。',
     id_policy:'F/NF/P/R/Q/M/SK/Dは原資料ID。local_keyは本整理だけの識別子でBR/Eの代替ではない。',
     source_files:inputs.map(file=>({file,sha256:hash(file),size_bytes:fs.statSync(path.join(root,file)).size})),
@@ -100,10 +105,10 @@ function build(){
       functional_children_by_parent:Object.fromEntries(Array.from({length:16},(_,i)=>`F${pad(i+1)}`).map(id=>[id,requirements.filter(r=>r.id.startsWith(id+'-')).length])),
       full_conversation:false,br_full_coverage:false,e_details_available:false},
     requirements,diagrams,settings,context_sections:contexts,supplements,agreements,
-    open_items:openItems(),task_reconciliation:{task_count:index.tasks.length,detailed:index.tasks.filter(t=>t.detail_level==='detailed').length,
+    open_items:openItems().concat([{id:'OI-010',title:'段階MVPと追加出力の未確定仕様',missing:'v1優先パターンの採否/成熟度、v2/v3割当、53判断基準本文、25検討対象の詳細、17仮分類と旧分類の対応、Marp/HTML手編集同期、描画差許容・実験母数/閾値、将来環境の実在能力は未確定。',affected_tasks:['T05-006','T06-017','T07-004','T08-001','T10-009','T09-007','T01-026','T01-027','T01-028','T01-029'],required_input:'利用者と検討中の論理仕様、追加PoCの計画/実測、各重要契約の明示承認。未提供の詳細を補作しない。',resolve_before:'各対象の詳細設計/正式採用/受入の前。計画更新そのものの阻害ではない',source_files:[changes.source],state:'未解決',current_task_blocked:false}]),task_reconciliation:{task_count:index.tasks.length,detailed:index.tasks.filter(t=>t.detail_level==='detailed').length,
       outline:index.tasks.filter(t=>t.detail_level==='outline').length,categories:[...new Set(index.tasks.map(t=>t.category))].sort(),
       top_level_ids:requirements.filter(r=>['F','NF'].includes(r.family)&&!r.id.includes('-')).map(r=>r.id),
-      limitation:'既存102件の参照を列挙。下位要件の全受入対応はT00-004と後続で具体化。BR183件・E26件の網羅性は保証しない。',tasks:taskRefs}};
+      limitation:'現行台帳の参照を列挙。CRは追加変更要求で旧M等を改番しない。下位要件の全受入対応は後続で具体化。BR183件・E26件の網羅性は保証しない。',tasks:taskRefs}};
 }
 function openItems(){
   return [
@@ -112,7 +117,7 @@ function openItems(){
     ['E01〜26等の未取得詳細','Eの原文定義・項目対応は未収録。37図解からE番号を推定しない。仮置きD01〜07とは別。',['T03-001','T07-002','T09-002','T13-004'],'E01〜26の原文・意味・関連データ定義。依存項目を特定して追加取得。','該当データ契約・描画操作の正式設計前',[S,P]],
     ['NFの元詳細と承認根拠','NF01〜22はPLAN14.2の要約のみ。状態「確定」は資料記録であり直接承認を新規確認していない。',['T01-001','T02-001','T13-004','T13-008'],'元NF表の全文・限定条件と必要な承認記録。設計案NF11/13/15/21、設計方針NF17を確定に昇格しない。','NFの詳細受入条件・重要契約確定前',[N,S]],
     ['品質の既定値・閾値・負荷','品質Bは名称として標準。既定値の承認は不明。PLANの閾値・母数・ゲート・採点重みは提案。',['T01-001','T01-018','T01-021','T11-001','T11-003','T13-004'],'品質既定値、各評価閾値・必要母数・処理時間・AI利用量の提案と承認。暫定試験は明示指定と暫定判定。','正式合否・品質保証値の採用前',[N,P]],
-    ['マスタ階層と候補数','M01〜10は分類案。組織強制規則・個人/チーム/標準の優先順は未確定。レイアウト9種・ピクトグラム68種は初期候補。',['T08-001','T08-002','T07-002','T07-003'],'マスタ分類・優先順・強制規則の具体案と明示承認、初期ライブラリ定義。37図解のMVP件数とは別管理。','共通マスタ契約・正式登録仕様確定前',[P,H]],
+    ['マスタ階層と候補数','旧M01〜10は分類案として保持。今回M01〜17仮分類との対応・優先順は未確定。レイアウト21程度等の新候補規模はCR08参照、v1必須件数ではない。',['T08-001','T08-002','T07-002','T07-003'],'マスタ分類・優先順・強制規則の具体案と明示承認、初期ライブラリ定義。旧37図解は保持し、v1の5〜10優先候補と将来81以上候補を別管理。','共通マスタ契約・正式登録仕様確定前',[P,H]],
     ['スキル物理分割と共通データ','SK01〜13は論理分類案。レジストリ、JSON正本/Markdown生成、ID埋め込み、三者比較、共通APIは設計案。',['T02-002','T03-001','T10-002','T10-004','T12-002'],'設計案・PoC根拠・必要な決定承認。論理分類数を物理ファイル数に固定しない。','重要な共通契約確定・本番実装前',[N,P,H]],
     ['技術と対応環境の未選定','言語・COM方式・接続・配布・Office版は未決定。ChatGPTデスクトップは独立実証が必要。macOS実機は将来。',['T01-001','T01-003','T01-022','T01-025','T02-001','T14-001'],'環境実測・連携実証・代替比較と技術選定承認。PoC失敗だけでMVPを縮小しない。','正式技術採用と対応環境保証前',[N,H]],
     ['情報境界・保存・復元の細部','AI提供と外部送信は別許可。保護・競合・原本保存・エラー復旧・証跡期限の詳細は未確定。機密自動検出は必須ではない。',['T00-005','T02-002','T04-001','T12-002','T13-008'],'情報許可・証跡保存期限・原本保全と競合/復旧契約の具体案と必要承認。','実資料利用・外部送信・本番同期前',[N,P,H]]
@@ -120,16 +125,16 @@ function openItems(){
 }
 const cite=s=>`[${s.file}:${s.line_start}-${s.line_end}](../../${s.file})${s.section?' '+s.section:''}`;
 function render(d){
-  const l=['# 取得済み要件と確定状態','','2026-12-07／T00-002。[requirements.yaml](requirements.yaml)が正本。本書はbuild-requirements.mjsで生成する。','',d.policy,'',d.id_policy,'',
+  const l=['# 取得済み要件と確定状態','','2026-12-07／T00-006更新（初期整理T00-002）。[requirements.yaml](requirements.yaml)が正本。本書はbuild-requirements.mjsで生成する。','','現在の開発指針は[段階ロードマップ](../planning/development-roadmap.md)とCR01〜19。旧原文のMVP表記は履歴として保持し、全件をv1必須とはしない。','',d.policy,'',d.id_policy,'',
     'F16末尾・BR全原文・E詳細・NF元詳細は未収録。[不足と解決時点](open-items.md)を参照する。','','## 取得範囲と件数','',
     `大分類38（F16＋NF22）。F下位${d.counts['F-child']}行（末尾1行切断）、P7、R8、Q14、M10、SK13、仮置きD7、図解37（6分類）。`,'',
     'F下位129行のうち完結128行・F16-09は切断。F13はR01〜R08で記述され、F13-xxを新規付番しない。', '',
     'M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・正式承認を意味しない。','','## 入力の版追跡',''];
   d.source_files.forEach(s=>l.push(`- [${s.file}](../../${s.file})：SHA-256 \`${s.sha256}\`、${s.size_bytes} bytes`));
-  for(const family of ['F','F-child','NF','P','R','Q','M','SK','D']){
+  for(const family of ['CR','F','F-child','NF','P','R','Q','M','SK','D']){
     const group=d.requirements.filter(r=>(r.id.includes('-')?'F-child':r.family)===family);
     l.push('',`## ${family}（${group.length}件）`,'');
-    group.forEach(r=>l.push(`### ${r.id} ${r.title}`,'',r.content,'',`状態：${r.source_status}。${r.approval}。取得範囲：${r.completeness}。`,'',`出所：${r.sources.map(cite).join('／')}`,'',`関連ID：${r.related_ids.join('、')||'未具体化'}`,''));
+    group.forEach(r=>l.push(`### ${r.id} ${r.title}`,'',r.content,'',`状態：${r.source_status}。${r.approval}。取得範囲：${r.completeness}。`,'',r.current_scope??`計画担当：${r.planned_tasks.join('、')}`,'',`出所：${r.sources.map(cite).join('／')}`,'',`関連ID：${r.related_ids.join('、')||'未具体化'}`,''));
   }
   l.push('## 標準図解37種（原資料に個別IDなし）','');
   d.diagrams.forEach(r=>l.push(`- ${r.local_key}／${r.category}／${r.title}：${r.source_status}。${cite(r.sources[0])}`));
@@ -137,7 +142,7 @@ function render(d){
     l.push('',`## ${title}`,'');
     d[key].forEach(r=>{l.push(`### ${r.local_key} ${r.title}`,'',`状態：${r.source_status}`,'');if(key==='settings')l.push(`選択肢：${JSON.stringify(r.options)}。既定値：${r.default??'未確定・指定が必要'}。`,'');l.push(r.content,'',`出所：${r.sources.map(cite).join('／')}`,'');});
   }
-  l.push('## 台帳との突合','','102件（詳細13・概要89）、分類T00〜T14の15分類。現在の参照を転記し、下位要件の正式対応とは区別する。','',d.task_reconciliation.limitation,'','| タスク | 分類 | 既存の要件参照 |','|---|---|---|');
+  l.push('## 台帳との突合','',`${d.task_reconciliation.task_count}件（詳細${d.task_reconciliation.detailed}・概要${d.task_reconciliation.outline}）、分類T00〜T14の15分類。参照は受入完了とは区別する。`,'',d.task_reconciliation.limitation,'','| タスク | 分類 | 既存の要件参照 |','|---|---|---|');
   d.task_reconciliation.tasks.forEach(t=>l.push(`| ${t.task_id} | ${t.category} | ${t.requirement_references.join('、')||'なし'} |`));
   return l.join('\n')+'\n';
 }
@@ -148,11 +153,13 @@ assert.equal(data.counts.top_level,38);assert.equal(data.diagrams.length,37);
 assert.equal(data.counts['F-child'],129);
 for(const [family,n] of Object.entries({F:16,NF:22,P:7,R:8,Q:14,M:10,SK:13,D:7}))assert.equal(data.counts[family],n);
 assert.equal(new Set(data.requirements.map(r=>r.id)).size,data.requirements.length);
-assert.equal(data.task_reconciliation.task_count,102);assert.equal(data.task_reconciliation.detailed,13);
+assert.equal(data.counts.CR,19);
+assert.equal(data.task_reconciliation.task_count,JSON.parse(read('tasks/task-index.yaml')).tasks.length);
 assert.equal(data.task_reconciliation.categories.length,15);
 assert.deepEqual(Object.values(data.diagrams.reduce((acc,r)=>(acc[r.category]=(acc[r.category]??0)+1,acc),{})).sort(),[6,6,6,6,6,7]);
 // Compare every numbered row to the exact source line, not only aggregate counts.
 for(const r of data.requirements){
+  if(r.family==='CR'){assert(r.sources[0].line_start>0);continue;}
   const s=r.sources[0],line=read(s.file).split('\n')[s.line_start-1];
   const cells=line.replace(/^\||\|$/g,'').split('|').map(v=>v.trim());
   assert.equal(cells[0],r.id);assert.equal(cells[1],r.title);
@@ -170,7 +177,7 @@ if(process.argv.includes('--check')){
   assert.equal(read('docs/requirements/requirements.md'),render(stored),'閲覧文書の不一致');
   assert.equal(read('docs/requirements/open-items.md'),renderOpen(stored),'不足一覧の不一致');
   JSON.parse(read('docs/sources/manifest.yaml')).sources.forEach(s=>assert.equal(hash(s.path),s.sha256,s.path));
-  console.log('PASS: extraction, counts, 102-task reconciliation, source hashes and generated views');
+  console.log('PASS: extraction, historical counts, change requirements, current-task reconciliation, source hashes and generated views');
 }else{
   fs.writeFileSync(path.join(out,'requirements.yaml'),JSON.stringify(data,null,2)+'\n');
   fs.writeFileSync(path.join(out,'requirements.md'),render(data));

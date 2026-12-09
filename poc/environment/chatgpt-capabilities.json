@@ -1,0 +1,84 @@
+{
+  "schema_version": "0.1",
+  "task_id": "T01-003",
+  "observed_on_jst": "2026-12-07",
+  "target": {
+    "name": "ChatGPT",
+    "name_source": "user_attestation",
+    "display_version": null,
+    "modes_user_confirmed": [
+      "Chat",
+      "Work",
+      "Codex"
+    ],
+    "candidate_test_mode": "Work",
+    "os": "Windows",
+    "observed_process_package": "OpenAI.Codex_26.1201.5006.0_x64__2p2nqsd0c76g0",
+    "package_is_target_display_version": "not_established"
+  },
+  "capabilities": {
+    "local_folder_selection": "user_executed_directed_local_project_check",
+    "local_file_read": "user_confirmed_correct_title_and_3_slides_in_directed_Work_check",
+    "local_engine_execution": "verified_authorized_Work_execution_user_confirmed_and_audited",
+    "local_result_readback": "verified_local_results_returned_in_Work",
+    "skill_text_reuse": "not_verified_in_target",
+    "actual_tool_names": null,
+    "registered_local_connection": "native_local_project_exec_candidate_no_new_MCP"
+  },
+  "candidate": {
+    "id": "local_project_fixed_cli_file_handoff",
+    "entrypoint": "poc/src/integrations/file-handoff/bridge.mjs",
+    "registered_as_plugin_or_MCP": false,
+    "desktop_roundtrip_verified": true,
+    "codex_fallback_verified": true,
+    "fallback_counts_as_NF04_pass": false,
+    "caller_field_is_authentication": false,
+    "input_engine_hash_lock": "poc/src/integrations/file-handoff/baseline.json",
+    "desktop_roundtrip_verified_count": 3
+  },
+  "ui_observation": {
+    "automated_target_UI": "prohibited_by_computer_use_guidance",
+    "helper_initialization": "failed_os_error_3",
+    "manual_check": "user_confirmed_Work_requests_returns_and_saved_PowerPoint_copy_edit"
+  },
+  "cases_initial": {
+    "normal_planned": 3,
+    "normal_executed_from_target": 3,
+    "normal_success_from_target": 3,
+    "abnormal_planned": 4,
+    "abnormal_executed_from_target": 4,
+    "abnormal_success_from_target": 4,
+    "verdict": "provisional_pass",
+    "retry": "completed; initial permission failure preserved separately",
+    "failed_attempts_before_authorized_retry": 1,
+    "disconnect_scope": "actual stdio EOF after accept before generation commit"
+  },
+  "information_boundary": {
+    "fixture": "synthetic_FX01_only",
+    "evidence_root": "poc/runs/",
+    "external_storage": false,
+    "git_tracking_of_raw_evidence": false,
+    "external_upload_or_public_tunnel": "not_authorized_or_used"
+  },
+  "evidence_refs": [
+    "poc/runs/RUN-PoC02-initial-20261207/PoC02/capability/",
+    "poc/runs/RUN-PoC02-initial-20261207/PoC02/codex-fallback/result.json",
+    "poc/runs/RUN-PoC02-work-20261207/PoC02/normal-1/result.json",
+    "poc/runs/RUN-PoC02-work-authorized-20261207/PoC02/remaining-suite/suite.json",
+    "poc/runs/RUN-PoC02-initial-20261207/PoC02/final-audit/result.json"
+  ],
+  "official_sources_checked": [
+    "https://learn.chatgpt.com/docs/app",
+    "https://learn.chatgpt.com/docs/projects",
+    "https://learn.chatgpt.com/docs/windows/windows-app",
+    "https://learn.chatgpt.com/docs/plugins"
+  ],
+  "formal_selection_or_MVP_scope_change": "not_approved",
+  "normal_PowerPoint_edit": {
+    "user_confirmed": true,
+    "saved_copy_reopened": true,
+    "original_output_preserved": true,
+    "repair_warning": "not_explicitly_reported",
+    "confirmation_ref": "poc/runs/RUN-PoC02-work-authorized-20261207/manual-review/confirmation.json"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version":"0.1",
+  "confirmed":true,
+  "scope":"synthetic FX02 only, local PoC",
+  "master1_title":"TITLE_LEFT",
+  "master2_title":"TITLE_RIGHT",
+  "confirmation_source":"User replied completion to the directed native-save, image-export and stated 3rd-left/6th-right mapping procedure on 2026-12-07",
+  "verbatim_reply":"完了しました。pngの出力も行っています",
+  "repair_warning":"not_explicitly_reported",
+  "formal_template_specification":"not_approved"
+}

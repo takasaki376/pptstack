@@ -1,0 +1,302 @@
+{
+  "diagrams": [
+    {
+      "id": "D01",
+      "source_key": "diagram-01",
+      "title": "比較表",
+      "family": "table",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "比較軸をそろえれば現行と候補の違いを同じ条件で読める"
+    },
+    {
+      "id": "D02",
+      "source_key": "diagram-02",
+      "title": "As-Is／To-Be",
+      "family": "paired",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "現行と将来を同じ位置で対比すれば変更点を特定できる"
+    },
+    {
+      "id": "D03",
+      "source_key": "diagram-03",
+      "title": "2×2マトリクス",
+      "family": "matrix",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "効果と工数を分けて配置すれば着手すべき領域を判断できる"
+    },
+    {
+      "id": "D04",
+      "source_key": "diagram-04",
+      "title": "メリット／デメリット",
+      "family": "proscons",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "利点と制約を分けて示せば採用条件を偏りなく確認できる"
+    },
+    {
+      "id": "D05",
+      "source_key": "diagram-05",
+      "title": "選択肢比較",
+      "family": "table",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "選択肢を同じ評価項目で並べれば候補間の優劣を比較できる"
+    },
+    {
+      "id": "D06",
+      "source_key": "diagram-06",
+      "title": "スコアカード",
+      "family": "table",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "重みと評点を分けて示せば判断基準を追跡できる"
+    },
+    {
+      "id": "D07",
+      "source_key": "diagram-07",
+      "title": "プロセスフロー",
+      "family": "flow",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "受付から承認までの順序をつなげば次の作業を判断できる"
+    },
+    {
+      "id": "D08",
+      "source_key": "diagram-08",
+      "title": "スイムレーン",
+      "family": "swimlane",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "担当と工程を別の軸に置けば引き渡しの責任を特定できる"
+    },
+    {
+      "id": "D09",
+      "source_key": "diagram-09",
+      "title": "ロードマップ",
+      "family": "roadmap",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "節目を時間軸に配置すれば実施順序と到達点を確認できる"
+    },
+    {
+      "id": "D10",
+      "source_key": "diagram-10",
+      "title": "ガントチャート",
+      "family": "gantt",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "開始と期間をそろえて示せば作業の重なりを確認できる"
+    },
+    {
+      "id": "D11",
+      "source_key": "diagram-11",
+      "title": "サイクル",
+      "family": "cycle",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "確認結果を次の計画へ戻せば反復する関係を追跡できる"
+    },
+    {
+      "id": "D12",
+      "source_key": "diagram-12",
+      "title": "分岐フロー",
+      "family": "branch",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "判断条件を分岐に明示すれば経路を取り違えずに選べる"
+    },
+    {
+      "id": "D13",
+      "source_key": "diagram-13",
+      "title": "ロジックツリー",
+      "family": "tree",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "上位指標を要因へ分解すれば検討すべき枝を特定できる"
+    },
+    {
+      "id": "D14",
+      "source_key": "diagram-14",
+      "title": "ピラミッド",
+      "family": "pyramid",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "目的から実行までを積層すれば施策の位置付けを確認できる"
+    },
+    {
+      "id": "D15",
+      "source_key": "diagram-15",
+      "title": "レイヤー構造",
+      "family": "layers",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "責務を層で分ければ隣接する機能の境界を確認できる"
+    },
+    {
+      "id": "D16",
+      "source_key": "diagram-16",
+      "title": "原因／結果",
+      "family": "causal",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "原因から結果への方向を示せば対処する要因を特定できる"
+    },
+    {
+      "id": "D17",
+      "source_key": "diagram-17",
+      "title": "課題／対策",
+      "family": "paired",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "課題と対応策を一対で結べば対処の抜けを確認できる"
+    },
+    {
+      "id": "D18",
+      "source_key": "diagram-18",
+      "title": "特性要因図",
+      "family": "fishbone",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "原因を分類して結果へ集めれば検討範囲を構造化できる"
+    },
+    {
+      "id": "D19",
+      "source_key": "diagram-19",
+      "title": "NW構成図",
+      "family": "network",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "機器と接続を区別して描けば通信経路を追跡できる"
+    },
+    {
+      "id": "D20",
+      "source_key": "diagram-20",
+      "title": "システム構成図",
+      "family": "system",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "画面と処理と保存先を分ければシステムの責務を確認できる"
+    },
+    {
+      "id": "D21",
+      "source_key": "diagram-21",
+      "title": "データフロー",
+      "family": "dataflow",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "データの向きと受け渡しを示せば更新する主体を特定できる"
+    },
+    {
+      "id": "D22",
+      "source_key": "diagram-22",
+      "title": "組織図",
+      "family": "org",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "上位と下位の関係を結べば担当範囲を確認できる"
+    },
+    {
+      "id": "D23",
+      "source_key": "diagram-23",
+      "title": "関係図",
+      "family": "radial",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "中心と関係先を分けて描けば連携する相手を特定できる"
+    },
+    {
+      "id": "D24",
+      "source_key": "diagram-24",
+      "title": "シーケンス図",
+      "family": "sequence",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "主体と時系列を分けて示せば応答の前後関係を追跡できる"
+    },
+    {
+      "id": "D25",
+      "source_key": "diagram-25",
+      "title": "棒グラフ",
+      "family": "chart",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "同じ尺度の棒を並べれば対象間の数量差を比較できる"
+    },
+    {
+      "id": "D26",
+      "source_key": "diagram-26",
+      "title": "折れ線グラフ",
+      "family": "chart",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "時間順に値をつなげば増減する区間を確認できる"
+    },
+    {
+      "id": "D27",
+      "source_key": "diagram-27",
+      "title": "積み上げグラフ",
+      "family": "chart",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "内訳を積み上げて示せば総量と構成の違いを比較できる"
+    },
+    {
+      "id": "D28",
+      "source_key": "diagram-28",
+      "title": "円／ドーナツグラフ",
+      "family": "chart",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "合計に対する構成を示せば大きな割合を確認できる"
+    },
+    {
+      "id": "D29",
+      "source_key": "diagram-29",
+      "title": "ウォーターフォール",
+      "family": "chart",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "起点から増減を積み上げれば終点に至る寄与を追跡できる"
+    },
+    {
+      "id": "D30",
+      "source_key": "diagram-30",
+      "title": "散布図",
+      "family": "chart",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "二つの数量を座標に置けば値の組み合わせを確認できる"
+    },
+    {
+      "id": "D31",
+      "source_key": "diagram-31",
+      "title": "ヒストグラム",
+      "family": "chart",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "同じ幅の区間で度数を示せば分布の偏りを確認できる"
+    },
+    {
+      "id": "D32",
+      "source_key": "diagram-32",
+      "title": "KPI表示",
+      "family": "kpi",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "値と単位と基準を分けて示せば指標の状態を確認できる"
+    },
+    {
+      "id": "D33",
+      "source_key": "diagram-33",
+      "title": "要点整理",
+      "family": "summary",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "中心となる論点と要点を分ければ結論の根拠を確認できる"
+    },
+    {
+      "id": "D34",
+      "source_key": "diagram-34",
+      "title": "注釈付き図解",
+      "family": "annotated",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "注釈を対象へ結べば注意すべき場所を特定できる"
+    },
+    {
+      "id": "D35",
+      "source_key": "diagram-35",
+      "title": "チェックリスト",
+      "family": "table",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "確認項目と状態を並べれば未確認の作業を特定できる"
+    },
+    {
+      "id": "D36",
+      "source_key": "diagram-36",
+      "title": "用語集",
+      "family": "table",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "用語と定義を一対で示せば解釈の相違を防げる"
+    },
+    {
+      "id": "D37",
+      "source_key": "diagram-37",
+      "title": "FAQ",
+      "family": "table",
+      "kata": "purpose-based structural match; task-defined 37 retained, not replaced by skill catalog",
+      "head": "質問と回答を対で置けば確認したい論点へ到達できる"
+    }
+  ],
+  "source": "docs/requirements/requirements.yaml",
+  "retained_original_count": 37
+}

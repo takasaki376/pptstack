@@ -1,0 +1,2812 @@
+{
+  "observed_at": "2026-12-09T07:41:41.7307214+09:00",
+  "os": "Microsoft Windows NT 10.0.26300.0",
+  "ps_version": "7.6.10",
+  "node": "v24.22.1",
+  "powerpoint_version": "16.0.20625.20174",
+  "powerpoint_sha256": "35AA53DDFB7CC9846A89F649660AB72F1A764949B9A196F877840B7C245D2205",
+  "fonts": [
+    {
+      "Name": "8514fix.fon",
+      "Length": 10976,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.4662309Z"
+    },
+    {
+      "Name": "8514fixe.fon",
+      "Length": 10976,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.5912339Z"
+    },
+    {
+      "Name": "8514fixg.fon",
+      "Length": 11520,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.8568656Z"
+    },
+    {
+      "Name": "8514fixr.fon",
+      "Length": 10976,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.1693661Z"
+    },
+    {
+      "Name": "8514fixt.fon",
+      "Length": 11488,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.2787373Z"
+    },
+    {
+      "Name": "8514oem.fon",
+      "Length": 12288,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.4193591Z"
+    },
+    {
+      "Name": "8514oeme.fon",
+      "Length": 13248,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.7944118Z"
+    },
+    {
+      "Name": "8514oemg.fon",
+      "Length": 12800,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.9349949Z"
+    },
+    {
+      "Name": "8514oemr.fon",
+      "Length": 13200,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.0287378Z"
+    },
+    {
+      "Name": "8514oemt.fon",
+      "Length": 12720,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.1068682Z"
+    },
+    {
+      "Name": "8514sys.fon",
+      "Length": 9280,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.4662309Z"
+    },
+    {
+      "Name": "8514syse.fon",
+      "Length": 9504,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.5912339Z"
+    },
+    {
+      "Name": "8514sysg.fon",
+      "Length": 9856,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.8568656Z"
+    },
+    {
+      "Name": "8514sysr.fon",
+      "Length": 10064,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.1537623Z"
+    },
+    {
+      "Name": "8514syst.fon",
+      "Length": 9792,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.2787373Z"
+    },
+    {
+      "Name": "85775.fon",
+      "Length": 12304,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.1693661Z"
+    },
+    {
+      "Name": "85855.fon",
+      "Length": 12256,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.2787373Z"
+    },
+    {
+      "Name": "85f1255.fon",
+      "Length": 12336,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.4193591Z"
+    },
+    {
+      "Name": "85f1256.fon",
+      "Length": 12384,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.7474951Z"
+    },
+    {
+      "Name": "85f1257.fon",
+      "Length": 10976,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.9349949Z"
+    },
+    {
+      "Name": "85f874.fon",
+      "Length": 12288,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.2787392Z"
+    },
+    {
+      "Name": "85s1255.fon",
+      "Length": 10224,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.4193591Z"
+    },
+    {
+      "Name": "85s1256.fon",
+      "Length": 10608,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.6850116Z"
+    },
+    {
+      "Name": "85s1257.fon",
+      "Length": 9472,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.9349949Z"
+    },
+    {
+      "Name": "85s874.fon",
+      "Length": 10240,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.2787392Z"
+    },
+    {
+      "Name": "AGENCYB.TTF",
+      "Length": 60656,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.2726052Z"
+    },
+    {
+      "Name": "AGENCYR.TTF",
+      "Length": 58920,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.2726052Z"
+    },
+    {
+      "Name": "ALGER.TTF",
+      "Length": 76588,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.2726052Z"
+    },
+    {
+      "Name": "ANTQUAB.TTF",
+      "Length": 151000,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.2883517Z"
+    },
+    {
+      "Name": "ANTQUABI.TTF",
+      "Length": 150416,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.2883517Z"
+    },
+    {
+      "Name": "ANTQUAI.TTF",
+      "Length": 149092,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.2883517Z"
+    },
+    {
+      "Name": "app775.fon",
+      "Length": 35808,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2162164Z"
+    },
+    {
+      "Name": "app850.fon",
+      "Length": 36672,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "app852.fon",
+      "Length": 36656,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5912096Z"
+    },
+    {
+      "Name": "app855.fon",
+      "Length": 37296,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4974605Z"
+    },
+    {
+      "Name": "app857.fon",
+      "Length": 36672,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8724721Z"
+    },
+    {
+      "Name": "app866.fon",
+      "Length": 37472,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2005878Z"
+    },
+    {
+      "Name": "app932.fon",
+      "Length": 80896,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.5131011Z"
+    },
+    {
+      "Name": "app936.fon",
+      "Length": 70000,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8412248Z"
+    },
+    {
+      "Name": "app949.fon",
+      "Length": 80896,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0443582Z"
+    },
+    {
+      "Name": "app950.fon",
+      "Length": 70000,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2787282Z"
+    },
+    {
+      "Name": "arial.ttf",
+      "Length": 1045956,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5400257Z"
+    },
+    {
+      "Name": "arialbd.ttf",
+      "Length": 990008,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5400257Z"
+    },
+    {
+      "Name": "arialbi.ttf",
+      "Length": 725204,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5400257Z"
+    },
+    {
+      "Name": "ariali.ttf",
+      "Length": 721916,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5400257Z"
+    },
+    {
+      "Name": "ARIALN.TTF",
+      "Length": 175956,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.2883517Z"
+    },
+    {
+      "Name": "ARIALNB.TTF",
+      "Length": 180740,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3044259Z"
+    },
+    {
+      "Name": "ARIALNBI.TTF",
+      "Length": 180084,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3044259Z"
+    },
+    {
+      "Name": "ARIALNI.TTF",
+      "Length": 181124,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3044259Z"
+    },
+    {
+      "Name": "ariblk.ttf",
+      "Length": 167592,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.3565843Z"
+    },
+    {
+      "Name": "ARLRDBD.TTF",
+      "Length": 45260,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3044259Z"
+    },
+    {
+      "Name": "bahnschrift.ttf",
+      "Length": 361564,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.3722089Z"
+    },
+    {
+      "Name": "BASKVILL.TTF",
+      "Length": 54976,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.320206Z"
+    },
+    {
+      "Name": "BAUHS93.TTF",
+      "Length": 47644,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.320206Z"
+    },
+    {
+      "Name": "BELL.TTF",
+      "Length": 84840,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.320206Z"
+    },
+    {
+      "Name": "BELLB.TTF",
+      "Length": 82580,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.320206Z"
+    },
+    {
+      "Name": "BELLI.TTF",
+      "Length": 82192,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.320206Z"
+    },
+    {
+      "Name": "BERNHC.TTF",
+      "Length": 70656,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3360523Z"
+    },
+    {
+      "Name": "BIZ-UDGothicB.ttc",
+      "Length": 4998076,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.757677Z"
+    },
+    {
+      "Name": "BIZ-UDGothicR.ttc",
+      "Length": 5027432,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7341999Z"
+    },
+    {
+      "Name": "BIZ-UDMinchoM.ttc",
+      "Length": 6507548,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7528127Z"
+    },
+    {
+      "Name": "BKANT.TTF",
+      "Length": 155528,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3360523Z"
+    },
+    {
+      "Name": "BOD_B.TTF",
+      "Length": 74440,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3360523Z"
+    },
+    {
+      "Name": "BOD_BI.TTF",
+      "Length": 85308,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3360523Z"
+    },
+    {
+      "Name": "BOD_BLAI.TTF",
+      "Length": 83816,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3518517Z"
+    },
+    {
+      "Name": "BOD_BLAR.TTF",
+      "Length": 73616,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3518517Z"
+    },
+    {
+      "Name": "BOD_CB.TTF",
+      "Length": 74092,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3518517Z"
+    },
+    {
+      "Name": "BOD_CBI.TTF",
+      "Length": 81072,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3620277Z"
+    },
+    {
+      "Name": "BOD_CI.TTF",
+      "Length": 80536,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3620277Z"
+    },
+    {
+      "Name": "BOD_CR.TTF",
+      "Length": 80580,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3676488Z"
+    },
+    {
+      "Name": "BOD_I.TTF",
+      "Length": 89940,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3676488Z"
+    },
+    {
+      "Name": "BOD_PSTC.TTF",
+      "Length": 91592,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3676488Z"
+    },
+    {
+      "Name": "BOD_R.TTF",
+      "Length": 77884,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3676488Z"
+    },
+    {
+      "Name": "BOOKOS.TTF",
+      "Length": 160940,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3833918Z"
+    },
+    {
+      "Name": "BOOKOSB.TTF",
+      "Length": 154576,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3833918Z"
+    },
+    {
+      "Name": "BOOKOSBI.TTF",
+      "Length": 162460,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3833918Z"
+    },
+    {
+      "Name": "BOOKOSI.TTF",
+      "Length": 161020,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3992374Z"
+    },
+    {
+      "Name": "BRADHITC.TTF",
+      "Length": 105296,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3992374Z"
+    },
+    {
+      "Name": "BRITANIC.TTF",
+      "Length": 40728,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3992374Z"
+    },
+    {
+      "Name": "BRLNSB.TTF",
+      "Length": 96880,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3992374Z"
+    },
+    {
+      "Name": "BRLNSDB.TTF",
+      "Length": 96852,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.3992374Z"
+    },
+    {
+      "Name": "BRLNSR.TTF",
+      "Length": 97284,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4150221Z"
+    },
+    {
+      "Name": "BROADW.TTF",
+      "Length": 60372,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4150221Z"
+    },
+    {
+      "Name": "BRUSHSCI.TTF",
+      "Length": 53456,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4150221Z"
+    },
+    {
+      "Name": "BSSYM7.TTF",
+      "Length": 54412,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4150221Z"
+    },
+    {
+      "Name": "c8514fix.fon",
+      "Length": 10992,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2473922Z"
+    },
+    {
+      "Name": "c8514oem.fon",
+      "Length": 13552,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3566201Z"
+    },
+    {
+      "Name": "c8514sys.fon",
+      "Length": 17760,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2630167Z"
+    },
+    {
+      "Name": "calibri.ttf",
+      "Length": 1650632,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7509715Z"
+    },
+    {
+      "Name": "calibrib.ttf",
+      "Length": 1615616,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7546265Z"
+    },
+    {
+      "Name": "calibrii.ttf",
+      "Length": 1202512,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.748936Z"
+    },
+    {
+      "Name": "calibril.ttf",
+      "Length": 1441448,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7561677Z"
+    },
+    {
+      "Name": "calibrili.ttf",
+      "Length": 1065868,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.748936Z"
+    },
+    {
+      "Name": "calibriz.ttf",
+      "Length": 1163904,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7454524Z"
+    },
+    {
+      "Name": "CALIFB.TTF",
+      "Length": 80620,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4308609Z"
+    },
+    {
+      "Name": "CALIFI.TTF",
+      "Length": 98748,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4308609Z"
+    },
+    {
+      "Name": "CALIFR.TTF",
+      "Length": 105300,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4308609Z"
+    },
+    {
+      "Name": "CALIST.TTF",
+      "Length": 80148,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4308609Z"
+    },
+    {
+      "Name": "CALISTB.TTF",
+      "Length": 85080,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4465933Z"
+    },
+    {
+      "Name": "CALISTBI.TTF",
+      "Length": 84960,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4465933Z"
+    },
+    {
+      "Name": "CALISTI.TTF",
+      "Length": 59372,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4465933Z"
+    },
+    {
+      "Name": "cambria.ttc",
+      "Length": 1792664,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.3722089Z"
+    },
+    {
+      "Name": "cambriab.ttf",
+      "Length": 841440,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2161518Z"
+    },
+    {
+      "Name": "cambriai.ttf",
+      "Length": 892620,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.1534761Z"
+    },
+    {
+      "Name": "cambriaz.ttf",
+      "Length": 856672,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "Candara.ttf",
+      "Length": 242012,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.1534761Z"
+    },
+    {
+      "Name": "Candarab.ttf",
+      "Length": 250772,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4974345Z"
+    },
+    {
+      "Name": "Candarai.ttf",
+      "Length": 251156,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2161518Z"
+    },
+    {
+      "Name": "Candaral.ttf",
+      "Length": 252124,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4974677Z"
+    },
+    {
+      "Name": "Candarali.ttf",
+      "Length": 189388,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5912096Z"
+    },
+    {
+      "Name": "Candaraz.ttf",
+      "Length": 254676,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2162164Z"
+    },
+    {
+      "Name": "CASTELAR.TTF",
+      "Length": 48252,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4465933Z"
+    },
+    {
+      "Name": "CENSCBK.TTF",
+      "Length": 162380,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4622879Z"
+    },
+    {
+      "Name": "CENTAUR.TTF",
+      "Length": 82760,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4622879Z"
+    },
+    {
+      "Name": "CENTURY.TTF",
+      "Length": 165248,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4622879Z"
+    },
+    {
+      "Name": "cga40737.fon",
+      "Length": 7216,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6693491Z"
+    },
+    {
+      "Name": "cga40850.fon",
+      "Length": 6352,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8568495Z"
+    },
+    {
+      "Name": "cga40852.fon",
+      "Length": 6672,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.0287377Z"
+    },
+    {
+      "Name": "cga40857.fon",
+      "Length": 6672,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.3412368Z"
+    },
+    {
+      "Name": "cga40866.fon",
+      "Length": 7232,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.4818622Z"
+    },
+    {
+      "Name": "cga40869.fon",
+      "Length": 7216,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.6068566Z"
+    },
+    {
+      "Name": "cga40woa.fon",
+      "Length": 6336,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.4974821Z"
+    },
+    {
+      "Name": "cga80737.fon",
+      "Length": 5168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.1850354Z"
+    },
+    {
+      "Name": "cga80850.fon",
+      "Length": 4320,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.2943646Z"
+    },
+    {
+      "Name": "cga80852.fon",
+      "Length": 5200,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.4349994Z"
+    },
+    {
+      "Name": "cga80857.fon",
+      "Length": 4640,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.8568965Z"
+    },
+    {
+      "Name": "cga80866.fon",
+      "Length": 5168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:49.9506109Z"
+    },
+    {
+      "Name": "cga80869.fon",
+      "Length": 5168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.0287378Z"
+    },
+    {
+      "Name": "cga80woa.fon",
+      "Length": 4304,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.8724762Z"
+    },
+    {
+      "Name": "CHILLER.TTF",
+      "Length": 96452,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4622879Z"
+    },
+    {
+      "Name": "COLONNA.TTF",
+      "Length": 54952,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4780969Z"
+    },
+    {
+      "Name": "comic.ttf",
+      "Length": 272612,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.3878323Z"
+    },
+    {
+      "Name": "comicbd.ttf",
+      "Length": 255972,
+      "LastWriteTimeUtc": "2024-04-01T07:22:32.7942932Z"
+    },
+    {
+      "Name": "comici.ttf",
+      "Length": 255796,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4193151Z"
+    },
+    {
+      "Name": "comicz.ttf",
+      "Length": 253232,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.169336Z"
+    },
+    {
+      "Name": "consola.ttf",
+      "Length": 453088,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7383488Z"
+    },
+    {
+      "Name": "consolab.ttf",
+      "Length": 391756,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7291796Z"
+    },
+    {
+      "Name": "consolai.ttf",
+      "Length": 461496,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7323426Z"
+    },
+    {
+      "Name": "consolaz.ttf",
+      "Length": 401732,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.757677Z"
+    },
+    {
+      "Name": "constan.ttf",
+      "Length": 448376,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.1534761Z"
+    },
+    {
+      "Name": "constanb.ttf",
+      "Length": 451824,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "constani.ttf",
+      "Length": 448748,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2161518Z"
+    },
+    {
+      "Name": "constanz.ttf",
+      "Length": 455564,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "COOPBL.TTF",
+      "Length": 80388,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4780969Z"
+    },
+    {
+      "Name": "COPRGTB.TTF",
+      "Length": 61552,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4780969Z"
+    },
+    {
+      "Name": "COPRGTL.TTF",
+      "Length": 62716,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4780969Z"
+    },
+    {
+      "Name": "corbel.ttf",
+      "Length": 277168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.1692059Z"
+    },
+    {
+      "Name": "corbelb.ttf",
+      "Length": 290908,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "corbeli.ttf",
+      "Length": 284690,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2161518Z"
+    },
+    {
+      "Name": "corbell.ttf",
+      "Length": 172256,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "corbelli.ttf",
+      "Length": 169228,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5912096Z"
+    },
+    {
+      "Name": "corbelz.ttf",
+      "Length": 294692,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "coue1255.fon",
+      "Length": 26432,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5912096Z"
+    },
+    {
+      "Name": "coue1256.fon",
+      "Length": 26544,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4974605Z"
+    },
+    {
+      "Name": "coue1257.fon",
+      "Length": 23440,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8724721Z"
+    },
+    {
+      "Name": "couf1255.fon",
+      "Length": 35888,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.5131053Z"
+    },
+    {
+      "Name": "couf1256.fon",
+      "Length": 36032,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6849786Z"
+    },
+    {
+      "Name": "couf1257.fon",
+      "Length": 31760,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8724775Z"
+    },
+    {
+      "Name": "cour.ttf",
+      "Length": 817164,
+      "LastWriteTimeUtc": "2026-05-12T22:29:08.6214602Z"
+    },
+    {
+      "Name": "courbd.ttf",
+      "Length": 818292,
+      "LastWriteTimeUtc": "2026-05-12T22:29:08.6393302Z"
+    },
+    {
+      "Name": "courbi.ttf",
+      "Length": 593192,
+      "LastWriteTimeUtc": "2026-05-12T22:29:08.6174248Z"
+    },
+    {
+      "Name": "coure.fon",
+      "Length": 23408,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "couree.fon",
+      "Length": 23440,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2473922Z"
+    },
+    {
+      "Name": "coureg.fon",
+      "Length": 25024,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "courer.fon",
+      "Length": 23440,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2162164Z"
+    },
+    {
+      "Name": "couret.fon",
+      "Length": 25024,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "courf.fon",
+      "Length": 31712,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2005878Z"
+    },
+    {
+      "Name": "courfe.fon",
+      "Length": 31776,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.497466Z"
+    },
+    {
+      "Name": "courfg.fon",
+      "Length": 33344,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8255875Z"
+    },
+    {
+      "Name": "courfr.fon",
+      "Length": 31808,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0443582Z"
+    },
+    {
+      "Name": "courft.fon",
+      "Length": 33360,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2943461Z"
+    },
+    {
+      "Name": "couri.ttf",
+      "Length": 682968,
+      "LastWriteTimeUtc": "2026-05-12T22:29:08.6511628Z"
+    },
+    {
+      "Name": "CURLZ___.TTF",
+      "Length": 69480,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.4780969Z"
+    },
+    {
+      "Name": "cvgafix.fon",
+      "Length": 5600,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "cvgasys.fon",
+      "Length": 12896,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3409714Z"
+    },
+    {
+      "Name": "desktop.ini",
+      "Length": 65,
+      "LastWriteTimeUtc": "2024-04-01T07:24:04.2618529Z"
+    },
+    {
+      "Name": "dos737.fon",
+      "Length": 36336,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2630167Z"
+    },
+    {
+      "Name": "dos869.fon",
+      "Length": 36816,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "dosapp.fon",
+      "Length": 36656,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3409714Z"
+    },
+    {
+      "Name": "DUBAI-BOLD.TTF",
+      "Length": 179268,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5179736Z"
+    },
+    {
+      "Name": "DUBAI-LIGHT.TTF",
+      "Length": 179648,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5219849Z"
+    },
+    {
+      "Name": "DUBAI-MEDIUM.TTF",
+      "Length": 179432,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5277484Z"
+    },
+    {
+      "Name": "DUBAI-REGULAR.TTF",
+      "Length": 181484,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5317596Z"
+    },
+    {
+      "Name": "ebrima.ttf",
+      "Length": 1022716,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3452866Z"
+    },
+    {
+      "Name": "ebrimabd.ttf",
+      "Length": 1100372,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3605977Z"
+    },
+    {
+      "Name": "ega40737.fon",
+      "Length": 9248,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.1849915Z"
+    },
+    {
+      "Name": "ega40850.fon",
+      "Length": 8384,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.2631115Z"
+    },
+    {
+      "Name": "ega40852.fon",
+      "Length": 8368,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.3256121Z"
+    },
+    {
+      "Name": "ega40857.fon",
+      "Length": 8704,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.3881097Z"
+    },
+    {
+      "Name": "ega40866.fon",
+      "Length": 9232,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.622486Z"
+    },
+    {
+      "Name": "ega40869.fon",
+      "Length": 9248,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.6850113Z"
+    },
+    {
+      "Name": "ega40woa.fon",
+      "Length": 8368,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.1068682Z"
+    },
+    {
+      "Name": "ega80737.fon",
+      "Length": 6192,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.7787609Z"
+    },
+    {
+      "Name": "ega80850.fon",
+      "Length": 5328,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.8412401Z"
+    },
+    {
+      "Name": "ega80852.fon",
+      "Length": 5344,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.8881244Z"
+    },
+    {
+      "Name": "ega80857.fon",
+      "Length": 5648,
+      "LastWriteTimeUtc": "2024-04-01T07:22:51.0287427Z"
+    },
+    {
+      "Name": "ega80866.fon",
+      "Length": 5280,
+      "LastWriteTimeUtc": "2024-04-01T07:22:51.138112Z"
+    },
+    {
+      "Name": "ega80869.fon",
+      "Length": 6192,
+      "LastWriteTimeUtc": "2024-04-01T07:22:51.200623Z"
+    },
+    {
+      "Name": "ega80woa.fon",
+      "Length": 5312,
+      "LastWriteTimeUtc": "2024-04-01T07:22:50.7318697Z"
+    },
+    {
+      "Name": "ELEPHNT.TTF",
+      "Length": 51652,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5357727Z"
+    },
+    {
+      "Name": "ELEPHNTI.TTF",
+      "Length": 54324,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5397869Z"
+    },
+    {
+      "Name": "ENGR.TTF",
+      "Length": 49768,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5415363Z"
+    },
+    {
+      "Name": "ERASBD.TTF",
+      "Length": 57508,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5455492Z"
+    },
+    {
+      "Name": "ERASDEMI.TTF",
+      "Length": 59996,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5495637Z"
+    },
+    {
+      "Name": "ERASLGHT.TTF",
+      "Length": 68656,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5535769Z"
+    },
+    {
+      "Name": "ERASMD.TTF",
+      "Length": 60772,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5573339Z"
+    },
+    {
+      "Name": "FELIXTI.TTF",
+      "Length": 45952,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5623597Z"
+    },
+    {
+      "Name": "FORTE.TTF",
+      "Length": 61776,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5623597Z"
+    },
+    {
+      "Name": "FRABK.TTF",
+      "Length": 152700,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5686435Z"
+    },
+    {
+      "Name": "FRABKIT.TTF",
+      "Length": 169620,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5746655Z"
+    },
+    {
+      "Name": "FRADM.TTF",
+      "Length": 142932,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5786792Z"
+    },
+    {
+      "Name": "FRADMCN.TTF",
+      "Length": 116940,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5826918Z"
+    },
+    {
+      "Name": "FRADMIT.TTF",
+      "Length": 135904,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5867043Z"
+    },
+    {
+      "Name": "FRAHV.TTF",
+      "Length": 139400,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5884524Z"
+    },
+    {
+      "Name": "FRAHVIT.TTF",
+      "Length": 152700,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5884524Z"
+    },
+    {
+      "Name": "framd.ttf",
+      "Length": 133632,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.1692059Z"
+    },
+    {
+      "Name": "FRAMDCN.TTF",
+      "Length": 132516,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.5979349Z"
+    },
+    {
+      "Name": "framdit.ttf",
+      "Length": 148728,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2161518Z"
+    },
+    {
+      "Name": "FREESCPT.TTF",
+      "Length": 69876,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6019466Z"
+    },
+    {
+      "Name": "FRSCRIPT.TTF",
+      "Length": 58580,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6059589Z"
+    },
+    {
+      "Name": "FTLTLT.TTF",
+      "Length": 83580,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6079652Z"
+    },
+    {
+      "Name": "Gabriola.ttf",
+      "Length": 1806004,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.1692059Z"
+    },
+    {
+      "Name": "gadugi.ttf",
+      "Length": 242684,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.4190974Z"
+    },
+    {
+      "Name": "gadugib.ttf",
+      "Length": 249236,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.1847261Z"
+    },
+    {
+      "Name": "GARA.TTF",
+      "Length": 198072,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.63567Z"
+    },
+    {
+      "Name": "GARABD.TTF",
+      "Length": 199772,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.63567Z"
+    },
+    {
+      "Name": "GARAIT.TTF",
+      "Length": 189464,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.63567Z"
+    },
+    {
+      "Name": "georgia.ttf",
+      "Length": 219712,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.4190974Z"
+    },
+    {
+      "Name": "georgiab.ttf",
+      "Length": 207476,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4193151Z"
+    },
+    {
+      "Name": "georgiai.ttf",
+      "Length": 208444,
+      "LastWriteTimeUtc": "2024-04-01T07:22:32.8098917Z"
+    },
+    {
+      "Name": "georgiaz.ttf",
+      "Length": 211780,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.1537156Z"
+    },
+    {
+      "Name": "GIGI.TTF",
+      "Length": 142072,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6514443Z"
+    },
+    {
+      "Name": "GIL_____.TTF",
+      "Length": 67416,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6672064Z"
+    },
+    {
+      "Name": "GILB____.TTF",
+      "Length": 68304,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6514443Z"
+    },
+    {
+      "Name": "GILBI___.TTF",
+      "Length": 71496,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6514443Z"
+    },
+    {
+      "Name": "GILC____.TTF",
+      "Length": 60320,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6626111Z"
+    },
+    {
+      "Name": "GILI____.TTF",
+      "Length": 69436,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6672064Z"
+    },
+    {
+      "Name": "GILLUBCD.TTF",
+      "Length": 72408,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6672064Z"
+    },
+    {
+      "Name": "GILSANUB.TTF",
+      "Length": 73136,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6672064Z"
+    },
+    {
+      "Name": "GLECB.TTF",
+      "Length": 72676,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6829698Z"
+    },
+    {
+      "Name": "GlobalMonospace.CompositeFont",
+      "Length": 26040,
+      "LastWriteTimeUtc": "2024-08-22T20:13:34.9709808Z"
+    },
+    {
+      "Name": "GlobalSansSerif.CompositeFont",
+      "Length": 26489,
+      "LastWriteTimeUtc": "2024-08-22T20:13:34.9709808Z"
+    },
+    {
+      "Name": "GlobalSerif.CompositeFont",
+      "Length": 29779,
+      "LastWriteTimeUtc": "2024-08-22T20:13:34.9709808Z"
+    },
+    {
+      "Name": "GlobalUserInterface.CompositeFont",
+      "Length": 43318,
+      "LastWriteTimeUtc": "2024-08-22T20:13:34.9727201Z"
+    },
+    {
+      "Name": "GLSNECB.TTF",
+      "Length": 84668,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6829698Z"
+    },
+    {
+      "Name": "GOTHIC.TTF",
+      "Length": 137568,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6829698Z"
+    },
+    {
+      "Name": "GOTHICB.TTF",
+      "Length": 129676,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6829698Z"
+    },
+    {
+      "Name": "GOTHICBI.TTF",
+      "Length": 139084,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6991738Z"
+    },
+    {
+      "Name": "GOTHICI.TTF",
+      "Length": 148520,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6991738Z"
+    },
+    {
+      "Name": "GOUDOS.TTF",
+      "Length": 81376,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.6991738Z"
+    },
+    {
+      "Name": "GOUDOSB.TTF",
+      "Length": 82796,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.715164Z"
+    },
+    {
+      "Name": "GOUDOSI.TTF",
+      "Length": 80280,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.715164Z"
+    },
+    {
+      "Name": "GOUDYSTO.TTF",
+      "Length": 55956,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.715164Z"
+    },
+    {
+      "Name": "h8514fix.fon",
+      "Length": 11056,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "h8514oem.fon",
+      "Length": 12400,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2630167Z"
+    },
+    {
+      "Name": "h8514sys.fon",
+      "Length": 10032,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "HARLOWSI.TTF",
+      "Length": 56596,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.715164Z"
+    },
+    {
+      "Name": "HARNGTON.TTF",
+      "Length": 70440,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7309161Z"
+    },
+    {
+      "Name": "HATTEN.TTF",
+      "Length": 108664,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7309161Z"
+    },
+    {
+      "Name": "HGRGE.TTC",
+      "Length": 3881260,
+      "LastWriteTimeUtc": "2026-01-26T15:11:46.6460478Z"
+    },
+    {
+      "Name": "HGRGM.TTC",
+      "Length": 2877656,
+      "LastWriteTimeUtc": "2026-01-26T15:11:46.6774783Z"
+    },
+    {
+      "Name": "HGRGY.TTC",
+      "Length": 4594440,
+      "LastWriteTimeUtc": "2026-01-26T15:11:46.7469234Z"
+    },
+    {
+      "Name": "HGRKK.TTC",
+      "Length": 4767056,
+      "LastWriteTimeUtc": "2026-01-26T15:11:46.820739Z"
+    },
+    {
+      "Name": "HGRMB.TTC",
+      "Length": 3735300,
+      "LastWriteTimeUtc": "2026-01-26T15:11:46.8600679Z"
+    },
+    {
+      "Name": "HGRME.TTC",
+      "Length": 7111816,
+      "LastWriteTimeUtc": "2026-01-26T15:11:46.9378637Z"
+    },
+    {
+      "Name": "HGRPP1.TTC",
+      "Length": 3697000,
+      "LastWriteTimeUtc": "2026-01-26T15:11:46.9779727Z"
+    },
+    {
+      "Name": "HGRPRE.TTC",
+      "Length": 2725484,
+      "LastWriteTimeUtc": "2026-01-26T15:11:47.0113099Z"
+    },
+    {
+      "Name": "HGRSGU.TTC",
+      "Length": 3387668,
+      "LastWriteTimeUtc": "2026-01-26T15:11:47.0453263Z"
+    },
+    {
+      "Name": "HGRSKP.TTF",
+      "Length": 4204448,
+      "LastWriteTimeUtc": "2026-01-26T15:11:47.0963895Z"
+    },
+    {
+      "Name": "HGRSMP.TTF",
+      "Length": 6877252,
+      "LastWriteTimeUtc": "2026-01-26T15:11:47.1922494Z"
+    },
+    {
+      "Name": "himalaya.ttf",
+      "Length": 572776,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.450333Z"
+    },
+    {
+      "Name": "HTOWERT.TTF",
+      "Length": 92736,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7309161Z"
+    },
+    {
+      "Name": "HTOWERTI.TTF",
+      "Length": 74712,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7309161Z"
+    },
+    {
+      "Name": "hvgafix.fon",
+      "Length": 5680,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "hvgasys.fon",
+      "Length": 6512,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "impact.ttf",
+      "Length": 206784,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.5909705Z"
+    },
+    {
+      "Name": "IMPRISHA.TTF",
+      "Length": 60488,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7468409Z"
+    },
+    {
+      "Name": "INFROMAN.TTF",
+      "Length": 74968,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7468409Z"
+    },
+    {
+      "Name": "Inkfree.ttf",
+      "Length": 198972,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.4347086Z"
+    },
+    {
+      "Name": "ITCBLKAD.TTF",
+      "Length": 132372,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7468409Z"
+    },
+    {
+      "Name": "ITCEDSCR.TTF",
+      "Length": 64056,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7468409Z"
+    },
+    {
+      "Name": "ITCKRIST.TTF",
+      "Length": 59712,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7629959Z"
+    },
+    {
+      "Name": "j8514fix.fon",
+      "Length": 12896,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5755886Z"
+    },
+    {
+      "Name": "j8514oem.fon",
+      "Length": 14432,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "j8514sys.fon",
+      "Length": 10656,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5755886Z"
+    },
+    {
+      "Name": "javatext.ttf",
+      "Length": 305448,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.450333Z"
+    },
+    {
+      "Name": "JOKERMAN.TTF",
+      "Length": 69752,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7629959Z"
+    },
+    {
+      "Name": "jsmalle.fon",
+      "Length": 41584,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "jsmallf.fon",
+      "Length": 38480,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2473922Z"
+    },
+    {
+      "Name": "JUICE___.TTF",
+      "Length": 62884,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7629959Z"
+    },
+    {
+      "Name": "jvgafix.fon",
+      "Length": 6528,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "jvgasys.fon",
+      "Length": 7728,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "KUNSTLER.TTF",
+      "Length": 63392,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7629959Z"
+    },
+    {
+      "Name": "l_10646.ttf",
+      "Length": 309516,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.2784771Z"
+    },
+    {
+      "Name": "LATINWD.TTF",
+      "Length": 44824,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7819508Z"
+    },
+    {
+      "Name": "LBRITE.TTF",
+      "Length": 70748,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7844718Z"
+    },
+    {
+      "Name": "LBRITED.TTF",
+      "Length": 66724,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7884898Z"
+    },
+    {
+      "Name": "LBRITEDI.TTF",
+      "Length": 71456,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7884898Z"
+    },
+    {
+      "Name": "LBRITEI.TTF",
+      "Length": 71000,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7951281Z"
+    },
+    {
+      "Name": "LCALLIG.TTF",
+      "Length": 55464,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7951281Z"
+    },
+    {
+      "Name": "LeelaUIb.ttf",
+      "Length": 324708,
+      "LastWriteTimeUtc": "2026-05-12T22:29:08.6471329Z"
+    },
+    {
+      "Name": "LEELAWAD.TTF",
+      "Length": 94064,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.7951281Z"
+    },
+    {
+      "Name": "LEELAWDB.TTF",
+      "Length": 93836,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8113641Z"
+    },
+    {
+      "Name": "LeelawUI.ttf",
+      "Length": 390004,
+      "LastWriteTimeUtc": "2026-05-12T22:29:08.6431001Z"
+    },
+    {
+      "Name": "LeelUIsl.ttf",
+      "Length": 382988,
+      "LastWriteTimeUtc": "2026-05-12T22:29:08.6373179Z"
+    },
+    {
+      "Name": "LFAX.TTF",
+      "Length": 61912,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8113641Z"
+    },
+    {
+      "Name": "LFAXD.TTF",
+      "Length": 62100,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8113641Z"
+    },
+    {
+      "Name": "LFAXDI.TTF",
+      "Length": 71472,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8113641Z"
+    },
+    {
+      "Name": "LFAXI.TTF",
+      "Length": 67420,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8272018Z"
+    },
+    {
+      "Name": "LHANDW.TTF",
+      "Length": 62484,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8272018Z"
+    },
+    {
+      "Name": "LSANS.TTF",
+      "Length": 64608,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8272018Z"
+    },
+    {
+      "Name": "LSANSD.TTF",
+      "Length": 59976,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8272018Z"
+    },
+    {
+      "Name": "LSANSDI.TTF",
+      "Length": 66320,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8429534Z"
+    },
+    {
+      "Name": "LSANSI.TTF",
+      "Length": 65412,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8429534Z"
+    },
+    {
+      "Name": "LTYPE.TTF",
+      "Length": 55984,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8429534Z"
+    },
+    {
+      "Name": "LTYPEB.TTF",
+      "Length": 52868,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8429534Z"
+    },
+    {
+      "Name": "LTYPEBO.TTF",
+      "Length": 54620,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8429534Z"
+    },
+    {
+      "Name": "LTYPEO.TTF",
+      "Length": 65412,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8606645Z"
+    },
+    {
+      "Name": "lucon.ttf",
+      "Length": 111108,
+      "LastWriteTimeUtc": "2024-04-01T07:22:14.6847682Z"
+    },
+    {
+      "Name": "MAGNETOB.TTF",
+      "Length": 65284,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8631722Z"
+    },
+    {
+      "Name": "MAIAN.TTF",
+      "Length": 61384,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8671873Z"
+    },
+    {
+      "Name": "malgun.ttf",
+      "Length": 13459196,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.5753396Z"
+    },
+    {
+      "Name": "malgunbd.ttf",
+      "Length": 12600392,
+      "LastWriteTimeUtc": "2024-04-01T07:22:16.0910239Z"
+    },
+    {
+      "Name": "malgunsl.ttf",
+      "Length": 5085196,
+      "LastWriteTimeUtc": "2024-04-01T07:22:16.0910239Z"
+    },
+    {
+      "Name": "marlett.ttf",
+      "Length": 27724,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.2940931Z"
+    },
+    {
+      "Name": "MATURASC.TTF",
+      "Length": 51296,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8712019Z"
+    },
+    {
+      "Name": "meiryo.ttc",
+      "Length": 9527428,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    },
+    {
+      "Name": "meiryob.ttc",
+      "Length": 9743924,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    },
+    {
+      "Name": "micross.ttf",
+      "Length": 857472,
+      "LastWriteTimeUtc": "2026-02-11T04:10:04.7697111Z"
+    },
+    {
+      "Name": "mingliub.ttc",
+      "Length": 37112128,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.559742Z"
+    },
+    {
+      "Name": "MISTRAL.TTF",
+      "Length": 191716,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8747138Z"
+    },
+    {
+      "Name": "mmrtext.ttf",
+      "Length": 336912,
+      "LastWriteTimeUtc": "2026-08-13T03:40:38.8629575Z"
+    },
+    {
+      "Name": "mmrtextb.ttf",
+      "Length": 318804,
+      "LastWriteTimeUtc": "2026-08-13T03:40:38.8629575Z"
+    },
+    {
+      "Name": "MOD20.TTF",
+      "Length": 62612,
+      "LastWriteTimeUtc": "2026-01-26T15:10:32.8787278Z"
+    },
+    {
+      "Name": "modern.fon",
+      "Length": 8704,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "monbaiti.ttf",
+      "Length": 579752,
+      "LastWriteTimeUtc": "2026-08-13T03:40:38.8060065Z"
+    },
+    {
+      "Name": "msgothic.ttc",
+      "Length": 8990160,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3409714Z"
+    },
+    {
+      "Name": "msjh.ttc",
+      "Length": 21404172,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.4815794Z"
+    },
+    {
+      "Name": "msjhbd.ttc",
+      "Length": 14441188,
+      "LastWriteTimeUtc": "2024-04-01T07:22:16.0129641Z"
+    },
+    {
+      "Name": "msjhl.ttc",
+      "Length": 12877764,
+      "LastWriteTimeUtc": "2024-04-01T07:22:16.0129641Z"
+    },
+    {
+      "Name": "msmincho.ttc",
+      "Length": 10091072,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    },
+    {
+      "Name": "MSUIGHUB.TTF",
+      "Length": 247348,
+      "LastWriteTimeUtc": "2026-01-26T15:10:34.2516042Z"
+    },
+    {
+      "Name": "MSUIGHUR.TTF",
+      "Length": 222632,
+      "LastWriteTimeUtc": "2026-01-26T15:10:34.2516042Z"
+    },
+    {
+      "Name": "msyh.ttc",
+      "Length": 19704352,
+      "LastWriteTimeUtc": "2025-07-23T04:48:21.773361Z"
+    },
+    {
+      "Name": "msyhbd.ttc",
+      "Length": 16883552,
+      "LastWriteTimeUtc": "2025-07-23T04:48:21.7199803Z"
+    },
+    {
+      "Name": "msyhl.ttc",
+      "Length": 12189612,
+      "LastWriteTimeUtc": "2025-07-23T04:48:21.4920736Z"
+    },
+    {
+      "Name": "msyi.ttf",
+      "Length": 301180,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.934709Z"
+    },
+    {
+      "Name": "MTCORSVA.TTF",
+      "Length": 157360,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6321269Z"
+    },
+    {
+      "Name": "MTEXTRA.TTF",
+      "Length": 9024,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6361446Z"
+    },
+    {
+      "Name": "mvboli.ttf",
+      "Length": 79320,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.4972246Z"
+    },
+    {
+      "Name": "NIAGENG.TTF",
+      "Length": 95904,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6401578Z"
+    },
+    {
+      "Name": "NIAGSOL.TTF",
+      "Length": 74012,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6441701Z"
+    },
+    {
+      "Name": "Nirmala.ttc",
+      "Length": 5304988,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.7159565Z"
+    },
+    {
+      "Name": "NotoSansJP-VF.ttf",
+      "Length": 9590844,
+      "LastWriteTimeUtc": "2025-07-23T04:48:21.2920289Z"
+    },
+    {
+      "Name": "NotoSerifJP-VF.ttf",
+      "Length": 13577804,
+      "LastWriteTimeUtc": "2025-07-23T04:48:21.4833718Z"
+    },
+    {
+      "Name": "ntailu.ttf",
+      "Length": 74464,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.5128441Z"
+    },
+    {
+      "Name": "ntailub.ttf",
+      "Length": 67168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.2940931Z"
+    },
+    {
+      "Name": "OCRAEXT.TTF",
+      "Length": 55400,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6777177Z"
+    },
+    {
+      "Name": "OCRB.TTF",
+      "Length": 49932,
+      "LastWriteTimeUtc": "2026-01-26T15:11:47.1922494Z"
+    },
+    {
+      "Name": "OLDENGL.TTF",
+      "Length": 93068,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6777177Z"
+    },
+    {
+      "Name": "ONYX.TTF",
+      "Length": 81044,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6873911Z"
+    },
+    {
+      "Name": "OUTLOOK.TTF",
+      "Length": 17672,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6936923Z"
+    },
+    {
+      "Name": "pala.ttf",
+      "Length": 472284,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3097159Z"
+    },
+    {
+      "Name": "palab.ttf",
+      "Length": 419932,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "palabi.ttf",
+      "Length": 335292,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "palai.ttf",
+      "Length": 413708,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2473922Z"
+    },
+    {
+      "Name": "PALSCRI.TTF",
+      "Length": 51404,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6936923Z"
+    },
+    {
+      "Name": "PAPYRUS.TTF",
+      "Length": 163476,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6936923Z"
+    },
+    {
+      "Name": "PARCHM.TTF",
+      "Length": 151256,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.6936923Z"
+    },
+    {
+      "Name": "PER_____.TTF",
+      "Length": 60216,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7254266Z"
+    },
+    {
+      "Name": "PERB____.TTF",
+      "Length": 58512,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7143469Z"
+    },
+    {
+      "Name": "PERBI___.TTF",
+      "Length": 75620,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7107816Z"
+    },
+    {
+      "Name": "PERI____.TTF",
+      "Length": 76080,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7143469Z"
+    },
+    {
+      "Name": "PERTIBD.TTF",
+      "Length": 48320,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7143469Z"
+    },
+    {
+      "Name": "PERTILI.TTF",
+      "Length": 43800,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7254266Z"
+    },
+    {
+      "Name": "phagspa.ttf",
+      "Length": 93720,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.7940965Z"
+    },
+    {
+      "Name": "phagspab.ttf",
+      "Length": 97476,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3097159Z"
+    },
+    {
+      "Name": "PLAYBILL.TTF",
+      "Length": 46164,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7254266Z"
+    },
+    {
+      "Name": "POORICH.TTF",
+      "Length": 76588,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7254266Z"
+    },
+    {
+      "Name": "PRISTINA.TTF",
+      "Length": 82680,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7254266Z"
+    },
+    {
+      "Name": "RAGE.TTF",
+      "Length": 132600,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7411455Z"
+    },
+    {
+      "Name": "RAVIE.TTF",
+      "Length": 74416,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7411455Z"
+    },
+    {
+      "Name": "REFSAN.TTF",
+      "Length": 220172,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7411455Z"
+    },
+    {
+      "Name": "REFSPCL.TTF",
+      "Length": 53288,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7411455Z"
+    },
+    {
+      "Name": "ROCC____.TTF",
+      "Length": 55824,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7572131Z"
+    },
+    {
+      "Name": "ROCCB___.TTF",
+      "Length": 59444,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7572131Z"
+    },
+    {
+      "Name": "ROCK.TTF",
+      "Length": 72272,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7659104Z"
+    },
+    {
+      "Name": "ROCKB.TTF",
+      "Length": 68780,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7679188Z"
+    },
+    {
+      "Name": "ROCKBI.TTF",
+      "Length": 73700,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.7729893Z"
+    },
+    {
+      "Name": "ROCKEB.TTF",
+      "Length": 49168,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.799785Z"
+    },
+    {
+      "Name": "ROCKI.TTF",
+      "Length": 76756,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8044261Z"
+    },
+    {
+      "Name": "roman.fon",
+      "Length": 13312,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3566201Z"
+    },
+    {
+      "Name": "s8514fix.fon",
+      "Length": 11056,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8568489Z"
+    },
+    {
+      "Name": "s8514oem.fon",
+      "Length": 12384,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "s8514sys.fon",
+      "Length": 17760,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8568489Z"
+    },
+    {
+      "Name": "SansSerifCollection.ttf",
+      "Length": 3775516,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.6534661Z"
+    },
+    {
+      "Name": "SCHLBKB.TTF",
+      "Length": 168756,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8044261Z"
+    },
+    {
+      "Name": "SCHLBKBI.TTF",
+      "Length": 160964,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.813647Z"
+    },
+    {
+      "Name": "SCHLBKI.TTF",
+      "Length": 163164,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.81766Z"
+    },
+    {
+      "Name": "script.fon",
+      "Length": 12288,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2630167Z"
+    },
+    {
+      "Name": "SCRIPTBL.TTF",
+      "Length": 55500,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8216719Z"
+    },
+    {
+      "Name": "segmdl2.ttf",
+      "Length": 283820,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.9818577Z"
+    },
+    {
+      "Name": "SegoeIcons.ttf",
+      "Length": 472516,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5400257Z"
+    },
+    {
+      "Name": "segoepr.ttf",
+      "Length": 168404,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.809717Z"
+    },
+    {
+      "Name": "segoeprb.ttf",
+      "Length": 167800,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.2940931Z"
+    },
+    {
+      "Name": "segoesc.ttf",
+      "Length": 597476,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3097159Z"
+    },
+    {
+      "Name": "segoescb.ttf",
+      "Length": 593028,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2473922Z"
+    },
+    {
+      "Name": "segoeui.ttf",
+      "Length": 960076,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.4189602Z"
+    },
+    {
+      "Name": "segoeuib.ttf",
+      "Length": 947364,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3617272Z"
+    },
+    {
+      "Name": "segoeuii.ttf",
+      "Length": 530916,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3605977Z"
+    },
+    {
+      "Name": "segoeuil.ttf",
+      "Length": 910408,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3901172Z"
+    },
+    {
+      "Name": "segoeuisl.ttf",
+      "Length": 848476,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3931081Z"
+    },
+    {
+      "Name": "segoeuiz.ttf",
+      "Length": 542460,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3849137Z"
+    },
+    {
+      "Name": "seguibl.ttf",
+      "Length": 318948,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3767216Z"
+    },
+    {
+      "Name": "seguibli.ttf",
+      "Length": 350732,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.3971071Z"
+    },
+    {
+      "Name": "seguiemj.ttf",
+      "Length": 12934920,
+      "LastWriteTimeUtc": "2026-09-08T23:17:54.9145266Z"
+    },
+    {
+      "Name": "seguihis.ttf",
+      "Length": 1622060,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.6537246Z"
+    },
+    {
+      "Name": "seguili.ttf",
+      "Length": 458648,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.4021214Z"
+    },
+    {
+      "Name": "seguisb.ttf",
+      "Length": 974760,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.395111Z"
+    },
+    {
+      "Name": "seguisbi.ttf",
+      "Length": 456372,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.4041232Z"
+    },
+    {
+      "Name": "seguisli.ttf",
+      "Length": 465904,
+      "LastWriteTimeUtc": "2026-10-26T03:52:48.4081206Z"
+    },
+    {
+      "Name": "seguisym.ttf",
+      "Length": 2514056,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.888095Z"
+    },
+    {
+      "Name": "SegUIVar.ttf",
+      "Length": 1851000,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.6847228Z"
+    },
+    {
+      "Name": "sere1255.fon",
+      "Length": 62944,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5755886Z"
+    },
+    {
+      "Name": "sere1256.fon",
+      "Length": 65392,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4818489Z"
+    },
+    {
+      "Name": "sere1257.fon",
+      "Length": 59024,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8724721Z"
+    },
+    {
+      "Name": "serf1255.fon",
+      "Length": 89456,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.4974821Z"
+    },
+    {
+      "Name": "serf1256.fon",
+      "Length": 95488,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6693491Z"
+    },
+    {
+      "Name": "serf1257.fon",
+      "Length": 84080,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8568495Z"
+    },
+    {
+      "Name": "serife.fon",
+      "Length": 57936,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "serifee.fon",
+      "Length": 59952,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2473922Z"
+    },
+    {
+      "Name": "serifeg.fon",
+      "Length": 60752,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "serifer.fon",
+      "Length": 63296,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "serifet.fon",
+      "Length": 61024,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "seriff.fon",
+      "Length": 81728,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2005878Z"
+    },
+    {
+      "Name": "seriffe.fon",
+      "Length": 85360,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.497466Z"
+    },
+    {
+      "Name": "seriffg.fon",
+      "Length": 86256,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8255875Z"
+    },
+    {
+      "Name": "seriffr.fon",
+      "Length": 90736,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0443582Z"
+    },
+    {
+      "Name": "serifft.fon",
+      "Length": 84848,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2787282Z"
+    },
+    {
+      "Name": "SHOWG.TTF",
+      "Length": 52316,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8337059Z"
+    },
+    {
+      "Name": "simsun.ttc",
+      "Length": 18316748,
+      "LastWriteTimeUtc": "2026-02-11T04:10:05.2969157Z"
+    },
+    {
+      "Name": "simsunb.ttf",
+      "Length": 21894056,
+      "LastWriteTimeUtc": "2026-01-25T13:00:35.6548339Z"
+    },
+    {
+      "Name": "SimsunExtG.ttf",
+      "Length": 3549508,
+      "LastWriteTimeUtc": "2026-01-25T13:00:35.4616428Z"
+    },
+    {
+      "Name": "SitkaVF-Italic.ttf",
+      "Length": 558188,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2473922Z"
+    },
+    {
+      "Name": "SitkaVF.ttf",
+      "Length": 516124,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "smae1255.fon",
+      "Length": 25216,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8724721Z"
+    },
+    {
+      "Name": "smae1256.fon",
+      "Length": 32512,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2005878Z"
+    },
+    {
+      "Name": "smae1257.fon",
+      "Length": 24672,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.497466Z"
+    },
+    {
+      "Name": "smaf1255.fon",
+      "Length": 20448,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8412319Z"
+    },
+    {
+      "Name": "smaf1256.fon",
+      "Length": 37952,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.0130954Z"
+    },
+    {
+      "Name": "smaf1257.fon",
+      "Length": 19904,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.3256478Z"
+    },
+    {
+      "Name": "smalle.fon",
+      "Length": 26112,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "smallee.fon",
+      "Length": 24784,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "smalleg.fon",
+      "Length": 28912,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "smaller.fon",
+      "Length": 24832,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5912096Z"
+    },
+    {
+      "Name": "smallet.fon",
+      "Length": 29200,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4974605Z"
+    },
+    {
+      "Name": "smallf.fon",
+      "Length": 21504,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8255875Z"
+    },
+    {
+      "Name": "smallfe.fon",
+      "Length": 19600,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0287413Z"
+    },
+    {
+      "Name": "smallfg.fon",
+      "Length": 23120,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2631076Z"
+    },
+    {
+      "Name": "smallfr.fon",
+      "Length": 19760,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.4818433Z"
+    },
+    {
+      "Name": "smallft.fon",
+      "Length": 23008,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6537324Z"
+    },
+    {
+      "Name": "SNAP____.TTF",
+      "Length": 63196,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8374608Z"
+    },
+    {
+      "Name": "ssee1255.fon",
+      "Length": 69232,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5912096Z"
+    },
+    {
+      "Name": "ssee1256.fon",
+      "Length": 73216,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4974605Z"
+    },
+    {
+      "Name": "ssee1257.fon",
+      "Length": 65456,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8724721Z"
+    },
+    {
+      "Name": "ssee874.fon",
+      "Length": 72192,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.0443569Z"
+    },
+    {
+      "Name": "ssef1255.fon",
+      "Length": 95840,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.4974821Z"
+    },
+    {
+      "Name": "ssef1256.fon",
+      "Length": 67328,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6693491Z"
+    },
+    {
+      "Name": "ssef1257.fon",
+      "Length": 90336,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8568495Z"
+    },
+    {
+      "Name": "ssef874.fon",
+      "Length": 102400,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.3412368Z"
+    },
+    {
+      "Name": "sserife.fon",
+      "Length": 64656,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "sserifee.fon",
+      "Length": 66464,
+      "LastWriteTimeUtc": "2024-04-01T07:22:33.2630167Z"
+    },
+    {
+      "Name": "sserifeg.fon",
+      "Length": 65328,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4818084Z"
+    },
+    {
+      "Name": "sserifer.fon",
+      "Length": 68848,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.2005991Z"
+    },
+    {
+      "Name": "sserifet.fon",
+      "Length": 64400,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "sseriff.fon",
+      "Length": 89856,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2005878Z"
+    },
+    {
+      "Name": "sseriffe.fon",
+      "Length": 92032,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.5131011Z"
+    },
+    {
+      "Name": "sseriffg.fon",
+      "Length": 90288,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8412248Z"
+    },
+    {
+      "Name": "sseriffr.fon",
+      "Length": 98256,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0443582Z"
+    },
+    {
+      "Name": "sserifft.fon",
+      "Length": 89456,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2943461Z"
+    },
+    {
+      "Name": "STENCIL.TTF",
+      "Length": 55596,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8394663Z"
+    },
+    {
+      "Name": "svgafix.fon",
+      "Length": 5680,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4818489Z"
+    },
+    {
+      "Name": "svgasys.fon",
+      "Length": 12896,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4818489Z"
+    },
+    {
+      "Name": "sylfaen.ttf",
+      "Length": 260108,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "symbol.ttf",
+      "Length": 69036,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.3253677Z"
+    },
+    {
+      "Name": "tahoma.ttf",
+      "Length": 919260,
+      "LastWriteTimeUtc": "2026-04-15T14:07:03.160292Z"
+    },
+    {
+      "Name": "tahomabd.ttf",
+      "Length": 849284,
+      "LastWriteTimeUtc": "2026-04-15T14:07:03.1572945Z"
+    },
+    {
+      "Name": "taile.ttf",
+      "Length": 67568,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.9191932Z"
+    },
+    {
+      "Name": "taileb.ttf",
+      "Length": 58532,
+      "LastWriteTimeUtc": "2024-04-01T07:22:09.559742Z"
+    },
+    {
+      "Name": "TCB_____.TTF",
+      "Length": 74656,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.84749Z"
+    },
+    {
+      "Name": "TCBI____.TTF",
+      "Length": 73856,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8434785Z"
+    },
+    {
+      "Name": "TCCB____.TTF",
+      "Length": 66020,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8512456Z"
+    },
+    {
+      "Name": "TCCEB.TTF",
+      "Length": 74708,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8512456Z"
+    },
+    {
+      "Name": "TCCM____.TTF",
+      "Length": 66804,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8512456Z"
+    },
+    {
+      "Name": "TCM_____.TTF",
+      "Length": 76252,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8512456Z"
+    },
+    {
+      "Name": "TCMI____.TTF",
+      "Length": 78236,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8512456Z"
+    },
+    {
+      "Name": "TEMPSITC.TTF",
+      "Length": 76100,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8673731Z"
+    },
+    {
+      "Name": "times.ttf",
+      "Length": 1190952,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5816915Z"
+    },
+    {
+      "Name": "timesbd.ttf",
+      "Length": 1170312,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5723224Z"
+    },
+    {
+      "Name": "timesbi.ttf",
+      "Length": 904428,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5723224Z"
+    },
+    {
+      "Name": "timesi.ttf",
+      "Length": 963084,
+      "LastWriteTimeUtc": "2026-11-11T05:00:34.5816915Z"
+    },
+    {
+      "Name": "trebuc.ttf",
+      "Length": 254396,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.9191932Z"
+    },
+    {
+      "Name": "trebucbd.ttf",
+      "Length": 244124,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4505645Z"
+    },
+    {
+      "Name": "trebucbi.ttf",
+      "Length": 225868,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.184951Z"
+    },
+    {
+      "Name": "trebucit.ttf",
+      "Length": 252224,
+      "LastWriteTimeUtc": "2024-04-01T07:22:32.9817791Z"
+    },
+    {
+      "Name": "UDDigiKyokashoN-B.ttc",
+      "Length": 5345932,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    },
+    {
+      "Name": "UDDigiKyokashoN-R.ttc",
+      "Length": 5243720,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    },
+    {
+      "Name": "verdana.ttf",
+      "Length": 243304,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.9191932Z"
+    },
+    {
+      "Name": "verdanab.ttf",
+      "Length": 211260,
+      "LastWriteTimeUtc": "2024-04-01T07:22:39.4349381Z"
+    },
+    {
+      "Name": "verdanai.ttf",
+      "Length": 223268,
+      "LastWriteTimeUtc": "2024-04-01T07:22:32.9817791Z"
+    },
+    {
+      "Name": "verdanaz.ttf",
+      "Length": 229800,
+      "LastWriteTimeUtc": "2024-04-01T07:22:42.169336Z"
+    },
+    {
+      "Name": "vga737.fon",
+      "Length": 5168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:43.4818446Z"
+    },
+    {
+      "Name": "vga775.fon",
+      "Length": 5168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:44.5912096Z"
+    },
+    {
+      "Name": "vga850.fon",
+      "Length": 5232,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.4974605Z"
+    },
+    {
+      "Name": "vga852.fon",
+      "Length": 6160,
+      "LastWriteTimeUtc": "2024-04-01T07:22:45.8724721Z"
+    },
+    {
+      "Name": "vga855.fon",
+      "Length": 5120,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2162139Z"
+    },
+    {
+      "Name": "vga857.fon",
+      "Length": 5552,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.5131011Z"
+    },
+    {
+      "Name": "vga860.fon",
+      "Length": 5184,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8412248Z"
+    },
+    {
+      "Name": "vga861.fon",
+      "Length": 5184,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0599783Z"
+    },
+    {
+      "Name": "vga863.fon",
+      "Length": 5200,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2943461Z"
+    },
+    {
+      "Name": "vga865.fon",
+      "Length": 5184,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.4974821Z"
+    },
+    {
+      "Name": "vga866.fon",
+      "Length": 6128,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6693491Z"
+    },
+    {
+      "Name": "vga869.fon",
+      "Length": 5184,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8568495Z"
+    },
+    {
+      "Name": "vga932.fon",
+      "Length": 7232,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.0287377Z"
+    },
+    {
+      "Name": "vga936.fon",
+      "Length": 6272,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.3256478Z"
+    },
+    {
+      "Name": "vga949.fon",
+      "Length": 6304,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.4818622Z"
+    },
+    {
+      "Name": "vga950.fon",
+      "Length": 6272,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.6068566Z"
+    },
+    {
+      "Name": "vgaf1255.fon",
+      "Length": 5952,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6693491Z"
+    },
+    {
+      "Name": "vgaf1256.fon",
+      "Length": 6528,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8412319Z"
+    },
+    {
+      "Name": "vgaf1257.fon",
+      "Length": 5376,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.0130954Z"
+    },
+    {
+      "Name": "vgaf874.fon",
+      "Length": 7168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2005878Z"
+    },
+    {
+      "Name": "vgafix.fon",
+      "Length": 5360,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.497466Z"
+    },
+    {
+      "Name": "vgafixe.fon",
+      "Length": 5376,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8099644Z"
+    },
+    {
+      "Name": "vgafixg.fon",
+      "Length": 6112,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0287413Z"
+    },
+    {
+      "Name": "vgafixr.fon",
+      "Length": 5600,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2787282Z"
+    },
+    {
+      "Name": "vgafixt.fon",
+      "Length": 6112,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.4818433Z"
+    },
+    {
+      "Name": "vgaoem.fon",
+      "Length": 5168,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.8724762Z"
+    },
+    {
+      "Name": "vgas1255.fon",
+      "Length": 7104,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.6537324Z"
+    },
+    {
+      "Name": "vgas1256.fon",
+      "Length": 7648,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.8412319Z"
+    },
+    {
+      "Name": "vgas1257.fon",
+      "Length": 6656,
+      "LastWriteTimeUtc": "2024-04-01T07:22:48.0130954Z"
+    },
+    {
+      "Name": "vgas874.fon",
+      "Length": 8704,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.2005878Z"
+    },
+    {
+      "Name": "vgasys.fon",
+      "Length": 7280,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.497466Z"
+    },
+    {
+      "Name": "vgasyse.fon",
+      "Length": 6608,
+      "LastWriteTimeUtc": "2024-04-01T07:22:46.8099644Z"
+    },
+    {
+      "Name": "vgasysg.fon",
+      "Length": 7008,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.0287413Z"
+    },
+    {
+      "Name": "vgasysr.fon",
+      "Length": 6912,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.2631076Z"
+    },
+    {
+      "Name": "vgasyst.fon",
+      "Length": 6912,
+      "LastWriteTimeUtc": "2024-04-01T07:22:47.4818433Z"
+    },
+    {
+      "Name": "VINERITC.TTF",
+      "Length": 104372,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8719924Z"
+    },
+    {
+      "Name": "VIVALDII.TTF",
+      "Length": 66696,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8719924Z"
+    },
+    {
+      "Name": "VLADIMIR.TTF",
+      "Length": 54308,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8719924Z"
+    },
+    {
+      "Name": "webdings.ttf",
+      "Length": 120560,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.934709Z"
+    },
+    {
+      "Name": "wingding.ttf",
+      "Length": 82180,
+      "LastWriteTimeUtc": "2024-04-01T07:22:07.9191932Z"
+    },
+    {
+      "Name": "WINGDNG2.TTF",
+      "Length": 65788,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8719924Z"
+    },
+    {
+      "Name": "WINGDNG3.TTF",
+      "Length": 35328,
+      "LastWriteTimeUtc": "2026-01-26T15:10:36.8834199Z"
+    },
+    {
+      "Name": "YuGothB.ttc",
+      "Length": 14729372,
+      "LastWriteTimeUtc": "2026-01-25T13:00:35.5589276Z"
+    },
+    {
+      "Name": "YuGothL.ttc",
+      "Length": 13969876,
+      "LastWriteTimeUtc": "2026-01-25T13:00:35.5589276Z"
+    },
+    {
+      "Name": "YuGothM.ttc",
+      "Length": 13908392,
+      "LastWriteTimeUtc": "2026-01-25T13:00:35.5750308Z"
+    },
+    {
+      "Name": "YuGothR.ttc",
+      "Length": 13835976,
+      "LastWriteTimeUtc": "2026-01-25T13:00:35.5589276Z"
+    },
+    {
+      "Name": "yumin.ttf",
+      "Length": 13086996,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    },
+    {
+      "Name": "yumindb.ttf",
+      "Length": 13229300,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    },
+    {
+      "Name": "yuminl.ttf",
+      "Length": 13387392,
+      "LastWriteTimeUtc": "2024-03-28T19:54:00Z"
+    }
+  ],
+  "prior_environment_ref": "poc/environment/environment.json",
+  "external_send": false
+}

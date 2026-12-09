@@ -1,0 +1,6746 @@
+{
+  "version": "0.1",
+  "authored_before_engine": true,
+  "approval": "proposed_unapproved",
+  "count": 78,
+  "truth_source": "literal model nodes/edges/table cells/chart series and independent semantic constraints, no renderer functions used",
+  "cases": [
+    {
+      "id": "D01-N",
+      "title": "比較表",
+      "head": "比較軸をそろえれば現行と候補の違いを同じ条件で読める",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "観点",
+            "現行",
+            "候補"
+          ],
+          "rows": [
+            [
+              "速度",
+              "手作業",
+              "定型化"
+            ],
+            [
+              "品質",
+              "都度確認",
+              "基準統一"
+            ],
+            [
+              "費用",
+              "個別見積",
+              "明細化"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D01-H",
+      "title": "比較表",
+      "head": "比較軸をそろえれば現行と候補の違いを同じ条件で読める",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "観点",
+            "現行",
+            "候補"
+          ],
+          "rows": [
+            [
+              "速度",
+              "手作業",
+              "定型化"
+            ],
+            [
+              "品質",
+              "都度確認",
+              "基準統一"
+            ],
+            [
+              "費用",
+              "個別見積",
+              "明細化"
+            ],
+            [
+              "運用",
+              "個別処理",
+              "共通化"
+            ],
+            [
+              "拡張",
+              "限定",
+              "追加可能"
+            ],
+            [
+              "権限",
+              "担当別",
+              "明示管理"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D02-N",
+      "title": "As-Is／To-Be",
+      "head": "現行と将来を同じ位置で対比すれば変更点を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "L1",
+          "label": "手入力",
+          "icon": null
+        },
+        {
+          "id": "L2",
+          "label": "個別確認",
+          "icon": null
+        },
+        {
+          "id": "L3",
+          "label": "紙で回覧",
+          "icon": null
+        },
+        {
+          "id": "R1",
+          "label": "入力統一",
+          "icon": null
+        },
+        {
+          "id": "R2",
+          "label": "基準を共有",
+          "icon": null
+        },
+        {
+          "id": "R3",
+          "label": "電子で回覧",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "L1",
+          "to": "R1",
+          "label": "変更",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "L2",
+          "to": "R2",
+          "label": "変更",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "L3",
+          "to": "R3",
+          "label": "変更",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D02-H",
+      "title": "As-Is／To-Be",
+      "head": "現行と将来を同じ位置で対比すれば変更点を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 12,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "L1",
+          "label": "手入力",
+          "icon": null
+        },
+        {
+          "id": "L2",
+          "label": "個別確認",
+          "icon": null
+        },
+        {
+          "id": "L3",
+          "label": "紙で回覧",
+          "icon": null
+        },
+        {
+          "id": "L4",
+          "label": "担当依存",
+          "icon": null
+        },
+        {
+          "id": "L5",
+          "label": "重複登録",
+          "icon": null
+        },
+        {
+          "id": "L6",
+          "label": "都度集計",
+          "icon": null
+        },
+        {
+          "id": "R1",
+          "label": "入力統一",
+          "icon": null
+        },
+        {
+          "id": "R2",
+          "label": "基準を共有",
+          "icon": null
+        },
+        {
+          "id": "R3",
+          "label": "電子で回覧",
+          "icon": null
+        },
+        {
+          "id": "R4",
+          "label": "役割を明示",
+          "icon": null
+        },
+        {
+          "id": "R5",
+          "label": "登録を統合",
+          "icon": null
+        },
+        {
+          "id": "R6",
+          "label": "共通で集計",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "L1",
+          "to": "R1",
+          "label": "変更",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "L2",
+          "to": "R2",
+          "label": "変更",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "L3",
+          "to": "R3",
+          "label": "変更",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "L4",
+          "to": "R4",
+          "label": "変更",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "L5",
+          "to": "R5",
+          "label": "変更",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "L6",
+          "to": "R6",
+          "label": "変更",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D03-N",
+      "title": "2×2マトリクス",
+      "head": "効果と工数を分けて配置すれば着手すべき領域を判断できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "施策1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "施策2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "施策3",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "施策4",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D03-H",
+      "title": "2×2マトリクス",
+      "head": "効果と工数を分けて配置すれば着手すべき領域を判断できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 8,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "施策1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "施策2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "施策3",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "施策4",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "施策5",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "施策6",
+          "icon": null
+        },
+        {
+          "id": "N07",
+          "label": "施策7",
+          "icon": null
+        },
+        {
+          "id": "N08",
+          "label": "施策8",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D04-N",
+      "title": "メリット／デメリット",
+      "head": "利点と制約を分けて示せば採用条件を偏りなく確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "L1",
+          "label": "早く導入",
+          "icon": null
+        },
+        {
+          "id": "L2",
+          "label": "操作が簡単",
+          "icon": null
+        },
+        {
+          "id": "L3",
+          "label": "費用が明確",
+          "icon": null
+        },
+        {
+          "id": "R1",
+          "label": "個別調整",
+          "icon": null
+        },
+        {
+          "id": "R2",
+          "label": "適用範囲",
+          "icon": null
+        },
+        {
+          "id": "R3",
+          "label": "保守負担",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D04-H",
+      "title": "メリット／デメリット",
+      "head": "利点と制約を分けて示せば採用条件を偏りなく確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 12,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "L1",
+          "label": "早く導入",
+          "icon": null
+        },
+        {
+          "id": "L2",
+          "label": "操作が簡単",
+          "icon": null
+        },
+        {
+          "id": "L3",
+          "label": "費用が明確",
+          "icon": null
+        },
+        {
+          "id": "L4",
+          "label": "既存活用",
+          "icon": null
+        },
+        {
+          "id": "L5",
+          "label": "段階拡張",
+          "icon": null
+        },
+        {
+          "id": "L6",
+          "label": "共通化",
+          "icon": null
+        },
+        {
+          "id": "R1",
+          "label": "個別調整",
+          "icon": null
+        },
+        {
+          "id": "R2",
+          "label": "適用範囲",
+          "icon": null
+        },
+        {
+          "id": "R3",
+          "label": "保守負担",
+          "icon": null
+        },
+        {
+          "id": "R4",
+          "label": "互換性",
+          "icon": null
+        },
+        {
+          "id": "R5",
+          "label": "移行手順",
+          "icon": null
+        },
+        {
+          "id": "R6",
+          "label": "権限設計",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D05-N",
+      "title": "選択肢比較",
+      "head": "選択肢を同じ評価項目で並べれば候補間の優劣を比較できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "選択肢",
+            "効果",
+            "工数",
+            "条件"
+          ],
+          "rows": [
+            [
+              "候補1",
+              "3",
+              "1",
+              "標準対応"
+            ],
+            [
+              "候補2",
+              "4",
+              "2",
+              "調整が必要"
+            ],
+            [
+              "候補3",
+              "5",
+              "3",
+              "標準対応"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D05-H",
+      "title": "選択肢比較",
+      "head": "選択肢を同じ評価項目で並べれば候補間の優劣を比較できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "選択肢",
+            "効果",
+            "工数",
+            "条件"
+          ],
+          "rows": [
+            [
+              "候補1",
+              "3",
+              "1",
+              "標準対応"
+            ],
+            [
+              "候補2",
+              "4",
+              "2",
+              "調整が必要"
+            ],
+            [
+              "候補3",
+              "5",
+              "3",
+              "標準対応"
+            ],
+            [
+              "候補4",
+              "3",
+              "1",
+              "調整が必要"
+            ],
+            [
+              "候補5",
+              "4",
+              "2",
+              "標準対応"
+            ],
+            [
+              "候補6",
+              "5",
+              "3",
+              "調整が必要"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D06-N",
+      "title": "スコアカード",
+      "head": "重みと評点を分けて示せば判断基準を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "評価軸",
+            "重み",
+            "候補A",
+            "候補B"
+          ],
+          "rows": [
+            [
+              "評価軸1",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸2",
+              "1",
+              "4",
+              "3"
+            ],
+            [
+              "評価軸3",
+              "1",
+              "3",
+              "4"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D06-H",
+      "title": "スコアカード",
+      "head": "重みと評点を分けて示せば判断基準を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "評価軸",
+            "重み",
+            "候補A",
+            "候補B"
+          ],
+          "rows": [
+            [
+              "評価軸1",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸2",
+              "1",
+              "4",
+              "3"
+            ],
+            [
+              "評価軸3",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸4",
+              "1",
+              "4",
+              "3"
+            ],
+            [
+              "評価軸5",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸6",
+              "1",
+              "4",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D07-N",
+      "title": "プロセスフロー",
+      "head": "受付から承認までの順序をつなげば次の作業を判断できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D07-H",
+      "title": "プロセスフロー",
+      "head": "受付から承認までの順序をつなげば次の作業を判断できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "照合",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "承認",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "完了",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N03",
+          "to": "N04",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N04",
+          "to": "N05",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N05",
+          "to": "N06",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D08-N",
+      "title": "スイムレーン",
+      "head": "担当と工程を別の軸に置けば引き渡しの責任を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D08-H",
+      "title": "スイムレーン",
+      "head": "担当と工程を別の軸に置けば引き渡しの責任を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "照合",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "承認",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "完了",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N03",
+          "to": "N04",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N04",
+          "to": "N05",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N05",
+          "to": "N06",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D09-N",
+      "title": "ロードマップ",
+      "head": "節目を時間軸に配置すれば実施順序と到達点を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D09-H",
+      "title": "ロードマップ",
+      "head": "節目を時間軸に配置すれば実施順序と到達点を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "照合",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "承認",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "完了",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N03",
+          "to": "N04",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N04",
+          "to": "N05",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N05",
+          "to": "N06",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D10-N",
+      "title": "ガントチャート",
+      "head": "開始と期間をそろえて示せば作業の重なりを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D10-H",
+      "title": "ガントチャート",
+      "head": "開始と期間をそろえて示せば作業の重なりを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "入力",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "照合",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "承認",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "完了",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D11-N",
+      "title": "サイクル",
+      "head": "確認結果を次の計画へ戻せば反復する関係を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "計画",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "実行",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "確認",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "LOOP",
+          "from": "N03",
+          "to": "N01",
+          "label": "反復",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D11-H",
+      "title": "サイクル",
+      "head": "確認結果を次の計画へ戻せば反復する関係を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "計画",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "実行",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "確認",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "改善",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "共有",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "見直し",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N03",
+          "to": "N04",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N04",
+          "to": "N05",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N05",
+          "to": "N06",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "LOOP",
+          "from": "N06",
+          "to": "N01",
+          "label": "反復",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D12-N",
+      "title": "分岐フロー",
+      "head": "判断条件を分岐に明示すれば経路を取り違えずに選べる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 5,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "START",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "DECIDE",
+          "label": "条件を満たす",
+          "icon": null
+        },
+        {
+          "id": "YES",
+          "label": "承認",
+          "icon": null
+        },
+        {
+          "id": "NO",
+          "label": "修正",
+          "icon": null
+        },
+        {
+          "id": "END",
+          "label": "完了",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "START",
+          "to": "DECIDE",
+          "label": "確認",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "DECIDE",
+          "to": "YES",
+          "label": "はい",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "DECIDE",
+          "to": "NO",
+          "label": "いいえ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "YES",
+          "to": "END",
+          "label": "処理",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "NO",
+          "to": "START",
+          "label": "戻す",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D12-H",
+      "title": "分岐フロー",
+      "head": "判断条件を分岐に明示すれば経路を取り違えずに選べる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "START",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "DECIDE",
+          "label": "条件を満たす",
+          "icon": null
+        },
+        {
+          "id": "YES",
+          "label": "承認",
+          "icon": null
+        },
+        {
+          "id": "NO",
+          "label": "修正",
+          "icon": null
+        },
+        {
+          "id": "END",
+          "label": "完了",
+          "icon": null
+        },
+        {
+          "id": "VERIFY",
+          "label": "再検証",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "START",
+          "to": "DECIDE",
+          "label": "確認",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "DECIDE",
+          "to": "YES",
+          "label": "はい",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "DECIDE",
+          "to": "NO",
+          "label": "いいえ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "YES",
+          "to": "END",
+          "label": "処理",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "NO",
+          "to": "START",
+          "label": "戻す",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "NO",
+          "to": "VERIFY",
+          "label": "補足",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D13-N",
+      "title": "ロジックツリー",
+      "head": "上位指標を要因へ分解すれば検討すべき枝を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "ROOT",
+          "label": "売上",
+          "icon": null
+        },
+        {
+          "id": "BR0",
+          "label": "件数",
+          "icon": null
+        },
+        {
+          "id": "LEAF00",
+          "label": "新規1",
+          "icon": null
+        },
+        {
+          "id": "LEAF01",
+          "label": "継続1",
+          "icon": null
+        },
+        {
+          "id": "BR1",
+          "label": "単価",
+          "icon": null
+        },
+        {
+          "id": "LEAF10",
+          "label": "新規2",
+          "icon": null
+        },
+        {
+          "id": "LEAF11",
+          "label": "継続2",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "ER0",
+          "from": "ROOT",
+          "to": "BR0",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL00",
+          "from": "BR0",
+          "to": "LEAF00",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL01",
+          "from": "BR0",
+          "to": "LEAF01",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "ER1",
+          "from": "ROOT",
+          "to": "BR1",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL10",
+          "from": "BR1",
+          "to": "LEAF10",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL11",
+          "from": "BR1",
+          "to": "LEAF11",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D13-H",
+      "title": "ロジックツリー",
+      "head": "上位指標を要因へ分解すれば検討すべき枝を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 13,
+        "edge_count": 12,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "ROOT",
+          "label": "売上",
+          "icon": null
+        },
+        {
+          "id": "BR0",
+          "label": "件数",
+          "icon": null
+        },
+        {
+          "id": "LEAF00",
+          "label": "新規1",
+          "icon": null
+        },
+        {
+          "id": "LEAF01",
+          "label": "継続1",
+          "icon": null
+        },
+        {
+          "id": "LEAF02",
+          "label": "追加1",
+          "icon": null
+        },
+        {
+          "id": "BR1",
+          "label": "単価",
+          "icon": null
+        },
+        {
+          "id": "LEAF10",
+          "label": "新規2",
+          "icon": null
+        },
+        {
+          "id": "LEAF11",
+          "label": "継続2",
+          "icon": null
+        },
+        {
+          "id": "LEAF12",
+          "label": "追加2",
+          "icon": null
+        },
+        {
+          "id": "BR2",
+          "label": "構成",
+          "icon": null
+        },
+        {
+          "id": "LEAF20",
+          "label": "新規3",
+          "icon": null
+        },
+        {
+          "id": "LEAF21",
+          "label": "継続3",
+          "icon": null
+        },
+        {
+          "id": "LEAF22",
+          "label": "追加3",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "ER0",
+          "from": "ROOT",
+          "to": "BR0",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL00",
+          "from": "BR0",
+          "to": "LEAF00",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL01",
+          "from": "BR0",
+          "to": "LEAF01",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL02",
+          "from": "BR0",
+          "to": "LEAF02",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "ER1",
+          "from": "ROOT",
+          "to": "BR1",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL10",
+          "from": "BR1",
+          "to": "LEAF10",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL11",
+          "from": "BR1",
+          "to": "LEAF11",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL12",
+          "from": "BR1",
+          "to": "LEAF12",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "ER2",
+          "from": "ROOT",
+          "to": "BR2",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL20",
+          "from": "BR2",
+          "to": "LEAF20",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL21",
+          "from": "BR2",
+          "to": "LEAF21",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL22",
+          "from": "BR2",
+          "to": "LEAF22",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D14-N",
+      "title": "ピラミッド",
+      "head": "目的から実行までを積層すれば施策の位置付けを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "方針",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "施策",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "実行",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D14-H",
+      "title": "ピラミッド",
+      "head": "目的から実行までを積層すれば施策の位置付けを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "目的",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "戦略",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "方針",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "施策",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "実行",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "確認",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D15-N",
+      "title": "レイヤー構造",
+      "head": "責務を層で分ければ隣接する機能の境界を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "画面",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "業務",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "データ",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D15-H",
+      "title": "レイヤー構造",
+      "head": "責務を層で分ければ隣接する機能の境界を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "画面",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "サービス",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "業務処理",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "データ",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "基盤",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D16-N",
+      "title": "原因／結果",
+      "head": "原因から結果への方向を示せば対処する要因を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "入力遅延",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "確認重複",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "連絡待ち",
+          "icon": null
+        },
+        {
+          "id": "RESULT",
+          "label": "処理が遅延",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D16-H",
+      "title": "原因／結果",
+      "head": "原因から結果への方向を示せば対処する要因を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "人員不足",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "入力遅延",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "基準相違",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "確認重複",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "権限不明",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "連絡待ち",
+          "icon": null
+        },
+        {
+          "id": "RESULT",
+          "label": "処理が遅延",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N04",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N05",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N06",
+          "to": "RESULT",
+          "label": "影響",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D17-N",
+      "title": "課題／対策",
+      "head": "課題と対応策を一対で結べば対処の抜けを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "L1",
+          "label": "転記が多い",
+          "icon": null
+        },
+        {
+          "id": "L2",
+          "label": "基準が違う",
+          "icon": null
+        },
+        {
+          "id": "L3",
+          "label": "待ちが長い",
+          "icon": null
+        },
+        {
+          "id": "R1",
+          "label": "入力を統合",
+          "icon": null
+        },
+        {
+          "id": "R2",
+          "label": "基準を固定",
+          "icon": null
+        },
+        {
+          "id": "R3",
+          "label": "手順を整理",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "L1",
+          "to": "R1",
+          "label": "対策",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "L2",
+          "to": "R2",
+          "label": "対策",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "L3",
+          "to": "R3",
+          "label": "対策",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D17-H",
+      "title": "課題／対策",
+      "head": "課題と対応策を一対で結べば対処の抜けを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 12,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "L1",
+          "label": "転記が多い",
+          "icon": null
+        },
+        {
+          "id": "L2",
+          "label": "基準が違う",
+          "icon": null
+        },
+        {
+          "id": "L3",
+          "label": "待ちが長い",
+          "icon": null
+        },
+        {
+          "id": "L4",
+          "label": "担当不明",
+          "icon": null
+        },
+        {
+          "id": "L5",
+          "label": "重複がある",
+          "icon": null
+        },
+        {
+          "id": "L6",
+          "label": "見直し不足",
+          "icon": null
+        },
+        {
+          "id": "R1",
+          "label": "入力を統合",
+          "icon": null
+        },
+        {
+          "id": "R2",
+          "label": "基準を固定",
+          "icon": null
+        },
+        {
+          "id": "R3",
+          "label": "手順を整理",
+          "icon": null
+        },
+        {
+          "id": "R4",
+          "label": "役割を明示",
+          "icon": null
+        },
+        {
+          "id": "R5",
+          "label": "単位を統一",
+          "icon": null
+        },
+        {
+          "id": "R6",
+          "label": "結果を検証",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "L1",
+          "to": "R1",
+          "label": "対策",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "L2",
+          "to": "R2",
+          "label": "対策",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "L3",
+          "to": "R3",
+          "label": "対策",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "L4",
+          "to": "R4",
+          "label": "対策",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "L5",
+          "to": "R5",
+          "label": "対策",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "L6",
+          "to": "R6",
+          "label": "対策",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D18-N",
+      "title": "特性要因図",
+      "head": "原因を分類して結果へ集めれば検討範囲を構造化できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "入力遅延",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "確認重複",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "連絡待ち",
+          "icon": null
+        },
+        {
+          "id": "RESULT",
+          "label": "処理が遅延",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D18-H",
+      "title": "特性要因図",
+      "head": "原因を分類して結果へ集めれば検討範囲を構造化できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "人員不足",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "入力遅延",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "基準相違",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "確認重複",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "権限不明",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "連絡待ち",
+          "icon": null
+        },
+        {
+          "id": "RESULT",
+          "label": "処理が遅延",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N04",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N05",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N06",
+          "to": "RESULT",
+          "label": "要因",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D19-N",
+      "title": "NW構成図",
+      "head": "機器と接続を区別して描けば通信経路を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "DB",
+          "icon": "db"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D19-H",
+      "title": "NW構成図",
+      "head": "機器と接続を区別して描けば通信経路を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "AI",
+          "icon": "ai"
+        },
+        {
+          "id": "N04",
+          "label": "DB",
+          "icon": "db"
+        },
+        {
+          "id": "N05",
+          "label": "文書",
+          "icon": "document"
+        },
+        {
+          "id": "N06",
+          "label": "リスク",
+          "icon": "risk"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N03",
+          "to": "N04",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N04",
+          "to": "N05",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N05",
+          "to": "N06",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D20-N",
+      "title": "システム構成図",
+      "head": "画面と処理と保存先を分ければシステムの責務を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "DB",
+          "icon": "db"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D20-H",
+      "title": "システム構成図",
+      "head": "画面と処理と保存先を分ければシステムの責務を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "AI",
+          "icon": "ai"
+        },
+        {
+          "id": "N04",
+          "label": "DB",
+          "icon": "db"
+        },
+        {
+          "id": "N05",
+          "label": "文書",
+          "icon": "document"
+        },
+        {
+          "id": "N06",
+          "label": "リスク",
+          "icon": "risk"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N03",
+          "to": "N04",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N04",
+          "to": "N05",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N05",
+          "to": "N06",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D21-N",
+      "title": "データフロー",
+      "head": "データの向きと受け渡しを示せば更新する主体を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "DB",
+          "icon": "db"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "登録",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "参照",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D21-H",
+      "title": "データフロー",
+      "head": "データの向きと受け渡しを示せば更新する主体を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "AI",
+          "icon": "ai"
+        },
+        {
+          "id": "N04",
+          "label": "DB",
+          "icon": "db"
+        },
+        {
+          "id": "N05",
+          "label": "文書",
+          "icon": "document"
+        },
+        {
+          "id": "N06",
+          "label": "リスク",
+          "icon": "risk"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N02",
+          "label": "登録",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N02",
+          "to": "N03",
+          "label": "参照",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N03",
+          "to": "N04",
+          "label": "登録",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N04",
+          "to": "N05",
+          "label": "参照",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N05",
+          "to": "N06",
+          "label": "登録",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D22-N",
+      "title": "組織図",
+      "head": "上位と下位の関係を結べば担当範囲を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "ROOT",
+          "label": "本部",
+          "icon": null
+        },
+        {
+          "id": "BR0",
+          "label": "企画部",
+          "icon": null
+        },
+        {
+          "id": "LEAF00",
+          "label": "担当11",
+          "icon": null
+        },
+        {
+          "id": "LEAF01",
+          "label": "担当12",
+          "icon": null
+        },
+        {
+          "id": "BR1",
+          "label": "運用部",
+          "icon": null
+        },
+        {
+          "id": "LEAF10",
+          "label": "担当21",
+          "icon": null
+        },
+        {
+          "id": "LEAF11",
+          "label": "担当22",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "ER0",
+          "from": "ROOT",
+          "to": "BR0",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL00",
+          "from": "BR0",
+          "to": "LEAF00",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL01",
+          "from": "BR0",
+          "to": "LEAF01",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "ER1",
+          "from": "ROOT",
+          "to": "BR1",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL10",
+          "from": "BR1",
+          "to": "LEAF10",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL11",
+          "from": "BR1",
+          "to": "LEAF11",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D22-H",
+      "title": "組織図",
+      "head": "上位と下位の関係を結べば担当範囲を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 13,
+        "edge_count": 12,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "ROOT",
+          "label": "本部",
+          "icon": null
+        },
+        {
+          "id": "BR0",
+          "label": "企画部",
+          "icon": null
+        },
+        {
+          "id": "LEAF00",
+          "label": "担当11",
+          "icon": null
+        },
+        {
+          "id": "LEAF01",
+          "label": "担当12",
+          "icon": null
+        },
+        {
+          "id": "LEAF02",
+          "label": "担当13",
+          "icon": null
+        },
+        {
+          "id": "BR1",
+          "label": "運用部",
+          "icon": null
+        },
+        {
+          "id": "LEAF10",
+          "label": "担当21",
+          "icon": null
+        },
+        {
+          "id": "LEAF11",
+          "label": "担当22",
+          "icon": null
+        },
+        {
+          "id": "LEAF12",
+          "label": "担当23",
+          "icon": null
+        },
+        {
+          "id": "BR2",
+          "label": "品質部",
+          "icon": null
+        },
+        {
+          "id": "LEAF20",
+          "label": "担当31",
+          "icon": null
+        },
+        {
+          "id": "LEAF21",
+          "label": "担当32",
+          "icon": null
+        },
+        {
+          "id": "LEAF22",
+          "label": "担当33",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "ER0",
+          "from": "ROOT",
+          "to": "BR0",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL00",
+          "from": "BR0",
+          "to": "LEAF00",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL01",
+          "from": "BR0",
+          "to": "LEAF01",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL02",
+          "from": "BR0",
+          "to": "LEAF02",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "ER1",
+          "from": "ROOT",
+          "to": "BR1",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL10",
+          "from": "BR1",
+          "to": "LEAF10",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL11",
+          "from": "BR1",
+          "to": "LEAF11",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL12",
+          "from": "BR1",
+          "to": "LEAF12",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "ER2",
+          "from": "ROOT",
+          "to": "BR2",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL20",
+          "from": "BR2",
+          "to": "LEAF20",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL21",
+          "from": "BR2",
+          "to": "LEAF21",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "EL22",
+          "from": "BR2",
+          "to": "LEAF22",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D23-N",
+      "title": "関係図",
+      "head": "中心と関係先を分けて描けば連携する相手を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "DB",
+          "icon": "db"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "N02",
+          "label": "連携",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N03",
+          "label": "連携",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D23-H",
+      "title": "関係図",
+      "head": "中心と関係先を分けて描けば連携する相手を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "N03",
+          "label": "AI",
+          "icon": "ai"
+        },
+        {
+          "id": "N04",
+          "label": "DB",
+          "icon": "db"
+        },
+        {
+          "id": "N05",
+          "label": "文書",
+          "icon": "document"
+        },
+        {
+          "id": "N06",
+          "label": "リスク",
+          "icon": "risk"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "N02",
+          "label": "連携",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N01",
+          "to": "N03",
+          "label": "連携",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N01",
+          "to": "N04",
+          "label": "連携",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N01",
+          "to": "N05",
+          "label": "連携",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N01",
+          "to": "N06",
+          "label": "連携",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D24-N",
+      "title": "シーケンス図",
+      "head": "主体と時系列を分けて示せば応答の前後関係を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 4,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "API",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "DB",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "MSG0",
+          "from": "N01",
+          "to": "N02",
+          "label": "要求1",
+          "order": 0,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG1",
+          "from": "N02",
+          "to": "N03",
+          "label": "応答2",
+          "order": 1,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG2",
+          "from": "N01",
+          "to": "N02",
+          "label": "要求3",
+          "order": 2,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG3",
+          "from": "N02",
+          "to": "N03",
+          "label": "応答4",
+          "order": 3,
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D24-H",
+      "title": "シーケンス図",
+      "head": "主体と時系列を分けて示せば応答の前後関係を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 8,
+        "edge_count": 12,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "利用者",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "画面",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "業務",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "AI",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "検証",
+          "icon": null
+        },
+        {
+          "id": "N07",
+          "label": "DB",
+          "icon": null
+        },
+        {
+          "id": "N08",
+          "label": "監査",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "MSG0",
+          "from": "N01",
+          "to": "N02",
+          "label": "要求1",
+          "order": 0,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG1",
+          "from": "N02",
+          "to": "N03",
+          "label": "応答2",
+          "order": 1,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG2",
+          "from": "N03",
+          "to": "N04",
+          "label": "要求3",
+          "order": 2,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG3",
+          "from": "N04",
+          "to": "N05",
+          "label": "応答4",
+          "order": 3,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG4",
+          "from": "N05",
+          "to": "N06",
+          "label": "要求5",
+          "order": 4,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG5",
+          "from": "N06",
+          "to": "N07",
+          "label": "応答6",
+          "order": 5,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG6",
+          "from": "N07",
+          "to": "N08",
+          "label": "要求7",
+          "order": 6,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG7",
+          "from": "N01",
+          "to": "N02",
+          "label": "応答8",
+          "order": 7,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG8",
+          "from": "N02",
+          "to": "N03",
+          "label": "要求9",
+          "order": 8,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG9",
+          "from": "N03",
+          "to": "N04",
+          "label": "応答10",
+          "order": 9,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG10",
+          "from": "N04",
+          "to": "N05",
+          "label": "要求11",
+          "order": 10,
+          "direction": "forward"
+        },
+        {
+          "id": "MSG11",
+          "from": "N05",
+          "to": "N06",
+          "label": "応答12",
+          "order": 11,
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D25-N",
+      "title": "棒グラフ",
+      "head": "同じ尺度の棒を並べれば対象間の数量差を比較できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "bar",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D25-H",
+      "title": "棒グラフ",
+      "head": "同じ尺度の棒を並べれば対象間の数量差を比較できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "bar",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4",
+            "区分5",
+            "区分6",
+            "区分7",
+            "区分8"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D26-N",
+      "title": "折れ線グラフ",
+      "head": "時間順に値をつなげば増減する区間を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "line",
+          "categories": [
+            "期1",
+            "期2",
+            "期3",
+            "期4"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D26-H",
+      "title": "折れ線グラフ",
+      "head": "時間順に値をつなげば増減する区間を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "line",
+          "categories": [
+            "期1",
+            "期2",
+            "期3",
+            "期4",
+            "期5",
+            "期6",
+            "期7",
+            "期8"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D27-N",
+      "title": "積み上げグラフ",
+      "head": "内訳を積み上げて示せば総量と構成の違いを比較できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "stacked",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            },
+            {
+              "name": "系列B",
+              "values": [
+                10,
+                13,
+                16,
+                19
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D27-H",
+      "title": "積み上げグラフ",
+      "head": "内訳を積み上げて示せば総量と構成の違いを比較できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "stacked",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4",
+            "区分5",
+            "区分6",
+            "区分7",
+            "区分8"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            },
+            {
+              "name": "系列B",
+              "values": [
+                10,
+                13,
+                16,
+                19,
+                22,
+                25,
+                28,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D28-N",
+      "title": "円／ドーナツグラフ",
+      "head": "合計に対する構成を示せば大きな割合を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "donut",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4"
+          ],
+          "unit": "%",
+          "series": [
+            {
+              "name": "構成",
+              "values": [
+                55,
+                20,
+                15,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D28-H",
+      "title": "円／ドーナツグラフ",
+      "head": "合計に対する構成を示せば大きな割合を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "donut",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4",
+            "区分5",
+            "区分6",
+            "区分7",
+            "区分8"
+          ],
+          "unit": "%",
+          "series": [
+            {
+              "name": "構成",
+              "values": [
+                30,
+                20,
+                15,
+                10,
+                8,
+                7,
+                6,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D29-N",
+      "title": "ウォーターフォール",
+      "head": "起点から増減を積み上げれば終点に至る寄与を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 6,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "waterfall",
+          "categories": [
+            "起点",
+            "増減1",
+            "増減2",
+            "増減3",
+            "増減4",
+            "終点"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "基底",
+              "values": [
+                0,
+                80,
+                80,
+                100,
+                100,
+                0
+              ],
+              "hidden": true
+            },
+            {
+              "name": "増加",
+              "values": [
+                100,
+                0,
+                30,
+                0,
+                20,
+                120
+              ]
+            },
+            {
+              "name": "減少",
+              "values": [
+                0,
+                20,
+                0,
+                10,
+                0,
+                0
+              ]
+            }
+          ],
+          "steps": [
+            100,
+            -20,
+            30,
+            -10,
+            20,
+            120
+          ],
+          "representation": "native stacked decomposition with transparent base; not native xlWaterfall"
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D29-H",
+      "title": "ウォーターフォール",
+      "head": "起点から増減を積み上げれば終点に至る寄与を追跡できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 10,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "waterfall",
+          "categories": [
+            "起点",
+            "増減1",
+            "増減2",
+            "増減3",
+            "増減4",
+            "増減5",
+            "増減6",
+            "増減7",
+            "増減8",
+            "終点"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "基底",
+              "values": [
+                0,
+                80,
+                80,
+                100,
+                100,
+                115,
+                115,
+                120,
+                120,
+                0
+              ],
+              "hidden": true
+            },
+            {
+              "name": "増加",
+              "values": [
+                100,
+                0,
+                30,
+                0,
+                20,
+                0,
+                15,
+                0,
+                10,
+                130
+              ]
+            },
+            {
+              "name": "減少",
+              "values": [
+                0,
+                20,
+                0,
+                10,
+                0,
+                5,
+                0,
+                10,
+                0,
+                0
+              ]
+            }
+          ],
+          "steps": [
+            100,
+            -20,
+            30,
+            -10,
+            20,
+            -5,
+            15,
+            -10,
+            10,
+            130
+          ],
+          "representation": "native stacked decomposition with transparent base; not native xlWaterfall"
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D30-N",
+      "title": "散布図",
+      "head": "二つの数量を座標に置けば値の組み合わせを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "scatter",
+          "categories": [
+            10,
+            20,
+            30,
+            40
+          ],
+          "unit": "X=件数、Y=万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D30-H",
+      "title": "散布図",
+      "head": "二つの数量を座標に置けば値の組み合わせを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "scatter",
+          "categories": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "unit": "X=件数、Y=万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D31-N",
+      "title": "ヒストグラム",
+      "head": "同じ幅の区間で度数を示せば分布の偏りを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "histogram",
+          "categories": [
+            "0～10",
+            "10～20",
+            "20～30",
+            "30～40"
+          ],
+          "unit": "件",
+          "series": [
+            {
+              "name": "度数",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D31-H",
+      "title": "ヒストグラム",
+      "head": "同じ幅の区間で度数を示せば分布の偏りを確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [],
+      "charts": [
+        {
+          "id": "CHART",
+          "kind": "histogram",
+          "categories": [
+            "0～10",
+            "10～20",
+            "20～30",
+            "30～40",
+            "40～50",
+            "50～60",
+            "60～70",
+            "70～80"
+          ],
+          "unit": "件",
+          "series": [
+            {
+              "name": "度数",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D32-N",
+      "title": "KPI表示",
+      "head": "値と単位と基準を分けて示せば指標の状態を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "指標1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "指標2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "指標3",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D32-H",
+      "title": "KPI表示",
+      "head": "値と単位と基準を分けて示せば指標の状態を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "N01",
+          "label": "指標1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "指標2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "指標3",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "指標4",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "指標5",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "指標6",
+          "icon": null
+        }
+      ],
+      "edges": [],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D33-N",
+      "title": "要点整理",
+      "head": "中心となる論点と要点を分ければ結論の根拠を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "CENTER",
+          "label": "判断の論点",
+          "icon": null
+        },
+        {
+          "id": "N01",
+          "label": "根拠1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "根拠2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "根拠3",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D33-H",
+      "title": "要点整理",
+      "head": "中心となる論点と要点を分ければ結論の根拠を確認できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "CENTER",
+          "label": "判断の論点",
+          "icon": null
+        },
+        {
+          "id": "N01",
+          "label": "根拠1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "根拠2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "根拠3",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "根拠4",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "根拠5",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "根拠6",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N04",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N05",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N06",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D34-N",
+      "title": "注釈付き図解",
+      "head": "注釈を対象へ結べば注意すべき場所を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "CENTER",
+          "label": "対象機能",
+          "icon": null
+        },
+        {
+          "id": "N01",
+          "label": "注釈1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "注釈2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "注釈3",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D34-H",
+      "title": "注釈付き図解",
+      "head": "注釈を対象へ結べば注意すべき場所を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "CENTER",
+          "label": "対象機能",
+          "icon": null
+        },
+        {
+          "id": "N01",
+          "label": "注釈1",
+          "icon": null
+        },
+        {
+          "id": "N02",
+          "label": "注釈2",
+          "icon": null
+        },
+        {
+          "id": "N03",
+          "label": "注釈3",
+          "icon": null
+        },
+        {
+          "id": "N04",
+          "label": "注釈4",
+          "icon": null
+        },
+        {
+          "id": "N05",
+          "label": "注釈5",
+          "icon": null
+        },
+        {
+          "id": "N06",
+          "label": "注釈6",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E0",
+          "from": "N01",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E1",
+          "from": "N02",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "N03",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "N04",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "N05",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        },
+        {
+          "id": "E5",
+          "from": "N06",
+          "to": "CENTER",
+          "label": "",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D35-N",
+      "title": "チェックリスト",
+      "head": "確認項目と状態を並べれば未確認の作業を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "確認項目",
+            "状態"
+          ],
+          "rows": [
+            [
+              "確認1",
+              "確認済み"
+            ],
+            [
+              "確認2",
+              "未確認"
+            ],
+            [
+              "確認3",
+              "確認済み"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D35-H",
+      "title": "チェックリスト",
+      "head": "確認項目と状態を並べれば未確認の作業を特定できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "確認項目",
+            "状態"
+          ],
+          "rows": [
+            [
+              "確認1",
+              "確認済み"
+            ],
+            [
+              "確認2",
+              "未確認"
+            ],
+            [
+              "確認3",
+              "確認済み"
+            ],
+            [
+              "確認4",
+              "未確認"
+            ],
+            [
+              "確認5",
+              "確認済み"
+            ],
+            [
+              "確認6",
+              "未確認"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D36-N",
+      "title": "用語集",
+      "head": "用語と定義を一対で示せば解釈の相違を防げる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "用語",
+            "定義"
+          ],
+          "rows": [
+            [
+              "用語1",
+              "同じ意味で用いるために定義を固定する説明1"
+            ],
+            [
+              "用語2",
+              "同じ意味で用いるために定義を固定する説明2"
+            ],
+            [
+              "用語3",
+              "同じ意味で用いるために定義を固定する説明3"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D36-H",
+      "title": "用語集",
+      "head": "用語と定義を一対で示せば解釈の相違を防げる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "用語",
+            "定義"
+          ],
+          "rows": [
+            [
+              "用語1",
+              "同じ意味で用いるために定義を固定する説明1"
+            ],
+            [
+              "用語2",
+              "同じ意味で用いるために定義を固定する説明2"
+            ],
+            [
+              "用語3",
+              "同じ意味で用いるために定義を固定する説明3"
+            ],
+            [
+              "用語4",
+              "同じ意味で用いるために定義を固定する説明4"
+            ],
+            [
+              "用語5",
+              "同じ意味で用いるために定義を固定する説明5"
+            ],
+            [
+              "用語6",
+              "同じ意味で用いるために定義を固定する説明6"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D37-N",
+      "title": "FAQ",
+      "head": "質問と回答を対で置けば確認したい論点へ到達できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "質問",
+            "回答"
+          ],
+          "rows": [
+            [
+              "確認事項1",
+              "判断条件をそろえてから担当者が回答を確認する1"
+            ],
+            [
+              "確認事項2",
+              "判断条件をそろえてから担当者が回答を確認する2"
+            ],
+            [
+              "確認事項3",
+              "判断条件をそろえてから担当者が回答を確認する3"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D37-H",
+      "title": "FAQ",
+      "head": "質問と回答を対で置けば確認したい論点へ到達できる",
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      },
+      "nodes": [],
+      "edges": [],
+      "tables": [
+        {
+          "id": "TABLE",
+          "headers": [
+            "質問",
+            "回答"
+          ],
+          "rows": [
+            [
+              "確認事項1",
+              "判断条件をそろえてから担当者が回答を確認する1"
+            ],
+            [
+              "確認事項2",
+              "判断条件をそろえてから担当者が回答を確認する2"
+            ],
+            [
+              "確認事項3",
+              "判断条件をそろえてから担当者が回答を確認する3"
+            ],
+            [
+              "確認事項4",
+              "判断条件をそろえてから担当者が回答を確認する4"
+            ],
+            [
+              "確認事項5",
+              "判断条件をそろえてから担当者が回答を確認する5"
+            ],
+            [
+              "確認事項6",
+              "判断条件をそろえてから担当者が回答を確認する6"
+            ]
+          ]
+        }
+      ],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X01",
+      "title": "独自マスタ",
+      "head": "確認と差戻しを組み合わせれば独自の承認経路を表現できる",
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "A",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "B",
+          "label": "判断",
+          "icon": null
+        },
+        {
+          "id": "C",
+          "label": "承認",
+          "icon": null
+        },
+        {
+          "id": "D",
+          "label": "差戻し",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "A",
+          "to": "B",
+          "label": "確認",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "B",
+          "to": "C",
+          "label": "可",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "B",
+          "to": "D",
+          "label": "否",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "D",
+          "to": "A",
+          "label": "修正",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X02",
+      "title": "自由図解",
+      "head": "標準型に固定しなければ任意の位置に要素と注釈を配置できる",
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "HUMAN",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "AI",
+          "label": "AI",
+          "icon": "ai"
+        },
+        {
+          "id": "DB",
+          "label": "DB",
+          "icon": "db"
+        },
+        {
+          "id": "RISK",
+          "label": "リスク",
+          "icon": "risk"
+        },
+        {
+          "id": "DOC",
+          "label": "文書",
+          "icon": "document"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E1",
+          "from": "HUMAN",
+          "to": "AI",
+          "label": "依頼",
+          "direction": "forward"
+        },
+        {
+          "id": "E2",
+          "from": "AI",
+          "to": "DB",
+          "label": "参照",
+          "direction": "forward"
+        },
+        {
+          "id": "E3",
+          "from": "AI",
+          "to": "DOC",
+          "label": "出力",
+          "direction": "forward"
+        },
+        {
+          "id": "E4",
+          "from": "RISK",
+          "to": "AI",
+          "label": "注意",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [
+        {
+          "id": "REFERENCE_IMAGE",
+          "path": "poc/fixtures/FX06/assets/reference.png",
+          "permission": "explicit synthetic reference asset; never replaces editable diagram",
+          "position": [
+            0.73,
+            0.03
+          ],
+          "size": [
+            120,
+            55
+          ]
+        }
+      ],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X03",
+      "title": "左右複合",
+      "head": "数量と処理順を左右に分ければ規模と手順を同時に確認できる",
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "RIGHT-N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "RIGHT-N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "RIGHT-N03",
+          "label": "入力",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "RIGHT-E1",
+          "from": "RIGHT-N01",
+          "to": "RIGHT-N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "RIGHT-E2",
+          "from": "RIGHT-N02",
+          "to": "RIGHT-N03",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [
+        {
+          "id": "LEFT-CHART",
+          "kind": "bar",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X04",
+      "title": "上下複合",
+      "head": "構成と実施時期を上下に分ければ役割と順序を同時に確認できる",
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      },
+      "nodes": [
+        {
+          "id": "TOP-N01",
+          "label": "利用者",
+          "icon": "person"
+        },
+        {
+          "id": "TOP-N02",
+          "label": "サーバー",
+          "icon": "server"
+        },
+        {
+          "id": "TOP-N03",
+          "label": "DB",
+          "icon": "db"
+        },
+        {
+          "id": "BOTTOM-N01",
+          "label": "受付",
+          "icon": null
+        },
+        {
+          "id": "BOTTOM-N02",
+          "label": "振分",
+          "icon": null
+        },
+        {
+          "id": "BOTTOM-N03",
+          "label": "入力",
+          "icon": null
+        }
+      ],
+      "edges": [
+        {
+          "id": "TOP-E1",
+          "from": "TOP-N01",
+          "to": "TOP-N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "TOP-E2",
+          "from": "TOP-N02",
+          "to": "TOP-N03",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "BOTTOM-E1",
+          "from": "BOTTOM-N01",
+          "to": "BOTTOM-N02",
+          "label": "次へ",
+          "direction": "forward"
+        },
+        {
+          "id": "BOTTOM-E2",
+          "from": "BOTTOM-N02",
+          "to": "BOTTOM-N03",
+          "label": "次へ",
+          "direction": "forward"
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "images": [],
+      "normal_operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    }
+  ]
+}

@@ -1,2 +1,19 @@
 # User instruction: all PoC evidence stays local, without external storage/Git tracking.
 /poc/runs/
+# Synthetic native template binaries remain local like the PoC evidence.
+/poc/fixtures/FX02/*.pptx
+/poc/fixtures/FX04/*.pptx
+
+# FX05 synthetic baseline, three-way and manual-review copies remain local.
+/poc/fixtures/FX05/**/*.pptx
+
+# FX03 native fixtures, editable review copies and generated binary assets stay local.
+/poc/fixtures/FX03/**/*.pptx
+/poc/fixtures/FX03/assets/
+
+# FX06 native diagrams, editable copies and synthetic reference assets stay local.
+/poc/fixtures/FX06/**/*.pptx
+/poc/fixtures/FX06/assets/
+
+# FX11 notes fixtures and review copies stay local.
+/poc/fixtures/FX11/**/*.pptx

@@ -1,0 +1,14 @@
+{
+  "status": "confirmed",
+  "recorded_at": "2026-12-08T23:31:51.347Z",
+  "task": "T01-023",
+  "user_statement": "全8対象を確認し、別名編集・保存・再開封も問題なし",
+  "scope": "four normal candidate B outputs and four FMT-after fixtures; before/after display comparison per pending review question",
+  "review_manifest": "poc/expected/FX05/alternatives/review-manifest.json",
+  "review_original_hashes_verified": true,
+  "normal_display_edit_save_reopen": "user_confirmed_no_issues",
+  "repair_or_missing_content_or_edit_save_issue": "none_reported_in_response_to_explicit_review_question",
+  "automatic_native_checks_separate": true,
+  "formal_adoption_or_threshold_approval": false,
+  "reference_result": "tasks/results/T01-023/attempt-002.md"
+}

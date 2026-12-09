@@ -1,0 +1,481 @@
+{
+  "task": "T01-008",
+  "reviewed_at": "2026-12-08T14:19:54.625Z",
+  "new_experiments_executed": false,
+  "coverage": "Selected evidence and aggregate consistency, not all raw entries nor full independent implementation re-evaluation",
+  "samples": [
+    {
+      "id": "PoC03-aggregate",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC03-20261207/PoC03/final-summary.json",
+          "exists": true,
+          "sha256": "3af1627f23bbf28c2da5ac18adedc51b2040a3a1630763d517be2a2436aeda72"
+        },
+        {
+          "path": "poc/runs/RUN-PoC03-render001-20261207/PoC03/render-summary.json",
+          "exists": true,
+          "sha256": "c5e0c225d56192e800d94bc79e1a877ab897f7b200c375a86b2c63016a434052"
+        },
+        {
+          "path": "poc/runs/RUN-PoC03-render001-20261207/PoC03/image-results.json",
+          "exists": true,
+          "sha256": "923dc9824e973fa3d7d90aa9d8f9d4a784fa7430c9ce9de46c18a72e6058ade1"
+        },
+        {
+          "path": "poc/expected/FX02/spec.json",
+          "exists": true,
+          "sha256": "9ada133b45e9f0e70d5f54b5dcc2e1e93ca493f238b8e6b9163e99a27b79e0d3"
+        },
+        {
+          "path": "poc/expected/FX02/mapping.json",
+          "exists": true,
+          "sha256": "39481d5053e101d47f8e343d3bfd7f04b3089f561b5543a3fb0edd7c9d848463"
+        }
+      ],
+      "checks": {
+        "layouts18": true,
+        "duplicate18": true,
+        "addslide0": true,
+        "image18": true,
+        "image_extrema": true,
+        "source_files_hash": true,
+        "input_templates_hash": true,
+        "native_edit_3": true,
+        "criteria_unapproved": true
+      },
+      "note": "18 geometry/layout cases and image results read; original AddSlide failures remain. No generation or fresh image-metric computation."
+    },
+    {
+      "id": "PoC03-image-A1",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC03-20261207\\PoC03\\manual-baseline\\A\\スライド1.PNG",
+          "exists": true,
+          "sha256": "d7cea2031ecaf2915b98537f8e166b62fcefcd873c05cd809872c57d22b1d75f"
+        },
+        {
+          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC03-render001-20261207\\PoC03\\A-duplicate\\slide-1.png",
+          "exists": true,
+          "sha256": "7be6c024934893501ad92ce41ab2931ee699ea4fec93439ebf890f5650731d7f"
+        },
+        {
+          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC03-render001-20261207\\PoC03\\A-duplicate\\overlay-1.png",
+          "exists": true,
+          "sha256": "e82f8fc7c95fa6cd8b3251b4bf360a0fcce3fc24c6f39861c719585d3b54d955"
+        }
+      ],
+      "checks": {
+        "images_exist": true,
+        "baseline_raw_dimensions": true,
+        "normalized1920": true
+      },
+      "note": "Viewed existing baseline/candidate: header/footer/fixed number retained; title/body/diagram intentionally added in variable mask. Candidate title wraps onto 2 lines; not a final typography-quality pass."
+    },
+    {
+      "id": "PoC10-aggregate",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/identity-summary-final-004.json",
+          "exists": true,
+          "sha256": "21410e72a6c0f04cf49a71b7f7cacd73fcc0a455d6607eeea02178cd9608ee74"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/evidence-final-004/suite.json",
+          "exists": true,
+          "sha256": "1366a1284317a424e7a5692f5d93554f15738fa040446e2585e650d870c6d3b5"
+        },
+        {
+          "path": "poc/expected/FX04/confirmation.md",
+          "exists": true,
+          "sha256": "dc5d166a85e1dcaefff0af06a6dde0a3e4b5a7b53e169310b729f560e9ce8675"
+        }
+      ],
+      "checks": {
+        "evaluated21": true,
+        "tracked1593of1594": true,
+        "wrong0": true,
+        "copy0of12": true,
+        "new2of2": true,
+        "unmet_retained": true
+      },
+      "note": "Do not turn task DONE into ID tracking pass."
+    },
+    {
+      "id": "PoC10-09-duplicate_shape",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/09-duplicate_shape/evidence-final-004/evidence-manifest.json",
+          "exists": true,
+          "sha256": "003fe5fdff73f4d41c28e6aa0e833f9cf3085897513cbaabf0c04f6c04b61170"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/09-duplicate_shape/evidence-final-004/metrics.json",
+          "exists": true,
+          "sha256": "1814f8218a7289568edfe9d7ed9c87b774e28a006d3dab6fd37f9aee7a9f0fe5"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/09-duplicate_shape/evidence-final-004/diff.json",
+          "exists": true,
+          "sha256": "5ccf75b47d5c48b2d0c74abca2f848addd4f37784de96b6729434b5f6206f21d"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/09-duplicate_shape/evidence-final-004/request.json",
+          "exists": true,
+          "sha256": "853125de931243caffceef253b760f9bbd8082ec092d34b6054a74eef6fc7ba0"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/09-duplicate_shape/evidence-final-004/output.pptx",
+          "exists": true,
+          "sha256": "d7d80062c79d36d34d947e66ac20c89d2b79cb9d5dd2a52abe30149630d7a905"
+        }
+      ],
+      "checks": {
+        "manifest_files_hash": true,
+        "gate4": true,
+        "sentinel_preserved": true,
+        "no_actual_patch": true
+      },
+      "note": "Filename is evidence-manifest.json, not manifest.json. Sentinel stop, not real PPTX patch, was tested here."
+    },
+    {
+      "id": "PoC10-18-duplicate_ids",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/18-duplicate_ids/evidence-final-004/evidence-manifest.json",
+          "exists": true,
+          "sha256": "70491ffc8c5fbd8251c2c3ff5d39b75b0ed7cd61ce2be1e524bc82f49961a765"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/18-duplicate_ids/evidence-final-004/metrics.json",
+          "exists": true,
+          "sha256": "961b2ed4275d6b7873fafb4ebe7b8d2139f871909fbe9a974e29b42f4de83d8b"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/18-duplicate_ids/evidence-final-004/diff.json",
+          "exists": true,
+          "sha256": "70432e5375d9fadbb0c1880e161bbf439d2aef8842322eb2e1f7fb351ff84fa0"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/18-duplicate_ids/evidence-final-004/request.json",
+          "exists": true,
+          "sha256": "bc66ed840dbb6863bb38afbc673c28b4b2e8f57191718b617da9f35c02cdcdb9"
+        },
+        {
+          "path": "poc/runs/RUN-PoC10-20261207/PoC10/18-duplicate_ids/evidence-final-004/output.pptx",
+          "exists": true,
+          "sha256": "acc245b389fe7a1033635c2ab0d01cb0c980b5d6afe03ee07daf2e34ebb5edf4"
+        }
+      ],
+      "checks": {
+        "manifest_files_hash": true,
+        "gate4": true,
+        "sentinel_preserved": true,
+        "no_actual_patch": true
+      },
+      "note": "Filename is evidence-manifest.json, not manifest.json. Sentinel stop, not real PPTX patch, was tested here."
+    },
+    {
+      "id": "PoC11-aggregate",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/final-004/metrics.json",
+          "exists": true,
+          "sha256": "d1fe2dcb410f2c5aa226b0183766a3898ecb9bb20a399d17a3aa6e7d44a167cd"
+        },
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/final-004/main-cases.json",
+          "exists": true,
+          "sha256": "737874d914ad1b8be6c5d3411d97685747f99153e6f9fcbc8c8521b7cec8d5a1"
+        },
+        {
+          "path": "poc/expected/FX05/diff/operations.json",
+          "exists": true,
+          "sha256": "39b0ceaecbe7a715efeeef281c28e2feddccff2ab1bab83e0b622d37b088d93a"
+        },
+        {
+          "path": "poc/expected/FX05/diff/confirmation.json",
+          "exists": true,
+          "sha256": "d36fab080dc493a93dd247740f39567e0ac5ba6a168e9ad5f407bfbb5c8ab7ed"
+        }
+      ],
+      "checks": {
+        "inputs40": true,
+        "observations31": true,
+        "critical10": true,
+        "nochange10": true,
+        "values_verified": true,
+        "provenance31": true,
+        "confirmed": true
+      },
+      "note": "30 controlled changes, 10 no-change; 8 boundaries and 9 prior UI edits remain separate denominators."
+    },
+    {
+      "id": "PoC11-change-27-paragraph-align",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/change-27-paragraph-align/evidence-final-004/manifest.json",
+          "exists": true,
+          "sha256": "ec8f5bd4f8117987d364233c513fcd12536a40023b8a007dfaa1efd34e3e8a50"
+        },
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/change-27-paragraph-align/evidence-final-004/diff.json",
+          "exists": true,
+          "sha256": "04e50b4a564e5a18d330ca1a814e5733d600a063d6821b7bc2e67d9c83e0b203"
+        },
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/change-27-paragraph-align/evidence-final-004/expected.json",
+          "exists": true,
+          "sha256": "09afc482b89a90bf30e03395e681aba7b82de92c42d9573f48e47454454c28c0"
+        },
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/change-27-paragraph-align/P-fixed-002.pptx",
+          "exists": true,
+          "sha256": "5274fef2df6d112d567b4b17cd268227973c8b754bcd7065089b61c4990d8b18"
+        }
+      ],
+      "checks": {
+        "manifest_hash": true,
+        "P_exists": true,
+        "actual_P_origin": true,
+        "corrected_alignment": true
+      },
+      "note": "Compared stored before/after values and concrete acquisition path, including native-saved notes P."
+    },
+    {
+      "id": "PoC11-change-17-notes-ja",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/change-17-notes-ja/evidence-final-004/manifest.json",
+          "exists": true,
+          "sha256": "fc5dd08bd2d01bb27db172239664ea96a0a18f51d0dd67243051aafe8fa90715"
+        },
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/change-17-notes-ja/evidence-final-004/diff.json",
+          "exists": true,
+          "sha256": "d7f13d986fdcf58bfe6ffecdaec997cc3507be6b04cbb78693966466f9cb2a61"
+        },
+        {
+          "path": "poc/runs/RUN-PoC11-20261208/PoC11/change-17-notes-ja/evidence-final-004/expected.json",
+          "exists": true,
+          "sha256": "515399651cd3d8264060474f6e192295b3a7bbe338a6b2b00f12edfd1bc50fda"
+        },
+        {
+          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC11-20261208\\PoC11\\change-17-notes-ja\\native-001\\P.pptx",
+          "exists": true,
+          "sha256": "baec2016ec567622f0368e29a5cb4ef0b5690c7aa8f37a1e432497d89fffdda3"
+        }
+      ],
+      "checks": {
+        "manifest_hash": true,
+        "P_exists": true,
+        "actual_P_origin": true,
+        "corrected_alignment": true
+      },
+      "note": "Compared stored before/after values and concrete acquisition path, including native-saved notes P."
+    },
+    {
+      "id": "PoC12-aggregate",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/final-001/metrics.json",
+          "exists": true,
+          "sha256": "034922347a5c09bddf18bdf6021c8a4440710d8b18c9af945982e44afd5d7f77"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/final-001/main.json",
+          "exists": true,
+          "sha256": "100d792c4751bb301a2184e5fdd4ca7285c8374ce1fb0be24612031fc732918c"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/final-001/extra.json",
+          "exists": true,
+          "sha256": "6298e406962ddae3be75d696941ea68a478b07cd1760021c7481c91789e439f8"
+        },
+        {
+          "path": "poc/expected/FX05/protection/confirmation.json",
+          "exists": true,
+          "sha256": "8d7f541f3869d24cc207b52f1f5ae9e13942ee1751e903b5e965a22ba17258df"
+        }
+      ],
+      "checks": {
+        "main12": true,
+        "attributes717": true,
+        "allowed4": true,
+        "extra10": true,
+        "alternatives8": true,
+        "confirmed": true
+      },
+      "note": "717 attribute observations (including null) are not independent shape/case counts."
+    },
+    {
+      "id": "PoC12-content-normal",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/content-normal/attempt-001/result.json",
+          "exists": true,
+          "sha256": "50f02523595a4522ffcdb794e7b3793fd62b0b49aca2b39044b88fda3fa4d14b"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/content-normal/attempt-001/validation.json",
+          "exists": true,
+          "sha256": "2f691f489719efac6590c9e81f3e2afba31f88d68954d68c9175de59d6c7f6d7"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/content-normal/attempt-001/publish-request.json",
+          "exists": true,
+          "sha256": "019088bcb23f214a56f0c8ddc9a976d8b01d2dc996af8a770ff08ad30af84de6"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/content-normal/attempt-001/publish-result.json",
+          "exists": true,
+          "sha256": "26e8cb15fc92b42f5efe3666680da613c2f32662a0889783811e772c49f1b7d4"
+        },
+        {
+          "path": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-normal\\published.pptx",
+          "exists": true,
+          "sha256": "bcca6711c65ea804770b3fcf103e0265a034c912ce64ffaa4f12301a4a1319a5"
+        }
+      ],
+      "checks": {
+        "published": true,
+        "no_supported_diff": true,
+        "input_write_probe_blocked": true,
+        "output_receipt_hash": true
+      },
+      "note": "Read existing actual file-lock/publication evidence. No worker execution in this review."
+    },
+    {
+      "id": "PoC12-layout-normal",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/layout-normal/attempt-002/result.json",
+          "exists": true,
+          "sha256": "a7ac6d988c49a51689fe7234e42c72f6d74a59a9eae24f436ecdc173a6b61b63"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/layout-normal/attempt-002/validation.json",
+          "exists": true,
+          "sha256": "2f691f489719efac6590c9e81f3e2afba31f88d68954d68c9175de59d6c7f6d7"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/layout-normal/attempt-002/publish-request.json",
+          "exists": true,
+          "sha256": "717f9619243076edd97eeed70a10326f2a07a628b07f44d4da147f7fbc57dbb5"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/layout-normal/attempt-002/publish-result.json",
+          "exists": true,
+          "sha256": "b0d3eb4f51606bc5630c2efc62d51339747a8c778f3026ea43bc961d3f284f92"
+        },
+        {
+          "path": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-normal\\published.pptx",
+          "exists": true,
+          "sha256": "52f9ee571bb6806a13127ffe4064db107732489bed6e2da24ac23d8a5f030815"
+        }
+      ],
+      "checks": {
+        "published": true,
+        "no_supported_diff": true,
+        "input_write_probe_blocked": true,
+        "output_receipt_hash": true
+      },
+      "note": "Read existing actual file-lock/publication evidence. No worker execution in this review."
+    },
+    {
+      "id": "PoC12-unsaved",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/unsaved-edit/native-002/unsaved-result.json",
+          "exists": true,
+          "sha256": "b12ecc7fd7ef40eb630c40a20e30b89791290b1806f25be86210f5c62b51aae0"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/unsaved-edit/attempt-002/result.json",
+          "exists": true,
+          "sha256": "24af24faae34fa6bdc40a3fbffef9854bca0ffb1da8088903094a2f01f777807"
+        }
+      ],
+      "checks": {
+        "actual_dirty": true,
+        "guard4": true,
+        "disk_preserved": true,
+        "unsaved_memory_retained": true
+      },
+      "note": "Actual owned COM in-memory probe, not only a synthetic saved=false flag."
+    },
+    {
+      "id": "PoC12-recovery",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/interrupt-validated/attempt-crash-001/checkpoint-validated.json",
+          "exists": true,
+          "sha256": "906b7e359bce9998ecf95c6cac81cfec3ba9a253c8a8d9fbe91a8586caa619fa"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/interrupt-validated/attempt-002/resume-provenance.json",
+          "exists": true,
+          "sha256": "daf8b64017127f3571f4c3e944e542088eeaf4c6c3bae88c173e86f72280da13"
+        },
+        {
+          "path": "poc/runs/RUN-PoC12-20261208/PoC12/interrupt-validated/attempt-003/result.json",
+          "exists": true,
+          "sha256": "c218f7fb5936c7f87e255783cf72fea7e94c6161c39bfd8f33886fc5cdbca7b0"
+        }
+      ],
+      "checks": {
+        "abrupt_no_result": true,
+        "completed_D_reused": true,
+        "replay_without_duplicate": true
+      },
+      "note": "Selected validation-before-publication crash only; publication-before-receipt window is not covered."
+    },
+    {
+      "id": "PoC02-observed",
+      "method": "read_existing_evidence_only",
+      "files": [
+        {
+          "path": "poc/runs/RUN-PoC02-initial-20261207/PoC02/final-audit/result.json",
+          "exists": true,
+          "sha256": "f3c9d3d236caad57c649e1acf9fa12f44f53c68f21fed1cc69c896c43541782e"
+        },
+        {
+          "path": "poc/runs/RUN-PoC02-work-authorized-20261207/PoC02/remaining-suite/suite.json",
+          "exists": true,
+          "sha256": "ec3f5621c17b8f20d0a146a3f9156f952e2abee047bd5655449da2d335bf4d9b"
+        },
+        {
+          "path": "poc/runs/RUN-PoC02-work-authorized-20261207/manual-review/confirmation.json",
+          "exists": true,
+          "sha256": "c70e3d50f5522cc5c9928dde9e5532fe99ebbb2d1bf31f6ffd50cda8ef1ed8a8"
+        }
+      ],
+      "checks": {
+        "normal3": true,
+        "abnormal4": true,
+        "same_engine_current_hash": true,
+        "user_target_confirmed": true,
+        "manual_copy_edit": true
+      },
+      "note": "Raw suite pending UI flag is historical; final-audit plus confirmation resolves edit/save scope. UI display version/explicit repair-warning response remain unconfirmed."
+    }
+  ],
+  "summary": {
+    "samples": 14,
+    "assertions": 67,
+    "failed": []
+  }
+}

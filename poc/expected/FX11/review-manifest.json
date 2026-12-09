@@ -1,0 +1,42 @@
+{
+  "status": "confirmed_by_user",
+  "created_at": "2026-12-09T22:04:49.821Z",
+  "files": [
+    {
+      "level": "B",
+      "path": "poc/fixtures/FX11/review-editable-001/B-editable.pptx",
+      "sha256": "7b30642d07d579e22f807bdd137d814f275b206ca046dedad3ec1590139a1d59",
+      "cases": [
+        "S01-B",
+        "S02-B",
+        "S03-B"
+      ]
+    },
+    {
+      "level": "C",
+      "path": "poc/fixtures/FX11/review-editable-001/C-editable.pptx",
+      "sha256": "5808128235cceee9db2ba8a465e0be91b54ee3972d522cbbd40fa7f757b3aa78",
+      "cases": [
+        "S01-C",
+        "S02-C",
+        "S03-C"
+      ]
+    },
+    {
+      "level": "D",
+      "path": "poc/fixtures/FX11/review-editable-001/D-editable.pptx",
+      "sha256": "46606379ab0975a415d88b3f50d817b19611b97d3141141756963fd9434fd724",
+      "cases": [
+        "S01-D",
+        "S02-D",
+        "S03-D"
+      ]
+    }
+  ],
+  "normalization_change": "Observed empty presentation guide list only; old failure retained in native-001/summary.json",
+  "notes_page_image_status": "API output not valid notes view; human review pending",
+  "confirmation": "編集しました。全て問題ありません。",
+  "at": "2026-12-09T22:10:13.034Z",
+  "saved_note_exact_matches": 9,
+  "dynamic_date_evidence": "poc/runs/RUN-PoC14-20261209/PoC14/manual-input-001/dynamic-dates.json"
+}

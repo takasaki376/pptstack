@@ -129,7 +129,11 @@
   "environment_ref": "poc/environment/environment.json",
   "manual_actions_ref": "poc/environment/manual-actions.md",
   "authorized_targets": [
-    "PoC01"
+    "PoC01",
+    "PoC03",
+    "PoC10",
+    "PoC11",
+    "PoC12"
   ],
   "poc01_authorization": {
     "task": "T01-002",
@@ -140,5 +144,54 @@
     "normal_ui_for_generated_artifact": "user_confirmed_and_saved_copy_reopened",
     "ui_helper_error": "failed to start helper: 指定されたパスが見つかりません。 (os error 3); retry same error",
     "normal_ui_confirmation_ref": "poc/runs/RUN-PoC01-final-20261207/manual-review/confirmation.json"
+  },
+  "poc02_initial_trial": {
+    "task": "T01-003",
+    "scope": "completed initial 3 normal + 4 abnormal via authorized Work local execution",
+    "candidate": "local_project_fixed_cli_file_handoff",
+    "external_storage": false,
+    "external_upload": false,
+    "public_tunnel": false,
+    "new_MCP_registration": false,
+    "formal_selection": false,
+    "target_manual_action": "user_confirmed_Work_execution_and_saved_copy_edit",
+    "authorized_execution": "sandbox outside through environment approval; no ExecutionPolicy modification",
+    "result_ref": "poc/reports/PoC02-initial.md"
+  },
+  "poc03_trial": {
+    "task": "T01-004",
+    "authorization": "explicit user task request",
+    "scope": "synthetic FX02 only, local native templates, analysis and 18 layout evaluation",
+    "runtime": "Node v24.22.1 + Windows PowerShell 5.1.26100.9818 + PowerPoint COM 16.0.20625.20174 x64",
+    "external_dependencies": [],
+    "external_storage": false,
+    "formal_selection": false,
+    "report_ref": "poc/reports/PoC03.md"
+  },
+  "poc10_trial": {
+    "task": "T01-005",
+    "authorization": "Explicit user T01-005 request and existing synthetic/local storage agreement",
+    "scope": "FX04 only, 21 independent operations and initial-ID alternatives",
+    "runtime": "Node v24.22.1 + Windows PowerShell 5.1 + PowerPoint COM 16.0.20625.20174 x64 + standard ZIP/XML",
+    "external_dependencies": [],
+    "external_storage": false,
+    "formal_selection": false,
+    "report_ref": "poc/reports/PoC10.md"
+  },
+  "poc11_trial": {
+    "task": "T01-006",
+    "authorization": "2026-12-08 explicit user request; native/package execution approved through environment escalation",
+    "scope": "FX05 only: 30 controlled changes + 10 no-change + 8 boundaries + 9 previously user-confirmed UI inputs",
+    "formal_selection": false,
+    "external_storage": false,
+    "report_ref": "poc/reports/PoC11.md"
+  },
+  "poc12_trial": {
+    "task": "T01-007",
+    "authorization": "Explicit user T01-007 request and per-command environment approval",
+    "scope": "12 basic + 10 boundary probes, 8 separate-version alternatives and 3 recovery/replay paths; synthetic local copies only",
+    "formal_selection": false,
+    "external_storage": false,
+    "report_ref": "poc/reports/PoC12.md"
   }
 }

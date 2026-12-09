@@ -1,6 +1,8 @@
 # 取得済み要件と確定状態
 
-2026-12-07／T00-002。[requirements.yaml](requirements.yaml)が正本。本書はbuild-requirements.mjsで生成する。
+2026-12-07／T00-006更新（初期整理T00-002）。[requirements.yaml](requirements.yaml)が正本。本書はbuild-requirements.mjsで生成する。
+
+現在の開発指針は[段階ロードマップ](../planning/development-roadmap.md)とCR01〜19。旧原文のMVP表記は履歴として保持し、全件をv1必須とはしない。
 
 取得済み範囲の整理。原統合回答・PLANの記録を新規明示承認とみなさない。技術採用・設計・機能検証は未実施。
 
@@ -23,9 +25,242 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 - [docs/sources/PowerPointプラグイン_技術検証計画書.md](../../docs/sources/PowerPointプラグイン_技術検証計画書.md)：SHA-256 `5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24`、61636 bytes
 - [docs/planning/session-agreements.md](../../docs/planning/session-agreements.md)：SHA-256 `7db612c531494432a1b6739b2cb2e2e817c583ed73b05033ea6e8eda7800690d`、1237 bytes
 - [docs/planning/source-notes.md](../../docs/planning/source-notes.md)：SHA-256 `9ba5c939f1cb4431761f3fd36121ff28e181bf0fec37a26334a34d7de220b4fc`、1904 bytes
-- [docs/sources/manifest.yaml](../../docs/sources/manifest.yaml)：SHA-256 `acae5fb5cb608b167b620ec56923da48ee44e641783b3ca6cc23455e39a468e3`、16616 bytes
+- [docs/requirements/direction-changes.json](../../docs/requirements/direction-changes.json)：SHA-256 `50b7fcd7db86514945212769980de502096dc0811665ac235515fd24437f9dd2`、20622 bytes
+- [docs/sources/development-direction-change-2026-12-07.md](../../docs/sources/development-direction-change-2026-12-07.md)：SHA-256 `6e24842658c8c485b238bb005163b67a21b567568e58b3694ff3deeaf95e4653`、42633 bytes
+- [docs/sources/manifest.yaml](../../docs/sources/manifest.yaml)：SHA-256 `60ef69fddbe14f8a4f1e57d3501d76c2a6f572c776f3b6e661657b59b1119f41`、16745 bytes
 - [docs/planning/task-management-policy.md](../../docs/planning/task-management-policy.md)：SHA-256 `33094e4fd6e4b9cb615224c876ad28ffbf63bd600c061f5224ad233cd10f9fe4`、26106 bytes
 - [tasks/results/T00-001/attempt-001.md](../../tasks/results/T00-001/attempt-001.md)：SHA-256 `bba366e92b14c181e3578bce23fb65a896bbc8b78e7741877bc4f78f0311a421`、5768 bytes
+
+## CR（19件）
+
+### CR01 OS対応
+
+Windows＋PowerPointをMVPとしmacOSを将来対象に保持。生成・編集・解析・レンダリング・ファイル操作のOS境界を分離する。macOS実装は現PoC/v1必須外。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T02-001、T09-001、T01-028
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:23-57](../../docs/sources/development-direction-change-2026-12-07.md) §2
+
+関連ID：F01、NF22
+
+### CR02 AI環境
+
+Codex初期対応、ChatGPT Desktop既存方針維持。Claude Code/Desktop、Cursor、Devin Desktopは将来候補。能力・権限・接続は各環境で独立検証し共通エンジンを再利用する。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T02-001、T10-008、T01-029
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:58-102](../../docs/sources/development-direction-change-2026-12-07.md) §3
+
+関連ID：F15
+
+### CR03 段階的MVP
+
+v1は比較・評価中心のディスカッションペーパーを編集可能PowerPointまで一貫作成。既存要件を削除せずv2/v3以降へ段階化。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T05-006、T13-010、T14-004
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:103-243](../../docs/sources/development-direction-change-2026-12-07.md) §4
+
+関連ID：F04、F16
+
+### CR04 v1候補
+
+ST01〜07、図解5〜10種（現10候補）、レイアウト6候補を優先。件数・具体的採用範囲は未確定。表紙・目次・章扉は別枠。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T05-006、T06-017、T07-001
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:103-243](../../docs/sources/development-direction-change-2026-12-07.md) §4
+
+関連ID：F04、F07、F08
+
+### CR05 ハイブリッド設計
+
+定義済みパターン優先、適合しなければAI自由設計を共通設計データへ変換し共通描画・品質検査を適用。表現不能は代替または理由報告。毎回任意描画コード生成を基本としない。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T06-001、T06-009、T06-016
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:103-243](../../docs/sources/development-direction-change-2026-12-07.md) §4
+
+関連ID：F07、F10
+
+### CR06 論理仕様の粒度
+
+対象数を絞り製品同等の論理仕様を検討。機能実装と個別パターンの成熟度を分離。L0〜L3は暫定分類で正式契約ではない。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T08-001、T08-002、T05-006
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:103-243](../../docs/sources/development-direction-change-2026-12-07.md) §4
+
+関連ID：F14
+
+### CR07 マスタ拡張
+
+M01〜M17は今回の仮分類。既存M01〜10を改番せず対応表と関係性、共通定義、必要部分読込、標準/個人/チーム/プロジェクト、版・成熟度・独自追加を整理する。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T08-001、T08-002、T08-003
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:244-277](../../docs/sources/development-direction-change-2026-12-07.md) §5
+
+関連ID：F14
+
+### CR08 候補規模
+
+利用7、ストーリー18程度、図解81以上、目的16、論点20、分析64、レイアウト21程度、構成要素28、部品48以上、ピクト68程度、表技法18、表ツール24、グラフツール20以上、複合12、文章24、イラスト28。重複・粒度未整理でv1件数ではない。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T08-001、T06-008、T07-002
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:278-320](../../docs/sources/development-direction-change-2026-12-07.md) §6
+
+関連ID：F07、F08、F14
+
+### CR09 表現技法
+
+基本図解と再利用可能な技法を分離。適用/非適用、入力、判断・分岐、自由設計、品質・拡張の検討タスクを設ける。目標線・逆転点・予実区別・セル/行列強調・変更強調等を候補とする。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T07-004、T09-002、T06-017
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:321-351](../../docs/sources/development-direction-change-2026-12-07.md) §7
+
+関連ID：F07、F08、F10
+
+### CR10 ディスカッション論理仕様
+
+UC01〜06、上位15原則・個別53判断基準の仮定義、25検討対象と14共通定義項目を計画へ反映。53基準の本文は添付にないため補作しない。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T05-006、T10-001
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:352-437](../../docs/sources/development-direction-change-2026-12-07.md) §8
+
+関連ID：F04、F05、F06
+
+### CR11 Marp構成確認
+
+共通データから簡易Marp Markdownを生成。構成/主張/必要ボディを確認し安定ID・承認を対応。直接PowerPoint生成も可能でMarpを常時強制しない。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T10-009、T01-026、T10-010
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:438-499](../../docs/sources/development-direction-change-2026-12-07.md) §9
+
+関連ID：F03、F04、F05
+
+### CR12 Marpのみ完了・再開
+
+構成Markdown、Marp Markdown、Marp由来HTML/PDFでの終了と、保存データから後日PowerPoint生成を再開するモードを検討。Markdown手編集の同期・衝突は未確定。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T10-009、T10-010、T04-001
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:438-499](../../docs/sources/development-direction-change-2026-12-07.md) §9
+
+関連ID：F03、F11
+
+### CR13 HTML視覚確認
+
+必要時に対象/複数スライド・複数案の自己完結単一HTMLを出力。スライドID/案ID/変更理由/特徴/長短/推奨を本体と分離し、自然言語で選択。外部送信不要が基本、専用UI/承認ボタン必須外。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T09-007、T01-027、T09-008
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:500-605](../../docs/sources/development-direction-change-2026-12-07.md) §10
+
+関連ID：F08、F09
+
+### CR14 共通設計データ
+
+資料/スライド論理・詳細描画・図解・レイアウト・技法・安定ID/案ID・承認・依存・履歴を共通の正本とし各形式を派生出力。Marp/HTMLからの直接PPT変換は基本方式にしない。物理構成・言語・APIは未選定。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T02-001、T03-001、T09-007、T10-009
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:658-752](../../docs/sources/development-direction-change-2026-12-07.md) §12
+
+関連ID：F03、F11
+
+### CR15 AI/プログラム分担
+
+AIは意図/ヒアリング/論理/選択/定性レビュー/修正判断、プログラムは管理/計算/読込/形式出力/座標描画/操作/レンダリング/定量検査/差分履歴を担当。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T02-001、T10-004
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:658-752](../../docs/sources/development-direction-change-2026-12-07.md) §12
+
+関連ID：F01、F15
+
+### CR16 効率化と品質
+
+対象と関連スライド・必要マスタ・差分のみを読み更新。未採用PPT生成や画像レビューを削減。ただし承認/数値/整合/影響/はみ出し重なり/最終PPTレビュー/手編集保護/未確定識別を省略しない。品質A/B/Cとの関係を整理。削減率は仮説。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T11-003、T01-026、T01-027、T12-002
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:753-793](../../docs/sources/development-direction-change-2026-12-07.md) §13
+
+関連ID：F10、F11
+
+### CR17 継続議論と変更表現
+
+合意済みスライド再利用・合意追記、変更前後/理由/影響管理。「変更あり」は上部表示内、案1/案2は作成者向け表示外。経緯・比較軸を別スライドに記載。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T12-001、T12-008
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:794-813](../../docs/sources/development-direction-change-2026-12-07.md) §14
+
+関連ID：F12、F13
+
+### CR18 追加検証
+
+既存18PoC＋横断4を維持し、同一条件でMarp対PPT、HTML対PPTを比較。入力/出力/画像トークン、取得可能なキャッシュ、呼出数、初回/修正/案作成時間、品質、確認容易性、内容整合、描画差、保守費を記録。未取得は0にしない。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T01-026、T01-027
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:814-867](../../docs/sources/development-direction-change-2026-12-07.md) §15
+
+関連ID：F10、NF17、NF18
+
+### CR19 変更管理と境界
+
+現PoCを中断せず既存証跡を活用。今回対象は差分/計画/依存/追加検証案/後送り整理のみ。論理詳細・実装・技術正式採用や未承認閾値を確定しない。
+
+状態：利用者の変更依頼として計画へ反映。候補・未確定の限定を維持。2026-12-07の添付・依頼に基づく方針更新。重要な実装契約/技術採用は別途承認。取得範囲：添付の該当節全文を参照。未提供の詳細は補作しない。
+
+計画担当：T00-006、T13-010
+
+出所：[docs/sources/development-direction-change-2026-12-07.md:953-980](../../docs/sources/development-direction-change-2026-12-07.md) §17
+
+関連ID：F16
+
 
 ## F（16件）
 
@@ -34,6 +269,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 フォルダ管理、設計書、作業再開 | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:136-136](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -45,6 +282,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:137-137](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -54,6 +293,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 資料分析、Web調査、仮置き | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:138-138](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -65,6 +306,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:139-139](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -74,6 +317,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 スライドごとの主張設計 | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:140-140](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -85,6 +330,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:141-141](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -94,6 +341,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 標準図解・独自図解・自由設計 | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:142-142](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -105,6 +354,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:143-143](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -114,6 +365,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 テンプレート・描画・ノート | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:144-144](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -125,6 +378,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:145-145](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -134,6 +389,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 影響分析・修正・履歴管理 | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:146-146](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -145,6 +402,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:147-147](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -154,6 +413,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 転用・派生・スクリーンショット | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:148-148](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -165,6 +426,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:149-149](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -175,6 +438,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:150-150](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
 関連ID：未具体化
@@ -184,6 +449,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 完成資料・変更点・レビュー報告 | ○
 
 状態：提供原文の主要方針として提示・詳細は別管理。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:151-151](../../docs/sources/workshop-requirements-preview.md) ## 3.1 機能全体一覧／[docs/sources/開発引き継ぎ依頼_提供原文.md:371-397](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ## 5. 既存の機能要件分類
 
@@ -198,6 +465,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:157-157](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
 関連ID：F01
@@ -207,6 +476,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 必要なフォルダ・管理ファイルを生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:158-158](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
@@ -218,6 +489,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:159-159](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
 関連ID：F01
@@ -227,6 +500,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 各工程の設計情報をファイルとして保存する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:160-160](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
@@ -238,6 +513,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:161-161](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
 関連ID：F01
@@ -247,6 +524,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 最後に完了した工程から再開する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:162-162](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
@@ -258,6 +537,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:163-163](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
 関連ID：F01
@@ -267,6 +548,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 既存資料を基に別の資料を作成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:164-164](../../docs/sources/workshop-requirements-preview.md) ## F01. プロジェクト管理
 
@@ -278,6 +561,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:174-174](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
 関連ID：F02
@@ -287,6 +572,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 指定フォルダの資料や設定を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:175-175](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
@@ -298,6 +585,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:176-176](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
 関連ID：F02
@@ -307,6 +596,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 重要な不足情報を会話形式で確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:177-177](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
@@ -318,6 +609,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:178-178](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
 関連ID：F02
@@ -327,6 +620,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 提供された参考資料の利用目的を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:179-179](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
@@ -338,6 +633,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:180-180](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
 関連ID：F02
@@ -347,6 +644,8 @@ M/SKは分類案。件数の一致は原会話全文の網羅・受入完了・�
 A・B・Cから品質レベルを決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:181-181](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
@@ -358,6 +657,8 @@ B・C・Dから生成レベルを決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:182-182](../../docs/sources/workshop-requirements-preview.md) ## F02. ヒアリング
 
 関連ID：F02
@@ -367,6 +668,8 @@ B・C・Dから生成レベルを決定する
 PowerPoint、文書、表計算、画像などを分析する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:210-210](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
@@ -378,6 +681,8 @@ PowerPoint、文書、表計算、画像などを分析する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:211-211](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
 関連ID：F03
@@ -387,6 +692,8 @@ PowerPoint、文書、表計算、画像などを分析する
 許可された範囲でWeb検索を実施する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:212-212](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
@@ -398,6 +705,8 @@ PowerPoint、文書、表計算、画像などを分析する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:213-213](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
 関連ID：F03
@@ -407,6 +716,8 @@ PowerPoint、文書、表計算、画像などを分析する
 不明な情報を未確定として扱う
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:214-214](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
@@ -418,6 +729,8 @@ PowerPoint、文書、表計算、画像などを分析する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:215-215](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
 関連ID：F03
@@ -427,6 +740,8 @@ PowerPoint、文書、表計算、画像などを分析する
 実際の情報を使わず一般的な表現で説明する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:216-216](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
@@ -438,6 +753,8 @@ PowerPoint、文書、表計算、画像などを分析する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:217-217](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
 関連ID：F03
@@ -447,6 +764,8 @@ PowerPoint、文書、表計算、画像などを分析する
 利用者が後から修正する箇所を明確にする
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:218-218](../../docs/sources/workshop-requirements-preview.md) ## F03. 情報管理・調査
 
@@ -458,6 +777,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:252-252](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
 関連ID：F04
@@ -467,6 +788,8 @@ P01〜P07から適切な構成方針を決定する
 資料全体の論理的な流れを設計する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:253-253](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
@@ -478,6 +801,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:254-254](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
 関連ID：F04
@@ -487,6 +812,8 @@ P01〜P07から適切な構成方針を決定する
 各スライドのタイトル・役割を定義する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:255-255](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
@@ -498,6 +825,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:256-256](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
 関連ID：F04
@@ -507,6 +836,8 @@ P01〜P07から適切な構成方針を決定する
 口頭説明の有無に合わせる
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:257-257](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
@@ -518,6 +849,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:258-258](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
 関連ID：F04
@@ -527,6 +860,8 @@ P01〜P07から適切な構成方針を決定する
 論理の飛躍・重複・不足を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:259-259](../../docs/sources/workshop-requirements-preview.md) ## F04. 全体構成設計
 
@@ -538,6 +873,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:279-279](../../docs/sources/workshop-requirements-preview.md) ## F05. キーメッセージ設計
 
 関連ID：F05
@@ -547,6 +884,8 @@ P01〜P07から適切な構成方針を決定する
 スライドのテーマを明確にする
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:280-280](../../docs/sources/workshop-requirements-preview.md) ## F05. キーメッセージ設計
 
@@ -558,6 +897,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:281-281](../../docs/sources/workshop-requirements-preview.md) ## F05. キーメッセージ設計
 
 関連ID：F05
@@ -567,6 +908,8 @@ P01〜P07から適切な構成方針を決定する
 事実、意見、推奨、仮説を区別する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:282-282](../../docs/sources/workshop-requirements-preview.md) ## F05. キーメッセージ設計
 
@@ -578,6 +921,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:283-283](../../docs/sources/workshop-requirements-preview.md) ## F05. キーメッセージ設計
 
 関連ID：F05
@@ -587,6 +932,8 @@ P01〜P07から適切な構成方針を決定する
 後続工程で主張を意図せず変更しない
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:284-284](../../docs/sources/workshop-requirements-preview.md) ## F05. キーメッセージ設計
 
@@ -598,6 +945,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:292-292](../../docs/sources/workshop-requirements-preview.md) ## F06. ボディ設計
 
 関連ID：F06
@@ -607,6 +956,8 @@ P01〜P07から適切な構成方針を決定する
 必要な事実・数値・事例を整理する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:293-293](../../docs/sources/workshop-requirements-preview.md) ## F06. ボディ設計
 
@@ -618,6 +969,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:294-294](../../docs/sources/workshop-requirements-preview.md) ## F06. ボディ設計
 
 関連ID：F06
@@ -627,6 +980,8 @@ P01〜P07から適切な構成方針を決定する
 主張を裏付ける情報が不足していないか確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:295-295](../../docs/sources/workshop-requirements-preview.md) ## F06. ボディ設計
 
@@ -638,6 +993,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:296-296](../../docs/sources/workshop-requirements-preview.md) ## F06. ボディ設計
 
 関連ID：F06
@@ -647,6 +1004,8 @@ P01〜P07から適切な構成方針を決定する
 選択した承認範囲に応じて確認を受ける
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:297-297](../../docs/sources/workshop-requirements-preview.md) ## F06. ボディ設計
 
@@ -658,6 +1017,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:298-298](../../docs/sources/workshop-requirements-preview.md) ## F06. ボディ設計
 
 関連ID：F06
@@ -667,6 +1028,8 @@ P01〜P07から適切な構成方針を決定する
 ボディの内容から適切な表現方法を判断する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:312-312](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
@@ -678,6 +1041,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:313-313](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
 関連ID：F07
@@ -687,6 +1052,8 @@ P01〜P07から適切な構成方針を決定する
 複数の図解・グラフを組み合わせる
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:314-314](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
@@ -698,6 +1065,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:315-315](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
 関連ID：F07
@@ -707,6 +1076,8 @@ P01〜P07から適切な構成方針を決定する
 利用者が定義した図解を利用する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:316-316](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
@@ -718,6 +1089,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:317-317](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
 関連ID：F07
@@ -727,6 +1100,8 @@ P01〜P07から適切な構成方針を決定する
 資料全体を作成せず図解のみ生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:318-318](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
@@ -738,6 +1113,8 @@ P01〜P07から適切な構成方針を決定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:319-319](../../docs/sources/workshop-requirements-preview.md) ### 4.1 図解生成機能
 
 関連ID：F07
@@ -747,6 +1124,8 @@ P01〜P07から適切な構成方針を決定する
 登録済みのレイアウトを利用する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:397-397](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
@@ -758,6 +1137,8 @@ AIが独自の配置を設計する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:398-398](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
 関連ID：F08
@@ -767,6 +1148,8 @@ AIが独自の配置を設計する
 利用者が登録した配置を利用する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:399-399](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
@@ -778,6 +1161,8 @@ AIが独自の配置を設計する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:400-400](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
 関連ID：F08
@@ -787,6 +1172,8 @@ AIが独自の配置を設計する
 サイズ、座標、余白、整列を調整する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:401-401](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
@@ -798,6 +1185,8 @@ AIが独自の配置を設計する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:402-402](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
 関連ID：F08
@@ -807,6 +1196,8 @@ AIが独自の配置を設計する
 配色、フォント、強調方法を統一する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:403-403](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
@@ -818,6 +1209,8 @@ AIが独自の配置を設計する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:404-404](../../docs/sources/workshop-requirements-preview.md) ### 4.4 レイアウト機能
 
 関連ID：F08
@@ -827,6 +1220,8 @@ AIが独自の配置を設計する
 設計書からPowerPointを生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:480-480](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
@@ -838,6 +1233,8 @@ AIが独自の配置を設計する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:481-481](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
 関連ID：F09
@@ -847,6 +1244,8 @@ AIが独自の配置を設計する
 既存のマスタ・テーマ・レイアウトを利用する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:482-482](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
@@ -858,6 +1257,8 @@ PowerPointの図形・接続線として生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:483-483](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
 関連ID：F09
@@ -867,6 +1268,8 @@ PowerPointの図形・接続線として生成する
 原則として編集可能な状態で生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:484-484](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
@@ -878,6 +1281,8 @@ PowerPointの図形・接続線として生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:485-485](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
 関連ID：F09
@@ -887,6 +1292,8 @@ PowerPointの図形・接続線として生成する
 指定されたレベルのノートを作成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:486-486](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
@@ -898,6 +1305,8 @@ PowerPointの図形・接続線として生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:487-487](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
 関連ID：F09
@@ -907,6 +1316,8 @@ PowerPointの図形・接続線として生成する
 品質レビューや転用のために画像化する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:488-488](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
@@ -918,6 +1329,8 @@ PowerPointの図形・接続線として生成する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:489-489](../../docs/sources/workshop-requirements-preview.md) ## F09. PowerPoint生成
 
 関連ID：F09
@@ -927,6 +1340,8 @@ PowerPointの図形・接続線として生成する
 A・B・Cから選択する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:541-541](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
@@ -938,6 +1353,8 @@ A・B・Cから選択する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:542-542](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
 関連ID：F10
@@ -947,6 +1364,8 @@ A・B・Cから選択する
 複数の専門的観点から確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:543-543](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
@@ -958,6 +1377,8 @@ A・B・Cから選択する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:544-544](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
 関連ID：F10
@@ -967,6 +1388,8 @@ A・B・Cから選択する
 重なり、はみ出し、計算などを検査する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:545-545](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
@@ -978,6 +1401,8 @@ A・B・Cから選択する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:546-546](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
 関連ID：F10
@@ -987,6 +1412,8 @@ A・B・Cから選択する
 問題と対応内容を管理する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:547-547](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
@@ -998,6 +1425,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:548-548](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
 関連ID：F10
@@ -1007,6 +1436,8 @@ AIが自主的に問題を修正する
 修正後の品質と整合性を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:549-549](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
@@ -1018,6 +1449,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:550-550](../../docs/sources/workshop-requirements-preview.md) ## F10. 品質管理
 
 関連ID：F10
@@ -1027,6 +1460,8 @@ AIが自主的に問題を修正する
 自然言語で修正指示を受け付ける
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:635-635](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
@@ -1038,6 +1473,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:636-636](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
 関連ID：F11
@@ -1047,6 +1484,8 @@ AIが自主的に問題を修正する
 指示された箇所への影響を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:637-637](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
@@ -1058,6 +1497,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:638-638](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
 関連ID：F11
@@ -1067,6 +1508,8 @@ AIが自主的に問題を修正する
 変更対象・理由・対応方法を整理する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:639-639](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
@@ -1078,6 +1521,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:640-640](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
 関連ID：F11
@@ -1087,6 +1532,8 @@ AIが自主的に問題を修正する
 承認された変更を設計書へ反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:641-641](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
@@ -1098,6 +1545,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:642-642](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
 関連ID：F11
@@ -1107,6 +1556,8 @@ AIが自主的に問題を修正する
 資料全体の矛盾を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:643-643](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
@@ -1118,6 +1569,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:644-644](../../docs/sources/workshop-requirements-preview.md) ## F11. 変更管理
 
 関連ID：F11
@@ -1127,6 +1580,8 @@ AIが自主的に問題を修正する
 プラグイン以外で作成された資料を取り込む
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:676-676](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
@@ -1138,6 +1593,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:677-677](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
 関連ID：F12
@@ -1147,6 +1604,8 @@ AIが自主的に問題を修正する
 全体構成・メッセージ・ボディを推定する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:678-678](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
@@ -1158,6 +1617,8 @@ AIが自主的に問題を修正する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:679-679](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
 関連ID：F12
@@ -1167,6 +1628,8 @@ AIが自主的に問題を修正する
 不明な設計意図を利用者に確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:680-680](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
@@ -1178,6 +1641,8 @@ PowerPointの直接編集内容を検出する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:681-681](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
 関連ID：F12
@@ -1187,6 +1652,8 @@ PowerPointの直接編集内容を検出する
 文章・図形・配置・構成の変更を分析する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:682-682](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
@@ -1198,6 +1665,8 @@ PowerPointの変更を設計書に反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:683-683](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
 関連ID：F12
@@ -1207,6 +1676,8 @@ PowerPointの変更を設計書に反映する
 利用者が修正した箇所を意図せず上書きしない
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:684-684](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
@@ -1218,6 +1689,8 @@ PowerPointの変更を設計書に反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:685-685](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
 関連ID：F12
@@ -1227,6 +1700,8 @@ PowerPointの変更を設計書に反映する
 利用者による不要スライド削除を設計書に反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:686-686](../../docs/sources/workshop-requirements-preview.md) ## F12. 既存資料取り込み・設計書同期
 
@@ -1238,6 +1713,8 @@ PowerPointの変更を設計書に反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:759-759](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
 関連ID：F14
@@ -1247,6 +1724,8 @@ PowerPointの変更を設計書に反映する
 利用可能なマスタを確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:760-760](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
@@ -1258,6 +1737,8 @@ PowerPointの変更を設計書に反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:761-761](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
 関連ID：F14
@@ -1267,6 +1748,8 @@ PowerPointの変更を設計書に反映する
 登録内容を変更する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:762-762](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
@@ -1278,6 +1761,8 @@ PowerPointの変更を設計書に反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:763-763](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
 関連ID：F14
@@ -1287,6 +1772,8 @@ PowerPointの変更を設計書に反映する
 登録内容の表現を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:764-764](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
@@ -1298,6 +1785,8 @@ PowerPointの変更を設計書に反映する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:765-765](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
 関連ID：F14
@@ -1307,6 +1796,8 @@ PowerPointの変更を設計書に反映する
 Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:766-766](../../docs/sources/workshop-requirements-preview.md) ### 8.2 管理機能
 
@@ -1318,6 +1809,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:790-790](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
 関連ID：F15
@@ -1327,6 +1820,8 @@ Gitリポジトリなどで共有する
 プロジェクトフォルダの状態を確認する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:791-791](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
@@ -1338,6 +1833,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:792-792](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
 関連ID：F15
@@ -1347,6 +1844,8 @@ Gitリポジトリなどで共有する
 複数スキルを組み合わせる
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:793-793](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
@@ -1358,6 +1857,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:794-794](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
 関連ID：F15
@@ -1367,6 +1868,8 @@ Gitリポジトリなどで共有する
 利用者への確認タイミングを管理する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:795-795](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
@@ -1378,6 +1881,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:796-796](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
 関連ID：F15
@@ -1387,6 +1892,8 @@ Gitリポジトリなどで共有する
 将来追加されたスキルを利用できる
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:797-797](../../docs/sources/workshop-requirements-preview.md) ### 9.1 統括スキルの責務
 
@@ -1398,6 +1905,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:844-844](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
 関連ID：F16
@@ -1407,6 +1916,8 @@ Gitリポジトリなどで共有する
 後から修正できる設計情報を出力する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:845-845](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
@@ -1418,6 +1929,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:846-846](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
 関連ID：F16
@@ -1427,6 +1940,8 @@ Gitリポジトリなどで共有する
 承認後の構成変更と理由を報告する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:847-847](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
@@ -1438,6 +1953,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:848-848](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
 関連ID：F16
@@ -1447,6 +1964,8 @@ Gitリポジトリなどで共有する
 複数案の対象ページと違いを報告する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:849-849](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
@@ -1458,6 +1977,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:850-850](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
 関連ID：F16
@@ -1468,6 +1989,8 @@ Gitリポジトリなどで共有する
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:851-851](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
 関連ID：F16
@@ -1477,6 +2000,8 @@ Gitリポジトリなどで共有する
 修正時の変更内容
 
 状態：不完全原文・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：truncated。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:852-852](../../docs/sources/workshop-requirements-preview.md) ## F16. 成果物管理
 
@@ -1491,6 +2016,8 @@ Windows対応
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:658-658](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1500,6 +2027,8 @@ Windows対応
 PowerPoint必須
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:659-659](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1511,6 +2040,8 @@ VS Code / Codex利用
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:660-660](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1520,6 +2051,8 @@ VS Code / Codex利用
 ChatGPTデスクトップ利用
 
 状態：確定・PoC必要。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:661-661](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1531,6 +2064,8 @@ ChatGPTデスクトップ利用
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:662-662](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1540,6 +2075,8 @@ ChatGPTデスクトップ利用
 専用UI不要
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:663-663](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1551,6 +2088,8 @@ ChatGPTデスクトップ利用
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:664-664](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1560,6 +2099,8 @@ ChatGPTデスクトップ利用
 図解・レイアウト・ルール追加
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:665-665](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1571,6 +2112,8 @@ ChatGPTデスクトップ利用
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:666-666](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1580,6 +2123,8 @@ ChatGPTデスクトップ利用
 AIと描画エンジン分離
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:667-667](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1591,6 +2136,8 @@ AIと描画エンジン分離
 
 状態：設計案。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:668-668](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1600,6 +2147,8 @@ AIと描画エンジン分離
 工程単位再開
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:669-669](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1611,6 +2160,8 @@ AIと描画エンジン分離
 
 状態：設計案。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:670-670](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1620,6 +2171,8 @@ AIと描画エンジン分離
 手動編集保護
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:671-671](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1631,6 +2184,8 @@ AIと描画エンジン分離
 
 状態：設計案。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:672-672](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1640,6 +2195,8 @@ AIと描画エンジン分離
 変更理由・影響・出典追跡
 
 状態：確定・詳細設計必要。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:673-673](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1651,6 +2208,8 @@ AIと描画エンジン分離
 
 状態：設計方針。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:674-674](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1660,6 +2219,8 @@ AIと描画エンジン分離
 品質レベルに応じた負荷調整
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:675-675](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1671,6 +2232,8 @@ AI提供可否は利用者判断
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:676-676](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1680,6 +2243,8 @@ AI提供可否は利用者判断
 未許可情報を外部調査に使わない
 
 状態：確定方針。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:677-677](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1691,6 +2256,8 @@ AI提供可否は利用者判断
 
 状態：設計案。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:678-678](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
 関連ID：未具体化
@@ -1700,6 +2267,8 @@ AI提供可否は利用者判断
 PowerPointで通常編集可能
 
 状態：確定。PLANによる原統合表の要約。直接承認の追加確認なし。取得範囲：PLANの要約取得。元会話のNF詳細は未収録。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/PowerPointプラグイン_技術検証計画書.md:679-679](../../docs/sources/PowerPointプラグイン_技術検証計画書.md) 14.2 NF01〜NF22
 
@@ -1714,6 +2283,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:63-63](../../docs/sources/workshop-requirements-preview.md) ## 2.1 資料の利用シーン／[docs/sources/開発引き継ぎ依頼_提供原文.md:107-118](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.4 資料作成の利用シーン
 
 関連ID：F04
@@ -1723,6 +2294,8 @@ PowerPointで通常編集可能
 意見を集める | 論点、選択肢、比較軸、メリット・デメリット
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:64-64](../../docs/sources/workshop-requirements-preview.md) ## 2.1 資料の利用シーン／[docs/sources/開発引き継ぎ依頼_提供原文.md:107-118](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.4 資料作成の利用シーン
 
@@ -1734,6 +2307,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:65-65](../../docs/sources/workshop-requirements-preview.md) ## 2.1 資料の利用シーン／[docs/sources/開発引き継ぎ依頼_提供原文.md:107-118](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.4 資料作成の利用シーン
 
 関連ID：F04
@@ -1743,6 +2318,8 @@ PowerPointで通常編集可能
 状況と課題を把握してもらう | 計画、実績、差異、原因、今後の対応
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:66-66](../../docs/sources/workshop-requirements-preview.md) ## 2.1 資料の利用シーン／[docs/sources/開発引き継ぎ依頼_提供原文.md:107-118](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.4 資料作成の利用シーン
 
@@ -1754,6 +2331,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:67-67](../../docs/sources/workshop-requirements-preview.md) ## 2.1 資料の利用シーン／[docs/sources/開発引き継ぎ依頼_提供原文.md:107-118](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.4 資料作成の利用シーン
 
 関連ID：F04
@@ -1764,6 +2343,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:68-68](../../docs/sources/workshop-requirements-preview.md) ## 2.1 資料の利用シーン／[docs/sources/開発引き継ぎ依頼_提供原文.md:107-118](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.4 資料作成の利用シーン
 
 関連ID：F04
@@ -1773,6 +2354,8 @@ PowerPointで通常編集可能
 調査結果と示唆を理解してもらう | 調査方法、事実、分析、示唆、限界、出典
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:69-69](../../docs/sources/workshop-requirements-preview.md) ## 2.1 資料の利用シーン／[docs/sources/開発引き継ぎ依頼_提供原文.md:107-118](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.4 資料作成の利用シーン
 
@@ -1787,6 +2370,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:706-706](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
 関連ID：F13
@@ -1796,6 +2381,8 @@ PowerPointで通常編集可能
 ストーリーライン
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:707-707](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
@@ -1807,6 +2394,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:708-708](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
 関連ID：F13
@@ -1816,6 +2405,8 @@ PowerPointで通常編集可能
 配色・配置・表現
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:709-709](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
@@ -1827,6 +2418,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:710-710](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
 関連ID：F13
@@ -1836,6 +2429,8 @@ PowerPointで通常編集可能
 既存スライドの一部を変更
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:711-711](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
@@ -1847,6 +2442,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:712-712](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
 関連ID：F13
@@ -1856,6 +2453,8 @@ PowerPointで通常編集可能
 既存資料の外観を画像として利用
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:713-713](../../docs/sources/workshop-requirements-preview.md) ## F13. 資料再利用／[docs/sources/開発引き継ぎ依頼_提供原文.md:267-281](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.10 資料再利用
 
@@ -1870,6 +2469,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:558-558](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
 関連ID：F10
@@ -1879,6 +2480,8 @@ PowerPointで通常編集可能
 論理の流れが適切か
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:559-559](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
@@ -1890,6 +2493,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:560-560](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
 関連ID：F10
@@ -1899,6 +2504,8 @@ PowerPointで通常編集可能
 主張を裏付ける説明が十分か
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:561-561](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
@@ -1910,6 +2517,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:562-562](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
 関連ID：F10
@@ -1919,6 +2528,8 @@ PowerPointで通常編集可能
 スライド間に矛盾がないか
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:563-563](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
@@ -1930,6 +2541,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:564-564](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
 関連ID：F10
@@ -1939,6 +2552,8 @@ PowerPointで通常編集可能
 内容を正しく表現しているか
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:565-565](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
@@ -1950,6 +2565,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:566-566](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
 関連ID：F10
@@ -1959,6 +2576,8 @@ PowerPointで通常編集可能
 重なり、文字切れなどがないか
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:567-567](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
@@ -1970,6 +2589,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:568-568](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
 関連ID：F10
@@ -1979,6 +2600,8 @@ PowerPointで通常編集可能
 必要なオブジェクトを編集できるか
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:569-569](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
@@ -1990,6 +2613,8 @@ PowerPointで通常編集可能
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:570-570](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
 関連ID：F10
@@ -1999,6 +2624,8 @@ PowerPointで通常編集可能
 仮置きや未確定情報が識別できるか
 
 状態：提供原文でMVP対象と明示。下位の説明は統合回答から取得。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:571-571](../../docs/sources/workshop-requirements-preview.md) ## 6.1 品質レビュー観点／[docs/sources/開発引き継ぎ依頼_提供原文.md:208-240](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.7 品質管理
 
@@ -2013,6 +2640,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:742-742](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
 関連ID：F14
@@ -2022,6 +2651,8 @@ PowerPointで通常編集可能
 標準37種類・独自図解
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:743-743](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
@@ -2033,6 +2664,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:744-744](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
 関連ID：F14
@@ -2042,6 +2675,8 @@ PowerPointで通常編集可能
 人・PC・AIなど
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:745-745](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
@@ -2053,6 +2688,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:746-746](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
 関連ID：F14
@@ -2062,6 +2699,8 @@ PowerPointで通常編集可能
 色・文字・余白・強調
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:747-747](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
@@ -2073,6 +2712,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:748-748](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
 関連ID：F14
@@ -2082,6 +2723,8 @@ PowerPointで通常編集可能
 レビュー観点・判定基準
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:749-749](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
@@ -2093,6 +2736,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:750-750](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
 関連ID：F14
@@ -2102,6 +2747,8 @@ PowerPointで通常編集可能
 生成ルール
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:751-751](../../docs/sources/workshop-requirements-preview.md) ### 8.1 管理対象／[docs/sources/開発引き継ぎ依頼_提供原文.md:299-317](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.12 マスタ管理
 
@@ -2116,6 +2763,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:803-803](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
 関連ID：F15
@@ -2125,6 +2774,8 @@ PowerPointで通常編集可能
 全体構成・ストーリーライン
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:804-804](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
@@ -2136,6 +2787,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:805-805](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
 関連ID：F15
@@ -2145,6 +2798,8 @@ PowerPointで通常編集可能
 説明内容・根拠
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:806-806](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
@@ -2156,6 +2811,8 @@ PowerPointで通常編集可能
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:807-807](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
 関連ID：F15
@@ -2165,6 +2822,8 @@ PowerPointで通常編集可能
 PowerPointから設計書を復元
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:808-808](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
@@ -2176,6 +2835,8 @@ PowerPointから設計書を復元
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:809-809](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
 関連ID：F15
@@ -2185,6 +2846,8 @@ PowerPointから設計書を復元
 図解・グラフ単独作成
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:810-810](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
@@ -2196,6 +2859,8 @@ PowerPointから設計書を復元
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:811-811](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
 関連ID：F15
@@ -2205,6 +2870,8 @@ PowerPointから設計書を復元
 既存資料から別用途の資料を作成
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:812-812](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
@@ -2216,6 +2883,8 @@ PowerPointから設計書を復元
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:813-813](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
 関連ID：F15
@@ -2226,6 +2895,8 @@ PowerPointから設計書を復元
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:814-814](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
 関連ID：F15
@@ -2235,6 +2906,8 @@ PowerPointから設計書を復元
 工程単位で再開
 
 状態：分類案・未承認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:815-815](../../docs/sources/workshop-requirements-preview.md) ### 9.2 個別スキル／[docs/sources/開発引き継ぎ依頼_提供原文.md:318-341](../../docs/sources/開発引き継ぎ依頼_提供原文.md) ### 4.13 スキル管理
 
@@ -2249,6 +2922,8 @@ PowerPointから設計書を復元
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:238-238](../../docs/sources/workshop-requirements-preview.md) ### 仮置き方法
 
 関連ID：F03
@@ -2258,6 +2933,8 @@ PowerPointから設計書を復元
 仮の導入費用500万円
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:239-239](../../docs/sources/workshop-requirements-preview.md) ### 仮置き方法
 
@@ -2269,6 +2946,8 @@ A社、Bシステム
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:240-240](../../docs/sources/workshop-requirements-preview.md) ### 仮置き方法
 
 関連ID：F03
@@ -2278,6 +2957,8 @@ A社、Bシステム
 社内認証基盤
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:241-241](../../docs/sources/workshop-requirements-preview.md) ### 仮置き方法
 
@@ -2289,6 +2970,8 @@ FW・DMZ・内部NWによる一般的構成
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:242-242](../../docs/sources/workshop-requirements-preview.md) ### 仮置き方法
 
 関連ID：F03
@@ -2299,6 +2982,8 @@ FW・DMZ・内部NWによる一般的構成
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
 
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
+
 出所：[docs/sources/workshop-requirements-preview.md:243-243](../../docs/sources/workshop-requirements-preview.md) ### 仮置き方法
 
 関連ID：F03
@@ -2308,6 +2993,8 @@ FW・DMZ・内部NWによる一般的構成
 対象台数×単価
 
 状態：統合回答のベースライン候補・個別承認未確認。今回の整理による新規明示承認なし。取得範囲：取得した行は完結。
+
+原文のMVP記述は当初範囲。現在の実施時期はCR01〜19とdevelopment-roadmap.md、台帳release_targetを参照。削除・受入済みを意味しない
 
 出所：[docs/sources/workshop-requirements-preview.md:244-244](../../docs/sources/workshop-requirements-preview.md) ### 仮置き方法
 
@@ -3723,9 +4410,9 @@ AIに提供できない機密情報を含む場合は、利用者がそのファ
 
 ## 台帳との突合
 
-102件（詳細13・概要89）、分類T00〜T14の15分類。現在の参照を転記し、下位要件の正式対応とは区別する。
+121件（詳細19・概要102）、分類T00〜T14の15分類。参照は受入完了とは区別する。
 
-既存102件の参照を列挙。下位要件の全受入対応はT00-004と後続で具体化。BR183件・E26件の網羅性は保証しない。
+現行台帳の参照を列挙。CRは追加変更要求で旧M等を改番しない。下位要件の全受入対応は後続で具体化。BR183件・E26件の網羅性は保証しない。
 
 | タスク | 分類 | 既存の要件参照 |
 |---|---|---|
@@ -3763,43 +4450,43 @@ AIに提供できない機密情報を含む場合は、利用者がそのファ
 | T05-002 | T05 | F04、F05、F06 |
 | T05-003 | T05 | F04、F05、F06 |
 | T05-004 | T05 | F04、F05、F06 |
-| T06-001 | T06 | F07 |
+| T06-001 | T06 | F07、CR05 |
 | T06-002 | T06 | F07 |
 | T06-003 | T06 | F07 |
 | T06-004 | T06 | F07 |
 | T06-005 | T06 | F07 |
 | T06-006 | T06 | F07、F03 |
 | T06-007 | T06 | F07 |
-| T06-008 | T06 | F07 |
-| T07-001 | T07 | F08 |
-| T07-002 | T07 | F08、F14 |
-| T10-001 | T10 | F02、F03、NF19、NF20 |
+| T06-008 | T06 | F07、CR08 |
+| T07-001 | T07 | F08、CR04 |
+| T07-002 | T07 | F08、F14、CR08 |
+| T10-001 | T10 | F02、F03、NF19、NF20、CR10 |
 | T10-002 | T10 | F15、F01、F02 |
 | T10-003 | T10 | F02、F09 |
 | T11-001 | T11 | F10、NF17、NF18 |
 | T11-002 | T11 | F10、F16、F09 |
-| T12-001 | T12 | F11、F12、F13 |
-| T08-001 | T08 | F14、NF07、NF08、NF11 |
+| T12-001 | T12 | F11、F12、F13、CR17 |
+| T08-001 | T08 | F14、NF07、NF08、NF11、CR06、CR07、CR08 |
 | T13-001 | T13 | F01、F02、F03、F04、F05、F06、F07、F08、F09、F10、F11、F12、F13、F14、F15、F16 |
 | T13-002 | T13 | なし |
-| T02-001 | T02 | NF09、NF10、F01、F09、F15 |
-| T03-001 | T03 | F01、F03、F07、F11、F12、NF15、NF16 |
+| T02-001 | T02 | NF09、NF10、F01、F09、F15、CR01、CR02、CR14、CR15 |
+| T03-001 | T03 | F01、F03、F07、F11、F12、NF15、NF16、CR14 |
 | T02-002 | T02 | F03、F09、F15、NF09、NF10、NF19、NF20、NF21 |
-| T04-001 | T04 | F01、F11、F16、NF12、NF13、NF15、NF21 |
-| T08-002 | T08 | F14、NF07、NF08、NF11、NF15 |
-| T09-001 | T09 | F09、F12、F13、NF09、NF22 |
-| T09-002 | T09 | F07、F08、F09 |
-| T06-009 | T06 | F07、F14 |
-| T10-004 | T10 | F02、F03、F04、F05、F06、F15 |
-| T11-003 | T11 | F10、F16、NF17、NF18 |
-| T12-002 | T12 | F11、F12、NF14、NF16 |
+| T04-001 | T04 | F01、F11、F16、NF12、NF13、NF15、NF21、CR12 |
+| T08-002 | T08 | F14、NF07、NF08、NF11、NF15、CR06、CR07 |
+| T09-001 | T09 | F09、F12、F13、NF09、NF22、CR01 |
+| T09-002 | T09 | F07、F08、F09、CR09 |
+| T06-009 | T06 | F07、F14、CR05 |
+| T10-004 | T10 | F02、F03、F04、F05、F06、F15、CR15 |
+| T11-003 | T11 | F10、F16、NF17、NF18、CR16 |
+| T12-002 | T12 | F11、F12、NF14、NF16、CR16 |
 | T12-003 | T12 | F12、F13 |
 | T13-003 | T13 | なし |
 | T13-004 | T13 | F01、F02、F03、F04、F05、F06、F07、F08、F09、F10、F11、F12、F13、F14、F15、F16、NF22 |
 | T03-002 | T03 | F01、F03、F11、F12、NF10、NF15 |
 | T09-003 | T09 | F09、F12、NF09、NF13、NF22 |
 | T04-002 | T04 | F01、F11、F16、NF12、NF13、NF21 |
-| T08-003 | T08 | F14、NF07、NF08、NF11、NF15 |
+| T08-003 | T08 | F14、NF07、NF08、NF11、NF15、CR07 |
 | T09-004 | T09 | F07、F08、F09 |
 | T09-005 | T09 | F03、F07、F09 |
 | T09-006 | T09 | F09、F13、F16 |
@@ -3810,7 +4497,7 @@ AIに提供できない機密情報を含む場合は、利用者がそのファ
 | T06-013 | T06 | F07、F09、F14 |
 | T06-014 | T06 | F07、F09、F14 |
 | T06-015 | T06 | F07、F09、F14 |
-| T06-016 | T06 | F07、F14 |
+| T06-016 | T06 | F07、F14、CR05 |
 | T10-005 | T10 | F01、F02、F15、NF05、NF06、NF07 |
 | T10-006 | T10 | F02、F03、NF19、NF20 |
 | T05-005 | T05 | F04、F05、F06、F14 |
@@ -3822,7 +4509,7 @@ AIに提供できない機密情報を含む場合は、利用者がそのファ
 | T12-005 | T12 | F11、F12、NF13、NF14、NF16、NF21 |
 | T12-006 | T12 | F12、F03 |
 | T12-007 | T12 | F13、F01、F14、F15 |
-| T10-008 | T10 | F01、F02、F03、F04、F05、F06、F07、F08、F09、F10、F11、F12、F13、F14、F15、F16、NF03、NF04、NF05、NF06 |
+| T10-008 | T10 | F01、F02、F03、F04、F05、F06、F07、F08、F09、F10、F11、F12、F13、F14、F15、F16、NF03、NF04、NF05、NF06、CR02 |
 | T13-005 | T13 | なし |
 | T13-006 | T13 | F02、F03、F04、F05、F06、F07、F08、F09、F10、F14、F15、F16、NF22 |
 | T13-007 | T13 | F01、F11、F12、F13、NF12、NF13、NF14、NF16、NF21 |
@@ -3831,3 +4518,22 @@ AIに提供できない機密情報を含む場合は、利用者がそのファ
 | T14-002 | T14 | NF01、NF02、NF03、NF04、NF06、NF22 |
 | T13-009 | T13 | F01、F02、F03、F04、F05、F06、F07、F08、F09、F10、F11、F12、F13、F14、F15、F16 |
 | T14-003 | T14 | F16、NF22 |
+| T05-006 | T05 | F04、F05、F06、CR03、CR04、CR06、CR10 |
+| T06-017 | T06 | F07、CR04、CR09 |
+| T07-004 | T07 | F07、F08、F10、CR09 |
+| T01-026 | T01 | F03、F10、CR11、CR16、CR18 |
+| T01-027 | T01 | F08、F09、F10、CR13、CR16、CR18 |
+| T01-028 | T01 | NF22、CR01 |
+| T01-029 | T01 | F15、CR02 |
+| T10-009 | T10 | F03、F04、CR11、CR12、CR14 |
+| T09-007 | T09 | F08、F09、CR13、CR14 |
+| T10-010 | T10 | F03、F04、CR11、CR12 |
+| T09-008 | T09 | F08、F09、CR13 |
+| T06-018 | T06 | F07、F10 |
+| T13-010 | T13 | F04、F07、F14、CR03、CR19 |
+| T13-011 | T13 | F04、F07、F09、F10、F16 |
+| T14-004 | T14 | F16、CR03 |
+| T12-008 | T12 | F12、F13、CR17 |
+| T00-006 | T00 | CR01、CR02、CR03、CR04、CR05、CR06、CR07、CR08、CR09、CR10、CR11、CR12、CR13、CR14、CR15、CR16、CR17、CR18、CR19 |
+| T08-004 | T08 | F14、CR07 |
+| T00-007 | T00 | なし |

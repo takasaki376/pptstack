@@ -1,0 +1,58 @@
+{
+  "started_at": "2026-12-08T23:31:51.347Z",
+  "finished_at": "2026-12-08T23:31:52.456Z",
+  "status": "DONE",
+  "confirmation": "poc/expected/FX05/alternatives/confirmation.json",
+  "instruction_sha256": "8bb1e46655d60955eff05910c33f9af93507d7bb079f4568ce0b3028dcb7b48a",
+  "previous_attempt_preserved": [
+    {
+      "path": "tasks/results/T01-023/attempt-001.md",
+      "sha256": "af8ef35e738522379e3f7a5f74a7cdd55652be64cb3bf4189108723d44f2bb35"
+    },
+    {
+      "path": "tasks/results/T01-023/final-validation.json",
+      "sha256": "02ed7d4a1aebf17dbbf873de1c97469bcb4e24c1b37c627a839c6dd78d022538"
+    },
+    {
+      "path": "tasks/results/T01-023/input-snapshot.json",
+      "sha256": "64524479352408eb49f56cc1dae9900533d64b761899e6e4dffe5d511d298784"
+    }
+  ],
+  "code_files_verified": 26,
+  "review_original_files_verified": 12,
+  "raw_evidence_files_verified": 2492,
+  "other_120_task_rows_unchanged": true,
+  "new_poc_runs": 0,
+  "new_test_runs": 0,
+  "previous_tests": {
+    "passed": 77,
+    "total": 77
+  },
+  "checks": [
+    {
+      "command": "node tools/task-management/cli.mjs check",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/task-management/cli.mjs generate",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings / generated 3 files\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/task-management/cli.mjs generate --check",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings / generated files match\n",
+      "stderr": ""
+    },
+    {
+      "command": "node docs/requirements/build-requirements.mjs --check",
+      "exit": 0,
+      "stdout": "{\"P\":7,\"F\":16,\"F-child\":129,\"D\":7,\"Q\":14,\"R\":8,\"M\":10,\"SK\":13,\"NF\":22,\"CR\":19,\"diagrams\":37,\"top_level\":38}\nPASS: extraction, historical counts, change requirements, current-task reconciliation, source hashes and generated views\n",
+      "stderr": ""
+    }
+  ],
+  "formal_adoption": false
+}

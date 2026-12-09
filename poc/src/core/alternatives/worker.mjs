@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const [candidate,requestFile,hook]=process.argv.slice(2);
+const {executeTransaction}=await import(candidate==='B'?'./transaction-b.mjs':'./transaction-a.mjs');
+const request=JSON.parse(fs.readFileSync(requestFile));
+const hooks={};
+if(hook==='external-D')hooks.afterStage=()=>fs.appendFileSync(request.Dfile,'\n ');
+if(hook==='external-P')hooks.afterStage=()=>fs.appendFileSync(request.Pfile,'external-update');
+if(hook==='tamper')hooks.afterStage=()=>fs.appendFileSync(request.dir+'/staged.pptx','unvalidated bytes');
+if(hook==='swap')hooks.afterStage=()=>{fs.renameSync(request.dir+'/staged.pptx',request.dir+'/previous-validated.pptx');fs.copyFileSync('poc/fixtures/FX05/base/B.pptx',request.dir+'/staged.pptx');};
+if(hook==='external-before')hooks.beforeStage=()=>fs.copyFileSync('poc/fixtures/FX05/base/B.pptx',request.Pfile);
+if(hook==='external-publish')hooks.afterStage=()=>fs.copyFileSync('poc/fixtures/FX05/base/B.pptx',request.Pfile);
+const result=executeTransaction(request,hooks);console.log(JSON.stringify(result));process.exitCode=result.exit_code;

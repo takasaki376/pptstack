@@ -1,0 +1,113 @@
+{
+  "version": "0.1",
+  "task": "T01-006",
+  "frozen_for": "T01-007 preparation; protection fixtures/patches not implemented",
+  "B": {
+    "pptx": "poc/fixtures/FX05/base/B.pptx",
+    "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
+    "design": "poc/fixtures/FX05/base/B.design.json",
+    "design_sha256": "3da67cf327c36f8dca7a863fea2cbb5c42eeac2434ee8075469931c96b58c077",
+    "source": "poc/fixtures/FX04/base.pptx",
+    "source_sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
+    "independent_uuid_inventory_match": 80
+  },
+  "sets": [
+    {
+      "case_id": "conflict-text",
+      "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+      "P_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+      "D": "poc/fixtures/FX05/three-way/conflict-text/D.json",
+      "D_sha256": "4848c257bc53bf79b797434ce809dfbed0c8529620cf84ccba5f318e7eace5f2",
+      "expected": {
+        "conflict": true,
+        "kind": "same_attribute",
+        "count": 1
+      }
+    },
+    {
+      "case_id": "conflict-delete",
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-24-delete-shape/P.pptx",
+      "P_sha256": "2fb8ad0283103c324ed0153a60fa573ac7c11b86fc8535a0bf753a4716a63480",
+      "D": "poc/fixtures/FX05/three-way/conflict-delete/D.json",
+      "D_sha256": "87b27a0e6e62e0e60b069b57d77912f73dd8eb1f5e126a1d25478b48cceccd11",
+      "expected": {
+        "conflict": true,
+        "kind": "delete_vs_change",
+        "count": 1
+      }
+    },
+    {
+      "case_id": "separate-attributes",
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-12-move-x/P.pptx",
+      "P_sha256": "6750c9bb5e927fed0aa2932ef56f120351cce88f05e5418d9b94e4471aab9d7e",
+      "D": "poc/fixtures/FX05/three-way/separate-attributes/D.json",
+      "D_sha256": "7e3cae33000a0dc05f6f27d089a324b3a057b89e8514bab7461f3d0a92a019df",
+      "expected": {
+        "conflict": false,
+        "candidates": 2
+      }
+    },
+    {
+      "case_id": "same-result",
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-01-text-ja/P.pptx",
+      "P_sha256": "520a89d61f8a8c3cedec59edcaba622ecff33713611434a25cbe5279a176519d",
+      "D": "poc/fixtures/FX05/three-way/same-result/D.json",
+      "D_sha256": "4d7e28aab90ef81d1af430cf4b5cac5927b10f6c3f77437e02a9cff08b27d4ed",
+      "expected": {
+        "conflict": false,
+        "candidates": 1
+      }
+    },
+    {
+      "case_id": "alternative-delete",
+      "P": "poc/fixtures/FX05/three-way/alternative-deleted.pptx",
+      "P_sha256": "9609a0a26c30f8f8efec3ec3a5fcf1e844bfd233fbc53a74cd42ec313cfb9d7f",
+      "D": "poc/fixtures/FX05/three-way/alternative-delete/D.json",
+      "D_sha256": "75d0e93343543bb75e007748c322e42919fa6c987cfd131ff14f9a4d617b6881",
+      "expected": {
+        "conflict": false,
+        "deleted_slide": "slide:263",
+        "deleted_entities": 11
+      }
+    },
+    {
+      "case_id": "alternative-delete-conflict",
+      "P": "poc/fixtures/FX05/three-way/alternative-deleted.pptx",
+      "P_sha256": "9609a0a26c30f8f8efec3ec3a5fcf1e844bfd233fbc53a74cd42ec313cfb9d7f",
+      "D": "poc/fixtures/FX05/three-way/alternative-delete-conflict/D.json",
+      "D_sha256": "c9443363238ac05e59a8b663ac69fb3400265d01f84927eb07005d34ef7d6fd6",
+      "expected": {
+        "conflict": true,
+        "kind": "delete_vs_change",
+        "count": 1
+      }
+    },
+    {
+      "case_id": "ambiguous-uuid",
+      "P": "poc/fixtures/FX05/three-way/ambiguous-uuid.pptx",
+      "P_sha256": "b44c81b9a694fed55e2d1457a2951c56237a40e48799ec6678919af946fb2469",
+      "D": "poc/fixtures/FX05/three-way/ambiguous-uuid/D.json",
+      "D_sha256": "288667090d548d3119952e46b5a8978eac77ee18890b3665e7389a388f76728c",
+      "expected": {
+        "blocked": true,
+        "conflict": false
+      }
+    },
+    {
+      "case_id": "missing-uuid",
+      "P": "poc/fixtures/FX05/three-way/missing-uuid.pptx",
+      "P_sha256": "db7ef4243de360f6a4913d5d7ef422efcb47d84b95cddbc7296a01ea81ba0afd",
+      "D": "poc/fixtures/FX05/three-way/missing-uuid/D.json",
+      "D_sha256": "ae39e0adbb728a7345a709ad1cc58ee5c23ec70bf4114cf10b77c06793c67aac",
+      "expected": {
+        "blocked": true,
+        "conflict": false
+      }
+    }
+  ],
+  "evidence": "poc/runs/RUN-PoC11-20261208/PoC11/final-004/",
+  "rules": "poc/expected/FX05/diff/normalization-rules.json",
+  "human_confirmation": "poc/expected/FX05/diff/confirmation.json",
+  "identity_constraint": "Verified copy lineage, UUID ambiguity/missing/contradiction must stop; no automatic identity repair",
+  "protection_scope": "T01-007 owns content/layout/all attributes/slide protection and actual patch application; not run here"
+}

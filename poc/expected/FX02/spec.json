@@ -1,0 +1,35 @@
+{
+  "version": "0.1",
+  "authorship": "Hand-authored before the template engine, not extracted from generated output",
+  "classification": "synthetic",
+  "confirmation": "pending_native_PowerPoint_creation_and_human_mapping",
+  "templates": [
+    {"id":"A","width":960,"height":540,"ratio":"16:9"},
+    {"id":"B","width":720,"height":540,"ratio":"4:3"},
+    {"id":"C","width":800,"height":650,"ratio":"custom"}
+  ],
+  "masters_per_template": 2,
+  "layouts_per_master": 3,
+  "layout_kinds": ["standard-placeholder","custom-placeholder","ambiguous-direct-title"],
+  "font": "Yu Gothic",
+  "masters": [
+    {"index":1,"accent1":"1769AA","background":"FFFFFF","proposed_title_region":"TITLE_LEFT"},
+    {"index":2,"accent1":"287C58","background":"F3F7F5","proposed_title_region":"TITLE_RIGHT"}
+  ],
+  "fixed_elements": ["FIXED_LOGO","FIXED_FOOTER","FIXED_PAGE","FIXED_BACKGROUND"],
+  "title": "既存テーマの配色と固定要素を継承し、内容だけを追加できるか確認する",
+  "body": "出所：synthetic\nマスタとレイアウトの関係を保持する\nテーマ色と日本語書体を引き継ぐ",
+  "diagram_labels": ["設計","配置","確認"],
+  "regions_normalized": {
+    "title":[0.07,0.11,0.86,0.17],
+    "body":[0.07,0.32,0.86,0.22],
+    "left":[0.07,0.11,0.41,0.17],
+    "right":[0.52,0.11,0.41,0.17],
+    "diagram":[0.10,0.65,0.80,0.14]
+  },
+  "criteria": {"geometry_pt":0.5,"rotation_degrees":0.1,"pixel_delta":8,"changed_pixel_rate":0.01,"SSIM":0.99},
+  "ambiguity_cases":6,
+  "image_exclusion_masks_normalized": [[0.06,0.10,0.88,0.19],[0.06,0.31,0.88,0.24],[0.09,0.64,0.82,0.16]],
+  "mapping_policy":"Do not render ambiguous titles until human confirmation is recorded",
+  "expected_initial_unambiguous_layouts":12
+}

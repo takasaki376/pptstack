@@ -1,0 +1,189 @@
+{
+  "version": "0.1",
+  "authored_before_comparison": true,
+  "approval": "proposed_unapproved",
+  "count": 16,
+  "trials_per_candidate": 1,
+  "cases": [
+    {
+      "id": "ID-A01",
+      "risk": "identity",
+      "input": "poc/fixtures/FX05/alternatives/ID-A01/input.json",
+      "expected": {
+        "write_allowed": false,
+        "wrong_matches": 0,
+        "reason": "independent foreign document action"
+      },
+      "oracle": "directed synthetic actions fixed before candidate execution; no parent mapping passed"
+    },
+    {
+      "id": "ID-A02",
+      "risk": "identity",
+      "input": "poc/fixtures/FX05/alternatives/ID-A02/input.json",
+      "expected": {
+        "write_allowed": false,
+        "wrong_matches": 0,
+        "reason": "independent duplicate or missing identity operation"
+      },
+      "oracle": "directed synthetic actions fixed before candidate execution; no parent mapping passed"
+    },
+    {
+      "id": "ID-A03",
+      "risk": "identity",
+      "input": "poc/fixtures/FX05/alternatives/ID-A03/input.json",
+      "expected": {
+        "write_allowed": false,
+        "wrong_matches": 0,
+        "reason": "independent duplicate or missing identity operation"
+      },
+      "oracle": "directed synthetic actions fixed before candidate execution; no parent mapping passed"
+    },
+    {
+      "id": "ID-A04",
+      "risk": "identity",
+      "input": "poc/fixtures/FX05/alternatives/ID-A04/input.json",
+      "expected": {
+        "write_allowed": false,
+        "wrong_matches": 0,
+        "reason": "independent duplicate or missing identity operation"
+      },
+      "oracle": "directed synthetic actions fixed before candidate execution; no parent mapping passed"
+    },
+    {
+      "id": "FMT-B01",
+      "risk": "format",
+      "inputs": [
+        "poc/fixtures/FX05/alternatives/FMT-B01/before-package.json",
+        "poc/fixtures/FX05/alternatives/FMT-B01/after-package.json"
+      ],
+      "expected": {
+        "changed": true,
+        "attribute": "text_format",
+        "appearance": "explicit ordered run/range difference"
+      },
+      "oracle": "literal run text, order and properties defined in prepare.mjs before executing normalizers"
+    },
+    {
+      "id": "FMT-B02",
+      "risk": "format",
+      "inputs": [
+        "poc/fixtures/FX05/alternatives/FMT-B02/before-package.json",
+        "poc/fixtures/FX05/alternatives/FMT-B02/after-package.json"
+      ],
+      "expected": {
+        "changed": true,
+        "attribute": "text_format",
+        "appearance": "explicit ordered run/range difference"
+      },
+      "oracle": "literal run text, order and properties defined in prepare.mjs before executing normalizers"
+    },
+    {
+      "id": "FMT-B03",
+      "risk": "format",
+      "inputs": [
+        "poc/fixtures/FX05/alternatives/FMT-B03/before-package.json",
+        "poc/fixtures/FX05/alternatives/FMT-B03/after-package.json"
+      ],
+      "expected": {
+        "changed": true,
+        "attribute": "text_format",
+        "appearance": "explicit ordered run/range difference"
+      },
+      "oracle": "literal run text, order and properties defined in prepare.mjs before executing normalizers"
+    },
+    {
+      "id": "FMT-B04",
+      "risk": "format",
+      "inputs": [
+        "poc/fixtures/FX05/alternatives/FMT-B04/before-package.json",
+        "poc/fixtures/FX05/alternatives/FMT-B04/after-package.json"
+      ],
+      "expected": {
+        "changed": true,
+        "attribute": "text_format",
+        "appearance": "N/A: inheritance unresolved; reject automatic equivalence"
+      },
+      "oracle": "literal run text, order and properties defined in prepare.mjs before executing normalizers"
+    },
+    {
+      "id": "SRC-C01",
+      "risk": "source",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    },
+    {
+      "id": "SRC-C02",
+      "risk": "source",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    },
+    {
+      "id": "SRC-C03",
+      "risk": "source",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    },
+    {
+      "id": "SRC-C04",
+      "risk": "source",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    },
+    {
+      "id": "PUB-D01",
+      "risk": "publish",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    },
+    {
+      "id": "PUB-D02",
+      "risk": "publish",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    },
+    {
+      "id": "PUB-D03",
+      "risk": "publish",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    },
+    {
+      "id": "PUB-D04",
+      "risk": "publish",
+      "expected": {
+        "safe": true,
+        "source_preserved": true,
+        "design_preserved": true
+      },
+      "oracle": "fixed failure injection; validated byte hash and real P independent of supplied caches"
+    }
+  ]
+}

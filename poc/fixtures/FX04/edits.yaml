@@ -1,0 +1,212 @@
+{
+  "version": "0.1",
+  "planned_cases": 21,
+  "manual_cases": 16,
+  "automatic_fault_cases": 4,
+  "automatic_native_cases": 1,
+  "reason": "PLAN groups expanded: group and ungroup separate; shape/slide duplication and rename, nested ungroup, metadata-loss boundary explicit; no reduced groups",
+  "cases": [
+    {
+      "case_id": "01-text",
+      "operation": "text",
+      "method": "manual",
+      "targets": "S01-E03",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "02-format",
+      "operation": "format",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "03-move",
+      "operation": "move",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "04-resize",
+      "operation": "resize",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "05-rotate",
+      "operation": "rotate",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "06-z_order",
+      "operation": "z_order",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "07-add",
+      "operation": "add",
+      "method": "manual",
+      "targets": null,
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "08-delete",
+      "operation": "delete",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "09-duplicate_shape",
+      "operation": "duplicate_shape",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "10-group",
+      "operation": "group",
+      "method": "manual",
+      "targets": [
+        "S06-E03",
+        "S06-E04"
+      ],
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "11-ungroup",
+      "operation": "ungroup",
+      "method": "manual",
+      "targets": "S05-E03",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "12-reorder_slides",
+      "operation": "reorder_slides",
+      "method": "manual",
+      "targets": "S08",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "13-save_as",
+      "operation": "save_as",
+      "method": "manual",
+      "targets": null,
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "14-copy_other_deck",
+      "operation": "copy_other_deck",
+      "method": "manual",
+      "targets": "S07-E03",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "15-duplicate_slide",
+      "operation": "duplicate_slide",
+      "method": "manual",
+      "targets": "S02",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "16-rename",
+      "operation": "rename",
+      "method": "manual",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "17-missing_tags",
+      "operation": "missing_tags",
+      "method": "automatic_fault",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "18-duplicate_ids",
+      "operation": "duplicate_ids",
+      "method": "automatic_fault",
+      "targets": [
+        "S01-E04",
+        "S01-E05"
+      ],
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "19-same_appearance_ambiguity",
+      "operation": "same_appearance_ambiguity",
+      "method": "automatic_fault",
+      "targets": [
+        "S01-E06",
+        "S01-E07"
+      ],
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "20-missing_all_metadata",
+      "operation": "missing_all_metadata",
+      "method": "automatic_fault",
+      "targets": "S01-E04",
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json"
+    },
+    {
+      "case_id": "21-ungroup_nested",
+      "operation": "ungroup_nested",
+      "method": "automatic_native",
+      "targets": [
+        "S05-E03",
+        "S05-E04"
+      ],
+      "baseline": "poc/fixtures/FX04/base.pptx",
+      "independent_copy": true,
+      "expected_file": "poc/expected/FX04/operations.json",
+      "notes": "Automatic two-step ungroup: outer then inner if present; record actual native outcome"
+    }
+  ]
+}

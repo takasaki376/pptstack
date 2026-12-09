@@ -1,0 +1,5 @@
+import fs from 'node:fs';import {RUN,read,put,hash} from './io.mjs';
+const ledger=read('tasks/task-index.yaml'),task=ledger.tasks.find(t=>t.id==='T01-011');
+put('tasks/results/T01-011/attempt-002.md','# T01-011 実行結果 attempt-002\n\n- 実行状態：実行中\n- タスク状態：IN_PROGRESS\n- 再開理由：利用者が通常操作で問題なし・編集可能・警告なしと回答。X01の四角と線の重なり修正を依頼し、06編集用ファイルに希望配置を保存。\n- 前回結果：attempt-001.md（変更しない）\n');
+put(RUN+'/manual-input-001/manifest.json',{at:new Date().toISOString(),confirmation:'確認を求められている点は問題ありません。編集も可能で警告も出ません。',x01_request:'四角のオブジェクトと罫線が重ならないように。06ファイルの利用者修正を参照。',files:read('poc/expected/FX06/review-manifest.json').files.map((f,i)=>{const dst=RUN+'/manual-input-001/'+f.id+'/output.pptx';fs.mkdirSync(RUN+'/manual-input-001/'+f.id,{recursive:true});fs.copyFileSync(f.editable,dst,fs.constants.COPYFILE_EXCL);return {source:f.editable,copy:dst,sha256:hash(dst),changed_from_review:hash(dst)!==f.sha256};})});
+task.status='IN_PROGRESS';task.latest_result='tasks/results/T01-011/attempt-002.md';fs.writeFileSync('tasks/task-index.yaml',JSON.stringify(ledger,null,2)+'\n');

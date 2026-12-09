@@ -1,0 +1,10 @@
+{
+  "status": "confirmed",
+  "recorded_at": "2026-12-09T11:19:24.654Z",
+  "user_statement": "12枚の表示・編集対象・動的挙動に問題なし。PowerPoint終了済み",
+  "procedure": "poc/expected/FX03/source-review.md",
+  "source_sha256": "d2e74dfcee03bb914e20e71c19afa6c171258d8415c61b4cc0557130c8793d3d",
+  "normal_display_editability_internal_link_animation_audio": "user_confirmed_no_issues",
+  "external_navigation": false,
+  "formal_adoption": false
+}

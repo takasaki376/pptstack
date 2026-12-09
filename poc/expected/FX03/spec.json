@@ -1,0 +1,219 @@
+{
+  "version": "0.1",
+  "created_before_engine": true,
+  "authorship": "Codex directed synthetic inventory, not generated from copied output",
+  "license": "all text/vector/raster/tone self-created synthetic; FX02 owned synthetic template",
+  "fixture_source": "poc/fixtures/FX02/A.pptx",
+  "width": 960,
+  "height": 540,
+  "routes": [
+    "single",
+    "batch"
+  ],
+  "cases": [
+    {
+      "id": "S01",
+      "title": "日本語と書式の対応を保つ転用で本文とノートを維持する",
+      "notes": "出典：自作合成FX03。日本語の通常ノートを維持する。",
+      "expected_edit_targets": [
+        "BODY"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "トリミング済み画像は元の位置と見える範囲を維持する",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "RASTER"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "SVGはベクトル素材のまま転用して移動を可能にする",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "VECTOR"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "結合セルを含む表は値と書式を保って編集できる",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "TABLE"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "埋込ブック付きグラフは系列と数値を保って編集できる",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "CHART"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "入れ子グループは親子関係を保って子要素を編集できる",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "NEST_A",
+        "NEST_B",
+        "NEST_C"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "接続線は両端の図形を維持して移動先に追従する",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "NODE_A",
+        "NODE_B",
+        "EDGE"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "外部リンクと資料内リンクは参照先の意味を維持する",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "EXTERNAL_LINK",
+        "INTERNAL_LINK"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "長文ノートは出典と未確定事項を省略せず維持する",
+      "notes": "出典：自作合成資料。TBD：次回確認。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n検証用の長文ノートは元の段落と日本語を保持する。\n",
+      "expected_edit_targets": [
+        "LONG_BODY",
+        "notes"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "SmartArtは構造を保って各ノードの文字を編集できる",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "SMARTART"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "アニメーションは対象と実行順を保ってクリックで進む",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "ANIM_A",
+        "ANIM_B"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "自作の合成音声は埋込状態を保ってクリックで再生できる",
+      "notes": "出典：自作合成FX03。",
+      "expected_edit_targets": [
+        "AUDIO"
+      ]
+    }
+  ],
+  "expected": {
+    "table": [
+      [
+        "項目",
+        "売上",
+        "費用"
+      ],
+      [
+        "第1期",
+        "120",
+        "80"
+      ],
+      [
+        "第2期",
+        "150",
+        "90"
+      ]
+    ],
+    "merged_header": "A1:C1, followed by column headers on row2 and numeric rows3/4",
+    "chart": {
+      "categories": [
+        "第1期",
+        "第2期",
+        "第3期"
+      ],
+      "series": "売上",
+      "values": [
+        120,
+        150,
+        180
+      ],
+      "unit": "万円",
+      "embedded_workbook_required": true
+    },
+    "group": {
+      "outer": [
+        "INNER",
+        "NEST_C"
+      ],
+      "inner": [
+        "NEST_A",
+        "NEST_B"
+      ]
+    },
+    "connector": {
+      "from": "NODE_A",
+      "to": "NODE_B",
+      "begin_site": 4,
+      "end_site": 2
+    },
+    "links": {
+      "external": "https://example.invalid/poc04",
+      "internal_target": "FX03-S12",
+      "no_external_navigation": true
+    },
+    "smartart": {
+      "node_texts": [
+        "準備",
+        "検証",
+        "確認"
+      ],
+      "native_required": true
+    },
+    "animation": {
+      "targets": [
+        "ANIM_A",
+        "ANIM_B"
+      ],
+      "effect": 10,
+      "triggers": [
+        1,
+        1
+      ],
+      "duration": 0.5
+    },
+    "audio": {
+      "file": "tone.wav",
+      "duration_seconds": 2,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "frequency_hz": 440,
+      "playback": "click, no loop, embedded"
+    },
+    "raster": {
+      "crop_left": 12,
+      "crop_right": 12
+    },
+    "identity": "document-scoped directed import mapping; copied UUID alone never authorizes cross-document identity",
+    "geometry_tolerance_pt": 0.5,
+    "rotation_tolerance_deg": 0.1,
+    "image": {
+      "width": 1920,
+      "height": 1080,
+      "mask": null,
+      "changed_rgb_threshold": 8,
+      "max_changed_fraction": 0.01,
+      "min_ssim": 0.99
+    },
+    "approval": "proposed_unapproved"
+  }
+}

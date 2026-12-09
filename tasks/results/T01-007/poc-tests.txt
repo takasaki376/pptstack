@@ -1,0 +1,35 @@
+✔ separate attributes are candidates; same attribute is explicit conflict (2.6106ms)
+✔ delete vs update is conflict; identical edits not conflict (0.3675ms)
+✔ identity uncertainty cannot be silently resolved (0.2141ms)
+✔ null/false/zero and values are retained with provenance (0.1216ms)
+✔ XML entities, attribute order and hostile DTD (9.1022ms)
+✔ UUID大文字・小文字・prefixを正規化 (1.0021ms)
+✔ 文字・位置・名前に依存せず追跡 (0.581ms)
+✔ タグがなくても独立UUIDで追跡 (0.173ms)
+✔ 全メタデータ欠落は検証済み外部物理台帳を要する (0.2084ms)
+✔ COM非公開の内側グループをpart台帳で追跡 (0.3ms)
+✔ 物理ID変更後も一意UUIDを利用 (0.1957ms)
+✔ コピーしたUUIDを勝手に新規/複製と断定しない (0.4611ms)
+✔ ID衝突は他要素に誤対応せず停止 (0.2686ms)
+✔ 同形・同位置の未識別要素で名前や距離へ退行しない (0.1665ms)
+✔ 既知要素が全数存続した後の追加は新規、ID付与前は書込停止 (0.2216ms)
+✔ タグと独自UUIDの矛盾を警告 (0.1183ms)
+✔ 別文書の物理IDが一致しても同一性や削除を断定しない (0.1269ms)
+✔ 比較候補は重複や名前変更で一意性を失う (0.1976ms)
+✔ UUIDが違っても論理タグの重複では書込を止める (0.0954ms)
+✔ 実COMで観測した大小文字混在を論理タグの誤衝突にしない (0.0708ms)
+✔ content protection preserves manual P while allowing D position (3.2523ms)
+✔ layout protection allows text and rejects position without P conflict (0.457ms)
+✔ all and slide guards reject descendant deletion, permit other target (0.4038ms)
+✔ unprotected same attribute conflict still stops entire transaction (0.2872ms)
+✔ ambiguity, unknown map and unsupported patch fail closed (0.2311ms)
+✔ uniform multi-run replacement retains every run format (3.8422ms)
+✔ non-uniform styles and mismatched physical identity are rejected (0.5954ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 149.4437

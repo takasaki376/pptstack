@@ -1,0 +1,161 @@
+{
+  "started_at": "2026-12-09T10:56:42.288Z",
+  "instruction_sha256": "28e3bb806d02dccdd5efcf6aee83e1cea8fbb34bc54b56267fc00a0cca53fa9a",
+  "contract": {
+    "id": "T01-009",
+    "instruction_version": "0.1",
+    "type": "poc",
+    "purpose": "FX03の12枚を単枚/一括の2経路でネイティブ転用し、内容・外観・編集性・動的要素と原本保全を独立正解で評価する",
+    "inputs": [
+      "AGENTS.md",
+      "tasks/README.md",
+      "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "docs/sources/技術検証実行指示書.md",
+      "poc/config/criteria.yaml",
+      "poc/cases/manifest.yaml",
+      "poc/config/execution.yaml",
+      "poc/reports/core-risk-review.md",
+      "tasks/planning/core-risk-followups.md",
+      "poc/reports/PoC03.md",
+      "poc/fixtures/FX02/",
+      "poc/expected/FX02/spec.json",
+      "poc/expected/FX02/mapping.json",
+      "tasks/results/T01-004/attempt-001.md",
+      "issues/ISSUE-T01-005-01.md"
+    ],
+    "outputs": [
+      "poc/fixtures/FX03/",
+      "poc/expected/FX03/",
+      "poc/src/adapters/reuse/",
+      "poc/tests/reuse/",
+      "poc/reports/PoC04.md",
+      "poc/runs/<run-id>/PoC04/<case-id>/"
+    ],
+    "requirements": [
+      "F12",
+      "F13",
+      "NF22"
+    ],
+    "acceptance": [
+      {
+        "id": "AC01",
+        "condition": "FX03の12枚・全要素/依存パーツ・動的挙動・通常操作正解が固定される",
+        "verification": "原本/台帳/期待値/hash・人手確認"
+      },
+      {
+        "id": "AC02",
+        "condition": "各経路12枚、計24経路別観測で保持・編集・画像・挙動を評価する",
+        "verification": "全ケース結果・通常編集/再開封・画像差"
+      },
+      {
+        "id": "AC03",
+        "condition": "未対応・失敗と必要代替比較を同条件で記録する",
+        "verification": "候補別比較/回帰/原本hash・PoC04報告"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/cases/manifest.yaml",
+      "sha256": "112ad6b294132c79382bc60c076286cdfc261b64bf71c05d9e1acb594e64b8b4"
+    },
+    {
+      "path": "poc/config/execution.yaml",
+      "sha256": "a942f0ff34f6bbe2707a9f7329fd9fe213fed134a2b9404637f6fb6f7c856aeb"
+    },
+    {
+      "path": "poc/reports/core-risk-review.md",
+      "sha256": "793e1a928c989ba271d6d6cccf649684faf205c722229acc2e8164e9e3b1298c"
+    },
+    {
+      "path": "tasks/planning/core-risk-followups.md",
+      "sha256": "2738aa694b48f563659d0443e733328006015da92f9a4e75189d45c1bce53a0b"
+    },
+    {
+      "path": "poc/reports/PoC03.md",
+      "sha256": "da5a990fda936cb5c385ef6489794a6bd9875b13dd89db56a447ea67b907929d"
+    },
+    {
+      "path": "poc/fixtures/FX02/A.pptx",
+      "sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3"
+    },
+    {
+      "path": "poc/fixtures/FX02/B.pptx",
+      "sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62"
+    },
+    {
+      "path": "poc/fixtures/FX02/C.pptx",
+      "sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b"
+    },
+    {
+      "path": "poc/expected/FX02/spec.json",
+      "sha256": "9ada133b45e9f0e70d5f54b5dcc2e1e93ca493f238b8e6b9163e99a27b79e0d3"
+    },
+    {
+      "path": "poc/expected/FX02/mapping.json",
+      "sha256": "39481d5053e101d47f8e343d3bfd7f04b3089f561b5543a3fb0edd7c9d848463"
+    },
+    {
+      "path": "tasks/results/T01-004/attempt-001.md",
+      "sha256": "3fed939f7734dfd1dfebd22e5019739d404b6e7cdd010ee9d935dd9995e8faf4"
+    },
+    {
+      "path": "issues/ISSUE-T01-005-01.md",
+      "sha256": "71a99c284807c20827629aeef4d25c32b250a5d4199e0c08faba1b7b489f61bc"
+    },
+    {
+      "path": "tasks/task-index.yaml",
+      "sha256": "7cabebb9ce6c993254d4513135a5ca3c65850f565ef159d24751e2a5decba94f"
+    }
+  ],
+  "predecessor": {
+    "id": "T01-004",
+    "title": "テンプレート維持の技術検証",
+    "category": "T01",
+    "type": "poc",
+    "stage": "W1",
+    "detail_level": "detailed",
+    "status": "DONE",
+    "instruction_path": "tasks/finish/T01-004.md",
+    "instruction_exists": true,
+    "depends_on": [
+      "T01-002"
+    ],
+    "required_decisions": [],
+    "latest_result": "tasks/results/T01-004/attempt-001.md",
+    "poc_coverage": [
+      "PoC03"
+    ],
+    "fixture_ownership": [
+      "FX02"
+    ],
+    "plan_refs": [
+      "PLAN §8 PoC03"
+    ],
+    "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+    "contract_ref": "tasks/finish/T01-004.md#task-contract",
+    "instruction_version": "0.1"
+  },
+  "storage": "local only, prior consent, no deletion/push",
+  "formal_adoption": false
+}

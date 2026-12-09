@@ -1,0 +1,11 @@
+{
+  "source": "poc/fixtures/FX03/source.pptx",
+  "sha256": "d2e74dfcee03bb914e20e71c19afa6c171258d8415c61b4cc0557130c8793d3d",
+  "review_copy": "poc/fixtures/FX03/source-review.pptx",
+  "review_sha256": "d2e74dfcee03bb914e20e71c19afa6c171258d8415c61b4cc0557130c8793d3d",
+  "created_by": "Codex; native PowerPoint on owned synthetic editable FX02 copy",
+  "template_untouched_sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3",
+  "normal_confirmation": "pending",
+  "render": "poc/runs/RUN-PoC04-20261209/PoC04/fixture-005",
+  "license": "self-created synthetic text/vector/raster/audio; no third-party material"
+}

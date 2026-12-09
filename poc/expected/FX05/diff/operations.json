@@ -1,0 +1,692 @@
+{
+  "version": "0.2",
+  "authorship": "Fixed operation ledger before executing comparison; not generated from comparator output",
+  "counting": "30 independent changed input packages; attribute observations count separately (shape reorder=2); no-change packages=10; conflicts and ambiguities are separate populations",
+  "baseline_sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
+  "cases": [
+    {
+      "case_id": "change-01-text-ja",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "text-ja",
+        "S01-E03",
+        "text",
+        "text",
+        "利用者編集による比較条件の更新"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000103",
+          "attribute": "text"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-01-text-ja/P.pptx"
+    },
+    {
+      "case_id": "change-02-text-number",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "text-number",
+        "S02-E03",
+        "text",
+        "text",
+        "比較金額 753 → 763"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000203",
+          "attribute": "text"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-02-text-number/P.pptx"
+    },
+    {
+      "case_id": "change-03-font-size",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "font-size",
+        "S01-E04",
+        "text_format",
+        "font",
+        "sz",
+        "2800"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "text_format"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-03-font-size/P.pptx"
+    },
+    {
+      "case_id": "change-04-font-bold",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "font-bold",
+        "S01-E04",
+        "text_format",
+        "font",
+        "b",
+        "1"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "text_format"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-04-font-bold/P.pptx"
+    },
+    {
+      "case_id": "change-05-font-italic",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "font-italic",
+        "S01-E04",
+        "text_format",
+        "font",
+        "i",
+        "1"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "text_format"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-05-font-italic/P.pptx"
+    },
+    {
+      "case_id": "change-06-font-underline",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "font-underline",
+        "S01-E04",
+        "text_format",
+        "font",
+        "u",
+        "sng"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "text_format"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-06-font-underline/P.pptx"
+    },
+    {
+      "case_id": "change-07-font-color",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "font-color",
+        "S01-E04",
+        "text_format",
+        "font-color",
+        "FF0000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "text_format"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-07-font-color/P.pptx"
+    },
+    {
+      "case_id": "change-08-fill",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "fill",
+        "S01-E04",
+        "fill",
+        "fill",
+        "00AA00"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "fill"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-08-fill/P.pptx"
+    },
+    {
+      "case_id": "change-09-line-color",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "line-color",
+        "S01-E04",
+        "line",
+        "line-color",
+        "FF0000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "line"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-09-line-color/P.pptx"
+    },
+    {
+      "case_id": "change-10-line-width",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "line-width",
+        "S01-E04",
+        "line",
+        "line-width",
+        "50800"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "line"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-10-line-width/P.pptx"
+    },
+    {
+      "case_id": "change-11-geometry",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "geometry",
+        "S01-E04",
+        "geometry",
+        "geometry",
+        "ellipse"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "geometry"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-11-geometry/P.pptx"
+    },
+    {
+      "case_id": "change-12-move-x",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "move-x",
+        "S01-E04",
+        "x",
+        "transform",
+        "x",
+        "1800000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "x"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-12-move-x/P.pptx"
+    },
+    {
+      "case_id": "change-13-move-y",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "move-y",
+        "S01-E04",
+        "y",
+        "transform",
+        "y",
+        "2500000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "y"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-13-move-y/P.pptx"
+    },
+    {
+      "case_id": "change-14-resize-w",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "resize-w",
+        "S01-E04",
+        "w",
+        "transform",
+        "cx",
+        "3000000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "w"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-14-resize-w/P.pptx"
+    },
+    {
+      "case_id": "change-15-resize-h",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "resize-h",
+        "S01-E04",
+        "h",
+        "transform",
+        "cy",
+        "2000000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "h"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-15-resize-h/P.pptx"
+    },
+    {
+      "case_id": "change-16-rotation",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "rotation",
+        "S01-E04",
+        "rotation",
+        "transform",
+        "rot",
+        "1800000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "rotation"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-16-rotation/P.pptx"
+    },
+    {
+      "case_id": "change-17-notes-ja",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "notes-ja",
+        "slide:256",
+        "notes",
+        "notes",
+        "継続議論：前回合意を維持する"
+      ],
+      "expected": [
+        {
+          "id": "slide:256",
+          "attribute": "notes"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-17-notes-ja/P.pptx"
+    },
+    {
+      "case_id": "change-18-notes-number",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "notes-number",
+        "slide:257",
+        "notes",
+        "notes",
+        "評価期間は5年、回収額は763"
+      ],
+      "expected": [
+        {
+          "id": "slide:257",
+          "attribute": "notes"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-18-notes-number/P.pptx"
+    },
+    {
+      "case_id": "change-19-table-text",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "table-text",
+        "S03-E03",
+        "table",
+        "table",
+        "比較条件更新"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000303",
+          "attribute": "table"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-19-table-text/P.pptx"
+    },
+    {
+      "case_id": "change-20-table-value",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "table-value",
+        "S03-E03",
+        "table",
+        "table",
+        "763"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000303",
+          "attribute": "table"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-20-table-value/P.pptx"
+    },
+    {
+      "case_id": "change-21-chart-value",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "chart-value",
+        "S04-E03",
+        "chart",
+        "chart",
+        "763"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000403",
+          "attribute": "chart"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-21-chart-value/P.pptx"
+    },
+    {
+      "case_id": "change-22-chart-label",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "chart-label",
+        "S04-E03",
+        "chart",
+        "chart-label",
+        "更新系列"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000403",
+          "attribute": "chart"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-22-chart-label/P.pptx"
+    },
+    {
+      "case_id": "change-23-add-shape",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "add-shape",
+        "S01-E10",
+        "$entity",
+        "add",
+        "00000000-0000-4000-8000-000000009999"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000009999",
+          "attribute": "$entity"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-23-add-shape/P.pptx"
+    },
+    {
+      "case_id": "change-24-delete-shape",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "delete-shape",
+        "S01-E10",
+        "$entity",
+        "delete"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000110",
+          "attribute": "$entity"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-24-delete-shape/P.pptx"
+    },
+    {
+      "case_id": "change-25-reorder-slides",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "reorder-slides",
+        "deck",
+        "slide_order",
+        "reorder-slides"
+      ],
+      "expected": [
+        {
+          "id": "deck",
+          "attribute": "slide_order"
+        }
+      ],
+      "critical": true,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-25-reorder-slides/P.pptx"
+    },
+    {
+      "case_id": "change-26-reorder-shapes",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "reorder-shapes",
+        "S01-E09",
+        "z_order",
+        "reorder-shapes"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000109",
+          "attribute": "z_order"
+        },
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000110",
+          "attribute": "z_order"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-26-reorder-shapes/P.pptx"
+    },
+    {
+      "case_id": "change-27-paragraph-align",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "paragraph-align",
+        "S01-E04",
+        "paragraph_format",
+        "paragraph",
+        "algn",
+        "r"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "paragraph_format"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-27-paragraph-align/P-fixed-002.pptx"
+    },
+    {
+      "case_id": "change-28-body-margin",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "body-margin",
+        "S01-E04",
+        "body_format",
+        "body",
+        "lIns",
+        "254000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "body_format"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-28-body-margin/P.pptx"
+    },
+    {
+      "case_id": "change-29-rename",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "rename",
+        "S01-E04",
+        "name",
+        "rename",
+        "PoC11 renamed box"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000104",
+          "attribute": "name"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-29-rename/P.pptx"
+    },
+    {
+      "case_id": "change-30-nested-group-move",
+      "group": "known_change",
+      "source": "controlled OOXML mutation; native validation pending",
+      "operation": [
+        "nested-group-move",
+        "S05-E04",
+        "x",
+        "transform",
+        "x",
+        "6500000"
+      ],
+      "expected": [
+        {
+          "id": "uuid:00000000-0000-4000-8000-000000000504",
+          "attribute": "x"
+        }
+      ],
+      "critical": false,
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-30-nested-group-move/P.pptx"
+    },
+    {
+      "case_id": "unchanged-01",
+      "group": "unchanged",
+      "source": "copy",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-01/P.pptx"
+    },
+    {
+      "case_id": "unchanged-02",
+      "group": "unchanged",
+      "source": "copy",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-02/P.pptx"
+    },
+    {
+      "case_id": "unchanged-03",
+      "group": "unchanged",
+      "source": "copy",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-03/P.pptx"
+    },
+    {
+      "case_id": "unchanged-04",
+      "group": "unchanged",
+      "source": "ZIP order and timestamps",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-04/P.pptx"
+    },
+    {
+      "case_id": "unchanged-05",
+      "group": "unchanged",
+      "source": "ZIP order and timestamps",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-05/P.pptx"
+    },
+    {
+      "case_id": "unchanged-06",
+      "group": "unchanged",
+      "source": "document modified timestamp",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-06/P.pptx"
+    },
+    {
+      "case_id": "unchanged-07",
+      "group": "unchanged",
+      "source": "PowerPoint save-only pending",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-07/P.pptx"
+    },
+    {
+      "case_id": "unchanged-08",
+      "group": "unchanged",
+      "source": "PowerPoint save-only pending",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-08/P.pptx"
+    },
+    {
+      "case_id": "unchanged-09",
+      "group": "unchanged",
+      "source": "PowerPoint reopen-only pending",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-09/P.pptx"
+    },
+    {
+      "case_id": "unchanged-10",
+      "group": "unchanged",
+      "source": "PowerPoint reopen-only pending",
+      "expected": [],
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/unchanged-10/P.pptx"
+    }
+  ],
+  "revision_reason": "Initial paragraph alignment ctr equaled baseline; preserved initial failed injection/evaluation and changed controlled input to right alignment, without relaxing expected observation."
+}

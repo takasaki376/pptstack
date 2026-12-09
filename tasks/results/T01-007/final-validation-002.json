@@ -1,0 +1,27 @@
+{
+  "task": "T01-007",
+  "state": "DONE",
+  "validated_at": "2026-12-08T14:16:01.388Z",
+  "human_answer": "全て問題なしです",
+  "confirmation_ref": "poc/expected/FX05/protection/confirmation.json",
+  "prior_attempt_preserved": true,
+  "prior_input_hashes_preserved": 38,
+  "implementation_hashes_preserved": 11,
+  "instruction_moved_hash_unchanged": true,
+  "instruction_sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011",
+  "management": {
+    "errors": 0,
+    "warnings": 0,
+    "generated_match": true
+  },
+  "requirements_check": "PASS",
+  "new_experiments_executed": false,
+  "previous_tests_passed": 70,
+  "other_task_rows_preserved": 119,
+  "next_task": {
+    "id": "T01-008",
+    "state": "TODO",
+    "executed": false
+  },
+  "formal_technology_adopted": false
+}

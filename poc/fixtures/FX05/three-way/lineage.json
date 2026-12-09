@@ -1,0 +1,7 @@
+{
+  "baseline": "poc/fixtures/FX05/base/B.pptx",
+  "baseline_sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
+  "lineage": "All controlled P copies originate from fixed B. No imported unknown deck accepted.",
+  "design": "B.design.json copied and explicitly patched; no PPTX write-back performed",
+  "identity": "UUID uniqueness mandatory; missing/duplicate/contradictory identity stops classification. No name/position similarity matching."
+}

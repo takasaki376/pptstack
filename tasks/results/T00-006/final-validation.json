@@ -1,0 +1,31 @@
+{
+  "old_tasks": 102,
+  "current_tasks": 120,
+  "added_tasks": [
+    "T05-006",
+    "T06-017",
+    "T07-004",
+    "T01-026",
+    "T01-027",
+    "T01-028",
+    "T01-029",
+    "T10-009",
+    "T09-007",
+    "T10-010",
+    "T09-008",
+    "T06-018",
+    "T13-010",
+    "T13-011",
+    "T14-004",
+    "T12-008",
+    "T00-006",
+    "T08-004"
+  ],
+  "old_status_and_result_preserved": true,
+  "old_detailed_rows_preserved": true,
+  "contract_sha256": "335e955f57e431d0abecd5754fa843bfdd8f32ed7d510189bb55155eb3f44d4c",
+  "management_errors": 0,
+  "management_warnings": 0,
+  "management_tests_passed": 43,
+  "experiments_executed": false
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.1",
+  "input_hash": "9b85e64186fe28eced52787d35683b22a05151ffcb32d81cc3144fcd6ba9b43d",
+  "expected_hash": "9846270cc35fba8f42ae7ea07efbdb74adc79a2e6fc12ffa1d389824b41cb772",
+  "engine_files": {
+    "poc/src/core/model.mjs": "c628630d3759a6e958c6a5986b022824e06b4899580f8f3b1aa632ea55ec329e",
+    "poc/src/runner/cli.mjs": "ba152c5d93290555fbb5edbe2c8848ddc9a6b5e1e971359248a22369a92585f0",
+    "poc/src/adapters/com-powershell/worker.ps1": "e16ffb61ed1c1453539c3d99d35301d139009a1826329d5c58e8b86857d31bb1",
+    "poc/schemas/design.schema.json": "3b1b8f771760da92c7fd1ae88c6a2922a2dba074f7b9983fb63a4e2c375f9a8f"
+  }
+}

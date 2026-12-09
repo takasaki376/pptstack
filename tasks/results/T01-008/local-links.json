@@ -1,0 +1,177 @@
+[
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../docs/sources/技術選定判定基準.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../tasks/results/T01-008/evidence-sample-checks.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../tasks/results/T01-008/static-inspection.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "PoC03.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../runs/RUN-PoC03-20261207/PoC03/final-summary.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../runs/RUN-PoC03-render001-20261207/PoC03/render-summary.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "PoC10.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../runs/RUN-PoC10-20261207/PoC10/identity-summary-final-004.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../runs/RUN-PoC10-20261207/PoC10/evidence-final-004/suite.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "PoC11.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../runs/RUN-PoC11-20261208/PoC11/final-004/metrics.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../expected/FX05/diff/operations.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "PoC12.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../runs/RUN-PoC12-20261208/PoC12/final-001/metrics.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../expected/FX05/protection/confirmation.json",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../tasks/results/T01-007/attempt-002.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../issues/ISSUE-T01-005-01.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../issues/ISSUE-T01-006-01.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../issues/ISSUE-T01-007-01.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../issues/ISSUE-T01-008-01.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../issues/ISSUE-T01-008-02.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../issues/ISSUE-T01-008-03.md",
+    "exists": true
+  },
+  {
+    "from": "poc/reports/core-risk-review.md",
+    "target": "../../tasks/planning/core-risk-followups.md",
+    "exists": true
+  },
+  {
+    "from": "tasks/planning/core-risk-followups.md",
+    "target": "../../poc/reports/core-risk-review.md",
+    "exists": true
+  },
+  {
+    "from": "issues/ISSUE-T01-008-01.md",
+    "target": "../poc/src/core/snapshots/normalize.mjs",
+    "exists": true
+  },
+  {
+    "from": "issues/ISSUE-T01-008-01.md",
+    "target": "../poc/reports/PoC11.md",
+    "exists": true
+  },
+  {
+    "from": "issues/ISSUE-T01-008-02.md",
+    "target": "../poc/src/core/patch/transaction.mjs",
+    "exists": true
+  },
+  {
+    "from": "issues/ISSUE-T01-008-02.md",
+    "target": "../poc/runs/RUN-PoC12-20261208/PoC12/snapshot-mismatch/attempt-001/result.json",
+    "exists": true
+  },
+  {
+    "from": "issues/ISSUE-T01-008-03.md",
+    "target": "../poc/src/core/patch/transaction.mjs",
+    "exists": true
+  },
+  {
+    "from": "issues/ISSUE-T01-008-03.md",
+    "target": "../poc/src/core/patch/publish.ps1",
+    "exists": true
+  },
+  {
+    "from": "issues/ISSUE-T01-008-03.md",
+    "target": "../poc/runs/RUN-PoC12-20261208/PoC12/content-normal/attempt-001/publish-request.json",
+    "exists": true
+  },
+  {
+    "from": "tasks/results/T01-008/attempt-001.md",
+    "target": "input-snapshot.json",
+    "exists": true
+  },
+  {
+    "from": "tasks/results/T01-008/attempt-001.md",
+    "target": "../../../poc/reports/core-risk-review.md",
+    "exists": true
+  },
+  {
+    "from": "tasks/results/T01-008/attempt-001.md",
+    "target": "../../planning/core-risk-followups.md",
+    "exists": true
+  },
+  {
+    "from": "tasks/results/T01-008/attempt-001.md",
+    "target": "../../../issues/issue-index.yaml",
+    "exists": true
+  }
+]

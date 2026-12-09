@@ -1,0 +1,96 @@
+{
+  "version": "0.1",
+  "population": "9 supplemental actual UI-edit inputs; do not add to 30/10 main denominator",
+  "cases": [
+    {
+      "case_id": "manual-01-text",
+      "P": "poc/fixtures/FX05/three-way/manual-01-text.pptx",
+      "source": "poc/fixtures/FX04/01-text.pptx",
+      "expected_attributes": [
+        "text"
+      ],
+      "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-02-format",
+      "P": "poc/fixtures/FX05/three-way/manual-02-format.pptx",
+      "source": "poc/fixtures/FX04/02-format.pptx",
+      "expected_attributes": [
+        "fill"
+      ],
+      "source_sha256": "163d0e39d68afe17814f708336e13fd6042cdb53b57e3347fcd8907d65c247f0",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-03-move",
+      "P": "poc/fixtures/FX05/three-way/manual-03-move.pptx",
+      "source": "poc/fixtures/FX04/03-move.pptx",
+      "expected_attributes": [
+        "x"
+      ],
+      "source_sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-04-resize",
+      "P": "poc/fixtures/FX05/three-way/manual-04-resize.pptx",
+      "source": "poc/fixtures/FX04/04-resize.pptx",
+      "expected_attributes": [
+        "w"
+      ],
+      "source_sha256": "bbfb9ab6c38596adfa918a8bac45507a17496412210f62003341e045793211cd",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-05-rotate",
+      "P": "poc/fixtures/FX05/three-way/manual-05-rotate.pptx",
+      "source": "poc/fixtures/FX04/05-rotate.pptx",
+      "expected_attributes": [
+        "rotation"
+      ],
+      "source_sha256": "dcfa4924b1ac79da939d934c059a4d8e93afb29bd39617280dbbf9147609f985",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-06-z_order",
+      "P": "poc/fixtures/FX05/three-way/manual-06-z_order.pptx",
+      "source": "poc/fixtures/FX04/06-z_order.pptx",
+      "expected_attributes": [
+        "z_order"
+      ],
+      "source_sha256": "1786d86f4231d0f7151f59a5a5ef14ed0c3d6759ebee48ee229dc89061f028ed",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-08-delete",
+      "P": "poc/fixtures/FX05/three-way/manual-08-delete.pptx",
+      "source": "poc/fixtures/FX04/08-delete.pptx",
+      "expected_attributes": [
+        "$entity"
+      ],
+      "source_sha256": "4b9d7bb846dd54792586ac56e5c7970f4220c1f816c7b5e7d645d9df0b5d48cb",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-12-reorder_slides",
+      "P": "poc/fixtures/FX05/three-way/manual-12-reorder_slides.pptx",
+      "source": "poc/fixtures/FX04/12-reorder_slides.pptx",
+      "expected_attributes": [
+        "slide_order"
+      ],
+      "source_sha256": "7d362d075346fc2954c9d7784cfc47527cfb09c8e0cb510e5add00cffece0d59",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    },
+    {
+      "case_id": "manual-16-rename",
+      "P": "poc/fixtures/FX05/three-way/manual-16-rename.pptx",
+      "source": "poc/fixtures/FX04/16-rename.pptx",
+      "expected_attributes": [
+        "name"
+      ],
+      "source_sha256": "e1585c0f77268dbfddd15edd0a843dfb00cd0481ab1e6183b23d4e51724e505b",
+      "truth": "poc/expected/FX04/manual-actions.md; prior user-confirmed edits, not regenerated from current diff"
+    }
+  ]
+}

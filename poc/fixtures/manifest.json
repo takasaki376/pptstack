@@ -91,29 +91,32 @@
       "planned_files": [
         {
           "path": "poc/fixtures/FX02/A.pptx",
-          "status": "not_created",
-          "sha256": null,
-          "size_bytes": null
+          "status": "created_by_user_native_SaveAs_from_synthetic_seed",
+          "sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3",
+          "size_bytes": 33799,
+          "git_tracking": "excluded_local_binary"
         },
         {
           "path": "poc/fixtures/FX02/B.pptx",
-          "status": "not_created",
-          "sha256": null,
-          "size_bytes": null
+          "status": "created_by_user_native_SaveAs_from_synthetic_seed",
+          "sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62",
+          "size_bytes": 34229,
+          "git_tracking": "excluded_local_binary"
         },
         {
           "path": "poc/fixtures/FX02/C.pptx",
-          "status": "not_created",
-          "sha256": null,
-          "size_bytes": null
+          "status": "created_by_user_native_SaveAs_from_synthetic_seed",
+          "sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b",
+          "size_bytes": 34214,
+          "git_tracking": "excluded_local_binary"
         }
       ],
       "expected_path": "poc/expected/FX02/",
       "expected_creation_method": "PowerPoint通常操作で初期PPTXを作成・目視確認し、観測対象と期待関係を独立台帳化",
-      "expected_status": "not_created",
-      "confirmation_status": "pending",
-      "confirmed_by": null,
-      "created": false,
+      "expected_status": "independent_spec_and_user_mapping_created",
+      "confirmation_status": "user_confirmed_native_input_and_output_visual_mapping_edit_save",
+      "confirmed_by": "user",
+      "created": true,
       "sha256": null,
       "used_by": [
         "PoC03",
@@ -127,7 +130,9 @@
         "value": 42,
         "status": "PLAN proposal, not used yet"
       },
-      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない",
+      "confirmation_ref": "poc/expected/FX02/confirmation.md",
+      "hash_note": "Three native PPTX hashes are recorded individually in planned_files"
     },
     {
       "id": "FX03",
@@ -192,24 +197,26 @@
       "planned_files": [
         {
           "path": "poc/fixtures/FX04/base.pptx",
-          "status": "not_created",
-          "sha256": null,
-          "size_bytes": null
+          "status": "created_by_user_native_SaveAs_from_synthetic_seed",
+          "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
+          "size_bytes": 99299,
+          "git_tracking": "excluded_local_binary"
         },
         {
           "path": "poc/fixtures/FX04/edits.yaml",
-          "status": "not_created",
-          "sha256": null,
-          "size_bytes": null
+          "status": "independent_operation_inventory_created",
+          "sha256": "fe6c3e8335d723dae5b1f4c525eb2413c1aae5096ed2d379b09623299dc09404",
+          "size_bytes": 6348,
+          "git_tracking": "managed_specification"
         }
       ],
       "expected_path": "poc/expected/FX04/",
       "expected_creation_method": "通常PowerPoint操作による編集前後の独立対応・保護/競合正解を先に人手記録",
-      "expected_status": "not_created",
-      "confirmation_status": "pending",
-      "confirmed_by": null,
-      "created": false,
-      "sha256": null,
+      "expected_status": "independent_spec_and_operation_truth_created",
+      "confirmation_status": "user_confirmed_16_native_edits_and_no_repair_warning; all_operation_effects_extracted",
+      "confirmed_by": "user",
+      "created": true,
+      "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
       "used_by": [
         "PoC10",
         "PoC11"
@@ -220,7 +227,22 @@
         "value": 42,
         "status": "PLAN proposal, not used yet"
       },
-      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない",
+      "confirmation_ref": "poc/expected/FX04/confirmation.md",
+      "counting": {
+        "slides": 8,
+        "recursive_objects": 80,
+        "top_level": 76,
+        "group_descendants": 4,
+        "COM_records": 79,
+        "OOXML_supplemental_groups": 1,
+        "table_chart_count_as_one": true,
+        "exclude": [
+          "cells",
+          "series",
+          "masters"
+        ]
+      }
     },
     {
       "id": "FX05",
@@ -242,30 +264,30 @@
       "planned_files": [
         {
           "path": "poc/fixtures/FX05/base/",
-          "status": "not_created",
+          "status": "created_fixed_T01-006",
           "sha256": null,
           "size_bytes": null
         },
         {
           "path": "poc/fixtures/FX05/three-way/",
-          "status": "not_created",
+          "status": "created_fixed_T01-006",
           "sha256": null,
           "size_bytes": null
         },
         {
           "path": "poc/fixtures/FX05/protection/",
-          "status": "not_created",
+          "status": "created_fixed_T01-007",
           "sha256": null,
           "size_bytes": null
         }
       ],
       "expected_path": "poc/expected/FX05/",
       "expected_creation_method": "通常PowerPoint操作による編集前後の独立対応・保護/競合正解を先に人手記録",
-      "expected_status": "not_created",
-      "confirmation_status": "pending",
-      "confirmed_by": null,
-      "created": false,
-      "sha256": null,
+      "expected_status": "fixed operation v0.2 and boundary v0.1; prior versions preserved",
+      "confirmation_status": "representative_ui_confirmed_2026-12-08; manual P truth reused from FX04; controlled mutations distinguished",
+      "confirmed_by": "利用者",
+      "created": true,
+      "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
       "used_by": [
         "PoC11",
         "PoC12",
@@ -278,7 +300,13 @@
         "value": 42,
         "status": "PLAN proposal, not used yet"
       },
-      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない"
+      "human_preparation_required": "PPTX原本は通常PowerPoint操作と目視確認。JSON/CSV等も独立正解と人手確認を区別し、未確認を正式評価の正解にしない",
+      "actual_manifest": "poc/fixtures/FX05/three-way/manifest.json",
+      "result_ref": "poc/reports/PoC11.md",
+      "protection_manifest": "poc/fixtures/FX05/protection/manifest.json",
+      "protection_confirmation_status": "user_confirmed_comparison_edit_save_reopen",
+      "protection_result_ref": "poc/reports/PoC12.md",
+      "protection_confirmation_ref": "poc/expected/FX05/protection/confirmation.json"
     },
     {
       "id": "FX06",

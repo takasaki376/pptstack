@@ -1,0 +1,32 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {spawnSync} from 'node:child_process';
+import {ROOT,inside,slug,sha,readJson,json} from '../model.mjs';
+const [runArg,labelArg]=process.argv.slice(2),run=slug(runArg??''),label=slug(labelArg??'');
+const root=inside(ROOT,path.join('poc/runs',run,'PoC10')),summary=readJson(path.join(root,'identity-summary-'+label+'.json'));
+assert.equal(summary.evaluated,21);assert.deepEqual(summary.operation_effect_failures,[]);assert.deepEqual(summary.unexecuted,[]);assert.deepEqual(summary.failed_execution,[]);
+const environment=readJson(path.join(ROOT,'poc/environment/environment.json'));
+const suiteDir=path.join(root,'evidence-'+label);if(fs.existsSync(suiteDir))throw Error('evidence attempt exists');fs.mkdirSync(suiteDir);
+const test=spawnSync(process.execPath,['--test','poc/tests/identity/resolve.test.mjs'],{cwd:ROOT,encoding:'utf8'});fs.writeFileSync(path.join(suiteDir,'unit-tests.log'),test.stdout+test.stderr);assert.equal(test.status,0);
+const inputs=['poc/expected/FX04/spec.json','poc/expected/FX04/operations.json','poc/fixtures/FX04/edits.yaml','poc/config/criteria.yaml'];
+const sourcePaths=fs.readdirSync(path.join(ROOT,'poc/src/core/identity')).filter(x=>/\.(mjs|ps1)$/.test(x)).map(x=>'poc/src/core/identity/'+x);
+const records=[];
+for(const c of summary.cases){
+ const parent=inside(root,c.case_id),dir=path.join(parent,'evidence-'+label);if(fs.existsSync(dir))throw Error('case evidence exists');fs.mkdirSync(dir);
+ const source=inside(ROOT,c.source_snapshot),native=readJson(source),baselinePath=inside(ROOT,c.baseline_snapshot),baseline=readJson(baselinePath);
+ const snapshotDir=path.dirname(source),imageDir=c.method==='manual'?snapshotDir:path.join(parent,'render-003');
+ const output=c.method==='manual'?readJson(path.join(snapshotDir,'request.json')).args[readJson(path.join(snapshotDir,'request.json')).args.indexOf('-InputFile')+1]:path.join(snapshotDir,'output.pptx');
+ const baselineDir=path.dirname(baselinePath),beforeImages=fs.readdirSync(baselineDir).filter(x=>/^slide-\d+\.png$/.test(x)).map(x=>path.join(baselineDir,x)),afterImages=fs.readdirSync(imageDir).filter(x=>/^slide-\d+\.png$/.test(x)).map(x=>path.join(imageDir,x));
+ assert.equal(beforeImages.length,8);assert.equal(afterImages.length,native.snapshot.slides.length);
+ const sourceHash=sha(output);fs.copyFileSync(output,path.join(dir,'output.pptx'),fs.constants.COPYFILE_EXCL);assert.equal(sha(output),sourceHash);
+ const repBefore=path.join(baselineDir,'slide-1.png'),repAfter=path.join(imageDir,'slide-1.png');fs.copyFileSync(repBefore,path.join(dir,'before.png'));fs.copyFileSync(repAfter,path.join(dir,'after.png'));
+ json(path.join(dir,'environment.json'),{captured_at:new Date().toISOString(),node:process.version,os:environment.W1.os,powerpoint_file_version:'16.0.20625.20174',powerpoint_version_verified:'2026-12-07 file metadata',adapter:'Windows PowerShell 5.1 + installed PowerPoint COM + .NET ZIP/XML',environment_source:'poc/environment/environment.json',historical_os_metadata:true,formal_selection:false,external_storage:false});
+ json(path.join(dir,'before.json'),baseline.snapshot);json(path.join(dir,'after.json'),native.snapshot);json(path.join(dir,'diff.json'),{correspondence:c.resolved,independent_truth:c.oracle});json(path.join(dir,'metrics.json'),c);
+ const original=path.join(parent,'input.pptx'),frozen=readJson(path.join(parent,'input-manifest.json'));assert.equal(sha(original),frozen.initial_copy_sha256);
+ json(path.join(dir,'input-manifest.json'),{frozen_input:frozen,original_input_preserved:true,selected_output:path.relative(ROOT,output),selected_output_sha256:sourceHash,independent_expected:inputs.map(p=>({path:p,sha256:sha(path.join(ROOT,p))})),baseline_equivalence_ref:'baseline-equivalence-002-003.json'});
+ fs.copyFileSync(path.join(snapshotDir,'request.json'),path.join(dir,'request.json'));for(const name of ['stdout.log','stderr.log'])fs.copyFileSync(path.join(snapshotDir,name),path.join(dir,name));
+ fs.writeFileSync(path.join(dir,'manual-check.md'),c.method==='manual'?'利用者の通常編集報告と保存先確認、抽出による操作反映確認。詳細はpoc/expected/FX04/confirmation.md。\n':'自動境界試験。通常操作の人手確認とは別集計。\n');
+ const result={...c,execution_status:'completed',criterion_status:'proposed_unapproved',functional_pass:c.hybrid.wrong===0&&c.tracked_clear_survivors===c.expected_clear_survivors&&c.automatically_confirmed_copies===c.expected_copies,not_production_patch_test:true};json(path.join(dir,'result.json'),result);
+ fs.writeFileSync(path.join(dir,'result.md'),`${c.case_id}: 操作反映確認済み。追跡 ${c.tracked_clear_survivors}/${c.expected_clear_survivors}、誤同定 ${c.hybrid.wrong}、曖昧 ${c.ambiguous_reported}、ゲート ${c.write_gate_exit}。機能の基準案充足はresult.jsonを参照。\n`);
+ const own=fs.readdirSync(dir).map(n=>path.join(dir,n)),raw=[source,baselinePath,...beforeImages,...afterImages,path.join(parent,'write-guard-'+label+'.txt')];
+ const manifest={files:[...own,...raw,...sourcePaths.map(p=>path.join(ROOT,p))].map(p=>({path:path.relative(ROOT,p),sha256:sha(p)})),images:{before:beforeImages.map(p=>path.relative(ROOT,p)),after:afterImages.map(p=>path.relative(ROOT,p)),representative_aliases:'before.png/after.png are slide1; complete slide sets linked above'},not_applicable:{'overlay.png':'Identity correspondence uses exact structural IDs and directed operation truth, not pixel similarity; complete before/after PNG sets retained'},output_source_preserved:sha(output)===sourceHash};json(path.join(dir,'evidence-manifest.json'),manifest);records.push({case_id:c.case_id,path:path.relative(ROOT,dir),manifest_sha256:sha(path.join(dir,'evidence-manifest.json'))});
+}
+json(path.join(suiteDir,'suite.json'),{...summary,cases:records,unit_tests_exit:test.status,full_native_images:true,raw_evidence_git_excluded:true,formal_criteria_approved:false});console.log('Evidence packaged for 21 cases; no source PPTX edited');

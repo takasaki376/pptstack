@@ -1,0 +1,24 @@
+{
+  "status": "pending",
+  "adopted_trial": "poc/runs/RUN-PoC04-20261209/PoC04/alternative-002",
+  "files": [
+    {
+      "source": "poc/runs/RUN-PoC04-20261209/PoC04/alternative-002/single/output.pptx",
+      "path": "poc/fixtures/FX03/review/single.pptx",
+      "sha256": "415c7db90afe6bbc566af4b95931512f513d234a09d5a1c4806655ad3c515021",
+      "user_edited_path": "poc/fixtures/FX03/review/single-edited.pptx"
+    },
+    {
+      "source": "poc/runs/RUN-PoC04-20261209/PoC04/alternative-002/batch/output.pptx",
+      "path": "poc/fixtures/FX03/review/batch.pptx",
+      "sha256": "606a505028b9a9b6f22cae9742a7b59f42eaedef0f810b1af06903150067eca2",
+      "user_edited_path": "poc/fixtures/FX03/review/batch-edited.pptx"
+    }
+  ],
+  "editing_inventory": "spec.json expected_edit_targets: 19 declared targets per route, all kept in denominator; fixed master/page elements are preservation targets",
+  "dynamic_checks": [
+    "internal link slide8 to12",
+    "animation slide11 order/click/fade",
+    "audio slide12 approx2 sec no loop"
+  ]
+}

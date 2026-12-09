@@ -1,0 +1,3 @@
+import {RUN,read,put,hash} from './io.mjs';import {generate,patchOne} from './notes.mjs';
+const src=read('poc/fixtures/FX11/source.json');const cases=[];for(const level of ['B','C','D'])for(const s of src.slides){const generated=generate(s,level,s.notes);cases.push({id:s.id+'-'+level,slide_id:s.id,slide_index:src.slides.indexOf(s)+1,level,initial:s.notes,generated,patch:patchOne(generated,'質疑は最後にまとめて受ける。','質疑は各論点の説明後に受ける。')});}
+put(RUN+'/plan-001/request.json',{source:RUN+'/fixture-001/source.pptx',source_sha256:hash(RUN+'/fixture-001/source.pptx'),cases,levels:['B','C','D'],note:'deterministic synthetic content assembly, no external model call; no default level selected'});

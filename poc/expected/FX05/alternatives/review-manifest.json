@@ -1,0 +1,78 @@
+{
+  "status": "pending",
+  "files": [
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/content-normal.pptx",
+      "sha256": "fdc69f3d3b419c2eb6cf7965cf656b784e5827da5788c180b17437acf96b4ab5",
+      "source": "poc/runs/RUN-T01-023-20261209/T01-023/transactions-001/regression/content-normal/B/published.pptx",
+      "scope": "new candidate B"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/layout-normal.pptx",
+      "sha256": "3a3d11f0b886790a2c0cb864855a674fda5ee87e2e95cbbe5d8e0a2a08da0e7e",
+      "source": "poc/runs/RUN-T01-023-20261209/T01-023/transactions-001/regression/layout-normal/B/published.pptx",
+      "scope": "new candidate B"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/all-normal.pptx",
+      "sha256": "b9c38a56e72af96e5752ee115c44c222351b2b34622e4fc3ed2476005a34f3f5",
+      "source": "poc/runs/RUN-T01-023-20261209/T01-023/transactions-001/regression/all-normal/B/published.pptx",
+      "scope": "new candidate B"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/slide-normal.pptx",
+      "sha256": "2c1915def3207284d224d7715e807a2ab8bc2ddb53c9571203652e888c537fee",
+      "source": "poc/runs/RUN-T01-023-20261209/T01-023/transactions-001/regression/slide-normal/B/published.pptx",
+      "scope": "new candidate B"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B01-before.pptx",
+      "sha256": "e34c4138e0f475c4f094fed886d1fc37a76ea9e8ff83fcd933f4b2f46a2ccb46",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B01/before.pptx",
+      "scope": "new ordered formatting fixture"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B01-after.pptx",
+      "sha256": "1727aeb5fe0cf6c0701c9a2fe2dafedf4b1d02422cb03e36edca524f87db2c52",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B01/after.pptx",
+      "scope": "new ordered formatting fixture"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B02-before.pptx",
+      "sha256": "b941ab4e021b4a9dd9e4b1cf6eee909ac7ce8e4437322e4542b560553f13c62b",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B02/before.pptx",
+      "scope": "new ordered formatting fixture"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B02-after.pptx",
+      "sha256": "218bee301a0dbbce5604259bf2d65e4d4b44a5191a2d48509bcf2e52033d8002",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B02/after.pptx",
+      "scope": "new ordered formatting fixture"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B03-before.pptx",
+      "sha256": "207ac962f6533d2cf1773a91113386eb891cc0e2c7da1ecbe707f4acce24f146",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B03/before.pptx",
+      "scope": "new ordered formatting fixture"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B03-after.pptx",
+      "sha256": "5bf7ca23cde8387623d6ff486aea96d39efdc875c341d1ea260fac23210cd495",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B03/after.pptx",
+      "scope": "new ordered formatting fixture"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B04-before.pptx",
+      "sha256": "c42e49933cebb9f9dee844c1656fcd7bdf40af400f6d6c14ddfb357668da968c",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B04/before.pptx",
+      "scope": "new ordered formatting fixture"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/review/FMT-B04-after.pptx",
+      "sha256": "7c85db5d92e8eeb27e3fc3300a66d5ca47bac3cde665065211a585f936c64b5a",
+      "source": "poc/fixtures/FX05/alternatives/FMT-B04/after.pptx",
+      "scope": "new ordered formatting fixture"
+    }
+  ],
+  "old_confirmations_not_reused": true
+}

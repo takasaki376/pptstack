@@ -1,0 +1,23 @@
+{
+  "A": {
+    "identity": "legacy resolver, caller boolean lineage",
+    "format": "legacy Set/sort rPr",
+    "source": "declared hash and cached normalization",
+    "publish": "P/D lock and Move, receipt gate"
+  },
+  "B": {
+    "identity": "operator external document namespace + legacy resolver; unknown/collision stops",
+    "format": "ordered paragraph/run ranges with unresolved inherited appearance",
+    "source": "re-extract real P and compare contents before planning, recheck P hash",
+    "publish": "P/D/staged locks, hash-bound same stream CreateNew output; absent or inconsistent receipt stops; no automatic adoption"
+  },
+  "shared": {
+    "generation": "existing synthetic FX05",
+    "analysis": "Node built-in XML subset",
+    "patch": "unchanged limited XML patch; legacy normalized patch schema",
+    "render": "installed Windows PowerPoint",
+    "dependencies": "no new installation",
+    "windows": "PowerShell ZIP/COM and file locks; macOS not tested",
+    "selection": false
+  }
+}

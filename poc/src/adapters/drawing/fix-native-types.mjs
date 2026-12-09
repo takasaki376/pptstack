@@ -1,0 +1,10 @@
+import fs from 'node:fs';import {RUN,put,hash} from '../../core/drawing/io.mjs';
+const file='poc/src/adapters/drawing/render.ps1',original=fs.readFileSync(file,'utf8');put(RUN+'/native-001/render-worker.ps1',original);
+let next=original.replace('function StyleText($q,$text,$font=11,$bold=$false)','function StyleText($q,$text,$font=11,$bold=$false,$tableCell=$false)');
+next=next.replace('$q.TextFrame.TextRange.Font.Size=$font;','$q.TextFrame.TextRange.Font.Size=[single]$font;');
+next=next.replace('$q.TextFrame.WordWrap=-1;$q.TextFrame.AutoSize=0;','if(!$tableCell){$q.TextFrame.WordWrap=-1;$q.TextFrame.AutoSize=0};');
+next=next.replace('StyleText $cell $value $p.font ($a -eq 1);','StyleText $cell $value $p.font ($a -eq 1) $true;');
+next=next.replace('$q.TextFrame.TextRange.Paragraphs($j).Font.Size=[double]$p.paragraph_fonts[$j-1]','$q.TextFrame.TextRange.Paragraphs($j).Font.Size=[single]$p.paragraph_fonts[$j-1]');
+const start=next.indexOf(' $glyphs=switch('),end=next.indexOf('\n foreach($g in $glyphs)',start);if(start<0||end<0)throw Error('glyph marker');
+next=next.slice(0,start)+` $glyphs=@(switch($p.icon){'person'{,@(9,0,0,.45,.45);,@(1,.03,.5,.4,.5)};'server'{,@(1,0,0,1,.28);,@(1,0,.34,1,.28);,@(1,0,.68,1,.28)};'ai'{,@(10,0,0,1,1)};'db'{,@(13,0,0,1,1)};'document'{,@(16,0,0,1,1)};'risk'{,@(7,0,0,1,1)};default{throw 'Unknown native icon'}})`+next.slice(end);
+fs.writeFileSync(file,next);put(RUN+'/native-type-fix.json',{old_sha256:hash(RUN+'/native-001/render-worker.ps1'),new_sha256:hash(file),scope:'adapter numeric COM Single conversion and table cell capability, explicit native icon arrays',fixture_or_expectation_change:false,core_engine_changed:false});fs.mkdirSync(RUN+'/native-002',{recursive:true});

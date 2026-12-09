@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-12-08T14:15:39.261Z",
+  "reason": "利用者が通常操作確認に「全て問題なしです」と回答",
+  "instruction": {
+    "id": "T01-007",
+    "title": "手動編集保護・障害復旧の技術検証",
+    "category": "T01",
+    "type": "poc",
+    "stage": "W1",
+    "detail_level": "detailed",
+    "status": "BLOCKED",
+    "instruction_path": "tasks/instructions/T01/T01-007.md",
+    "instruction_exists": true,
+    "depends_on": [
+      "T01-006"
+    ],
+    "required_decisions": [],
+    "latest_result": "tasks/results/T01-007/attempt-001.md",
+    "poc_coverage": [
+      "PoC12"
+    ],
+    "fixture_ownership": [],
+    "plan_refs": [
+      "PLAN §8 PoC12"
+    ],
+    "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+    "contract_ref": "tasks/instructions/T01/T01-007.md#task-contract",
+    "instruction_version": "0.1"
+  },
+  "files": [
+    {
+      "path": "tasks/instructions/T01/T01-007.md",
+      "sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011"
+    },
+    {
+      "path": "tasks/results/T01-007/attempt-001.md",
+      "sha256": "5bd3e194560e2648e6db284eed45167eb33748838822061a04f686db8144faa6"
+    },
+    {
+      "path": "tasks/results/T01-007/final-validation.json",
+      "sha256": "ed54a404c415d7e5db272a483dbe2616d0c0b54bb249ab5f0de9c74028ccc896"
+    },
+    {
+      "path": "poc/expected/FX05/protection/confirmation.json",
+      "sha256": "a2d274cde12ee9763d20b17716d5f91d5a05900aef2e03f285581540d73149f4"
+    },
+    {
+      "path": "poc/runs/RUN-PoC12-20261208/PoC12/final-001/metrics.json",
+      "sha256": "034922347a5c09bddf18bdf6021c8a4440710d8b18c9af945982e44afd5d7f77"
+    }
+  ]
+}

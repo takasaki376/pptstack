@@ -1,0 +1,46 @@
+{
+  "task": "T01-006",
+  "status": "DONE",
+  "validated_at": "2026-12-08T02:09:45.507Z",
+  "protected_inputs_preserved": 7,
+  "FX04_unchanged": true,
+  "fixed_BPD_sets": 8,
+  "main_inputs": 40,
+  "all_intended_values_verified": true,
+  "critical_recall": {
+    "detected": 10,
+    "expected": 10,
+    "recall_percent": 100
+  },
+  "precision_percent": 100,
+  "recall_percent": 100,
+  "unchanged_meaningful_differences": 0,
+  "boundaries": {
+    "cases": 8,
+    "expectations_met": 8,
+    "conflict_cases_expected": 3,
+    "conflict_cases_detected": 3,
+    "identity_stops": 2,
+    "silent_resolutions": 0
+  },
+  "rendered_png_files": 52,
+  "poc_unit_and_identity_regression": {
+    "passed": 20,
+    "total": 20
+  },
+  "management_tests": {
+    "passed": 43,
+    "total": 43
+  },
+  "management_check": {
+    "errors": 0,
+    "warnings": 0,
+    "generated_files_match": true
+  },
+  "requirements_check": "PASS",
+  "instruction_sha256": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537",
+  "human_confirmation": "poc/expected/FX05/diff/confirmation.json",
+  "binary_and_raw_evidence_ignored": true,
+  "formal_technology_adopted": false,
+  "next_task_not_executed": "T01-007"
+}

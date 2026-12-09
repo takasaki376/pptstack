@@ -1,0 +1,151 @@
+{
+  "finished_at": "2026-12-09T11:50:10.381Z",
+  "status": "DONE",
+  "checks": [
+    {
+      "command": "node tools/task-management/cli.mjs check",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/task-management/cli.mjs generate",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings / generated 3 files\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/task-management/cli.mjs generate --check",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings / generated files match\n",
+      "stderr": ""
+    },
+    {
+      "command": "node docs/requirements/build-requirements.mjs --check",
+      "exit": 0,
+      "stdout": "{\"P\":7,\"F\":16,\"F-child\":129,\"D\":7,\"Q\":14,\"R\":8,\"M\":10,\"SK\":13,\"NF\":22,\"CR\":19,\"diagrams\":37,\"top_level\":38}\nPASS: extraction, historical counts, change requirements, current-task reconciliation, source hashes and generated views\n",
+      "stderr": ""
+    }
+  ],
+  "instruction_sha256": "28e3bb806d02dccdd5efcf6aee83e1cea8fbb34bc54b56267fc00a0cca53fa9a",
+  "instruction_bytes_preserved": true,
+  "old_inputs_preserved": true,
+  "other_120_task_rows_unchanged": true,
+  "confirmation": "poc/expected/FX03/confirmation.json",
+  "manual_input_handling": "all user files preserved; selected separate saved copies verified; actual source and run originals unchanged",
+  "source_sha256": "d2e74dfcee03bb914e20e71c19afa6c171258d8415c61b4cc0557130c8793d3d",
+  "native_observations": 24,
+  "configurations": 3,
+  "case_manifests": 72,
+  "tests": {
+    "node_passed": 47,
+    "node_total": 47,
+    "image_passed": 3,
+    "image_total": 3
+  },
+  "final_evidence_index": "poc/runs/RUN-PoC04-20261209/PoC04/evidence-index-002.json",
+  "formal_adoption": false,
+  "threshold_status": "proposed_unapproved",
+  "code": [
+    {
+      "path": "poc/src/adapters/reuse/analyze.mjs",
+      "sha256": "643db444a6fbb02828f3a3772ac3b098dd0e7112a838cefc75a7223b4fc7bc9d"
+    },
+    {
+      "path": "poc/src/adapters/reuse/compare.mjs",
+      "sha256": "0c1d849e77e19af94d4b35a9a7bdaa0f722fdf5f2da818fa67e6d3793f32d51f"
+    },
+    {
+      "path": "poc/src/adapters/reuse/create.ps1",
+      "sha256": "57fbc2525fe57f72becebc973a4257606472e35c948e331b4803d9a1ec1b7e1b"
+    },
+    {
+      "path": "poc/src/adapters/reuse/detail-audit.mjs",
+      "sha256": "d115c984990c3983b92fd38a8312ed4c2e7fe82ba164bd016b2dc10425d57cf1"
+    },
+    {
+      "path": "poc/src/adapters/reuse/evaluate.mjs",
+      "sha256": "9a5f9be6be0ea5cfd27c1b241c85dccc294ea190625bfaa3a6b95be961dfe193"
+    },
+    {
+      "path": "poc/src/adapters/reuse/final-audit.mjs",
+      "sha256": "6d875b57613ab408835a1ec4221165d6774c82b97fe3b8c40dec6ecaab74b8b9"
+    },
+    {
+      "path": "poc/src/adapters/reuse/fix-placeholders.mjs",
+      "sha256": "9b8b454c5c68aabc25ed8ea72f9b0a6e26c370a2bb5bd9050a42f5d563c83e41"
+    },
+    {
+      "path": "poc/src/adapters/reuse/ImageMetrics.cs",
+      "sha256": "2f766425fab2339538f7bb010f0da1287e7b24db4fc93389886da81edd6d3ea1"
+    },
+    {
+      "path": "poc/src/adapters/reuse/images.ps1",
+      "sha256": "64d722e9e1ed5c7220831c2840dcae497f96b0ed5f24726c91e87fd92836e582"
+    },
+    {
+      "path": "poc/src/adapters/reuse/inspect.ps1",
+      "sha256": "23877399cee5320a8b6996257b0d619f06556791df87dcd8570d8c809b3e05b4"
+    },
+    {
+      "path": "poc/src/adapters/reuse/inventory.mjs",
+      "sha256": "66aeb89bfa853532d3c205f62012292286b03f5e6a280f88cf73a5007c99353e"
+    },
+    {
+      "path": "poc/src/adapters/reuse/manual-evaluate.mjs",
+      "sha256": "fd6c5f40c18d4e10a6d968e63d63b24608187b8a3f3a93304fdc2abe21bcd42a"
+    },
+    {
+      "path": "poc/src/adapters/reuse/manual-requests.mjs",
+      "sha256": "e76595a85bf153bb751abda102d889188d5530fa3817650d52815effe8aad381"
+    },
+    {
+      "path": "poc/src/adapters/reuse/prepare-alternative.mjs",
+      "sha256": "1a789d23e3c2717b048b44c6007bb72635302eca45adefbea36e2113d9a0c91d"
+    },
+    {
+      "path": "poc/src/adapters/reuse/prepare-images.mjs",
+      "sha256": "f4fc1e15524681835d48fac8ac881bb624d0fc4309a0eb9c962515f3ccbd1a4c"
+    },
+    {
+      "path": "poc/src/adapters/reuse/prepare-review.mjs",
+      "sha256": "2206e9d0d8762757894f8e2f1289b9f25c4365d8daa48e908a6c4c4cacba11cb"
+    },
+    {
+      "path": "poc/src/adapters/reuse/prepare.mjs",
+      "sha256": "db0a8f1b8a84fdbdd1d8cb3b25d7dce5d762664d78d1063127009b55b748be7d"
+    },
+    {
+      "path": "poc/src/adapters/reuse/README.md",
+      "sha256": "fa5fbecfd768a2ec688b9b0e169226c502c8e367e326623e7f37e6d5105da0bb"
+    },
+    {
+      "path": "poc/src/adapters/reuse/snapshot.ps1",
+      "sha256": "e96739cbb7059aa14d81e67f037135f922adf121d927653619fd337e255609fd"
+    },
+    {
+      "path": "poc/src/adapters/reuse/theme-audit.mjs",
+      "sha256": "8419ef1bc0716df404f993b36c297f1abd4606d11b4d6d19ec64095e17a93b50"
+    },
+    {
+      "path": "poc/src/adapters/reuse/transfer.ps1",
+      "sha256": "f61212a40596f4ea98fe57dea15fa953548d816422a4dfdc45933dfbdc1af149"
+    },
+    {
+      "path": "poc/src/adapters/reuse/workbook.ps1",
+      "sha256": "61ab177d71d328575201d4c703d16600a5a9480d8f3625149166eeda123a65d3"
+    },
+    {
+      "path": "poc/tests/reuse/compare.test.mjs",
+      "sha256": "8a359c857dfec0b4f6960d535313741509b338f04601f6c84b08e11e8f5699ba"
+    },
+    {
+      "path": "poc/tests/reuse/images.ps1",
+      "sha256": "fda5b8133c7c6621aaefc2deaa6ded44341b82eb9c69afc084d76bd905be3a58"
+    }
+  ],
+  "next_candidates": [
+    "T01-011",
+    "T01-014"
+  ]
+}

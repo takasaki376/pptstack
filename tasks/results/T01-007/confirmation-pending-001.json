@@ -1,0 +1,7 @@
+{
+  "task": "T01-007",
+  "status": "pending",
+  "requested_scope": "Two before/after pairs and ordinary edit/save/reopen of a review copy",
+  "confirmed_by": null,
+  "source": "request_user_input_async pending; do not infer completion"
+}

@@ -1,0 +1,1826 @@
+{
+  "status": "confirmed_by_user",
+  "created_at": "2026-12-09T13:08:40.173Z",
+  "workflow": "Editable copies prepared BEFORE opening; normal Ctrl+S accepted; no late Save As required",
+  "files": [
+    {
+      "id": "batch-01",
+      "immutable_source": "poc/runs/RUN-PoC06-20261209/PoC06/final-001/batch-01/output.pptx",
+      "editable": "poc/fixtures/FX06/review-editable-001/01-editable.pptx",
+      "sha256": "780a9549132ddd53341a9439df21bcdde0b3a7e18ecb289abb78f53eb4ea8f57",
+      "cases": [
+        "D01-N",
+        "D01-H",
+        "D02-N",
+        "D02-H",
+        "D03-N",
+        "D03-H",
+        "D04-N",
+        "D04-H",
+        "D05-N",
+        "D05-H",
+        "D06-N",
+        "D06-H",
+        "D07-N"
+      ]
+    },
+    {
+      "id": "batch-02",
+      "immutable_source": "poc/runs/RUN-PoC06-20261209/PoC06/final-001/batch-02/output.pptx",
+      "editable": "poc/fixtures/FX06/review-editable-001/02-editable.pptx",
+      "sha256": "f3cd20788feacf66663d00b75db63441fe614f5e76ed76d95ee543b3213f51b5",
+      "cases": [
+        "D07-H",
+        "D08-N",
+        "D08-H",
+        "D09-N",
+        "D09-H",
+        "D10-N",
+        "D10-H",
+        "D11-N",
+        "D11-H",
+        "D12-N",
+        "D12-H",
+        "D13-N",
+        "D13-H"
+      ]
+    },
+    {
+      "id": "batch-03",
+      "immutable_source": "poc/runs/RUN-PoC06-20261209/PoC06/final-001/batch-03/output.pptx",
+      "editable": "poc/fixtures/FX06/review-editable-001/03-editable.pptx",
+      "sha256": "8433dc3969d8b3368509fe9cc3403dfefb70f521fda206ed62f6f69f4f405d34",
+      "cases": [
+        "D14-N",
+        "D14-H",
+        "D15-N",
+        "D15-H",
+        "D16-N",
+        "D16-H",
+        "D17-N",
+        "D17-H",
+        "D18-N",
+        "D18-H",
+        "D19-N",
+        "D19-H",
+        "D20-N"
+      ]
+    },
+    {
+      "id": "batch-04",
+      "immutable_source": "poc/runs/RUN-PoC06-20261209/PoC06/final-001/batch-04/output.pptx",
+      "editable": "poc/fixtures/FX06/review-editable-001/04-editable.pptx",
+      "sha256": "21538a6235d4ad4a46feb5111996e02210ce2a3ebadfcf46031fce510268df24",
+      "cases": [
+        "D20-H",
+        "D21-N",
+        "D21-H",
+        "D22-N",
+        "D22-H",
+        "D23-N",
+        "D23-H",
+        "D24-N",
+        "D24-H",
+        "D25-N",
+        "D25-H",
+        "D26-N",
+        "D26-H"
+      ]
+    },
+    {
+      "id": "batch-05",
+      "immutable_source": "poc/runs/RUN-PoC06-20261209/PoC06/final-001/batch-05/output.pptx",
+      "editable": "poc/fixtures/FX06/review-editable-001/05-editable.pptx",
+      "sha256": "f3b255a37c589f9547e23d426f7f1583374fc7f295eb5e020c10032dfc92c15d",
+      "cases": [
+        "D27-N",
+        "D27-H",
+        "D28-N",
+        "D28-H",
+        "D29-N",
+        "D29-H",
+        "D30-N",
+        "D30-H",
+        "D31-N",
+        "D31-H",
+        "D32-N",
+        "D32-H",
+        "D33-N"
+      ]
+    },
+    {
+      "id": "batch-06",
+      "immutable_source": "poc/runs/RUN-PoC06-20261209/PoC06/final-001/batch-06/output.pptx",
+      "editable": "poc/fixtures/FX06/review-editable-001/06-editable.pptx",
+      "sha256": "1d54bd31ab761cd52cf438fb971b6433d076c6551bdb813f44e63d319dce6795",
+      "cases": [
+        "D33-H",
+        "D34-N",
+        "D34-H",
+        "D35-N",
+        "D35-H",
+        "D36-N",
+        "D36-H",
+        "D37-N",
+        "D37-H",
+        "X01",
+        "X02",
+        "X03",
+        "X04"
+      ]
+    }
+  ],
+  "main_cases": 78,
+  "confirmation": "確認を求められている点は問題ありません。編集も可能で警告も出ません。",
+  "confirmed_at": "2026-12-09T13:47:38.825Z",
+  "method": "User report for all requested checks; saved file changes independently observed in 3 slides only, not claimed as per-operation automated proof",
+  "x01_repair": {
+    "delivery": "poc/fixtures/FX06/review-editable-001/06-editable-X01-fixed.pptx",
+    "sha256": "b1942b114e70a35c1f59c6187918e54ee750da9593eab9ee8334e6d844c51382",
+    "user_visual_request": "return line must not cross node interiors",
+    "verification": "generated and repaired native objects equal; edited node +12pt; E3/E4 remain connected and geometry follows after save/reopen; visual PNG checked",
+    "user_confirmation": {
+      "text": "修正後の06で問題ありません。",
+      "date": "2026-12-09",
+      "scope": "repaired file accepted; no inference of additional operation details"
+    }
+  },
+  "cases": [
+    {
+      "id": "D01-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D01-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D02-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D02-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D03-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D03-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D04-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D04-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D05-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D05-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D06-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D06-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D07-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D07-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D08-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D08-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D09-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D09-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D10-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D10-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D11-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D11-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D12-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D12-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D13-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D13-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D14-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D14-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D15-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D15-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D16-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D16-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D17-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D17-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D18-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D18-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D19-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D19-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D20-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D20-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D21-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D21-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D22-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D22-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D23-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D23-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D24-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D24-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D25-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D25-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D26-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D26-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D27-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D27-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D28-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D28-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D29-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D29-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D30-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D30-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D31-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D31-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D32-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D32-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D33-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D33-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D34-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D34-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D35-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D35-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D36-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D36-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D37-N",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "D37-H",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": false,
+          "reason": "no connector requested; relations encoded by cells/axes/layout"
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X01",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X02",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X03",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    },
+    {
+      "id": "X04",
+      "reviewer": "user",
+      "method": "explicit confirmation of requested checks; no warnings and editing possible",
+      "status": "confirmed",
+      "operations": {
+        "label_edit": true,
+        "move": true,
+        "connector_follow": {
+          "applicable": true
+        },
+        "regroup": {
+          "applicable": true,
+          "members": [
+            "META_SOURCE",
+            "META_LEGEND"
+          ],
+          "reason": "real legend/source metadata group used on every case, including atomic native table/chart"
+        }
+      }
+    }
+  ]
+}

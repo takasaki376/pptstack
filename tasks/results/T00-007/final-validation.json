@@ -1,0 +1,60 @@
+{
+  "task": "T00-007",
+  "state": "DONE",
+  "validated_at": "2026-12-08T22:23:29.964Z",
+  "instruction_files": [
+    {
+      "id": "T01-023",
+      "path": "tasks/instructions/T01/T01-023.md",
+      "sha256": "8bb1e46655d60955eff05910c33f9af93507d7bb079f4568ce0b3028dcb7b48a",
+      "status": "TODO",
+      "detail_level": "detailed",
+      "acceptance": 4
+    },
+    {
+      "id": "T01-009",
+      "path": "tasks/instructions/T01/T01-009.md",
+      "sha256": "28e3bb806d02dccdd5efcf6aee83e1cea8fbb34bc54b56267fc00a0cca53fa9a",
+      "status": "TODO",
+      "detail_level": "detailed",
+      "acceptance": 3
+    },
+    {
+      "id": "T01-011",
+      "path": "tasks/instructions/T01/T01-011.md",
+      "sha256": "3afe41a185ee83117c0c802ccc68a1e0057918cd7fb7db3b8e0df0c5889287a4",
+      "status": "TODO",
+      "detail_level": "detailed",
+      "acceptance": 3
+    },
+    {
+      "id": "T01-014",
+      "path": "tasks/instructions/T01/T01-014.md",
+      "sha256": "9466902ad7065f4732cdf9483d36a73d42bed4c2aa68bd12a9c90a39e865c08c",
+      "status": "TODO",
+      "detail_level": "detailed",
+      "acceptance": 3
+    }
+  ],
+  "unchanged_existing_other_tasks": 116,
+  "protected_input_files": 10,
+  "dependencies_and_observes_unchanged": true,
+  "formal_decisions_unchanged": true,
+  "experiments_executed": false,
+  "product_or_poc_code_modified": false,
+  "ledger": {
+    "tasks": 121,
+    "detailed": 19,
+    "outline": 102,
+    "DONE": 15,
+    "TODO": 106
+  },
+  "management": {
+    "errors": 0,
+    "warnings": 0,
+    "generated_match": true,
+    "tests_passed": 43
+  },
+  "requirements": "PASS; historical requirements retained, task reconciliation regenerated",
+  "next_candidate": "T01-023; requires input/environment confirmation and explicit execution request"
+}

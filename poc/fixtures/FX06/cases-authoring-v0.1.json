@@ -1,0 +1,6687 @@
+{
+  "version": "0.1",
+  "authored_before_renderer": true,
+  "cases": [
+    {
+      "id": "D01-N",
+      "type": 1,
+      "variant": "N",
+      "title": "比較表",
+      "head": "比較軸をそろえれば現行と候補の違いを同じ条件で読める",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "観点",
+            "現行",
+            "候補"
+          ],
+          "rows": [
+            [
+              "速度",
+              "手作業",
+              "定型化"
+            ],
+            [
+              "品質",
+              "都度確認",
+              "基準統一"
+            ],
+            [
+              "費用",
+              "個別見積",
+              "明細化"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D01-H",
+      "type": 1,
+      "variant": "H",
+      "title": "比較表",
+      "head": "比較軸をそろえれば現行と候補の違いを同じ条件で読める",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "観点",
+            "現行",
+            "候補"
+          ],
+          "rows": [
+            [
+              "速度",
+              "手作業",
+              "定型化"
+            ],
+            [
+              "品質",
+              "都度確認",
+              "基準統一"
+            ],
+            [
+              "費用",
+              "個別見積",
+              "明細化"
+            ],
+            [
+              "運用",
+              "個別処理",
+              "共通化"
+            ],
+            [
+              "拡張",
+              "限定",
+              "追加可能"
+            ],
+            [
+              "権限",
+              "担当別",
+              "明示管理"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D02-N",
+      "type": 2,
+      "variant": "N",
+      "title": "As-Is／To-Be",
+      "head": "現行と将来を同じ位置で対比すれば変更点を特定できる",
+      "family": "paired",
+      "input": {
+        "nodes": [
+          {
+            "id": "L1",
+            "label": "手入力",
+            "side": "left",
+            "row": 0
+          },
+          {
+            "id": "L2",
+            "label": "個別確認",
+            "side": "left",
+            "row": 1
+          },
+          {
+            "id": "L3",
+            "label": "紙で回覧",
+            "side": "left",
+            "row": 2
+          },
+          {
+            "id": "R1",
+            "label": "入力統一",
+            "side": "right",
+            "row": 0
+          },
+          {
+            "id": "R2",
+            "label": "基準を共有",
+            "side": "right",
+            "row": 1
+          },
+          {
+            "id": "R3",
+            "label": "電子で回覧",
+            "side": "right",
+            "row": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "L1",
+            "to": "R1",
+            "label": "変更",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "L2",
+            "to": "R2",
+            "label": "変更",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "L3",
+            "to": "R3",
+            "label": "変更",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "column_labels": [
+          "As-Is",
+          "To-Be"
+        ]
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D02-H",
+      "type": 2,
+      "variant": "H",
+      "title": "As-Is／To-Be",
+      "head": "現行と将来を同じ位置で対比すれば変更点を特定できる",
+      "family": "paired",
+      "input": {
+        "nodes": [
+          {
+            "id": "L1",
+            "label": "手入力",
+            "side": "left",
+            "row": 0
+          },
+          {
+            "id": "L2",
+            "label": "個別確認",
+            "side": "left",
+            "row": 1
+          },
+          {
+            "id": "L3",
+            "label": "紙で回覧",
+            "side": "left",
+            "row": 2
+          },
+          {
+            "id": "L4",
+            "label": "担当依存",
+            "side": "left",
+            "row": 3
+          },
+          {
+            "id": "L5",
+            "label": "重複登録",
+            "side": "left",
+            "row": 4
+          },
+          {
+            "id": "L6",
+            "label": "都度集計",
+            "side": "left",
+            "row": 5
+          },
+          {
+            "id": "R1",
+            "label": "入力統一",
+            "side": "right",
+            "row": 0
+          },
+          {
+            "id": "R2",
+            "label": "基準を共有",
+            "side": "right",
+            "row": 1
+          },
+          {
+            "id": "R3",
+            "label": "電子で回覧",
+            "side": "right",
+            "row": 2
+          },
+          {
+            "id": "R4",
+            "label": "役割を明示",
+            "side": "right",
+            "row": 3
+          },
+          {
+            "id": "R5",
+            "label": "登録を統合",
+            "side": "right",
+            "row": 4
+          },
+          {
+            "id": "R6",
+            "label": "共通で集計",
+            "side": "right",
+            "row": 5
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "L1",
+            "to": "R1",
+            "label": "変更",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "L2",
+            "to": "R2",
+            "label": "変更",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "L3",
+            "to": "R3",
+            "label": "変更",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "L4",
+            "to": "R4",
+            "label": "変更",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "L5",
+            "to": "R5",
+            "label": "変更",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "L6",
+            "to": "R6",
+            "label": "変更",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "column_labels": [
+          "As-Is",
+          "To-Be"
+        ]
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 12,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D03-N",
+      "type": 3,
+      "variant": "N",
+      "title": "2×2マトリクス",
+      "head": "効果と工数を分けて配置すれば着手すべき領域を判断できる",
+      "family": "matrix",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "施策1",
+            "quadrant": 0
+          },
+          {
+            "id": "N02",
+            "label": "施策2",
+            "quadrant": 1
+          },
+          {
+            "id": "N03",
+            "label": "施策3",
+            "quadrant": 2
+          },
+          {
+            "id": "N04",
+            "label": "施策4",
+            "quadrant": 3
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null,
+        "axes": [
+          "工数：小→大",
+          "効果：低→高"
+        ]
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D03-H",
+      "type": 3,
+      "variant": "H",
+      "title": "2×2マトリクス",
+      "head": "効果と工数を分けて配置すれば着手すべき領域を判断できる",
+      "family": "matrix",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "施策1",
+            "quadrant": 0
+          },
+          {
+            "id": "N02",
+            "label": "施策2",
+            "quadrant": 1
+          },
+          {
+            "id": "N03",
+            "label": "施策3",
+            "quadrant": 2
+          },
+          {
+            "id": "N04",
+            "label": "施策4",
+            "quadrant": 3
+          },
+          {
+            "id": "N05",
+            "label": "施策5",
+            "quadrant": 0
+          },
+          {
+            "id": "N06",
+            "label": "施策6",
+            "quadrant": 1
+          },
+          {
+            "id": "N07",
+            "label": "施策7",
+            "quadrant": 2
+          },
+          {
+            "id": "N08",
+            "label": "施策8",
+            "quadrant": 3
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null,
+        "axes": [
+          "工数：小→大",
+          "効果：低→高"
+        ]
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 8,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D04-N",
+      "type": 4,
+      "variant": "N",
+      "title": "メリット／デメリット",
+      "head": "利点と制約を分けて示せば採用条件を偏りなく確認できる",
+      "family": "proscons",
+      "input": {
+        "nodes": [
+          {
+            "id": "L1",
+            "label": "早く導入",
+            "side": "left",
+            "row": 0
+          },
+          {
+            "id": "L2",
+            "label": "操作が簡単",
+            "side": "left",
+            "row": 1
+          },
+          {
+            "id": "L3",
+            "label": "費用が明確",
+            "side": "left",
+            "row": 2
+          },
+          {
+            "id": "R1",
+            "label": "個別調整",
+            "side": "right",
+            "row": 0
+          },
+          {
+            "id": "R2",
+            "label": "適用範囲",
+            "side": "right",
+            "row": 1
+          },
+          {
+            "id": "R3",
+            "label": "保守負担",
+            "side": "right",
+            "row": 2
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null,
+        "column_labels": [
+          "メリット",
+          "制約"
+        ]
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D04-H",
+      "type": 4,
+      "variant": "H",
+      "title": "メリット／デメリット",
+      "head": "利点と制約を分けて示せば採用条件を偏りなく確認できる",
+      "family": "proscons",
+      "input": {
+        "nodes": [
+          {
+            "id": "L1",
+            "label": "早く導入",
+            "side": "left",
+            "row": 0
+          },
+          {
+            "id": "L2",
+            "label": "操作が簡単",
+            "side": "left",
+            "row": 1
+          },
+          {
+            "id": "L3",
+            "label": "費用が明確",
+            "side": "left",
+            "row": 2
+          },
+          {
+            "id": "L4",
+            "label": "既存活用",
+            "side": "left",
+            "row": 3
+          },
+          {
+            "id": "L5",
+            "label": "段階拡張",
+            "side": "left",
+            "row": 4
+          },
+          {
+            "id": "L6",
+            "label": "共通化",
+            "side": "left",
+            "row": 5
+          },
+          {
+            "id": "R1",
+            "label": "個別調整",
+            "side": "right",
+            "row": 0
+          },
+          {
+            "id": "R2",
+            "label": "適用範囲",
+            "side": "right",
+            "row": 1
+          },
+          {
+            "id": "R3",
+            "label": "保守負担",
+            "side": "right",
+            "row": 2
+          },
+          {
+            "id": "R4",
+            "label": "互換性",
+            "side": "right",
+            "row": 3
+          },
+          {
+            "id": "R5",
+            "label": "移行手順",
+            "side": "right",
+            "row": 4
+          },
+          {
+            "id": "R6",
+            "label": "権限設計",
+            "side": "right",
+            "row": 5
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null,
+        "column_labels": [
+          "メリット",
+          "制約"
+        ]
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 12,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D05-N",
+      "type": 5,
+      "variant": "N",
+      "title": "選択肢比較",
+      "head": "選択肢を同じ評価項目で並べれば候補間の優劣を比較できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "選択肢",
+            "効果",
+            "工数",
+            "条件"
+          ],
+          "rows": [
+            [
+              "候補1",
+              "3",
+              "1",
+              "標準対応"
+            ],
+            [
+              "候補2",
+              "4",
+              "2",
+              "調整が必要"
+            ],
+            [
+              "候補3",
+              "5",
+              "3",
+              "標準対応"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D05-H",
+      "type": 5,
+      "variant": "H",
+      "title": "選択肢比較",
+      "head": "選択肢を同じ評価項目で並べれば候補間の優劣を比較できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "選択肢",
+            "効果",
+            "工数",
+            "条件"
+          ],
+          "rows": [
+            [
+              "候補1",
+              "3",
+              "1",
+              "標準対応"
+            ],
+            [
+              "候補2",
+              "4",
+              "2",
+              "調整が必要"
+            ],
+            [
+              "候補3",
+              "5",
+              "3",
+              "標準対応"
+            ],
+            [
+              "候補4",
+              "3",
+              "1",
+              "調整が必要"
+            ],
+            [
+              "候補5",
+              "4",
+              "2",
+              "標準対応"
+            ],
+            [
+              "候補6",
+              "5",
+              "3",
+              "調整が必要"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D06-N",
+      "type": 6,
+      "variant": "N",
+      "title": "スコアカード",
+      "head": "重みと評点を分けて示せば判断基準を追跡できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "評価軸",
+            "重み",
+            "候補A",
+            "候補B"
+          ],
+          "rows": [
+            [
+              "評価軸1",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸2",
+              "1",
+              "4",
+              "3"
+            ],
+            [
+              "評価軸3",
+              "1",
+              "3",
+              "4"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D06-H",
+      "type": 6,
+      "variant": "H",
+      "title": "スコアカード",
+      "head": "重みと評点を分けて示せば判断基準を追跡できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "評価軸",
+            "重み",
+            "候補A",
+            "候補B"
+          ],
+          "rows": [
+            [
+              "評価軸1",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸2",
+              "1",
+              "4",
+              "3"
+            ],
+            [
+              "評価軸3",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸4",
+              "1",
+              "4",
+              "3"
+            ],
+            [
+              "評価軸5",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "評価軸6",
+              "1",
+              "4",
+              "3"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D07-N",
+      "type": 7,
+      "variant": "N",
+      "title": "プロセスフロー",
+      "head": "受付から承認までの順序をつなげば次の作業を判断できる",
+      "family": "flow",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付"
+          },
+          {
+            "id": "N02",
+            "label": "振分"
+          },
+          {
+            "id": "N03",
+            "label": "入力"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D07-H",
+      "type": 7,
+      "variant": "H",
+      "title": "プロセスフロー",
+      "head": "受付から承認までの順序をつなげば次の作業を判断できる",
+      "family": "flow",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付"
+          },
+          {
+            "id": "N02",
+            "label": "振分"
+          },
+          {
+            "id": "N03",
+            "label": "入力"
+          },
+          {
+            "id": "N04",
+            "label": "照合"
+          },
+          {
+            "id": "N05",
+            "label": "承認"
+          },
+          {
+            "id": "N06",
+            "label": "完了"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N03",
+            "to": "N04",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N04",
+            "to": "N05",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N05",
+            "to": "N06",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D08-N",
+      "type": 8,
+      "variant": "N",
+      "title": "スイムレーン",
+      "head": "担当と工程を別の軸に置けば引き渡しの責任を特定できる",
+      "family": "swimlane",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付",
+            "lane": 0
+          },
+          {
+            "id": "N02",
+            "label": "振分",
+            "lane": 1
+          },
+          {
+            "id": "N03",
+            "label": "入力",
+            "lane": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D08-H",
+      "type": 8,
+      "variant": "H",
+      "title": "スイムレーン",
+      "head": "担当と工程を別の軸に置けば引き渡しの責任を特定できる",
+      "family": "swimlane",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付",
+            "lane": 0
+          },
+          {
+            "id": "N02",
+            "label": "振分",
+            "lane": 1
+          },
+          {
+            "id": "N03",
+            "label": "入力",
+            "lane": 2
+          },
+          {
+            "id": "N04",
+            "label": "照合",
+            "lane": 0
+          },
+          {
+            "id": "N05",
+            "label": "承認",
+            "lane": 1
+          },
+          {
+            "id": "N06",
+            "label": "完了",
+            "lane": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N03",
+            "to": "N04",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N04",
+            "to": "N05",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N05",
+            "to": "N06",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D09-N",
+      "type": 9,
+      "variant": "N",
+      "title": "ロードマップ",
+      "head": "節目を時間軸に配置すれば実施順序と到達点を確認できる",
+      "family": "roadmap",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付",
+            "time": 1
+          },
+          {
+            "id": "N02",
+            "label": "振分",
+            "time": 3
+          },
+          {
+            "id": "N03",
+            "label": "入力",
+            "time": 5
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D09-H",
+      "type": 9,
+      "variant": "H",
+      "title": "ロードマップ",
+      "head": "節目を時間軸に配置すれば実施順序と到達点を確認できる",
+      "family": "roadmap",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付",
+            "time": 1
+          },
+          {
+            "id": "N02",
+            "label": "振分",
+            "time": 3
+          },
+          {
+            "id": "N03",
+            "label": "入力",
+            "time": 5
+          },
+          {
+            "id": "N04",
+            "label": "照合",
+            "time": 7
+          },
+          {
+            "id": "N05",
+            "label": "承認",
+            "time": 9
+          },
+          {
+            "id": "N06",
+            "label": "完了",
+            "time": 11
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N03",
+            "to": "N04",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N04",
+            "to": "N05",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N05",
+            "to": "N06",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D10-N",
+      "type": 10,
+      "variant": "N",
+      "title": "ガントチャート",
+      "head": "開始と期間をそろえて示せば作業の重なりを確認できる",
+      "family": "gantt",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付",
+            "start": 0,
+            "duration": 2
+          },
+          {
+            "id": "N02",
+            "label": "振分",
+            "start": 1,
+            "duration": 3
+          },
+          {
+            "id": "N03",
+            "label": "入力",
+            "start": 2,
+            "duration": 4
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D10-H",
+      "type": 10,
+      "variant": "H",
+      "title": "ガントチャート",
+      "head": "開始と期間をそろえて示せば作業の重なりを確認できる",
+      "family": "gantt",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "受付",
+            "start": 0,
+            "duration": 2
+          },
+          {
+            "id": "N02",
+            "label": "振分",
+            "start": 1,
+            "duration": 3
+          },
+          {
+            "id": "N03",
+            "label": "入力",
+            "start": 2,
+            "duration": 4
+          },
+          {
+            "id": "N04",
+            "label": "照合",
+            "start": 3,
+            "duration": 2
+          },
+          {
+            "id": "N05",
+            "label": "承認",
+            "start": 4,
+            "duration": 3
+          },
+          {
+            "id": "N06",
+            "label": "完了",
+            "start": 5,
+            "duration": 4
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D11-N",
+      "type": 11,
+      "variant": "N",
+      "title": "サイクル",
+      "head": "確認結果を次の計画へ戻せば反復する関係を追跡できる",
+      "family": "cycle",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "計画"
+          },
+          {
+            "id": "N02",
+            "label": "実行"
+          },
+          {
+            "id": "N03",
+            "label": "確認"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "LOOP",
+            "from": "N03",
+            "to": "N01",
+            "label": "反復",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D11-H",
+      "type": 11,
+      "variant": "H",
+      "title": "サイクル",
+      "head": "確認結果を次の計画へ戻せば反復する関係を追跡できる",
+      "family": "cycle",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "計画"
+          },
+          {
+            "id": "N02",
+            "label": "実行"
+          },
+          {
+            "id": "N03",
+            "label": "確認"
+          },
+          {
+            "id": "N04",
+            "label": "改善"
+          },
+          {
+            "id": "N05",
+            "label": "共有"
+          },
+          {
+            "id": "N06",
+            "label": "見直し"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N03",
+            "to": "N04",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N04",
+            "to": "N05",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N05",
+            "to": "N06",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "LOOP",
+            "from": "N06",
+            "to": "N01",
+            "label": "反復",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D12-N",
+      "type": 12,
+      "variant": "N",
+      "title": "分岐フロー",
+      "head": "判断条件を分岐に明示すれば経路を取り違えずに選べる",
+      "family": "branch",
+      "input": {
+        "nodes": [
+          {
+            "id": "START",
+            "label": "受付"
+          },
+          {
+            "id": "DECIDE",
+            "label": "条件を満たす",
+            "shape": "diamond"
+          },
+          {
+            "id": "YES",
+            "label": "承認"
+          },
+          {
+            "id": "NO",
+            "label": "修正"
+          },
+          {
+            "id": "END",
+            "label": "完了"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "START",
+            "to": "DECIDE",
+            "label": "確認",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "DECIDE",
+            "to": "YES",
+            "label": "はい",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "DECIDE",
+            "to": "NO",
+            "label": "いいえ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "YES",
+            "to": "END",
+            "label": "処理",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "NO",
+            "to": "START",
+            "label": "戻す",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 5,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D12-H",
+      "type": 12,
+      "variant": "H",
+      "title": "分岐フロー",
+      "head": "判断条件を分岐に明示すれば経路を取り違えずに選べる",
+      "family": "branch",
+      "input": {
+        "nodes": [
+          {
+            "id": "START",
+            "label": "受付"
+          },
+          {
+            "id": "DECIDE",
+            "label": "条件を満たす",
+            "shape": "diamond"
+          },
+          {
+            "id": "YES",
+            "label": "承認"
+          },
+          {
+            "id": "NO",
+            "label": "修正"
+          },
+          {
+            "id": "END",
+            "label": "完了"
+          },
+          {
+            "id": "VERIFY",
+            "label": "再検証"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "START",
+            "to": "DECIDE",
+            "label": "確認",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "DECIDE",
+            "to": "YES",
+            "label": "はい",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "DECIDE",
+            "to": "NO",
+            "label": "いいえ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "YES",
+            "to": "END",
+            "label": "処理",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "NO",
+            "to": "START",
+            "label": "戻す",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "NO",
+            "to": "VERIFY",
+            "label": "補足",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D13-N",
+      "type": 13,
+      "variant": "N",
+      "title": "ロジックツリー",
+      "head": "上位指標を要因へ分解すれば検討すべき枝を特定できる",
+      "family": "tree",
+      "input": {
+        "nodes": [
+          {
+            "id": "ROOT",
+            "label": "売上",
+            "level": 0,
+            "order": 0
+          },
+          {
+            "id": "BR0",
+            "label": "件数",
+            "level": 1,
+            "order": 0
+          },
+          {
+            "id": "LEAF00",
+            "label": "新規1",
+            "level": 2,
+            "order": 0
+          },
+          {
+            "id": "LEAF01",
+            "label": "継続1",
+            "level": 2,
+            "order": 1
+          },
+          {
+            "id": "BR1",
+            "label": "単価",
+            "level": 1,
+            "order": 1
+          },
+          {
+            "id": "LEAF10",
+            "label": "新規2",
+            "level": 2,
+            "order": 2
+          },
+          {
+            "id": "LEAF11",
+            "label": "継続2",
+            "level": 2,
+            "order": 3
+          }
+        ],
+        "edges": [
+          {
+            "id": "ER0",
+            "from": "ROOT",
+            "to": "BR0",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL00",
+            "from": "BR0",
+            "to": "LEAF00",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL01",
+            "from": "BR0",
+            "to": "LEAF01",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "ER1",
+            "from": "ROOT",
+            "to": "BR1",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL10",
+            "from": "BR1",
+            "to": "LEAF10",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL11",
+            "from": "BR1",
+            "to": "LEAF11",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D13-H",
+      "type": 13,
+      "variant": "H",
+      "title": "ロジックツリー",
+      "head": "上位指標を要因へ分解すれば検討すべき枝を特定できる",
+      "family": "tree",
+      "input": {
+        "nodes": [
+          {
+            "id": "ROOT",
+            "label": "売上",
+            "level": 0,
+            "order": 0
+          },
+          {
+            "id": "BR0",
+            "label": "件数",
+            "level": 1,
+            "order": 0
+          },
+          {
+            "id": "LEAF00",
+            "label": "新規1",
+            "level": 2,
+            "order": 0
+          },
+          {
+            "id": "LEAF01",
+            "label": "継続1",
+            "level": 2,
+            "order": 1
+          },
+          {
+            "id": "LEAF02",
+            "label": "追加1",
+            "level": 2,
+            "order": 2
+          },
+          {
+            "id": "BR1",
+            "label": "単価",
+            "level": 1,
+            "order": 1
+          },
+          {
+            "id": "LEAF10",
+            "label": "新規2",
+            "level": 2,
+            "order": 3
+          },
+          {
+            "id": "LEAF11",
+            "label": "継続2",
+            "level": 2,
+            "order": 4
+          },
+          {
+            "id": "LEAF12",
+            "label": "追加2",
+            "level": 2,
+            "order": 5
+          },
+          {
+            "id": "BR2",
+            "label": "構成",
+            "level": 1,
+            "order": 2
+          },
+          {
+            "id": "LEAF20",
+            "label": "新規3",
+            "level": 2,
+            "order": 6
+          },
+          {
+            "id": "LEAF21",
+            "label": "継続3",
+            "level": 2,
+            "order": 7
+          },
+          {
+            "id": "LEAF22",
+            "label": "追加3",
+            "level": 2,
+            "order": 8
+          }
+        ],
+        "edges": [
+          {
+            "id": "ER0",
+            "from": "ROOT",
+            "to": "BR0",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL00",
+            "from": "BR0",
+            "to": "LEAF00",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL01",
+            "from": "BR0",
+            "to": "LEAF01",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL02",
+            "from": "BR0",
+            "to": "LEAF02",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "ER1",
+            "from": "ROOT",
+            "to": "BR1",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL10",
+            "from": "BR1",
+            "to": "LEAF10",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL11",
+            "from": "BR1",
+            "to": "LEAF11",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL12",
+            "from": "BR1",
+            "to": "LEAF12",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "ER2",
+            "from": "ROOT",
+            "to": "BR2",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL20",
+            "from": "BR2",
+            "to": "LEAF20",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL21",
+            "from": "BR2",
+            "to": "LEAF21",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL22",
+            "from": "BR2",
+            "to": "LEAF22",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 13,
+        "edge_count": 12,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D14-N",
+      "type": 14,
+      "variant": "N",
+      "title": "ピラミッド",
+      "head": "目的から実行までを積層すれば施策の位置付けを確認できる",
+      "family": "pyramid",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "方針"
+          },
+          {
+            "id": "N02",
+            "label": "施策"
+          },
+          {
+            "id": "N03",
+            "label": "実行"
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D14-H",
+      "type": 14,
+      "variant": "H",
+      "title": "ピラミッド",
+      "head": "目的から実行までを積層すれば施策の位置付けを確認できる",
+      "family": "pyramid",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "目的"
+          },
+          {
+            "id": "N02",
+            "label": "戦略"
+          },
+          {
+            "id": "N03",
+            "label": "方針"
+          },
+          {
+            "id": "N04",
+            "label": "施策"
+          },
+          {
+            "id": "N05",
+            "label": "実行"
+          },
+          {
+            "id": "N06",
+            "label": "確認"
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D15-N",
+      "type": 15,
+      "variant": "N",
+      "title": "レイヤー構造",
+      "head": "責務を層で分ければ隣接する機能の境界を確認できる",
+      "family": "layers",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "画面"
+          },
+          {
+            "id": "N02",
+            "label": "業務"
+          },
+          {
+            "id": "N03",
+            "label": "データ"
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D15-H",
+      "type": 15,
+      "variant": "H",
+      "title": "レイヤー構造",
+      "head": "責務を層で分ければ隣接する機能の境界を確認できる",
+      "family": "layers",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者"
+          },
+          {
+            "id": "N02",
+            "label": "画面"
+          },
+          {
+            "id": "N03",
+            "label": "サービス"
+          },
+          {
+            "id": "N04",
+            "label": "業務処理"
+          },
+          {
+            "id": "N05",
+            "label": "データ"
+          },
+          {
+            "id": "N06",
+            "label": "基盤"
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D16-N",
+      "type": 16,
+      "variant": "N",
+      "title": "原因／結果",
+      "head": "原因から結果への方向を示せば対処する要因を特定できる",
+      "family": "causal",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "入力遅延"
+          },
+          {
+            "id": "N02",
+            "label": "確認重複"
+          },
+          {
+            "id": "N03",
+            "label": "連絡待ち"
+          },
+          {
+            "id": "RESULT",
+            "label": "処理が遅延",
+            "role": "result"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D16-H",
+      "type": 16,
+      "variant": "H",
+      "title": "原因／結果",
+      "head": "原因から結果への方向を示せば対処する要因を特定できる",
+      "family": "causal",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "人員不足"
+          },
+          {
+            "id": "N02",
+            "label": "入力遅延"
+          },
+          {
+            "id": "N03",
+            "label": "基準相違"
+          },
+          {
+            "id": "N04",
+            "label": "確認重複"
+          },
+          {
+            "id": "N05",
+            "label": "権限不明"
+          },
+          {
+            "id": "N06",
+            "label": "連絡待ち"
+          },
+          {
+            "id": "RESULT",
+            "label": "処理が遅延",
+            "role": "result"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N04",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N05",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N06",
+            "to": "RESULT",
+            "label": "影響",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D17-N",
+      "type": 17,
+      "variant": "N",
+      "title": "課題／対策",
+      "head": "課題と対応策を一対で結べば対処の抜けを確認できる",
+      "family": "paired",
+      "input": {
+        "nodes": [
+          {
+            "id": "L1",
+            "label": "転記が多い",
+            "side": "left",
+            "row": 0
+          },
+          {
+            "id": "L2",
+            "label": "基準が違う",
+            "side": "left",
+            "row": 1
+          },
+          {
+            "id": "L3",
+            "label": "待ちが長い",
+            "side": "left",
+            "row": 2
+          },
+          {
+            "id": "R1",
+            "label": "入力を統合",
+            "side": "right",
+            "row": 0
+          },
+          {
+            "id": "R2",
+            "label": "基準を固定",
+            "side": "right",
+            "row": 1
+          },
+          {
+            "id": "R3",
+            "label": "手順を整理",
+            "side": "right",
+            "row": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "L1",
+            "to": "R1",
+            "label": "対策",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "L2",
+            "to": "R2",
+            "label": "対策",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "L3",
+            "to": "R3",
+            "label": "対策",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "column_labels": [
+          "課題",
+          "対策"
+        ]
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D17-H",
+      "type": 17,
+      "variant": "H",
+      "title": "課題／対策",
+      "head": "課題と対応策を一対で結べば対処の抜けを確認できる",
+      "family": "paired",
+      "input": {
+        "nodes": [
+          {
+            "id": "L1",
+            "label": "転記が多い",
+            "side": "left",
+            "row": 0
+          },
+          {
+            "id": "L2",
+            "label": "基準が違う",
+            "side": "left",
+            "row": 1
+          },
+          {
+            "id": "L3",
+            "label": "待ちが長い",
+            "side": "left",
+            "row": 2
+          },
+          {
+            "id": "L4",
+            "label": "担当不明",
+            "side": "left",
+            "row": 3
+          },
+          {
+            "id": "L5",
+            "label": "重複がある",
+            "side": "left",
+            "row": 4
+          },
+          {
+            "id": "L6",
+            "label": "見直し不足",
+            "side": "left",
+            "row": 5
+          },
+          {
+            "id": "R1",
+            "label": "入力を統合",
+            "side": "right",
+            "row": 0
+          },
+          {
+            "id": "R2",
+            "label": "基準を固定",
+            "side": "right",
+            "row": 1
+          },
+          {
+            "id": "R3",
+            "label": "手順を整理",
+            "side": "right",
+            "row": 2
+          },
+          {
+            "id": "R4",
+            "label": "役割を明示",
+            "side": "right",
+            "row": 3
+          },
+          {
+            "id": "R5",
+            "label": "単位を統一",
+            "side": "right",
+            "row": 4
+          },
+          {
+            "id": "R6",
+            "label": "結果を検証",
+            "side": "right",
+            "row": 5
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "L1",
+            "to": "R1",
+            "label": "対策",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "L2",
+            "to": "R2",
+            "label": "対策",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "L3",
+            "to": "R3",
+            "label": "対策",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "L4",
+            "to": "R4",
+            "label": "対策",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "L5",
+            "to": "R5",
+            "label": "対策",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "L6",
+            "to": "R6",
+            "label": "対策",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "column_labels": [
+          "課題",
+          "対策"
+        ]
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 12,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D18-N",
+      "type": 18,
+      "variant": "N",
+      "title": "特性要因図",
+      "head": "原因を分類して結果へ集めれば検討範囲を構造化できる",
+      "family": "fishbone",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "入力遅延"
+          },
+          {
+            "id": "N02",
+            "label": "確認重複"
+          },
+          {
+            "id": "N03",
+            "label": "連絡待ち"
+          },
+          {
+            "id": "RESULT",
+            "label": "処理が遅延",
+            "role": "result"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D18-H",
+      "type": 18,
+      "variant": "H",
+      "title": "特性要因図",
+      "head": "原因を分類して結果へ集めれば検討範囲を構造化できる",
+      "family": "fishbone",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "人員不足"
+          },
+          {
+            "id": "N02",
+            "label": "入力遅延"
+          },
+          {
+            "id": "N03",
+            "label": "基準相違"
+          },
+          {
+            "id": "N04",
+            "label": "確認重複"
+          },
+          {
+            "id": "N05",
+            "label": "権限不明"
+          },
+          {
+            "id": "N06",
+            "label": "連絡待ち"
+          },
+          {
+            "id": "RESULT",
+            "label": "処理が遅延",
+            "role": "result"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N04",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N05",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N06",
+            "to": "RESULT",
+            "label": "要因",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D19-N",
+      "type": 19,
+      "variant": "N",
+      "title": "NW構成図",
+      "head": "機器と接続を区別して描けば通信経路を追跡できる",
+      "family": "network",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "DB",
+            "icon": "db",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D19-H",
+      "type": 19,
+      "variant": "H",
+      "title": "NW構成図",
+      "head": "機器と接続を区別して描けば通信経路を追跡できる",
+      "family": "network",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "AI",
+            "icon": "ai",
+            "layer": 2
+          },
+          {
+            "id": "N04",
+            "label": "DB",
+            "icon": "db",
+            "layer": 0
+          },
+          {
+            "id": "N05",
+            "label": "文書",
+            "icon": "document",
+            "layer": 1
+          },
+          {
+            "id": "N06",
+            "label": "リスク",
+            "icon": "risk",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N03",
+            "to": "N04",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N04",
+            "to": "N05",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N05",
+            "to": "N06",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D20-N",
+      "type": 20,
+      "variant": "N",
+      "title": "システム構成図",
+      "head": "画面と処理と保存先を分ければシステムの責務を確認できる",
+      "family": "system",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "DB",
+            "icon": "db",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D20-H",
+      "type": 20,
+      "variant": "H",
+      "title": "システム構成図",
+      "head": "画面と処理と保存先を分ければシステムの責務を確認できる",
+      "family": "system",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "AI",
+            "icon": "ai",
+            "layer": 2
+          },
+          {
+            "id": "N04",
+            "label": "DB",
+            "icon": "db",
+            "layer": 0
+          },
+          {
+            "id": "N05",
+            "label": "文書",
+            "icon": "document",
+            "layer": 1
+          },
+          {
+            "id": "N06",
+            "label": "リスク",
+            "icon": "risk",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N03",
+            "to": "N04",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N04",
+            "to": "N05",
+            "label": "次へ",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N05",
+            "to": "N06",
+            "label": "次へ",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D21-N",
+      "type": 21,
+      "variant": "N",
+      "title": "データフロー",
+      "head": "データの向きと受け渡しを示せば更新する主体を特定できる",
+      "family": "dataflow",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "DB",
+            "icon": "db",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "登録",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "参照",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D21-H",
+      "type": 21,
+      "variant": "H",
+      "title": "データフロー",
+      "head": "データの向きと受け渡しを示せば更新する主体を特定できる",
+      "family": "dataflow",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "AI",
+            "icon": "ai",
+            "layer": 2
+          },
+          {
+            "id": "N04",
+            "label": "DB",
+            "icon": "db",
+            "layer": 0
+          },
+          {
+            "id": "N05",
+            "label": "文書",
+            "icon": "document",
+            "layer": 1
+          },
+          {
+            "id": "N06",
+            "label": "リスク",
+            "icon": "risk",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N02",
+            "label": "登録",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N02",
+            "to": "N03",
+            "label": "参照",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N03",
+            "to": "N04",
+            "label": "登録",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N04",
+            "to": "N05",
+            "label": "参照",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N05",
+            "to": "N06",
+            "label": "登録",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D22-N",
+      "type": 22,
+      "variant": "N",
+      "title": "組織図",
+      "head": "上位と下位の関係を結べば担当範囲を確認できる",
+      "family": "org",
+      "input": {
+        "nodes": [
+          {
+            "id": "ROOT",
+            "label": "本部",
+            "level": 0,
+            "order": 0
+          },
+          {
+            "id": "BR0",
+            "label": "企画部",
+            "level": 1,
+            "order": 0
+          },
+          {
+            "id": "LEAF00",
+            "label": "担当11",
+            "level": 2,
+            "order": 0
+          },
+          {
+            "id": "LEAF01",
+            "label": "担当12",
+            "level": 2,
+            "order": 1
+          },
+          {
+            "id": "BR1",
+            "label": "運用部",
+            "level": 1,
+            "order": 1
+          },
+          {
+            "id": "LEAF10",
+            "label": "担当21",
+            "level": 2,
+            "order": 2
+          },
+          {
+            "id": "LEAF11",
+            "label": "担当22",
+            "level": 2,
+            "order": 3
+          }
+        ],
+        "edges": [
+          {
+            "id": "ER0",
+            "from": "ROOT",
+            "to": "BR0",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL00",
+            "from": "BR0",
+            "to": "LEAF00",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL01",
+            "from": "BR0",
+            "to": "LEAF01",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "ER1",
+            "from": "ROOT",
+            "to": "BR1",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL10",
+            "from": "BR1",
+            "to": "LEAF10",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL11",
+            "from": "BR1",
+            "to": "LEAF11",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D22-H",
+      "type": 22,
+      "variant": "H",
+      "title": "組織図",
+      "head": "上位と下位の関係を結べば担当範囲を確認できる",
+      "family": "org",
+      "input": {
+        "nodes": [
+          {
+            "id": "ROOT",
+            "label": "本部",
+            "level": 0,
+            "order": 0
+          },
+          {
+            "id": "BR0",
+            "label": "企画部",
+            "level": 1,
+            "order": 0
+          },
+          {
+            "id": "LEAF00",
+            "label": "担当11",
+            "level": 2,
+            "order": 0
+          },
+          {
+            "id": "LEAF01",
+            "label": "担当12",
+            "level": 2,
+            "order": 1
+          },
+          {
+            "id": "LEAF02",
+            "label": "担当13",
+            "level": 2,
+            "order": 2
+          },
+          {
+            "id": "BR1",
+            "label": "運用部",
+            "level": 1,
+            "order": 1
+          },
+          {
+            "id": "LEAF10",
+            "label": "担当21",
+            "level": 2,
+            "order": 3
+          },
+          {
+            "id": "LEAF11",
+            "label": "担当22",
+            "level": 2,
+            "order": 4
+          },
+          {
+            "id": "LEAF12",
+            "label": "担当23",
+            "level": 2,
+            "order": 5
+          },
+          {
+            "id": "BR2",
+            "label": "品質部",
+            "level": 1,
+            "order": 2
+          },
+          {
+            "id": "LEAF20",
+            "label": "担当31",
+            "level": 2,
+            "order": 6
+          },
+          {
+            "id": "LEAF21",
+            "label": "担当32",
+            "level": 2,
+            "order": 7
+          },
+          {
+            "id": "LEAF22",
+            "label": "担当33",
+            "level": 2,
+            "order": 8
+          }
+        ],
+        "edges": [
+          {
+            "id": "ER0",
+            "from": "ROOT",
+            "to": "BR0",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL00",
+            "from": "BR0",
+            "to": "LEAF00",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL01",
+            "from": "BR0",
+            "to": "LEAF01",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL02",
+            "from": "BR0",
+            "to": "LEAF02",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "ER1",
+            "from": "ROOT",
+            "to": "BR1",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL10",
+            "from": "BR1",
+            "to": "LEAF10",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL11",
+            "from": "BR1",
+            "to": "LEAF11",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL12",
+            "from": "BR1",
+            "to": "LEAF12",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "ER2",
+            "from": "ROOT",
+            "to": "BR2",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL20",
+            "from": "BR2",
+            "to": "LEAF20",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL21",
+            "from": "BR2",
+            "to": "LEAF21",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "EL22",
+            "from": "BR2",
+            "to": "LEAF22",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 13,
+        "edge_count": 12,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D23-N",
+      "type": 23,
+      "variant": "N",
+      "title": "関係図",
+      "head": "中心と関係先を分けて描けば連携する相手を特定できる",
+      "family": "radial",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "DB",
+            "icon": "db",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "N02",
+            "label": "連携",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N03",
+            "label": "連携",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 2,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D23-H",
+      "type": 23,
+      "variant": "H",
+      "title": "関係図",
+      "head": "中心と関係先を分けて描けば連携する相手を特定できる",
+      "family": "radial",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "icon": "person",
+            "layer": 0
+          },
+          {
+            "id": "N02",
+            "label": "サーバー",
+            "icon": "server",
+            "layer": 1
+          },
+          {
+            "id": "N03",
+            "label": "AI",
+            "icon": "ai",
+            "layer": 2
+          },
+          {
+            "id": "N04",
+            "label": "DB",
+            "icon": "db",
+            "layer": 0
+          },
+          {
+            "id": "N05",
+            "label": "文書",
+            "icon": "document",
+            "layer": 1
+          },
+          {
+            "id": "N06",
+            "label": "リスク",
+            "icon": "risk",
+            "layer": 2
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "N02",
+            "label": "連携",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N01",
+            "to": "N03",
+            "label": "連携",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N01",
+            "to": "N04",
+            "label": "連携",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N01",
+            "to": "N05",
+            "label": "連携",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N01",
+            "to": "N06",
+            "label": "連携",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 5,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D24-N",
+      "type": 24,
+      "variant": "N",
+      "title": "シーケンス図",
+      "head": "主体と時系列を分けて示せば応答の前後関係を追跡できる",
+      "family": "sequence",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "role": "actor"
+          },
+          {
+            "id": "N02",
+            "label": "API",
+            "role": "actor"
+          },
+          {
+            "id": "N03",
+            "label": "DB",
+            "role": "actor"
+          }
+        ],
+        "edges": [
+          {
+            "id": "MSG0",
+            "from": "N01",
+            "to": "N02",
+            "label": "要求1",
+            "order": 0,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG1",
+            "from": "N02",
+            "to": "N03",
+            "label": "応答2",
+            "order": 1,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG2",
+            "from": "N01",
+            "to": "N02",
+            "label": "要求3",
+            "order": 2,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG3",
+            "from": "N02",
+            "to": "N03",
+            "label": "応答4",
+            "order": 3,
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "messages": [
+          {
+            "id": "MSG0",
+            "from": "N01",
+            "to": "N02",
+            "label": "要求1",
+            "order": 0
+          },
+          {
+            "id": "MSG1",
+            "from": "N02",
+            "to": "N03",
+            "label": "応答2",
+            "order": 1
+          },
+          {
+            "id": "MSG2",
+            "from": "N01",
+            "to": "N02",
+            "label": "要求3",
+            "order": 2
+          },
+          {
+            "id": "MSG3",
+            "from": "N02",
+            "to": "N03",
+            "label": "応答4",
+            "order": 3
+          }
+        ]
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 4,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D24-H",
+      "type": 24,
+      "variant": "H",
+      "title": "シーケンス図",
+      "head": "主体と時系列を分けて示せば応答の前後関係を追跡できる",
+      "family": "sequence",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "利用者",
+            "role": "actor"
+          },
+          {
+            "id": "N02",
+            "label": "画面",
+            "role": "actor"
+          },
+          {
+            "id": "N03",
+            "label": "受付",
+            "role": "actor"
+          },
+          {
+            "id": "N04",
+            "label": "業務",
+            "role": "actor"
+          },
+          {
+            "id": "N05",
+            "label": "AI",
+            "role": "actor"
+          },
+          {
+            "id": "N06",
+            "label": "検証",
+            "role": "actor"
+          },
+          {
+            "id": "N07",
+            "label": "DB",
+            "role": "actor"
+          },
+          {
+            "id": "N08",
+            "label": "監査",
+            "role": "actor"
+          }
+        ],
+        "edges": [
+          {
+            "id": "MSG0",
+            "from": "N01",
+            "to": "N02",
+            "label": "要求1",
+            "order": 0,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG1",
+            "from": "N02",
+            "to": "N03",
+            "label": "応答2",
+            "order": 1,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG2",
+            "from": "N03",
+            "to": "N04",
+            "label": "要求3",
+            "order": 2,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG3",
+            "from": "N04",
+            "to": "N05",
+            "label": "応答4",
+            "order": 3,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG4",
+            "from": "N05",
+            "to": "N06",
+            "label": "要求5",
+            "order": 4,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG5",
+            "from": "N06",
+            "to": "N07",
+            "label": "応答6",
+            "order": 5,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG6",
+            "from": "N07",
+            "to": "N08",
+            "label": "要求7",
+            "order": 6,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG7",
+            "from": "N01",
+            "to": "N02",
+            "label": "応答8",
+            "order": 7,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG8",
+            "from": "N02",
+            "to": "N03",
+            "label": "要求9",
+            "order": 8,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG9",
+            "from": "N03",
+            "to": "N04",
+            "label": "応答10",
+            "order": 9,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG10",
+            "from": "N04",
+            "to": "N05",
+            "label": "要求11",
+            "order": 10,
+            "direction": "forward"
+          },
+          {
+            "id": "MSG11",
+            "from": "N05",
+            "to": "N06",
+            "label": "応答12",
+            "order": 11,
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null,
+        "messages": [
+          {
+            "id": "MSG0",
+            "from": "N01",
+            "to": "N02",
+            "label": "要求1",
+            "order": 0
+          },
+          {
+            "id": "MSG1",
+            "from": "N02",
+            "to": "N03",
+            "label": "応答2",
+            "order": 1
+          },
+          {
+            "id": "MSG2",
+            "from": "N03",
+            "to": "N04",
+            "label": "要求3",
+            "order": 2
+          },
+          {
+            "id": "MSG3",
+            "from": "N04",
+            "to": "N05",
+            "label": "応答4",
+            "order": 3
+          },
+          {
+            "id": "MSG4",
+            "from": "N05",
+            "to": "N06",
+            "label": "要求5",
+            "order": 4
+          },
+          {
+            "id": "MSG5",
+            "from": "N06",
+            "to": "N07",
+            "label": "応答6",
+            "order": 5
+          },
+          {
+            "id": "MSG6",
+            "from": "N07",
+            "to": "N08",
+            "label": "要求7",
+            "order": 6
+          },
+          {
+            "id": "MSG7",
+            "from": "N01",
+            "to": "N02",
+            "label": "応答8",
+            "order": 7
+          },
+          {
+            "id": "MSG8",
+            "from": "N02",
+            "to": "N03",
+            "label": "要求9",
+            "order": 8
+          },
+          {
+            "id": "MSG9",
+            "from": "N03",
+            "to": "N04",
+            "label": "応答10",
+            "order": 9
+          },
+          {
+            "id": "MSG10",
+            "from": "N04",
+            "to": "N05",
+            "label": "要求11",
+            "order": 10
+          },
+          {
+            "id": "MSG11",
+            "from": "N05",
+            "to": "N06",
+            "label": "応答12",
+            "order": 11
+          }
+        ]
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 8,
+        "edge_count": 12,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D25-N",
+      "type": 25,
+      "variant": "N",
+      "title": "棒グラフ",
+      "head": "同じ尺度の棒を並べれば対象間の数量差を比較できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "bar",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D25-H",
+      "type": 25,
+      "variant": "H",
+      "title": "棒グラフ",
+      "head": "同じ尺度の棒を並べれば対象間の数量差を比較できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "bar",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4",
+            "区分5",
+            "区分6",
+            "区分7",
+            "区分8"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D26-N",
+      "type": 26,
+      "variant": "N",
+      "title": "折れ線グラフ",
+      "head": "時間順に値をつなげば増減する区間を確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "line",
+          "categories": [
+            "期1",
+            "期2",
+            "期3",
+            "期4"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D26-H",
+      "type": 26,
+      "variant": "H",
+      "title": "折れ線グラフ",
+      "head": "時間順に値をつなげば増減する区間を確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "line",
+          "categories": [
+            "期1",
+            "期2",
+            "期3",
+            "期4",
+            "期5",
+            "期6",
+            "期7",
+            "期8"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D27-N",
+      "type": 27,
+      "variant": "N",
+      "title": "積み上げグラフ",
+      "head": "内訳を積み上げて示せば総量と構成の違いを比較できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "stacked",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            },
+            {
+              "name": "系列B",
+              "values": [
+                10,
+                13,
+                16,
+                19
+              ]
+            }
+          ]
+        }
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D27-H",
+      "type": 27,
+      "variant": "H",
+      "title": "積み上げグラフ",
+      "head": "内訳を積み上げて示せば総量と構成の違いを比較できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "stacked",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4",
+            "区分5",
+            "区分6",
+            "区分7",
+            "区分8"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            },
+            {
+              "name": "系列B",
+              "values": [
+                10,
+                13,
+                16,
+                19,
+                22,
+                25,
+                28,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D28-N",
+      "type": 28,
+      "variant": "N",
+      "title": "円／ドーナツグラフ",
+      "head": "合計に対する構成を示せば大きな割合を確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "donut",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4"
+          ],
+          "unit": "%",
+          "series": [
+            {
+              "name": "構成",
+              "values": [
+                55,
+                20,
+                15,
+                10
+              ]
+            }
+          ]
+        }
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D28-H",
+      "type": 28,
+      "variant": "H",
+      "title": "円／ドーナツグラフ",
+      "head": "合計に対する構成を示せば大きな割合を確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "donut",
+          "categories": [
+            "区分1",
+            "区分2",
+            "区分3",
+            "区分4",
+            "区分5",
+            "区分6",
+            "区分7",
+            "区分8"
+          ],
+          "unit": "%",
+          "series": [
+            {
+              "name": "構成",
+              "values": [
+                30,
+                20,
+                15,
+                10,
+                8,
+                7,
+                6,
+                4
+              ]
+            }
+          ]
+        }
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D29-N",
+      "type": 29,
+      "variant": "N",
+      "title": "ウォーターフォール",
+      "head": "起点から増減を積み上げれば終点に至る寄与を追跡できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "waterfall",
+          "categories": [
+            "起点",
+            "増減1",
+            "増減2",
+            "増減3",
+            "増減4",
+            "終点"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "基底",
+              "values": [
+                0,
+                80,
+                80,
+                100,
+                100,
+                0
+              ],
+              "hidden": true
+            },
+            {
+              "name": "増加",
+              "values": [
+                100,
+                0,
+                30,
+                0,
+                20,
+                120
+              ]
+            },
+            {
+              "name": "減少",
+              "values": [
+                0,
+                20,
+                0,
+                10,
+                0,
+                0
+              ]
+            }
+          ],
+          "steps": [
+            100,
+            -20,
+            30,
+            -10,
+            20,
+            120
+          ],
+          "representation": "native stacked decomposition with transparent base; not native xlWaterfall"
+        }
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 6,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D29-H",
+      "type": 29,
+      "variant": "H",
+      "title": "ウォーターフォール",
+      "head": "起点から増減を積み上げれば終点に至る寄与を追跡できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "waterfall",
+          "categories": [
+            "起点",
+            "増減1",
+            "増減2",
+            "増減3",
+            "増減4",
+            "増減5",
+            "増減6",
+            "増減7",
+            "増減8",
+            "終点"
+          ],
+          "unit": "万円",
+          "series": [
+            {
+              "name": "基底",
+              "values": [
+                0,
+                80,
+                80,
+                100,
+                100,
+                115,
+                115,
+                120,
+                120,
+                0
+              ],
+              "hidden": true
+            },
+            {
+              "name": "増加",
+              "values": [
+                100,
+                0,
+                30,
+                0,
+                20,
+                0,
+                15,
+                0,
+                10,
+                130
+              ]
+            },
+            {
+              "name": "減少",
+              "values": [
+                0,
+                20,
+                0,
+                10,
+                0,
+                5,
+                0,
+                10,
+                0,
+                0
+              ]
+            }
+          ],
+          "steps": [
+            100,
+            -20,
+            30,
+            -10,
+            20,
+            -5,
+            15,
+            -10,
+            10,
+            130
+          ],
+          "representation": "native stacked decomposition with transparent base; not native xlWaterfall"
+        }
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 10,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D30-N",
+      "type": 30,
+      "variant": "N",
+      "title": "散布図",
+      "head": "二つの数量を座標に置けば値の組み合わせを確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "scatter",
+          "categories": [
+            10,
+            20,
+            30,
+            40
+          ],
+          "unit": "X=件数、Y=万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D30-H",
+      "type": 30,
+      "variant": "H",
+      "title": "散布図",
+      "head": "二つの数量を座標に置けば値の組み合わせを確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "scatter",
+          "categories": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80
+          ],
+          "unit": "X=件数、Y=万円",
+          "series": [
+            {
+              "name": "系列A",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D31-N",
+      "type": 31,
+      "variant": "N",
+      "title": "ヒストグラム",
+      "head": "同じ幅の区間で度数を示せば分布の偏りを確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "histogram",
+          "categories": [
+            "0～10",
+            "10～20",
+            "20～30",
+            "30～40"
+          ],
+          "unit": "件",
+          "series": [
+            {
+              "name": "度数",
+              "values": [
+                20,
+                27,
+                34,
+                41
+              ]
+            }
+          ]
+        }
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 4,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D31-H",
+      "type": 31,
+      "variant": "H",
+      "title": "ヒストグラム",
+      "head": "同じ幅の区間で度数を示せば分布の偏りを確認できる",
+      "family": "chart",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": null,
+        "chart": {
+          "id": "CHART",
+          "kind": "histogram",
+          "categories": [
+            "0～10",
+            "10～20",
+            "20～30",
+            "30～40",
+            "40～50",
+            "50～60",
+            "60～70",
+            "70～80"
+          ],
+          "unit": "件",
+          "series": [
+            {
+              "name": "度数",
+              "values": [
+                20,
+                27,
+                34,
+                41,
+                48,
+                20,
+                27,
+                34
+              ]
+            }
+          ]
+        }
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 8,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D32-N",
+      "type": 32,
+      "variant": "N",
+      "title": "KPI表示",
+      "head": "値と単位と基準を分けて示せば指標の状態を確認できる",
+      "family": "kpi",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "指標1",
+            "value": 80,
+            "unit": "件",
+            "baseline": 100
+          },
+          {
+            "id": "N02",
+            "label": "指標2",
+            "value": 85,
+            "unit": "件",
+            "baseline": 100
+          },
+          {
+            "id": "N03",
+            "label": "指標3",
+            "value": 90,
+            "unit": "件",
+            "baseline": 100
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 3,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D32-H",
+      "type": 32,
+      "variant": "H",
+      "title": "KPI表示",
+      "head": "値と単位と基準を分けて示せば指標の状態を確認できる",
+      "family": "kpi",
+      "input": {
+        "nodes": [
+          {
+            "id": "N01",
+            "label": "指標1",
+            "value": 80,
+            "unit": "件",
+            "baseline": 100
+          },
+          {
+            "id": "N02",
+            "label": "指標2",
+            "value": 85,
+            "unit": "件",
+            "baseline": 100
+          },
+          {
+            "id": "N03",
+            "label": "指標3",
+            "value": 90,
+            "unit": "件",
+            "baseline": 100
+          },
+          {
+            "id": "N04",
+            "label": "指標4",
+            "value": 95,
+            "unit": "件",
+            "baseline": 100
+          },
+          {
+            "id": "N05",
+            "label": "指標5",
+            "value": 100,
+            "unit": "件",
+            "baseline": 100
+          },
+          {
+            "id": "N06",
+            "label": "指標6",
+            "value": 105,
+            "unit": "件",
+            "baseline": 100
+          }
+        ],
+        "edges": [],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 6,
+        "edge_count": 0,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D33-N",
+      "type": 33,
+      "variant": "N",
+      "title": "要点整理",
+      "head": "中心となる論点と要点を分ければ結論の根拠を確認できる",
+      "family": "summary",
+      "input": {
+        "nodes": [
+          {
+            "id": "CENTER",
+            "label": "判断の論点"
+          },
+          {
+            "id": "N01",
+            "label": "根拠1"
+          },
+          {
+            "id": "N02",
+            "label": "根拠2"
+          },
+          {
+            "id": "N03",
+            "label": "根拠3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D33-H",
+      "type": 33,
+      "variant": "H",
+      "title": "要点整理",
+      "head": "中心となる論点と要点を分ければ結論の根拠を確認できる",
+      "family": "summary",
+      "input": {
+        "nodes": [
+          {
+            "id": "CENTER",
+            "label": "判断の論点"
+          },
+          {
+            "id": "N01",
+            "label": "根拠1"
+          },
+          {
+            "id": "N02",
+            "label": "根拠2"
+          },
+          {
+            "id": "N03",
+            "label": "根拠3"
+          },
+          {
+            "id": "N04",
+            "label": "根拠4"
+          },
+          {
+            "id": "N05",
+            "label": "根拠5"
+          },
+          {
+            "id": "N06",
+            "label": "根拠6"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N04",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N05",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N06",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D34-N",
+      "type": 34,
+      "variant": "N",
+      "title": "注釈付き図解",
+      "head": "注釈を対象へ結べば注意すべき場所を特定できる",
+      "family": "annotated",
+      "input": {
+        "nodes": [
+          {
+            "id": "CENTER",
+            "label": "対象機能"
+          },
+          {
+            "id": "N01",
+            "label": "注釈1"
+          },
+          {
+            "id": "N02",
+            "label": "注釈2"
+          },
+          {
+            "id": "N03",
+            "label": "注釈3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 4,
+        "edge_count": 3,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D34-H",
+      "type": 34,
+      "variant": "H",
+      "title": "注釈付き図解",
+      "head": "注釈を対象へ結べば注意すべき場所を特定できる",
+      "family": "annotated",
+      "input": {
+        "nodes": [
+          {
+            "id": "CENTER",
+            "label": "対象機能"
+          },
+          {
+            "id": "N01",
+            "label": "注釈1"
+          },
+          {
+            "id": "N02",
+            "label": "注釈2"
+          },
+          {
+            "id": "N03",
+            "label": "注釈3"
+          },
+          {
+            "id": "N04",
+            "label": "注釈4"
+          },
+          {
+            "id": "N05",
+            "label": "注釈5"
+          },
+          {
+            "id": "N06",
+            "label": "注釈6"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E0",
+            "from": "N01",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E1",
+            "from": "N02",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "N03",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "N04",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "N05",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          },
+          {
+            "id": "E5",
+            "from": "N06",
+            "to": "CENTER",
+            "label": "",
+            "direction": "forward"
+          }
+        ],
+        "table": null,
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 7,
+        "edge_count": 6,
+        "table_rows": 0,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D35-N",
+      "type": 35,
+      "variant": "N",
+      "title": "チェックリスト",
+      "head": "確認項目と状態を並べれば未確認の作業を特定できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "確認項目",
+            "状態"
+          ],
+          "rows": [
+            [
+              "確認1",
+              "確認済み"
+            ],
+            [
+              "確認2",
+              "未確認"
+            ],
+            [
+              "確認3",
+              "確認済み"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D35-H",
+      "type": 35,
+      "variant": "H",
+      "title": "チェックリスト",
+      "head": "確認項目と状態を並べれば未確認の作業を特定できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "確認項目",
+            "状態"
+          ],
+          "rows": [
+            [
+              "確認1",
+              "確認済み"
+            ],
+            [
+              "確認2",
+              "未確認"
+            ],
+            [
+              "確認3",
+              "確認済み"
+            ],
+            [
+              "確認4",
+              "未確認"
+            ],
+            [
+              "確認5",
+              "確認済み"
+            ],
+            [
+              "確認6",
+              "未確認"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D36-N",
+      "type": 36,
+      "variant": "N",
+      "title": "用語集",
+      "head": "用語と定義を一対で示せば解釈の相違を防げる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "用語",
+            "定義"
+          ],
+          "rows": [
+            [
+              "用語1",
+              "同じ意味で用いるために定義を固定する説明1"
+            ],
+            [
+              "用語2",
+              "同じ意味で用いるために定義を固定する説明2"
+            ],
+            [
+              "用語3",
+              "同じ意味で用いるために定義を固定する説明3"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D36-H",
+      "type": 36,
+      "variant": "H",
+      "title": "用語集",
+      "head": "用語と定義を一対で示せば解釈の相違を防げる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "用語",
+            "定義"
+          ],
+          "rows": [
+            [
+              "用語1",
+              "同じ意味で用いるために定義を固定する説明1"
+            ],
+            [
+              "用語2",
+              "同じ意味で用いるために定義を固定する説明2"
+            ],
+            [
+              "用語3",
+              "同じ意味で用いるために定義を固定する説明3"
+            ],
+            [
+              "用語4",
+              "同じ意味で用いるために定義を固定する説明4"
+            ],
+            [
+              "用語5",
+              "同じ意味で用いるために定義を固定する説明5"
+            ],
+            [
+              "用語6",
+              "同じ意味で用いるために定義を固定する説明6"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D37-N",
+      "type": 37,
+      "variant": "N",
+      "title": "FAQ",
+      "head": "質問と回答を対で置けば確認したい論点へ到達できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "質問",
+            "回答"
+          ],
+          "rows": [
+            [
+              "確認事項1",
+              "判断条件をそろえてから担当者が回答を確認する1"
+            ],
+            [
+              "確認事項2",
+              "判断条件をそろえてから担当者が回答を確認する2"
+            ],
+            [
+              "確認事項3",
+              "判断条件をそろえてから担当者が回答を確認する3"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 3,
+        "chart_points": 0,
+        "body_font": 14,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "D37-H",
+      "type": 37,
+      "variant": "H",
+      "title": "FAQ",
+      "head": "質問と回答を対で置けば確認したい論点へ到達できる",
+      "family": "table",
+      "input": {
+        "nodes": [],
+        "edges": [],
+        "table": {
+          "id": "TABLE",
+          "headers": [
+            "質問",
+            "回答"
+          ],
+          "rows": [
+            [
+              "確認事項1",
+              "判断条件をそろえてから担当者が回答を確認する1"
+            ],
+            [
+              "確認事項2",
+              "判断条件をそろえてから担当者が回答を確認する2"
+            ],
+            [
+              "確認事項3",
+              "判断条件をそろえてから担当者が回答を確認する3"
+            ],
+            [
+              "確認事項4",
+              "判断条件をそろえてから担当者が回答を確認する4"
+            ],
+            [
+              "確認事項5",
+              "判断条件をそろえてから担当者が回答を確認する5"
+            ],
+            [
+              "確認事項6",
+              "判断条件をそろえてから担当者が回答を確認する6"
+            ]
+          ]
+        },
+        "chart": null
+      },
+      "font": 11,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "legend": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+      "source": "出所：FX06自作合成。数値は架空の検証値。",
+      "notes": "T01-011の固定例。実データ・採用済み仕様ではない。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "node_count": 0,
+        "edge_count": 0,
+        "table_rows": 6,
+        "chart_points": 0,
+        "body_font": 11,
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "X01",
+      "type": "custom",
+      "variant": "custom",
+      "title": "独自マスタ",
+      "head": "確認と差戻しを組み合わせれば独自の承認経路を表現できる",
+      "family": "registered",
+      "master": "review-loop",
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "input": {
+        "nodes": [
+          {
+            "id": "A",
+            "label": "受付"
+          },
+          {
+            "id": "B",
+            "label": "判断"
+          },
+          {
+            "id": "C",
+            "label": "承認"
+          },
+          {
+            "id": "D",
+            "label": "差戻し"
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "A",
+            "to": "B",
+            "label": "確認",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "B",
+            "to": "C",
+            "label": "可",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "B",
+            "to": "D",
+            "label": "否",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "D",
+            "to": "A",
+            "label": "修正",
+            "direction": "forward"
+          }
+        ]
+      },
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "X02",
+      "type": "free",
+      "variant": "free",
+      "title": "自由図解",
+      "head": "標準型に固定しなければ任意の位置に要素と注釈を配置できる",
+      "family": "free",
+      "font": 14,
+      "layout": "full",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "input": {
+        "nodes": [
+          {
+            "id": "HUMAN",
+            "label": "利用者",
+            "icon": "person",
+            "position": [
+              0.06,
+              0.12
+            ]
+          },
+          {
+            "id": "AI",
+            "label": "AI",
+            "icon": "ai",
+            "position": [
+              0.43,
+              0.02
+            ]
+          },
+          {
+            "id": "DB",
+            "label": "DB",
+            "icon": "db",
+            "position": [
+              0.75,
+              0.56
+            ]
+          },
+          {
+            "id": "RISK",
+            "label": "リスク",
+            "icon": "risk",
+            "position": [
+              0.08,
+              0.65
+            ]
+          },
+          {
+            "id": "DOC",
+            "label": "文書",
+            "icon": "document",
+            "position": [
+              0.45,
+              0.65
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "id": "E1",
+            "from": "HUMAN",
+            "to": "AI",
+            "label": "依頼",
+            "direction": "forward"
+          },
+          {
+            "id": "E2",
+            "from": "AI",
+            "to": "DB",
+            "label": "参照",
+            "direction": "forward"
+          },
+          {
+            "id": "E3",
+            "from": "AI",
+            "to": "DOC",
+            "label": "出力",
+            "direction": "forward"
+          },
+          {
+            "id": "E4",
+            "from": "RISK",
+            "to": "AI",
+            "label": "注意",
+            "direction": "forward"
+          }
+        ],
+        "reference_image": {
+          "id": "REFERENCE_IMAGE",
+          "path": "poc/fixtures/FX06/assets/reference.png",
+          "permission": "explicit synthetic reference asset; never replaces editable diagram",
+          "position": [
+            0.73,
+            0.03
+          ],
+          "size": [
+            120,
+            55
+          ]
+        }
+      },
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "X03",
+      "type": "composite",
+      "variant": "composite",
+      "title": "左右複合",
+      "head": "数量と処理順を左右に分ければ規模と手順を同時に確認できる",
+      "family": "composite",
+      "font": 11,
+      "layout": "left-right",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "input": {
+        "panels": [
+          {
+            "id": "LEFT",
+            "family": "chart",
+            "input": {
+              "nodes": [],
+              "edges": [],
+              "table": null,
+              "chart": {
+                "id": "CHART",
+                "kind": "bar",
+                "categories": [
+                  "区分1",
+                  "区分2",
+                  "区分3",
+                  "区分4"
+                ],
+                "unit": "万円",
+                "series": [
+                  {
+                    "name": "系列A",
+                    "values": [
+                      20,
+                      27,
+                      34,
+                      41
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "RIGHT",
+            "family": "flow",
+            "input": {
+              "nodes": [
+                {
+                  "id": "N01",
+                  "label": "受付"
+                },
+                {
+                  "id": "N02",
+                  "label": "振分"
+                },
+                {
+                  "id": "N03",
+                  "label": "入力"
+                }
+              ],
+              "edges": [
+                {
+                  "id": "E1",
+                  "from": "N01",
+                  "to": "N02",
+                  "label": "次へ",
+                  "direction": "forward"
+                },
+                {
+                  "id": "E2",
+                  "from": "N02",
+                  "to": "N03",
+                  "label": "次へ",
+                  "direction": "forward"
+                }
+              ],
+              "table": null,
+              "chart": null
+            }
+          }
+        ]
+      },
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      }
+    },
+    {
+      "id": "X04",
+      "type": "composite",
+      "variant": "composite",
+      "title": "上下複合",
+      "head": "構成と実施時期を上下に分ければ役割と順序を同時に確認できる",
+      "family": "composite",
+      "font": 11,
+      "layout": "top-bottom",
+      "region": {
+        "x": 50,
+        "y": 166,
+        "w": 860,
+        "h": 278
+      },
+      "input": {
+        "panels": [
+          {
+            "id": "TOP",
+            "family": "system",
+            "input": {
+              "nodes": [
+                {
+                  "id": "N01",
+                  "label": "利用者",
+                  "icon": "person",
+                  "layer": 0
+                },
+                {
+                  "id": "N02",
+                  "label": "サーバー",
+                  "icon": "server",
+                  "layer": 1
+                },
+                {
+                  "id": "N03",
+                  "label": "DB",
+                  "icon": "db",
+                  "layer": 2
+                }
+              ],
+              "edges": [
+                {
+                  "id": "E1",
+                  "from": "N01",
+                  "to": "N02",
+                  "label": "次へ",
+                  "direction": "forward"
+                },
+                {
+                  "id": "E2",
+                  "from": "N02",
+                  "to": "N03",
+                  "label": "次へ",
+                  "direction": "forward"
+                }
+              ],
+              "table": null,
+              "chart": null
+            }
+          },
+          {
+            "id": "BOTTOM",
+            "family": "roadmap",
+            "input": {
+              "nodes": [
+                {
+                  "id": "N01",
+                  "label": "受付",
+                  "time": 1
+                },
+                {
+                  "id": "N02",
+                  "label": "振分",
+                  "time": 3
+                },
+                {
+                  "id": "N03",
+                  "label": "入力",
+                  "time": 5
+                }
+              ],
+              "edges": [
+                {
+                  "id": "E1",
+                  "from": "N01",
+                  "to": "N02",
+                  "label": "次へ",
+                  "direction": "forward"
+                },
+                {
+                  "id": "E2",
+                  "from": "N02",
+                  "to": "N03",
+                  "label": "次へ",
+                  "direction": "forward"
+                }
+              ],
+              "table": null,
+              "chart": null
+            }
+          }
+        ]
+      },
+      "legend": "青＝主な対象／橙＝注意／灰＝補助",
+      "source": "出所：FX06自作合成。実データではない。",
+      "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。",
+      "capacity": {
+        "expected": "fits_at_declared_density",
+        "automatic_shrink": false
+      }
+    }
+  ]
+}

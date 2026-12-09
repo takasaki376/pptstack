@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "finished_at": "2026-12-07T14:19:27.487Z",
+  "timezone": "Asia/Tokyo",
+  "checks": [
+    {
+      "command": "node tools/task-management/cli.mjs check",
+      "exit": 0,
+      "stdout": "PASS: 102 tasks (13 detailed / 89 outline), 38 categories, 22 PoC/X, 0 warnings\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/task-management/cli.mjs generate --check",
+      "exit": 0,
+      "stdout": "PASS: 102 tasks (13 detailed / 89 outline), 38 categories, 22 PoC/X, 0 warnings / generated files match\n",
+      "stderr": ""
+    },
+    {
+      "command": "node docs/requirements/build-requirements.mjs --check",
+      "exit": 0,
+      "stdout": "{\"P\":7,\"F\":16,\"F-child\":129,\"D\":7,\"Q\":14,\"R\":8,\"M\":10,\"SK\":13,\"NF\":22,\"diagrams\":37,\"top_level\":38}\nPASS: extraction, counts, 102-task reconciliation, source hashes and generated views\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --check",
+      "exit": 0,
+      "stderr": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/traceability.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'poc/cases/manifest.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'poc/config/execution.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'poc/environment/manual-actions.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'poc/fixtures/manifest.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'tasks/dependencies.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'tasks/task-index.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'tasks/task-index.yaml', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ],
+  "preserved_prior_files": 118,
+  "other_ledger_rows_unchanged": 101,
+  "all21_selected_inputs_unchanged": true,
+  "raw_evidence_untracked": true,
+  "git_ignore_verified": "poc/fixtures/FX04/base.pptx\npoc/fixtures/FX04/destination-single.pptx\npoc/runs/RUN-PoC10-20261207/PoC10/identity-summary-final-004.json\n",
+  "counts": {
+    "DONE": 10,
+    "TODO": 92
+  },
+  "instruction_sha256": "4e26ff7af5cf584c6574177c96132026fa9e335e89475225f79811e1771282ed",
+  "evidence_index_sha256": "747e9192569bfc1340f0b261bb6db3dc7b0c1dfe24c9d8bc13c14ab5c117c5ea"
+}

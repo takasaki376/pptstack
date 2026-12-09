@@ -1,0 +1,63 @@
+{
+  "task": "T01-007",
+  "state": "BLOCKED",
+  "validated_at": "2026-12-08T14:13:32.055Z",
+  "reason": "Required ordinary UI confirmation not yet received; not considered failure of automated experiments",
+  "prerequisite_hashes_preserved": 38,
+  "other_task_rows_preserved": 119,
+  "metrics": {
+    "main_cases": {
+      "passed": 12,
+      "total": 12
+    },
+    "protected_attributes": {
+      "preserved": 717,
+      "total": 717,
+      "percent": 100
+    },
+    "allowed_updates": {
+      "applied": 4,
+      "expected": 4,
+      "percent": 100
+    },
+    "expected_refusals": {
+      "detected": 8,
+      "total": 8
+    },
+    "silent_overwrites": 0,
+    "original_loss": 0,
+    "completed_design_loss": 0,
+    "extra_cases": {
+      "passed": 10,
+      "total": 10
+    },
+    "ambiguity_stops": 2,
+    "unsaved_forced_saves": 0,
+    "recovery": {
+      "resumed": 3,
+      "replays_without_duplicate_writes": 3,
+      "actual_process_termination_checkpoint": true
+    },
+    "alternative": {
+      "passed": 8,
+      "total": 8
+    },
+    "native": {
+      "passed": 19,
+      "total": 19
+    },
+    "competing_write_lock_proved": 4,
+    "threshold_status": "PLAN proposed_unapproved",
+    "formal_technology_selection": false
+  },
+  "poc_tests": {
+    "passed": 27,
+    "total": 27
+  },
+  "management_tests": {
+    "passed": 43,
+    "total": 43
+  },
+  "instruction_moved": false,
+  "next_task_executed": false
+}

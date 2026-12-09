@@ -1,0 +1,19 @@
+{
+  "task": "T01-006",
+  "confirmed_at": "2026-12-08T02:02:34.195Z",
+  "confirmed_by": "利用者",
+  "source": "2026-12-08 request_user_input_async response",
+  "actual_answer": "3ファイルを確認し、編集・保存・再開封も問題なし",
+  "confirmed_scope": [
+    "01-text.pptx 1枚目の変更文",
+    "02-table.pptx 3枚目の表763",
+    "03-notes.pptx 1枚目ノート",
+    "確認コピーの通常編集・別名保存・再開封、修復要求/表示問題なし"
+  ],
+  "not_attested": [
+    "30 controlled mutations all authored through manual UI",
+    "MVP production acceptance",
+    "formal technology or thresholds approval"
+  ],
+  "prior_manual_fixture_truth": "poc/expected/FX04/confirmation.md"
+}

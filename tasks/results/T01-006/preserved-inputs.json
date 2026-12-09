@@ -1,0 +1,44 @@
+[
+  {
+    "path": "tasks/instructions/T01/T01-006.md",
+    "current_path": "tasks/finish/T01-006.md",
+    "sha256_before": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537",
+    "sha256_after": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537"
+  },
+  {
+    "path": "poc/fixtures/FX04/base.pptx",
+    "current_path": "poc/fixtures/FX04/base.pptx",
+    "sha256_before": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
+    "sha256_after": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6"
+  },
+  {
+    "path": "poc/fixtures/FX04/edits.yaml",
+    "current_path": "poc/fixtures/FX04/edits.yaml",
+    "sha256_before": "fe6c3e8335d723dae5b1f4c525eb2413c1aae5096ed2d379b09623299dc09404",
+    "sha256_after": "fe6c3e8335d723dae5b1f4c525eb2413c1aae5096ed2d379b09623299dc09404"
+  },
+  {
+    "path": "poc/expected/FX04/spec.json",
+    "current_path": "poc/expected/FX04/spec.json",
+    "sha256_before": "fd23caa6cce917223dcc2da49246191905229ddaccacfb52af587ee0641e3efe",
+    "sha256_after": "fd23caa6cce917223dcc2da49246191905229ddaccacfb52af587ee0641e3efe"
+  },
+  {
+    "path": "poc/reports/PoC10.md",
+    "current_path": "poc/reports/PoC10.md",
+    "sha256_before": "8394fe041b45755e9925131fc19299116604dbbd5256c2cf59ac442dfc6b57c9",
+    "sha256_after": "8394fe041b45755e9925131fc19299116604dbbd5256c2cf59ac442dfc6b57c9"
+  },
+  {
+    "path": "tasks/results/T01-005/attempt-002.md",
+    "current_path": "tasks/results/T01-005/attempt-002.md",
+    "sha256_before": "143ac9fae8ab0c237410d3f0db13de9741b5a60940a71d5b13bfb9ef5c792fad",
+    "sha256_after": "143ac9fae8ab0c237410d3f0db13de9741b5a60940a71d5b13bfb9ef5c792fad"
+  },
+  {
+    "path": "poc/config/criteria.yaml",
+    "current_path": "poc/config/criteria.yaml",
+    "sha256_before": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885",
+    "sha256_after": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+  }
+]

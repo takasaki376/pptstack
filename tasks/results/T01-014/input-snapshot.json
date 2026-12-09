@@ -1,0 +1,139 @@
+{
+  "started_at": "2026-12-09T13:52:59.138Z",
+  "contract": {
+    "id": "T01-014",
+    "instruction_version": "0.1",
+    "type": "poc",
+    "purpose": "FX11の3枚×ノートB/C/Dの9ケースで生成・取得・1箇所更新と本文/ノートの役割・非対象保全を検証する",
+    "inputs": [
+      "AGENTS.md",
+      "tasks/README.md",
+      "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "docs/sources/技術検証実行指示書.md",
+      "poc/config/criteria.yaml",
+      "poc/cases/manifest.yaml",
+      "poc/config/execution.yaml",
+      "poc/reports/core-risk-review.md",
+      "tasks/planning/core-risk-followups.md",
+      "poc/reports/PoC01.md",
+      "tasks/results/T01-002/attempt-001.md",
+      "poc/reports/PoC11.md",
+      "poc/expected/FX05/diff/normalization-rules.json"
+    ],
+    "outputs": [
+      "poc/fixtures/FX11/",
+      "poc/expected/FX11/",
+      "poc/src/core/notes/",
+      "poc/src/adapters/notes/",
+      "poc/tests/notes/",
+      "poc/reports/PoC14.md",
+      "poc/runs/<run-id>/PoC14/<case-id>/"
+    ],
+    "requirements": [
+      "F02",
+      "F09",
+      "F16"
+    ],
+    "acceptance": [
+      {
+        "id": "AC01",
+        "condition": "3枚×B/C/Dの9入力と期待文/必須情報/TBD/更新正解が固定される",
+        "verification": "FX11台帳と独立期待値/hash"
+      },
+      {
+        "id": "AC02",
+        "condition": "生成→取得→1箇所更新→保存再開封と通常ノート編集を全9件で確認する",
+        "verification": "前後本文/ノート/マスタ・操作/画面・値比較"
+      },
+      {
+        "id": "AC03",
+        "condition": "ノートマスタ/非対象文/本文必須説明/TBDの基準と代替を記録する",
+        "verification": "PoC14-matching/loss/master/required/body/tbd・比較報告"
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/cases/manifest.yaml",
+      "sha256": "112ad6b294132c79382bc60c076286cdfc261b64bf71c05d9e1acb594e64b8b4"
+    },
+    {
+      "path": "poc/config/execution.yaml",
+      "sha256": "a942f0ff34f6bbe2707a9f7329fd9fe213fed134a2b9404637f6fb6f7c856aeb"
+    },
+    {
+      "path": "poc/reports/core-risk-review.md",
+      "sha256": "793e1a928c989ba271d6d6cccf649684faf205c722229acc2e8164e9e3b1298c"
+    },
+    {
+      "path": "tasks/planning/core-risk-followups.md",
+      "sha256": "2738aa694b48f563659d0443e733328006015da92f9a4e75189d45c1bce53a0b"
+    },
+    {
+      "path": "poc/reports/PoC01.md",
+      "sha256": "624413c6a6524139481b80462d78c798c2982ac265376ac0a2e4111c60eaf76a"
+    },
+    {
+      "path": "tasks/results/T01-002/attempt-001.md",
+      "sha256": "92c22355fffb767e98153767e0c4bfe46cef176cf8893d45d327d1bd57975856"
+    },
+    {
+      "path": "poc/reports/PoC11.md",
+      "sha256": "a67afddfa67d3766291fb264b6e37362dea6a9cca794fb2e9acaa6e94b3a5c2a"
+    },
+    {
+      "path": "poc/expected/FX05/diff/normalization-rules.json",
+      "sha256": "a4d12d7054d9c2b8920384f641bfdca35e4939c3be641a4ab88bc86f60c49c67"
+    }
+  ],
+  "instruction_sha256": "9466902ad7065f4732cdf9483d36a73d42bed4c2aa68bd12a9c90a39e865c08c",
+  "predecessor": {
+    "id": "T01-002",
+    "title": "最小PoCハーネスとCodex実行検証",
+    "category": "T01",
+    "type": "poc",
+    "stage": "W1",
+    "detail_level": "detailed",
+    "status": "DONE",
+    "instruction_path": "tasks/finish/T01-002.md",
+    "instruction_exists": true,
+    "depends_on": [
+      "T01-001"
+    ],
+    "required_decisions": [],
+    "latest_result": "tasks/results/T01-002/attempt-001.md",
+    "poc_coverage": [
+      "PoC01"
+    ],
+    "plan_refs": [
+      "PLAN §8 PoC01"
+    ],
+    "fixture_ownership": [
+      "FX01"
+    ],
+    "completion_mode": "PoCの合否でなく、規定の実験・分析・必要代替試験・記録の完了",
+    "contract_ref": "tasks/finish/T01-002.md#task-contract",
+    "instruction_version": "0.1"
+  },
+  "storage": "local-only, Git excluded, deletion separate instruction, backup unverified"
+}

@@ -1,0 +1,6 @@
+import fs from 'node:fs';import path from 'node:path';import {executeTransaction,hash} from '../patch/transaction.mjs';
+const [id,previous='001',next='002']=process.argv.slice(2);const inventory=JSON.parse(fs.readFileSync('poc/expected/FX05/protection/cases.json'));const c=inventory.extra.find(c=>c.case_id===id);if(!c||!['save-midway','interrupt-plan','interrupt-validated'].includes(id)||!/^[-\w]+$/.test(previous)||!/^\d{3}$/.test(next))throw Error('Bad recovery target');
+const prev=c.request.dir.replace('attempt-001','attempt-'+previous),checkpoint=JSON.parse(fs.readFileSync(path.join(prev,'checkpoint-planned.json')));
+if(hash(c.request.Dfile)!==checkpoint.D_sha256||hash(c.request.Pfile)!==checkpoint.P_sha256)throw Error('Completed design or source changed; cannot resume');
+const req=structuredClone(c.request);req.dir=req.dir.replace('attempt-001','attempt-'+next);req.fault=null;
+const r=executeTransaction(req);fs.writeFileSync(path.join(req.dir,'resume-provenance.json'),JSON.stringify({from:prev,checkpoint:'checkpoint-planned.json',completed_design_reused:true,design_sha256:hash(req.Dfile),design_regenerated:false,rebuild_partial_output_from_fixed_inputs:true,result:r.status},null,2));console.log(JSON.stringify({case_id:id,status:r.status,exit_code:r.exit_code}));

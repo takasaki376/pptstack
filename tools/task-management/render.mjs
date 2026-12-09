@@ -19,10 +19,11 @@ export function render(model){
   l.push(`全${s.tasks}件、詳細${s.detailed}件・概要${s.outline}件。${Object.entries(s.statuses).filter(([,n])=>n).map(([state,n])=>`${state} ${n}件`).join('、')}。`,'',
     `${link(file,'tools/task-management/README.md','生成・検査方法')}／${link(file,'tasks/dependencies.md','依存と入力の状態')}／${link(file,'docs/traceability.md','要件・PoC対応表')}`,'',
     'outlineの未作成指示書にはリンクしない。出力は予定を含む。READYは外部確認記録がなければ確認待ちとし、指定がない後続タスクは実行しない。','');
+  l.push(`${link(file,'docs/planning/development-roadmap.md','段階ロードマップ')}。対象版は暫定計画であり、W0〜W6の工程区分・状態・READYとは別。`,'');
   for(const category of [...new Set(model.tasks.map(t=>t.category))]){
     l.push(`## ${cell(category)}`,'','| タスク | 詳細化・進捗・開始可否 | 目的・出力 | 前提・決定 | AC・結果 |','|---|---|---|---|---|');
     for(const t of model.tasks.filter(t=>t.category===category)){
-      l.push(`| ${taskLink(model,file,t.id)} ${cell(t.title)} | ${cell(t.detail_level)}・${cell(t.status)}<br>${cell(t.readiness.state)}${t.readiness.reasons.length?': '+cell(t.readiness.reasons.join('、')):''} | ${cell(t.purpose)}<br>${t.outputs.map(o=>cell(code(o))).join('、')} | ${listLinks(t.depends_on)}<br>承認:${cell((t.required_decisions??[]).join('、')||'なし')} | ${t.acceptance.map(a=>cell(`${a.id}: ${a.condition}`)).join('<br>')}${t.latest_result?'<br>'+link(file,t.latest_result,'最新結果'):''} |`);
+      l.push(`| ${taskLink(model,file,t.id)} ${cell(t.title)} | ${cell(t.detail_level)}・${cell(t.status)}<br>対象:${cell(t.release_target??(t.status==='DONE'?'実施済み共通準備/PoC':'現行PoC'))}<br>${cell(t.readiness.state)}${t.readiness.reasons.length?': '+cell(t.readiness.reasons.join('、')):''} | ${cell(t.purpose)}<br>${t.outputs.map(o=>cell(code(o))).join('、')} | ${listLinks(t.depends_on)}<br>承認:${cell((t.required_decisions??[]).join('、')||'なし')} | ${t.acceptance.map(a=>cell(`${a.id}: ${a.condition}`)).join('<br>')}${t.latest_result?'<br>'+link(file,t.latest_result,'最新結果'):''} |`);
     }
   }
   function listLinks(ids){return (ids??[]).map(id=>taskLink(model,file,id)).join('、')||'なし';}

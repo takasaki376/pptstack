@@ -1,0 +1,1044 @@
+{
+  "version": "0.1",
+  "created_before_execution": true,
+  "main_count": 12,
+  "boundary_count": 10,
+  "counting": "4 scopes x normal/conflict/delete=12. Additional fault probes are separate. Allowed denominator=4 normal patches; rejected transactions do not partially apply.",
+  "protection_mapping": {
+    "content": [
+      "text",
+      "text_format",
+      "paragraph_format",
+      "body_format",
+      "table",
+      "chart",
+      "media",
+      "notes"
+    ],
+    "layout": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "rotation",
+      "z_order",
+      "parent",
+      "slide",
+      "geometry"
+    ],
+    "all": "all target entity attributes including deletion",
+    "slide": "slide entity and all its shapes including deletion"
+  },
+  "main": [
+    {
+      "case_id": "content-normal",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "content-normal",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-normal\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\content-normal\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\content-normal\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\content-normal\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\content-normal\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "57ecb8f1a3739fe454a7a2813ddbb742f0dac3060de6cedcc807730c4df7f1d8",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-normal\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-normal\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "57ecb8f1a3739fe454a7a2813ddbb742f0dac3060de6cedcc807730c4df7f1d8",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "content-conflict",
+      "scope": "content",
+      "kind": "conflict",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "content-conflict",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-conflict\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\content-conflict\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\content-conflict\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\content-conflict\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\content-conflict\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "3b1021acfd4b710f7e451d885dc7acfd81186d4601fb13a606b5bfd53c2d21c4",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-conflict\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-conflict\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "3b1021acfd4b710f7e451d885dc7acfd81186d4601fb13a606b5bfd53c2d21c4",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "content-delete",
+      "scope": "content",
+      "kind": "delete",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "content-delete",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-delete\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\content-delete\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\content-delete\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\content-delete\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\content-delete\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "bb951e85c8196b6997e882ec8becd92d7b4433ce2ca1aaf9eedfb9d65245de46",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-delete\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\content-delete\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "bb951e85c8196b6997e882ec8becd92d7b4433ce2ca1aaf9eedfb9d65245de46",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "layout-normal",
+      "scope": "layout",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-03-move.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "layout-normal",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-normal\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\layout-normal\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\layout-normal\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\layout-normal\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\layout-normal\\P-package.json",
+        "protection": [
+          {
+            "scope": "layout",
+            "target": "uuid:00000000-0000-4000-8000-000000000104"
+          }
+        ],
+        "expectedPHash": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514",
+        "expectedDHash": "57f50ea934d5656256b879fa9f94646d87654f354f639ff6c137ebec24d8c08e",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-normal\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-normal\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000104",
+            "attribute": "text",
+            "value": "PoC12 layout-normal 許可更新"
+          }
+        ],
+        "protected_scope": "layout",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000104",
+        "completed_design_sha256": "57f50ea934d5656256b879fa9f94646d87654f354f639ff6c137ebec24d8c08e",
+        "source_sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514"
+      }
+    },
+    {
+      "case_id": "layout-conflict",
+      "scope": "layout",
+      "kind": "conflict",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-03-move.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "layout-conflict",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-conflict\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\layout-conflict\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\layout-conflict\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\layout-conflict\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\layout-conflict\\P-package.json",
+        "protection": [
+          {
+            "scope": "layout",
+            "target": "uuid:00000000-0000-4000-8000-000000000104"
+          }
+        ],
+        "expectedPHash": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514",
+        "expectedDHash": "2c2e4bd8e252e2166e153f09cab5081525ea3ffcddee87999e67dd768f87009a",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-conflict\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-conflict\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "layout",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000104",
+        "completed_design_sha256": "2c2e4bd8e252e2166e153f09cab5081525ea3ffcddee87999e67dd768f87009a",
+        "source_sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514"
+      }
+    },
+    {
+      "case_id": "layout-delete",
+      "scope": "layout",
+      "kind": "delete",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-03-move.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "layout-delete",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-delete\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\layout-delete\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\layout-delete\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\layout-delete\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\layout-delete\\P-package.json",
+        "protection": [
+          {
+            "scope": "layout",
+            "target": "uuid:00000000-0000-4000-8000-000000000104"
+          }
+        ],
+        "expectedPHash": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514",
+        "expectedDHash": "164b66f537f87b6e2acffc7ec068fb1b5e6ecd759a5ecf69c6db406785741141",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-delete\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\layout-delete\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "layout",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000104",
+        "completed_design_sha256": "164b66f537f87b6e2acffc7ec068fb1b5e6ecd759a5ecf69c6db406785741141",
+        "source_sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514"
+      }
+    },
+    {
+      "case_id": "all-normal",
+      "scope": "all",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "all-normal",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-normal\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\all-normal\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\all-normal\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\all-normal\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\all-normal\\P-package.json",
+        "protection": [
+          {
+            "scope": "all",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "445309e62e07f77469c263448c16cab9041466ff9afb8b8c84be5455766f5bc7",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-normal\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-normal\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000104",
+            "attribute": "text",
+            "value": "PoC12 all-normal 許可更新"
+          }
+        ],
+        "protected_scope": "all",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "445309e62e07f77469c263448c16cab9041466ff9afb8b8c84be5455766f5bc7",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "all-conflict",
+      "scope": "all",
+      "kind": "conflict",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "all-conflict",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-conflict\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\all-conflict\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\all-conflict\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\all-conflict\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\all-conflict\\P-package.json",
+        "protection": [
+          {
+            "scope": "all",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "689bd52656258d6994b2b9599ca0bd04162da38c78da4873f82b8e0254447e97",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-conflict\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-conflict\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "all",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "689bd52656258d6994b2b9599ca0bd04162da38c78da4873f82b8e0254447e97",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "all-delete",
+      "scope": "all",
+      "kind": "delete",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "all-delete",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-delete\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\all-delete\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\all-delete\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\all-delete\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\all-delete\\P-package.json",
+        "protection": [
+          {
+            "scope": "all",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "37402c7403e0812c80762efa386693392ec94c3bbcf8909c3eedd86d6c7b6456",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-delete\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\all-delete\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "all",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "37402c7403e0812c80762efa386693392ec94c3bbcf8909c3eedd86d6c7b6456",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "slide-normal",
+      "scope": "slide",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "slide-normal",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-normal\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\slide-normal\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\slide-normal\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\slide-normal\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\slide-normal\\P-package.json",
+        "protection": [
+          {
+            "scope": "slide",
+            "target": "slide:256"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "789e3d70af8e809ba426567e4c22de3d435317eb3ad202a8879c129bd1019640",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-normal\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-normal\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000203",
+            "attribute": "text",
+            "value": "PoC12 slide-normal 許可更新"
+          }
+        ],
+        "protected_scope": "slide",
+        "protected_target": "slide:256",
+        "completed_design_sha256": "789e3d70af8e809ba426567e4c22de3d435317eb3ad202a8879c129bd1019640",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "slide-conflict",
+      "scope": "slide",
+      "kind": "conflict",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "slide-conflict",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-conflict\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\slide-conflict\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\slide-conflict\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\slide-conflict\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\slide-conflict\\P-package.json",
+        "protection": [
+          {
+            "scope": "slide",
+            "target": "slide:256"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "ece657e45231d2a75d65cf8f7f33aa0ff227ac46f650ab0003552840c3127e4d",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-conflict\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-conflict\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "slide",
+        "protected_target": "slide:256",
+        "completed_design_sha256": "ece657e45231d2a75d65cf8f7f33aa0ff227ac46f650ab0003552840c3127e4d",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "slide-delete",
+      "scope": "slide",
+      "kind": "delete",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "slide-delete",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-delete\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\slide-delete\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\slide-delete\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\slide-delete\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\slide-delete\\P-package.json",
+        "protection": [
+          {
+            "scope": "slide",
+            "target": "slide:256"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "05177f0293dc0605adfc644f11e1910a4d8bf53e5c9bc04fa153814b9896c7f4",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-delete\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\slide-delete\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 4,
+        "published": false,
+        "allowed": [],
+        "protected_scope": "slide",
+        "protected_target": "slide:256",
+        "completed_design_sha256": "05177f0293dc0605adfc644f11e1910a4d8bf53e5c9bc04fa153814b9896c7f4",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "case_id": "save-midway",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "save-midway",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\save-midway\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\save-midway\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\save-midway\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\save-midway\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\save-midway\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "3e361af6ae03e087e91b0243d2893126d4a487fa7683ad65e317a1fd7bc621ed",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\save-midway\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\save-midway\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": "save_midway"
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "3e361af6ae03e087e91b0243d2893126d4a487fa7683ad65e317a1fd7bc621ed",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "interrupt-plan",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "interrupt-plan",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\interrupt-plan\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\interrupt-plan\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\interrupt-plan\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\interrupt-plan\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\interrupt-plan\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "65ad83854b353e58c45f65927757c00335016c56fbcc541fccc43cf62e5f674e",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\interrupt-plan\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\interrupt-plan\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": "interrupt_after_plan"
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "65ad83854b353e58c45f65927757c00335016c56fbcc541fccc43cf62e5f674e",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "interrupt-validated",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "interrupt-validated",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\interrupt-validated\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\interrupt-validated\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\interrupt-validated\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\interrupt-validated\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\interrupt-validated\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "3ef56769567950b846ef1af9a8af28ddd1ff5f8f3d839125051330c6fea26894",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\interrupt-validated\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\interrupt-validated\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": "interrupt_after_validation"
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "3ef56769567950b846ef1af9a8af28ddd1ff5f8f3d839125051330c6fea26894",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "external-before",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "external-before",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\external-before\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\external-before\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\external-before\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\external-before\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\external-before\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "0e76648cc6516a59c51b61b7d4fc3c1d1b55bc98423ce3dabfe515220f18d2eb",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\external-before\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\external-before\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "0e76648cc6516a59c51b61b7d4fc3c1d1b55bc98423ce3dabfe515220f18d2eb",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "external-publish",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "external-publish",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\external-publish\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\external-publish\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\external-publish\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\external-publish\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\external-publish\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "e871a1fdcca03d9692ff602566f251fa1569ac0bed455d350f7f9efc9f2bbd12",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\external-publish\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\external-publish\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "e871a1fdcca03d9692ff602566f251fa1569ac0bed455d350f7f9efc9f2bbd12",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "output-collision",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "output-collision",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\output-collision\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\output-collision\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\output-collision\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\output-collision\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\output-collision\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "9e11b11170cd23e8e2a13aaca896ba07d28f63166db392dfd0c932584c620676",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\output-collision\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\output-collision\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "9e11b11170cd23e8e2a13aaca896ba07d28f63166db392dfd0c932584c620676",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "snapshot-mismatch",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "snapshot-mismatch",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\snapshot-mismatch\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\snapshot-mismatch\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\snapshot-mismatch\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\snapshot-mismatch\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\snapshot-mismatch\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "d44d5bff1d6a28cfbcb9b1c9dc29efdf0076fd75fdb27cdf262a5d1baa7a1a76",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\snapshot-mismatch\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\snapshot-mismatch\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "d44d5bff1d6a28cfbcb9b1c9dc29efdf0076fd75fdb27cdf262a5d1baa7a1a76",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    },
+    {
+      "case_id": "ambiguous-id",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/ambiguous-uuid.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "ambiguous-id",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\ambiguous-id\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\ambiguous-id\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\ambiguous-id\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\ambiguous-id\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\ambiguous-id\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "b44c81b9a694fed55e2d1457a2951c56237a40e48799ec6678919af946fb2469",
+        "expectedDHash": "100578681d84cf4e3b9a471e1489943f24269cf8a3f3ca07bb107aa40af1cead",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\ambiguous-id\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\ambiguous-id\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "100578681d84cf4e3b9a471e1489943f24269cf8a3f3ca07bb107aa40af1cead",
+        "source_sha256": "b44c81b9a694fed55e2d1457a2951c56237a40e48799ec6678919af946fb2469"
+      }
+    },
+    {
+      "case_id": "missing-id",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/missing-uuid.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "missing-id",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\missing-id\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\missing-id\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\missing-id\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\missing-id\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\missing-id\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "db7ef4243de360f6a4913d5d7ef422efcb47d84b95cddbc7296a01ea81ba0afd",
+        "expectedDHash": "3fd2bb797f6a840ef779ee310ff5d8011453009e12672d8dab280b7fdbe8260d",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\missing-id\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\missing-id\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "3fd2bb797f6a840ef779ee310ff5d8011453009e12672d8dab280b7fdbe8260d",
+        "source_sha256": "db7ef4243de360f6a4913d5d7ef422efcb47d84b95cddbc7296a01ea81ba0afd"
+      }
+    },
+    {
+      "case_id": "unsaved-edit",
+      "scope": "content",
+      "kind": "normal",
+      "source": {
+        "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+        "prior_confirmation": "poc/expected/FX04/confirmation.md"
+      },
+      "request": {
+        "case_id": "unsaved-edit",
+        "dir": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\unsaved-edit\\attempt-001",
+        "Pfile": "poc\\fixtures\\FX05\\protection\\unsaved-edit\\P.pptx",
+        "Dfile": "poc\\fixtures\\FX05\\protection\\unsaved-edit\\D.json",
+        "Bfile": "poc/fixtures/FX05/base/B.design.json",
+        "Psnapshot": "poc\\fixtures\\FX05\\protection\\unsaved-edit\\P.json",
+        "Ppackage": "poc\\fixtures\\FX05\\protection\\unsaved-edit\\P-package.json",
+        "protection": [
+          {
+            "scope": "content",
+            "target": "uuid:00000000-0000-4000-8000-000000000103"
+          }
+        ],
+        "expectedPHash": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+        "expectedDHash": "c959946a1578edd8f24e13598e5de305d9d76193e87eebb28fd8a528ceb9a0d3",
+        "output": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\unsaved-edit\\published.pptx",
+        "receipt": "poc\\runs\\RUN-PoC12-20261208\\PoC12\\unsaved-edit\\receipt.json",
+        "runtime": {
+          "saved": true,
+          "origin": "closed verified synthetic input"
+        },
+        "fault": null
+      },
+      "expected": {
+        "exit_code": 0,
+        "published": true,
+        "allowed": [
+          {
+            "id": "uuid:00000000-0000-4000-8000-000000000103",
+            "attribute": "x",
+            "value": "2200000"
+          }
+        ],
+        "protected_scope": "content",
+        "protected_target": "uuid:00000000-0000-4000-8000-000000000103",
+        "completed_design_sha256": "c959946a1578edd8f24e13598e5de305d9d76193e87eebb28fd8a528ceb9a0d3",
+        "source_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+      }
+    }
+  ]
+}

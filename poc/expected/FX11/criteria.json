@@ -1,0 +1,163 @@
+[
+  {
+    "id": "PoC14-cases",
+    "target": "PoC14",
+    "version": "0.1",
+    "source": {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "heading": "### PoC14：発表者ノート",
+      "line_start": 376,
+      "line_end": 390,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    "source_criterion_text": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+    "metric": "ノート一致ケース",
+    "value": 9,
+    "unit": "cases",
+    "comparison": "==",
+    "population": "3枚×B/C/D",
+    "kind": "functional",
+    "approval_status": "proposed_unapproved",
+    "approval_record": null,
+    "measurement": null,
+    "verdict": "not_evaluated"
+  },
+  {
+    "id": "PoC14-matching",
+    "target": "PoC14",
+    "version": "0.1",
+    "source": {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "heading": "### PoC14：発表者ノート",
+      "line_start": 376,
+      "line_end": 390,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    "source_criterion_text": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+    "metric": "生成・取得・更新一致率",
+    "value": 100,
+    "unit": "percent",
+    "comparison": "==",
+    "population": "9ケース",
+    "kind": "functional",
+    "approval_status": "proposed_unapproved",
+    "approval_record": null,
+    "measurement": null,
+    "verdict": "not_evaluated"
+  },
+  {
+    "id": "PoC14-loss",
+    "target": "PoC14",
+    "version": "0.1",
+    "source": {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "heading": "### PoC14：発表者ノート",
+      "line_start": 376,
+      "line_end": 390,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    "source_criterion_text": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+    "metric": "既存非対象文消失",
+    "value": 0,
+    "unit": "texts",
+    "comparison": "==",
+    "population": "1箇所更新の前後",
+    "kind": "functional",
+    "approval_status": "proposed_unapproved",
+    "approval_record": null,
+    "measurement": null,
+    "verdict": "not_evaluated"
+  },
+  {
+    "id": "PoC14-master",
+    "target": "PoC14",
+    "version": "0.1",
+    "source": {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "heading": "### PoC14：発表者ノート",
+      "line_start": 376,
+      "line_end": 390,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    "source_criterion_text": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+    "metric": "ノートマスタ誤変更",
+    "value": 0,
+    "unit": "elements",
+    "comparison": "==",
+    "population": "日付/番号等",
+    "kind": "functional",
+    "approval_status": "proposed_unapproved",
+    "approval_record": null,
+    "measurement": null,
+    "verdict": "not_evaluated"
+  },
+  {
+    "id": "PoC14-required",
+    "target": "PoC14",
+    "version": "0.1",
+    "source": {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "heading": "### PoC14：発表者ノート",
+      "line_start": 376,
+      "line_end": 390,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    "source_criterion_text": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+    "metric": "各レベル必須項目充足率",
+    "value": 100,
+    "unit": "percent",
+    "comparison": "==",
+    "population": "独立必須情報一覧",
+    "kind": "functional",
+    "approval_status": "proposed_unapproved",
+    "approval_record": null,
+    "measurement": null,
+    "verdict": "not_evaluated"
+  },
+  {
+    "id": "PoC14-body",
+    "target": "PoC14",
+    "version": "0.1",
+    "source": {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "heading": "### PoC14：発表者ノート",
+      "line_start": 376,
+      "line_end": 390,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    "source_criterion_text": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+    "metric": "必須説明の本文欠落",
+    "value": 0,
+    "unit": "items",
+    "comparison": "==",
+    "population": "資料単体の理解に必要な情報",
+    "kind": "functional",
+    "approval_status": "proposed_unapproved",
+    "approval_record": null,
+    "measurement": null,
+    "verdict": "not_evaluated"
+  },
+  {
+    "id": "PoC14-tbd",
+    "target": "PoC14",
+    "version": "0.1",
+    "source": {
+      "file": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "heading": "### PoC14：発表者ノート",
+      "line_start": 376,
+      "line_end": 390,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    "source_criterion_text": "9/9で生成・取得・更新一致100%、既存非対象文の消失0、誤ったノートマスタ変更0。各レベルの必須項目充足100%、必須説明の本文欠落0、TBDの事実化0。",
+    "metric": "TBDの事実化",
+    "value": 0,
+    "unit": "items",
+    "comparison": "==",
+    "population": "TBDを含む全ノート",
+    "kind": "functional",
+    "approval_status": "proposed_unapproved",
+    "approval_record": null,
+    "measurement": null,
+    "verdict": "not_evaluated"
+  }
+]

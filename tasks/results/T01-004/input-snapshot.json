@@ -1,0 +1,5875 @@
+{
+  "started_at": "2026-12-07T09:37:57.086Z",
+  "head": "a31fd21684ac338f18c37ee51d3579480c540f73",
+  "git_status": " M README.md\n M docs/traceability.md\n M poc/cases/manifest.yaml\n M poc/config/execution.yaml\n M poc/environment/manual-actions.md\n M tasks/dependencies.md\n D tasks/instructions/T01/T01-003.md\n M tasks/task-index.md\n M tasks/task-index.yaml\n?? issues/\n?? poc/environment/chatgpt-capabilities.json\n?? poc/reports/PoC02-initial.md\n?? poc/src/integrations/\n?? poc/tests/integrations/\n?? tasks/finish/T01-003.md\n?? tasks/results/T01-003/\n",
+  "ledger": {
+    "schema_version": "0.2",
+    "document_status": "operational_task_ledger",
+    "created_at": "2026-12-07",
+    "policy": "docs/planning/task-management-policy.md",
+    "representation": "YAML 1.2のJSON記法。閲覧用一覧は台帳とdetailedのtask-contractから生成",
+    "all_tasks_unexecuted": false,
+    "readiness": "詳細13件・概要89件。DONE8件（T00-001〜T00-005・T01-001〜T01-003）、TODO94件。実行時に前提/入力/環境/必要承認を確認してREADYを算出。",
+    "outline_fields": "outlineは台帳の概要、detailedは指示書内task-contractが目的/入力/出力/要件/ACの正本。台帳にはcontract_refと版を置き二重手編集しない",
+    "decision_note": "決定IDは予定識別子。提案も承認もまだ行っていない。承認が必要な後続は完了状態とは別にゲート判定する",
+    "stages": [
+      {
+        "id": "W0",
+        "title": "資料・リポジトリ・管理基盤",
+        "description": "T00-001〜005。初期資料と共通ルールを配置し、要件と台帳を正本化する"
+      },
+      {
+        "id": "W1",
+        "title": "早期PoCと先行論理仕様",
+        "description": "PoC01/02/03/10/11/12を先行。論理仕様・図解・品質等はPoCの完了を待たない"
+      },
+      {
+        "id": "W2",
+        "title": "PoC全体評価・代替比較・技術選定案",
+        "description": "描画・転用・品質・部分更新・復元・横断評価と全体報告。正式採用はDEC-TECHの承認待ち"
+      },
+      {
+        "id": "W3",
+        "title": "本番設計・契約・試験計画",
+        "description": "承認された方式を入力に共通契約と領域設計を具体化し、必要決定を得る"
+      },
+      {
+        "id": "W4",
+        "title": "本番実装と各実装内の試験",
+        "description": "PoCコードを直接昇格せず、正式契約で実装する。各分類の実装と回帰確認を含む"
+      },
+      {
+        "id": "W5",
+        "title": "統合・非機能・導入・受入",
+        "description": "受入基準とケースを具体化し、新規作成/変更/品質/環境を検証。既知制約を集約する"
+      },
+      {
+        "id": "W6",
+        "title": "リリース準備・引き渡し",
+        "description": "提供可能範囲・候補版・既知制約・手順を整理。公開やpushの実行は含めない"
+      }
+    ],
+    "decisions": [
+      {
+        "id": "DEC-TECH",
+        "title": "技術・対応環境・ChatGPT提供方式の正式選定",
+        "proposal_task": "T01-025",
+        "condition": "PoCゲートと代替比較を根拠に採用/条件付き採用を明示承認。PoC未達は範囲変更の承認なしに除外しない",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-ARCH",
+        "title": "責任分界・モジュール・OS分離",
+        "proposal_task": "T02-001",
+        "condition": "共通処理とOS/アプリ固有処理の境界を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-DATA",
+        "title": "共通データ・ID・依存・正本同期契約",
+        "proposal_task": "T03-001",
+        "condition": "永続データ・版・識別・JSON/Markdown同期を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-API",
+        "title": "共通API・例外・情報境界",
+        "proposal_task": "T02-002",
+        "condition": "未対応・保存・能力照会・送信許可の契約を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-STATE",
+        "title": "プロジェクト状態・再開・履歴",
+        "proposal_task": "T04-001",
+        "condition": "承認保持・工程再開・障害保全を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-MASTER",
+        "title": "マスタ適用・優先順・強制規則",
+        "proposal_task": "T08-002",
+        "condition": "標準/独自・個人/チームの優先と版管理を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-WORKFLOW",
+        "title": "スキル工程・承認制御",
+        "proposal_task": "T10-004",
+        "condition": "依頼から成果物までの承認と役割分界を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-QUALITY",
+        "title": "品質・修正停止・報告契約",
+        "proposal_task": "T11-003",
+        "condition": "全品質レベル最低検査、閾値の正式扱い、未解決報告を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-LIFECYCLE",
+        "title": "変更・同期・手動保護",
+        "proposal_task": "T12-002",
+        "condition": "三者比較・保護・競合・局所更新を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      },
+      {
+        "id": "DEC-ACCEPTANCE",
+        "title": "受入基準・検証環境",
+        "proposal_task": "T13-004",
+        "condition": "正式受入値・サポート環境・人手確認条件を承認",
+        "status": "not_proposed",
+        "approval_required": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "T00-001",
+        "title": "新規リポジトリと引き継ぎ資料の配置",
+        "category": "T00",
+        "type": "preparation",
+        "stage": "W0",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T00-001.md",
+        "instruction_exists": true,
+        "depends_on": [],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T00-001/attempt-001.md",
+        "external_inputs": [
+          "利用者が作成・指定するリポジトリ",
+          "本チャットの承認済み合意・添付・既存6文書・管理方針・今回の一覧",
+          "後続でこのチャットが準備する初期個別指示書"
+        ],
+        "contract_ref": "tasks/finish/T00-001.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T00-002",
+        "title": "要件のファイル化と確定状態の整理",
+        "category": "T00",
+        "type": "preparation",
+        "stage": "W0",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T00-002.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T00-001"
+        ],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T00-002/attempt-001.md",
+        "contract_ref": "tasks/finish/T00-002.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T00-003",
+        "title": "タスク台帳・テンプレート・共通ルールの導入",
+        "category": "T00",
+        "type": "preparation",
+        "stage": "W0",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T00-003.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T00-001"
+        ],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T00-003/attempt-001.md",
+        "write_scope_note": "AGENTS.mdはT00-001導入版を更新。既存templates 3様式を確認し意味不変の運用追記に限る",
+        "contract_ref": "tasks/finish/T00-003.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T00-004",
+        "title": "台帳検査・一覧生成・対応表生成の最小実装",
+        "category": "T00",
+        "type": "implementation",
+        "stage": "W0",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T00-004.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T00-002",
+          "T00-003"
+        ],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T00-004/attempt-001.md",
+        "contract_ref": "tasks/finish/T00-004.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T00-005",
+        "title": "開発運用・環境・証跡保存ルールの整備",
+        "category": "T00",
+        "type": "preparation",
+        "stage": "W0",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T00-005.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T00-003"
+        ],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T00-005/attempt-001.md",
+        "contract_ref": "tasks/finish/T00-005.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-001",
+        "title": "PoCケース分担・基準台帳・環境調査",
+        "category": "T01",
+        "type": "preparation",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T01-001.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T00-002",
+          "T00-004",
+          "T00-005"
+        ],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T01-001/attempt-001.md",
+        "plan_refs": [
+          "PLAN §§3,5,6,7,15"
+        ],
+        "poc_coverage": [],
+        "contract_ref": "tasks/finish/T01-001.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-002",
+        "title": "最小PoCハーネスとCodex実行検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T01-002.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T01-001"
+        ],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T01-002/attempt-001.md",
+        "poc_coverage": [
+          "PoC01"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC01"
+        ],
+        "fixture_ownership": [
+          "FX01"
+        ],
+        "completion_mode": "PoCの合否でなく、規定の実験・分析・必要代替試験・記録の完了",
+        "contract_ref": "tasks/finish/T01-002.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-003",
+        "title": "ChatGPTデスクトップ連携の早期検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "DONE",
+        "instruction_path": "tasks/finish/T01-003.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T01-002"
+        ],
+        "required_decisions": [],
+        "latest_result": "tasks/results/T01-003/attempt-002.md",
+        "poc_coverage": [
+          "PoC02"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC02"
+        ],
+        "coverage_role": "初回の全ケース検証。後のT01-022が最終集約を担当",
+        "contract_ref": "tasks/finish/T01-003.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-004",
+        "title": "テンプレート維持の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-004.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T01-002"
+        ],
+        "required_decisions": [],
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC03"
+        ],
+        "fixture_ownership": [
+          "FX02"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC03"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "contract_ref": "tasks/instructions/T01/T01-004.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-005",
+        "title": "スライド・図形ID管理の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-005.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T01-002"
+        ],
+        "required_decisions": [],
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC10"
+        ],
+        "fixture_ownership": [
+          "FX04"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC10"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "contract_ref": "tasks/instructions/T01/T01-005.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-006",
+        "title": "差分・三者比較の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-006.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T01-005"
+        ],
+        "required_decisions": [],
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC11"
+        ],
+        "fixture_ownership": [
+          "FX05"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC11"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "contract_ref": "tasks/instructions/T01/T01-006.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-007",
+        "title": "手動編集保護・障害復旧の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-007.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T01-006"
+        ],
+        "required_decisions": [],
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC12"
+        ],
+        "fixture_ownership": [],
+        "plan_refs": [
+          "PLAN §8 PoC12"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "contract_ref": "tasks/instructions/T01/T01-007.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-009",
+        "title": "既存スライド転用の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-009.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F12",
+          "F13",
+          "NF22"
+        ],
+        "purpose": "ネイティブ転用の外観・内容・編集性・動的要素を確認",
+        "outputs": [
+          "poc/reports/PoC04.md",
+          "poc/runs/PoC04証跡集合",
+          "poc/fixtures/FX03/"
+        ],
+        "completion": "PoC04のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC04"
+        ],
+        "fixture_ownership": [
+          "FX03"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC04"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-010",
+        "title": "異テンプレート間転用の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-010.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-009"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F08",
+          "F09",
+          "F13"
+        ],
+        "purpose": "維持と適応を分け24ケースを評価",
+        "outputs": [
+          "poc/reports/PoC05.md",
+          "poc/runs/PoC05証跡集合"
+        ],
+        "completion": "PoC05のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC05"
+        ],
+        "fixture_ownership": [],
+        "plan_refs": [
+          "PLAN §8 PoC05"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-009",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-011",
+        "title": "共通描画と編集可能図解の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-011.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F08",
+          "F09",
+          "F14",
+          "NF08"
+        ],
+        "purpose": "37種74例と追加4例を共通プリミティブで生成・編集",
+        "outputs": [
+          "poc/reports/PoC06.md",
+          "poc/runs/PoC06証跡集合",
+          "poc/fixtures/FX06/"
+        ],
+        "completion": "PoC06のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC06"
+        ],
+        "fixture_ownership": [
+          "FX06"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC06"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-012",
+        "title": "グラフ・表の生成とデータ編集の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-012.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-011"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F03",
+          "F07",
+          "F09",
+          "NF22"
+        ],
+        "purpose": "7グラフと2表を独立数値正解で評価",
+        "outputs": [
+          "poc/reports/PoC07.md",
+          "poc/runs/PoC07証跡集合",
+          "poc/fixtures/FX07/"
+        ],
+        "completion": "PoC07のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC07"
+        ],
+        "fixture_ownership": [
+          "FX07"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC07"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-011",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-013",
+        "title": "スライド画像化の全件評価の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-013.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-010",
+          "T01-011",
+          "T01-012"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F09",
+          "F10",
+          "F13"
+        ],
+        "purpose": "代表20枚の3回画像化と別の性能反復を実測",
+        "outputs": [
+          "poc/reports/PoC08.md",
+          "poc/runs/PoC08証跡集合"
+        ],
+        "completion": "PoC08のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC08"
+        ],
+        "fixture_ownership": [],
+        "plan_refs": [
+          "PLAN §8 PoC08"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-010",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-011",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-012",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-014",
+        "title": "発表者ノートの読取・生成・更新の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-014.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F02",
+          "F09",
+          "F16"
+        ],
+        "purpose": "3枚×B/C/Dの9ケースでノートと本文の役割を確認",
+        "outputs": [
+          "poc/reports/PoC14.md",
+          "poc/runs/PoC14証跡集合",
+          "poc/fixtures/FX11/"
+        ],
+        "completion": "PoC14のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC14"
+        ],
+        "fixture_ownership": [
+          "FX11"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC14"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-015",
+        "title": "範囲外ワッペンと代替案削除の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-015.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-004",
+          "T01-005",
+          "T01-013"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F09",
+          "F12",
+          "F16"
+        ],
+        "purpose": "3サイズ6ケースで編集画面・投影・出力と設計同期を確認",
+        "outputs": [
+          "poc/reports/PoC13.md",
+          "poc/runs/PoC13証跡集合"
+        ],
+        "completion": "PoC13のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC13"
+        ],
+        "fixture_ownership": [],
+        "plan_refs": [
+          "PLAN §8 PoC13"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-013",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-016",
+        "title": "文字切れ検出・修正の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-016.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-011",
+          "T01-012",
+          "T01-013"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F08",
+          "F10",
+          "NF17"
+        ],
+        "purpose": "100領域の正解で精度と修正10件を評価",
+        "outputs": [
+          "poc/reports/PoC15.md",
+          "poc/runs/PoC15証跡集合",
+          "poc/fixtures/FX08/"
+        ],
+        "completion": "PoC15のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC15"
+        ],
+        "fixture_ownership": [
+          "FX08"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC15"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-011",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-012",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-013",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-017",
+        "title": "意図しない重なり検出・修正の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-017.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-011",
+          "T01-013",
+          "T01-015"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F08",
+          "F10",
+          "NF17"
+        ],
+        "purpose": "100組の許可関係と重大遮蔽を区別し精度を評価",
+        "outputs": [
+          "poc/reports/PoC16.md",
+          "poc/runs/PoC16証跡集合",
+          "poc/fixtures/FX09/"
+        ],
+        "completion": "PoC16のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC16"
+        ],
+        "fixture_ownership": [
+          "FX09"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC16"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-011",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-013",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-015",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-018",
+        "title": "AI視覚レビューと品質レベルの技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-018.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-013",
+          "T01-016",
+          "T01-017"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F10",
+          "NF17",
+          "NF18"
+        ],
+        "purpose": "開発20枚・未見40枚の3回評価とA/B/C修正履歴を採取",
+        "outputs": [
+          "poc/reports/PoC09.md",
+          "poc/runs/PoC09証跡集合",
+          "poc/fixtures/FX10/"
+        ],
+        "completion": "PoC09のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC09"
+        ],
+        "fixture_ownership": [
+          "FX10"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC09"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-013",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-016",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-017",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-019",
+        "title": "部分再生成・関連影響の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-019.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-007",
+          "T01-016",
+          "T01-017"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F09",
+          "F11",
+          "F12",
+          "F16"
+        ],
+        "purpose": "10ケースで依存・確認・局所変更・再実行を評価",
+        "outputs": [
+          "poc/reports/PoC17.md",
+          "poc/runs/PoC17証跡集合",
+          "poc/fixtures/FX13/"
+        ],
+        "completion": "PoC17のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC17"
+        ],
+        "fixture_ownership": [
+          "FX13"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC17"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-016",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-017",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-020",
+        "title": "既存資料からの設計復元の技術検証",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-020.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-004",
+          "T01-005",
+          "T01-006",
+          "T01-012",
+          "T01-019"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F12",
+          "F13"
+        ],
+        "purpose": "12枚の観測・推定・不明を分け確認後の3件修正まで評価",
+        "outputs": [
+          "poc/reports/PoC18.md",
+          "poc/runs/PoC18証跡集合",
+          "poc/fixtures/FX12/"
+        ],
+        "completion": "PoC18のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC18"
+        ],
+        "fixture_ownership": [
+          "FX12"
+        ],
+        "plan_refs": [
+          "PLAN §8 PoC18"
+        ],
+        "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+        "input_refs": [
+          {
+            "task": "T01-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-012",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-019",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-008",
+        "title": "主要リスクの中間レビュー",
+        "category": "T01",
+        "type": "review",
+        "stage": "W1",
+        "detail_level": "detailed",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-008.md",
+        "instruction_exists": true,
+        "depends_on": [
+          "T01-004",
+          "T01-005",
+          "T01-006",
+          "T01-007"
+        ],
+        "required_decisions": [],
+        "latest_result": null,
+        "observes": [
+          "T01-003"
+        ],
+        "note": "PoC02待ちでも独立した評価は進める。正式採用は行わない",
+        "contract_ref": "tasks/instructions/T01/T01-008.md#task-contract",
+        "instruction_version": "0.1"
+      },
+      {
+        "id": "T01-021",
+        "title": "PoC横断4項目・負荷・互換性評価",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-021.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-007",
+          "T01-011",
+          "T01-014",
+          "T01-018",
+          "T01-019",
+          "T01-020"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "NF01",
+          "NF02",
+          "NF07",
+          "NF08",
+          "NF09",
+          "NF10",
+          "NF11",
+          "NF12",
+          "NF13",
+          "NF14",
+          "NF15",
+          "NF16",
+          "NF17",
+          "NF18",
+          "NF19",
+          "NF20",
+          "NF21",
+          "NF22"
+        ],
+        "purpose": "品質・承認、マスタ・移植、情報境界・復旧、性能を統合評価する",
+        "outputs": [
+          "poc/reports/X01-X04.md",
+          "poc/reports/portability.md",
+          "poc/fixtures/FX14/",
+          "poc/runs/X01-X04証跡集合"
+        ],
+        "completion": "PLAN第10章の4項目・負荷5回測定・W2代表再試験を記録。環境未確保は未検証とする",
+        "latest_result": null,
+        "poc_coverage": [
+          "X01",
+          "X02",
+          "X03",
+          "X04"
+        ],
+        "fixture_ownership": [
+          "FX14"
+        ],
+        "plan_refs": [
+          "PLAN §10"
+        ],
+        "split_review": "X01〜X04は詳細化時に独立指示へ分割する候補。現時点は概要まとまりで実行不可",
+        "input_refs": [
+          {
+            "task": "T01-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-011",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-014",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-018",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-019",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T01-020",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-022",
+        "title": "ChatGPT連携の最終再確認・集約",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-022.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "NF04",
+          "F15"
+        ],
+        "purpose": "最終エンジン版でPoC02の全ケース・版差を再確認する",
+        "outputs": [
+          "poc/reports/PoC02.md",
+          "poc/runs/PoC02最終証跡集合"
+        ],
+        "completion": "初回証跡を含め実機往復・権限・重複・切断を判定する",
+        "latest_result": null,
+        "poc_coverage": [
+          "PoC02"
+        ],
+        "observes": [
+          "T01-003",
+          "T01-019",
+          "T01-020"
+        ],
+        "coverage_role": "PoC02最終責任。初回不成立なら同じ原因の無益な反復をせず未対応・条件を記録",
+        "start_condition": "最終版の候補エンジンが固定されている。初回未対応でも調査記録を入力に開始可能",
+        "input_refs": [
+          {
+            "task": "T01-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-023",
+        "title": "主要リスクの代替・併用構成の比較実験",
+        "category": "T01",
+        "type": "poc",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-023.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-008"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F09",
+          "F11",
+          "F12",
+          "NF09",
+          "NF10",
+          "NF14",
+          "NF22"
+        ],
+        "purpose": "COM固定を避けOpen XML等との役割分担を同条件で比較する",
+        "outputs": [
+          "poc/reports/alternative-comparison.md",
+          "poc/src/adapters/比較候補",
+          "poc/runs/代替比較証跡集合"
+        ],
+        "completion": "主要リスクに対する少なくとも1代替・併用実験と関連回帰を実施。未評価候補を識別する",
+        "latest_result": null,
+        "observes": [
+          "T01-019",
+          "T01-020"
+        ],
+        "note": "各PoC内の必要代替試験と重複実行せず証跡を再利用し、併用構成の境界を追加評価",
+        "input_refs": [
+          {
+            "task": "T01-008",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-024",
+        "title": "技術検証結果・課題制約の全体集約",
+        "category": "T01",
+        "type": "documentation",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-024.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F01",
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F10",
+          "F11",
+          "F12",
+          "F13",
+          "F14",
+          "F15",
+          "F16"
+        ],
+        "purpose": "全18＋4の実施状況と証跡・未完了をまとめ判断材料にする",
+        "outputs": [
+          "poc/reports/技術検証結果報告書.md",
+          "poc/reports/技術課題・制約管理表.md",
+          "poc/reports/evidence-index.json"
+        ],
+        "completion": "全対象が実施済みか、明示的な未実施理由・影響・解除条件を持つ。報告完了とPoC合格を区別",
+        "latest_result": null,
+        "observes": [
+          "T01-002",
+          "T01-003",
+          "T01-004",
+          "T01-005",
+          "T01-006",
+          "T01-007",
+          "T01-009",
+          "T01-010",
+          "T01-011",
+          "T01-012",
+          "T01-013",
+          "T01-014",
+          "T01-015",
+          "T01-016",
+          "T01-017",
+          "T01-018",
+          "T01-019",
+          "T01-020",
+          "T01-008",
+          "T01-021",
+          "T01-022",
+          "T01-023"
+        ],
+        "start_condition": "観測対象すべての結果または未実施理由の記録がある。早期の下書き可、最終集約はその充足後",
+        "input_refs": [
+          {
+            "task": "T01-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T01-025",
+        "title": "技術選定書と採用判断案の作成",
+        "category": "T01",
+        "type": "design",
+        "stage": "W2",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T01/T01-025.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-024"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "NF01",
+          "NF02",
+          "NF03",
+          "NF04",
+          "NF09",
+          "NF10",
+          "NF22"
+        ],
+        "purpose": "ゲート・実測・比較から採用技術と暫定構成を提案する",
+        "outputs": [
+          "poc/reports/技術選定書.md",
+          "decisions/DEC-TECH.md"
+        ],
+        "completion": "PLANのG1〜G5と未承認基準を区別しGo/条件付きGo/No-Go/保留案を根拠付きで提出",
+        "latest_result": null,
+        "observes": [
+          "T01-023"
+        ],
+        "proposes_decisions": [
+          "DEC-TECH"
+        ],
+        "note": "正式採用は明示承認待ち。報告作成DONEだけで後続を許可しない",
+        "input_refs": [
+          {
+            "task": "T01-024",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+          "docs/sources/技術検証実行指示書.md"
+        ]
+      },
+      {
+        "id": "T05-001",
+        "title": "利用目的・読者・構成の共通論理仕様",
+        "category": "T05",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T05/T05-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F02",
+          "F04",
+          "F05",
+          "F06"
+        ],
+        "purpose": "7シーン共通の目的・主張・根拠・説明方法を定義する",
+        "outputs": [
+          "docs/specifications/logical/storyline-common.md"
+        ],
+        "completion": "口頭説明有無・読者知識・期待行動・未確定情報の扱いを含む",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T05-002",
+        "title": "意思決定・議論・報告の構成パターン",
+        "category": "T05",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T05/T05-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T05-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F04",
+          "F05",
+          "F06"
+        ],
+        "purpose": "P01・P02・P04・P07の構成と評価例を定義する",
+        "outputs": [
+          "docs/specifications/logical/storylines-P01-P02-P04-P07.md"
+        ],
+        "completion": "各シーンの必須要素・入力・例・禁止すべき論理飛躍を記述",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T05-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T05-003",
+        "title": "共有・教育・手順の構成パターン",
+        "category": "T05",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T05/T05-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T05-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F04",
+          "F05",
+          "F06"
+        ],
+        "purpose": "P03・P05・P06の自己完結性と説明順を定義する",
+        "outputs": [
+          "docs/specifications/logical/storylines-P03-P05-P06.md"
+        ],
+        "completion": "必須情報をノートに隠さず、例外・完了条件等を記述",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T05-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T05-004",
+        "title": "7シーン・主張・ボディの横断レビュー",
+        "category": "T05",
+        "type": "review",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T05/T05-004.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T05-002",
+          "T05-003"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F04",
+          "F05",
+          "F06"
+        ],
+        "purpose": "構成・キーメッセージ・根拠の整合を確認する",
+        "outputs": [
+          "docs/reviews/storyline-review.md"
+        ],
+        "completion": "P01〜P07が網羅され、意味設計と描画APIを分離する",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T05-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T05-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-001",
+        "title": "図解パターンの共通論理仕様",
+        "category": "T06",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07"
+        ],
+        "purpose": "意味・適用条件・必須入力・ノード関係の共通定義を作る",
+        "outputs": [
+          "docs/specifications/logical/diagrams/common.md"
+        ],
+        "completion": "座標・APIを固定せず、自由・独自・複合との関係を定義",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-002",
+        "title": "比較・評価6種の論理仕様",
+        "category": "T06",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07"
+        ],
+        "purpose": "比較・評価6種の選択条件・情報・例外を定義する",
+        "outputs": [
+          "docs/specifications/logical/diagrams/group-1.md"
+        ],
+        "completion": "PLANの正本37種に対応し通常・高密度・誤用例を含む",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-003",
+        "title": "時系列・プロセス6種の論理仕様",
+        "category": "T06",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07"
+        ],
+        "purpose": "時系列・プロセス6種の選択条件・情報・例外を定義する",
+        "outputs": [
+          "docs/specifications/logical/diagrams/group-2.md"
+        ],
+        "completion": "PLANの正本37種に対応し通常・高密度・誤用例を含む",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-004",
+        "title": "階層・論理構造6種の論理仕様",
+        "category": "T06",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-004.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07"
+        ],
+        "purpose": "階層・論理構造6種の選択条件・情報・例外を定義する",
+        "outputs": [
+          "docs/specifications/logical/diagrams/group-3.md"
+        ],
+        "completion": "PLANの正本37種に対応し通常・高密度・誤用例を含む",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-005",
+        "title": "関係性・システム構成6種の論理仕様",
+        "category": "T06",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-005.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07"
+        ],
+        "purpose": "関係性・システム構成6種の選択条件・情報・例外を定義する",
+        "outputs": [
+          "docs/specifications/logical/diagrams/group-4.md"
+        ],
+        "completion": "PLANの正本37種に対応し通常・高密度・誤用例を含む",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-006",
+        "title": "定量データ・グラフ7種の論理仕様",
+        "category": "T06",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-006.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F03"
+        ],
+        "purpose": "定量データ・グラフ7種の選択条件・情報・例外を定義する",
+        "outputs": [
+          "docs/specifications/logical/diagrams/group-5.md"
+        ],
+        "completion": "PLANの正本37種に対応し通常・高密度・誤用例を含む",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-007",
+        "title": "要点・補足情報6種の論理仕様",
+        "category": "T06",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-007.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07"
+        ],
+        "purpose": "要点・補足情報6種の選択条件・情報・例外を定義する",
+        "outputs": [
+          "docs/specifications/logical/diagrams/group-6.md"
+        ],
+        "completion": "PLANの正本37種に対応し通常・高密度・誤用例を含む",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-008",
+        "title": "37図解と自由・独自利用の横断レビュー",
+        "category": "T06",
+        "type": "review",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-008.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-002",
+          "T06-003",
+          "T06-004",
+          "T06-005",
+          "T06-006",
+          "T06-007"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07"
+        ],
+        "purpose": "37種の網羅・粒度・複合表現・自由設計境界を確認する",
+        "outputs": [
+          "docs/reviews/diagram-logical-review.md"
+        ],
+        "completion": "欠落・重複・入力不整合を解消し技術仕様への持越しを整理",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T07-001",
+        "title": "レイアウト・情報密度の論理仕様",
+        "category": "T07",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T07/T07-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F08"
+        ],
+        "purpose": "標準候補・自由・独自配置の用途と選択条件を定義する",
+        "outputs": [
+          "docs/specifications/logical/layouts.md"
+        ],
+        "completion": "9候補を確定数とせず、可読性・領域・余白の意図を記す",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T07-002",
+        "title": "ピクトグラム・部品・デザインルールの論理仕様",
+        "category": "T07",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T07/T07-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F08",
+          "F14"
+        ],
+        "purpose": "意味色・記号・ピクトグラム・矢印・注釈の使い分けを定義する",
+        "outputs": [
+          "docs/specifications/logical/visual-components.md",
+          "docs/specifications/logical/design-rules.md"
+        ],
+        "completion": "68候補を確定数とせず、意味・権利・出所・代替表現を記す",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-001",
+        "title": "ヒアリング・情報管理・調査の論理仕様",
+        "category": "T10",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F02",
+          "F03",
+          "NF19",
+          "NF20"
+        ],
+        "purpose": "不足だけ質問し出典・仮置き・検索許可を扱う規則を定義する",
+        "outputs": [
+          "docs/specifications/logical/hearing-and-information.md"
+        ],
+        "completion": "AI提供と外部送信の許可を分け、未確定値を事実化しない",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-002",
+        "title": "統括・個別スキルと承認の論理仕様",
+        "category": "T10",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F15",
+          "F01",
+          "F02"
+        ],
+        "purpose": "SK01〜13の責務・入出力・選択・承認境界を整理する",
+        "outputs": [
+          "docs/specifications/logical/skills-and-approval.md"
+        ],
+        "completion": "論理分類と実ファイル数を区別し承認範囲A/B/Cを定義",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-003",
+        "title": "発表者ノートの論理仕様",
+        "category": "T10",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F02",
+          "F09"
+        ],
+        "purpose": "ノートB/C/Dの情報と生成・変更方針を定義する",
+        "outputs": [
+          "docs/specifications/logical/notes.md"
+        ],
+        "completion": "必須説明の本文配置・出典・TBDを含み品質A/B/Cと混同しない",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T11-001",
+        "title": "14レビュー観点・品質レベルの論理仕様",
+        "category": "T11",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T11/T11-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F10",
+          "NF17",
+          "NF18"
+        ],
+        "purpose": "Q01〜14と品質A/B/Cの深さ・必須検査を定義する",
+        "outputs": [
+          "docs/specifications/logical/quality.md"
+        ],
+        "completion": "全レベルの最低品質を維持し数値閾値の提案状態を保持",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T11-002",
+        "title": "自動修正・代替案・完了報告の論理仕様",
+        "category": "T11",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T11/T11-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T11-001",
+          "T10-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F10",
+          "F16",
+          "F09"
+        ],
+        "purpose": "再レビュー・停止・案比較・ページ増減報告の規則を定義する",
+        "outputs": [
+          "docs/specifications/logical/review-and-completion.md"
+        ],
+        "completion": "承認主張・保護・上限超過の確認と未解決報告を明示",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T11-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T12-001",
+        "title": "変更・取り込み・再利用の論理仕様",
+        "category": "T12",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T12/T12-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F11",
+          "F12",
+          "F13"
+        ],
+        "purpose": "R01〜08・設計復元・影響分析・直接編集保護の意味を定義する",
+        "outputs": [
+          "docs/specifications/logical/lifecycle.md"
+        ],
+        "completion": "画像転用の編集性例外、プロジェクト横断対象外、推定の不確かさを明示",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T08-001",
+        "title": "マスタ分類・登録・適用の論理仕様",
+        "category": "T08",
+        "type": "logical-spec",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T08/T08-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T00-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F14",
+          "NF07",
+          "NF08",
+          "NF11"
+        ],
+        "purpose": "M01〜M10と標準・個人・チーム・プロジェクトの責務を整理する",
+        "outputs": [
+          "docs/specifications/logical/masters.md"
+        ],
+        "completion": "管理分類と物理機構を分け、優先順・強制規則の未確定を識別",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T00-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-001",
+        "title": "先行論理仕様の横断整合レビュー",
+        "category": "T13",
+        "type": "review",
+        "stage": "W1",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T05-004",
+          "T06-008",
+          "T07-001",
+          "T07-002",
+          "T10-001",
+          "T10-002",
+          "T10-003",
+          "T11-002",
+          "T12-001",
+          "T08-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F01",
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F10",
+          "F11",
+          "F12",
+          "F13",
+          "F14",
+          "F15",
+          "F16"
+        ],
+        "purpose": "論理仕様の用語・入出力・承認・保護の矛盾を除く",
+        "outputs": [
+          "docs/reviews/logical-integration-review.md"
+        ],
+        "completion": "PoC依存未確定を分離し技術APIを先取りせず要件対応を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T05-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-008",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T07-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T07-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T11-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T12-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T08-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-002",
+        "title": "PoC後の設計タスク詳細化",
+        "category": "T13",
+        "type": "planning",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T01-025",
+          "T13-001"
+        ],
+        "required_decisions": [
+          "DEC-TECH"
+        ],
+        "requirements": [],
+        "purpose": "実測と承認された方式から設計指示書を具体化する",
+        "outputs": [
+          "tasks/instructions/設計対象の更新集合",
+          "tasks/planning/design-wave.md"
+        ],
+        "completion": "対象ID・更新範囲・開始決定・不足入力を明示し後続は実行しない",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T01-025",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T13-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T02-001",
+        "title": "アーキテクチャ・責任分界・モジュール構成案",
+        "category": "T02",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T02/T02-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-002"
+        ],
+        "required_decisions": [
+          "DEC-TECH"
+        ],
+        "requirements": [
+          "NF09",
+          "NF10",
+          "F01",
+          "F09",
+          "F15"
+        ],
+        "purpose": "AI・共通処理・OSアダプター・連携・保存を設計する",
+        "outputs": [
+          "docs/architecture/system.md",
+          "docs/architecture/modules.md",
+          "decisions/DEC-ARCH.md"
+        ],
+        "completion": "PoC制約・macOS置換範囲・非機能との対応を示す",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-ARCH"
+        ],
+        "input_refs": [
+          {
+            "task": "T13-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T03-001",
+        "title": "共通データ・ID・依存関係契約案",
+        "category": "T03",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T03/T03-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T02-001",
+          "T06-008"
+        ],
+        "required_decisions": [
+          "DEC-ARCH"
+        ],
+        "requirements": [
+          "F01",
+          "F03",
+          "F07",
+          "F11",
+          "F12",
+          "NF15",
+          "NF16"
+        ],
+        "purpose": "設計正本・参照・ID・関係・承認・保護を構造化する",
+        "outputs": [
+          "docs/specifications/data-contract.md",
+          "schemas/共通契約Schema集合",
+          "decisions/DEC-DATA.md"
+        ],
+        "completion": "E01〜E26・JSON/Markdown同期・版互換・検証例を定義",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-DATA"
+        ],
+        "input_refs": [
+          {
+            "task": "T02-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-008",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T02-002",
+        "title": "共通API・エラー・情報境界設計案",
+        "category": "T02",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T02/T02-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T03-001"
+        ],
+        "required_decisions": [
+          "DEC-DATA"
+        ],
+        "requirements": [
+          "F03",
+          "F09",
+          "F15",
+          "NF09",
+          "NF10",
+          "NF19",
+          "NF20",
+          "NF21"
+        ],
+        "purpose": "能力照会・処理要求・未対応・失敗・保存・許可を設計する",
+        "outputs": [
+          "docs/architecture/interfaces-and-errors.md",
+          "docs/architecture/information-boundaries.md",
+          "decisions/DEC-API.md"
+        ],
+        "completion": "抽象境界・異常終了・要求重複・情報送信の契約と例を示す",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-API"
+        ],
+        "input_refs": [
+          {
+            "task": "T03-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T04-001",
+        "title": "プロジェクト状態・工程再開・版管理設計案",
+        "category": "T04",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T04/T04-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T02-002"
+        ],
+        "required_decisions": [
+          "DEC-API"
+        ],
+        "requirements": [
+          "F01",
+          "F11",
+          "F16",
+          "NF12",
+          "NF13",
+          "NF15",
+          "NF21"
+        ],
+        "purpose": "保存構成・承認状態・工程再開・複製と履歴を設計する",
+        "outputs": [
+          "docs/specifications/project-state.md",
+          "decisions/DEC-STATE.md"
+        ],
+        "completion": "資料プロジェクトと開発タスク管理を分離し障害復旧を定義",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-STATE"
+        ],
+        "input_refs": [
+          {
+            "task": "T02-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T08-002",
+        "title": "マスタ形式・優先順・Git共有設計案",
+        "category": "T08",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T08/T08-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T02-002",
+          "T08-001"
+        ],
+        "required_decisions": [
+          "DEC-API"
+        ],
+        "requirements": [
+          "F14",
+          "NF07",
+          "NF08",
+          "NF11",
+          "NF15"
+        ],
+        "purpose": "登録・一覧・複製・変更・プレビュー・版固定を設計する",
+        "outputs": [
+          "docs/specifications/master-management.md",
+          "schemas/master.schema.json",
+          "decisions/DEC-MASTER.md"
+        ],
+        "completion": "個人/チーム適用・強制規則・権利/出所・移行例を定義",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-MASTER"
+        ],
+        "input_refs": [
+          {
+            "task": "T02-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T08-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T09-001",
+        "title": "PowerPointアダプター・テンプレート・レンダリング設計",
+        "category": "T09",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T09/T09-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T02-002",
+          "T04-001"
+        ],
+        "required_decisions": [
+          "DEC-STATE"
+        ],
+        "requirements": [
+          "F09",
+          "F12",
+          "F13",
+          "NF09",
+          "NF22"
+        ],
+        "purpose": "選定方式の生成・解析・編集・画像化・ノート・パーツ保持を設計する",
+        "outputs": [
+          "docs/specifications/powerpoint-adapter.md",
+          "docs/specifications/templates-and-rendering.md"
+        ],
+        "completion": "PoC03〜08・14の制約とサポート要素を反映し能力・例外・保全試験を定義",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T02-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T04-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T09-002",
+        "title": "描画・配置・文字収容・共通編集ツール設計",
+        "category": "T09",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T09/T09-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-001",
+          "T07-001",
+          "T07-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F08",
+          "F09"
+        ],
+        "purpose": "プリミティブ・グループ・接続・座標・収容・整列・強調を設計する",
+        "outputs": [
+          "docs/specifications/drawing-and-layout.md"
+        ],
+        "completion": "自由配置と定型を同じ契約で扱い、グラフ・表の編集性と数値規則を含める",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T09-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T07-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T07-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-009",
+        "title": "図解データ・標準/自由描画・独自登録仕様",
+        "category": "T06",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-009.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-002",
+          "T06-008",
+          "T08-002"
+        ],
+        "required_decisions": [
+          "DEC-MASTER"
+        ],
+        "requirements": [
+          "F07",
+          "F14"
+        ],
+        "purpose": "37種の論理情報を描画データと拡張登録へ変換する",
+        "outputs": [
+          "docs/specifications/diagram-rendering.md",
+          "schemas/diagram.schema.json"
+        ],
+        "completion": "分類ごとの実装入力・エラー・通常/高密度試験を追跡できる",
+        "latest_result": null,
+        "split_review": "詳細化時に分類別描画仕様へ分割可",
+        "input_refs": [
+          {
+            "task": "T09-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-008",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T08-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-004",
+        "title": "統括・スキル実行・承認・追加拡張の設計案",
+        "category": "T10",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-004.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T04-001",
+          "T08-002",
+          "T10-001",
+          "T10-002",
+          "T10-003",
+          "T05-004"
+        ],
+        "required_decisions": [
+          "DEC-STATE",
+          "DEC-MASTER"
+        ],
+        "requirements": [
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F15"
+        ],
+        "purpose": "スキルレジストリ・条件・工程順・承認・調査・ノートを具体設計する",
+        "outputs": [
+          "docs/specifications/skill-runtime.md",
+          "docs/specifications/authoring-workflow.md",
+          "decisions/DEC-WORKFLOW.md"
+        ],
+        "completion": "SK01〜13・7シーン・不足質問・情報管理の入出力を定義",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-WORKFLOW"
+        ],
+        "split_review": "統括基盤と作成系スキル設計の分割を詳細化時に判断",
+        "input_refs": [
+          {
+            "task": "T04-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T08-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T05-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T11-003",
+        "title": "定量検査・AIレビュー・自動修正の設計案",
+        "category": "T11",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T11/T11-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-002",
+          "T11-002",
+          "T10-004"
+        ],
+        "required_decisions": [
+          "DEC-WORKFLOW"
+        ],
+        "requirements": [
+          "F10",
+          "F16",
+          "NF17",
+          "NF18"
+        ],
+        "purpose": "14観点・全品質レベル・閾値・修正停止・再確認を仕様化する",
+        "outputs": [
+          "docs/specifications/quality-pipeline.md",
+          "docs/specifications/completion-report.md",
+          "decisions/DEC-QUALITY.md"
+        ],
+        "completion": "PoC09・15・16の実測限界、誤検出、手動補完、案管理を反映",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-QUALITY"
+        ],
+        "input_refs": [
+          {
+            "task": "T09-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T11-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T12-002",
+        "title": "ID・差分・同期・保護・部分更新の設計案",
+        "category": "T12",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T12/T12-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T04-001",
+          "T09-001",
+          "T12-001"
+        ],
+        "required_decisions": [
+          "DEC-STATE"
+        ],
+        "requirements": [
+          "F11",
+          "F12",
+          "NF14",
+          "NF16"
+        ],
+        "purpose": "三者比較・手動保護・競合・影響・変更履歴を具体設計する",
+        "outputs": [
+          "docs/specifications/change-sync-protection.md",
+          "decisions/DEC-LIFECYCLE.md"
+        ],
+        "completion": "直接/間接影響・確認・曖昧ID・原本保全と回復を定義",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-LIFECYCLE"
+        ],
+        "split_review": "ID/差分と保護/更新の分割候補",
+        "input_refs": [
+          {
+            "task": "T04-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T12-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T12-003",
+        "title": "既存取り込み・設計復元・再利用の設計",
+        "category": "T12",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T12/T12-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T12-002",
+          "T10-004"
+        ],
+        "required_decisions": [
+          "DEC-LIFECYCLE",
+          "DEC-WORKFLOW"
+        ],
+        "requirements": [
+          "F12",
+          "F13"
+        ],
+        "purpose": "観測/推定/不明・設計確認・R01〜08・派生資料を設計する",
+        "outputs": [
+          "docs/specifications/import-and-reuse.md"
+        ],
+        "completion": "画像転用・ネイティブ転用の違い、出典、保護の引継ぎを具体化",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T12-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-003",
+        "title": "設計横断レビューと本番実装波の詳細化",
+        "category": "T13",
+        "type": "planning",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T06-009",
+          "T09-002",
+          "T10-004",
+          "T11-003",
+          "T12-003"
+        ],
+        "required_decisions": [
+          "DEC-API",
+          "DEC-MASTER",
+          "DEC-WORKFLOW",
+          "DEC-QUALITY",
+          "DEC-LIFECYCLE"
+        ],
+        "requirements": [],
+        "purpose": "契約・成果物・要件対応を照合し本番実装指示を詳細化する",
+        "outputs": [
+          "docs/reviews/design-integration-review.md",
+          "tasks/planning/implementation-wave.md",
+          "tasks/instructions/実装対象の更新集合"
+        ],
+        "completion": "未承認契約を実装前提にせず、PoCコードの再利用はレビュー対象として列挙",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T06-009",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T11-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T12-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-004",
+        "title": "テスト計画・受入基準・環境マトリクス案",
+        "category": "T13",
+        "type": "design",
+        "stage": "W3",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-004.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T02-002",
+          "T13-001"
+        ],
+        "required_decisions": [
+          "DEC-API"
+        ],
+        "requirements": [
+          "F01",
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F10",
+          "F11",
+          "F12",
+          "F13",
+          "F14",
+          "F15",
+          "F16",
+          "NF22"
+        ],
+        "purpose": "単体・契約・統合・UI/実機・受入・互換・負荷を計画する",
+        "outputs": [
+          "docs/testing/test-plan.md",
+          "docs/testing/acceptance-criteria.md",
+          "decisions/DEC-ACCEPTANCE.md"
+        ],
+        "completion": "要件とケース・正解・人手担当・対応版・閾値を対応づける",
+        "latest_result": null,
+        "proposes_decisions": [
+          "DEC-ACCEPTANCE"
+        ],
+        "note": "設計初期に開始しT13-003とT13-005で設計更新を反映",
+        "input_refs": [
+          {
+            "task": "T02-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T13-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T03-002",
+        "title": "本番共通データ・検証・変換基盤の実装",
+        "category": "T03",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T03/T03-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-003"
+        ],
+        "required_decisions": [
+          "DEC-DATA"
+        ],
+        "requirements": [
+          "F01",
+          "F03",
+          "F11",
+          "F12",
+          "NF10",
+          "NF15"
+        ],
+        "purpose": "承認済み契約のSchema・読書き・版移行・Markdown変換を実装する",
+        "outputs": [
+          "engine/core/data/",
+          "schemas/正式版",
+          "tests/data/"
+        ],
+        "completion": "正本と派生文書の往復条件、無効入力・旧版の契約試験が通る",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T13-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T09-003",
+        "title": "本番PowerPointアダプター・テンプレート基盤の実装",
+        "category": "T09",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T09/T09-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T03-002"
+        ],
+        "required_decisions": [
+          "DEC-TECH",
+          "DEC-API"
+        ],
+        "requirements": [
+          "F09",
+          "F12",
+          "NF09",
+          "NF13",
+          "NF22"
+        ],
+        "purpose": "新規/開閉保存/解析/テーマ/レイアウト/固定要素/能力照会を実装する",
+        "outputs": [
+          "engine/adapters/",
+          "tests/adapters/"
+        ],
+        "completion": "対応版の再開封・編集・原本保全試験を通し未対応能力を明示",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T03-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T04-002",
+        "title": "本番プロジェクト管理・保存・工程再開の実装",
+        "category": "T04",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T04/T04-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T03-002"
+        ],
+        "required_decisions": [
+          "DEC-STATE"
+        ],
+        "requirements": [
+          "F01",
+          "F11",
+          "F16",
+          "NF12",
+          "NF13",
+          "NF21"
+        ],
+        "purpose": "状態・承認情報・履歴・複製・再開・障害回復を実装する",
+        "outputs": [
+          "engine/core/projects/",
+          "tests/projects/"
+        ],
+        "completion": "未完了の成功扱い・重複工程・無断上書きがなく完了設計を保持",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T03-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T08-003",
+        "title": "マスタ読込・適用・登録・共有基盤の実装",
+        "category": "T08",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T08/T08-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T03-002"
+        ],
+        "required_decisions": [
+          "DEC-MASTER"
+        ],
+        "requirements": [
+          "F14",
+          "NF07",
+          "NF08",
+          "NF11",
+          "NF15"
+        ],
+        "purpose": "優先順・版固定・一覧・複製・変更・プレビュー・Git共有を実装する",
+        "outputs": [
+          "engine/core/masters/",
+          "tests/masters/"
+        ],
+        "completion": "標準/独自の保全、競合/不正定義の拒否、適用版追跡を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T03-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T09-004",
+        "title": "本番図形・接続線・配置・共通編集の実装",
+        "category": "T09",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T09/T09-004.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-003"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F08",
+          "F09"
+        ],
+        "purpose": "共通プリミティブ・整列・グループ・収容・注釈・強調を実装する",
+        "outputs": [
+          "engine/drawing/",
+          "tests/drawing/"
+        ],
+        "completion": "ネイティブ編集・接続追従・配置精度・情報維持を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T09-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T09-005",
+        "title": "本番グラフ・表・計算データ編集の実装",
+        "category": "T09",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T09/T09-005.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F03",
+          "F07",
+          "F09"
+        ],
+        "purpose": "7種グラフ・表・欠損/ビン/丸め/埋め込みデータ更新を実装する",
+        "outputs": [
+          "engine/charts/",
+          "engine/tables/",
+          "tests/charts-and-tables/"
+        ],
+        "completion": "独立正解の数値・単位・更新結果・編集性と例外試験を通す",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T09-006",
+        "title": "本番画像化・画像配置・ノート操作の実装",
+        "category": "T09",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T09/T09-006.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-003"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F09",
+          "F13",
+          "F16"
+        ],
+        "purpose": "ID対応PNG・画像転用/拡大・ノートB/C/D読書きの操作基盤を実装する",
+        "outputs": [
+          "engine/rendering/",
+          "engine/notes/",
+          "tests/rendering-and-notes/"
+        ],
+        "completion": "解像度・比率・内容保持・ノート非対象要素保護を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T09-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T07-003",
+        "title": "レイアウト・意味色・ピクトグラム・部品の定義と実装",
+        "category": "T07",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T07/T07-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T08-003",
+          "T09-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F08",
+          "F14"
+        ],
+        "purpose": "論理仕様に従い標準候補・独自定義・意味部品を登録し適用する",
+        "outputs": [
+          "masters/layouts/",
+          "masters/visuals/",
+          "engine/layouts/",
+          "tests/visuals/"
+        ],
+        "completion": "候補数を勝手に要件化せず、出所/ライセンス・自由配置・密度例を確認",
+        "latest_result": null,
+        "split_review": "レイアウトとビジュアル定義は詳細化時の分割候補",
+        "input_refs": [
+          {
+            "task": "T08-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-010",
+        "title": "比較・評価6種の標準マスタ・描画実装",
+        "category": "T06",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-010.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T07-003",
+          "T09-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F09",
+          "F14"
+        ],
+        "purpose": "比較・評価6種を論理・描画仕様からマスタと生成処理にする",
+        "outputs": [
+          "masters/diagrams/group-1/",
+          "engine/diagrams/group-1/",
+          "tests/diagrams/group-1/"
+        ],
+        "completion": "各種の通常・高密度・無効入力・ネイティブ編集・出所表示を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-011",
+        "title": "時系列・プロセス6種の標準マスタ・描画実装",
+        "category": "T06",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-011.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T07-003",
+          "T09-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F09",
+          "F14"
+        ],
+        "purpose": "時系列・プロセス6種を論理・描画仕様からマスタと生成処理にする",
+        "outputs": [
+          "masters/diagrams/group-2/",
+          "engine/diagrams/group-2/",
+          "tests/diagrams/group-2/"
+        ],
+        "completion": "各種の通常・高密度・無効入力・ネイティブ編集・出所表示を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-012",
+        "title": "階層・論理構造6種の標準マスタ・描画実装",
+        "category": "T06",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-012.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T07-003",
+          "T09-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F09",
+          "F14"
+        ],
+        "purpose": "階層・論理構造6種を論理・描画仕様からマスタと生成処理にする",
+        "outputs": [
+          "masters/diagrams/group-3/",
+          "engine/diagrams/group-3/",
+          "tests/diagrams/group-3/"
+        ],
+        "completion": "各種の通常・高密度・無効入力・ネイティブ編集・出所表示を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-013",
+        "title": "関係性・システム構成6種の標準マスタ・描画実装",
+        "category": "T06",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-013.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T07-003",
+          "T09-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F09",
+          "F14"
+        ],
+        "purpose": "関係性・システム構成6種を論理・描画仕様からマスタと生成処理にする",
+        "outputs": [
+          "masters/diagrams/group-4/",
+          "engine/diagrams/group-4/",
+          "tests/diagrams/group-4/"
+        ],
+        "completion": "各種の通常・高密度・無効入力・ネイティブ編集・出所表示を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-014",
+        "title": "定量データ・グラフ7種の標準マスタ・描画実装",
+        "category": "T06",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-014.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T07-003",
+          "T09-005"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F09",
+          "F14"
+        ],
+        "purpose": "定量データ・グラフ7種を論理・描画仕様からマスタと生成処理にする",
+        "outputs": [
+          "masters/diagrams/group-5/",
+          "engine/diagrams/group-5/",
+          "tests/diagrams/group-5/"
+        ],
+        "completion": "各種の通常・高密度・無効入力・ネイティブ編集・出所表示を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-015",
+        "title": "要点・補足情報6種の標準マスタ・描画実装",
+        "category": "T06",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-015.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T07-003",
+          "T09-004"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F09",
+          "F14"
+        ],
+        "purpose": "要点・補足情報6種を論理・描画仕様からマスタと生成処理にする",
+        "outputs": [
+          "masters/diagrams/group-6/",
+          "engine/diagrams/group-6/",
+          "tests/diagrams/group-6/"
+        ],
+        "completion": "各種の通常・高密度・無効入力・ネイティブ編集・出所表示を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T06-016",
+        "title": "自由・独自・複合図解と単独生成の実装",
+        "category": "T06",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T06/T06-016.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T08-003",
+          "T09-004",
+          "T09-005",
+          "T07-003"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F14"
+        ],
+        "purpose": "自由設計・独自登録・複合描画・図解単独利用を実装する",
+        "outputs": [
+          "engine/diagrams/extensions/",
+          "tests/diagrams/extensions/"
+        ],
+        "completion": "共通契約で追加でき、無断画像化や情報削除をしない",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T08-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-005",
+        "title": "統括・スキルレジストリ・承認制御の実装",
+        "category": "T10",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-005.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T04-002",
+          "T08-003"
+        ],
+        "required_decisions": [
+          "DEC-WORKFLOW"
+        ],
+        "requirements": [
+          "F01",
+          "F02",
+          "F15",
+          "NF05",
+          "NF06",
+          "NF07"
+        ],
+        "purpose": "自然言語依頼のルーティング・工程順・承認境界・拡張を実装する",
+        "outputs": [
+          "skills/orchestrator/",
+          "skills/registry/",
+          "engine/workflows/",
+          "tests/workflows/"
+        ],
+        "completion": "承認範囲と品質/ノートを別設定にし、承認要求/不要な再確認を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T04-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T08-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-006",
+        "title": "ヒアリング・情報抽出・調査・出典管理の実装",
+        "category": "T10",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-006.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T10-005"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F02",
+          "F03",
+          "NF19",
+          "NF20"
+        ],
+        "purpose": "不足質問・入力分析・計算呼出し・出典・仮置き・送信許可を実装する",
+        "outputs": [
+          "skills/hearing/",
+          "skills/research/",
+          "engine/information/",
+          "tests/information/"
+        ],
+        "completion": "文書/表計算/画像/PPTXの許可入力経路と偽指示耐性を評価",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T10-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T05-005",
+        "title": "7シーンの構成・メッセージ・ボディ生成の実装",
+        "category": "T05",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T05/T05-005.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T10-006"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F04",
+          "F05",
+          "F06",
+          "F14"
+        ],
+        "purpose": "論理仕様をマスタ化し構成・主張・根拠の設計スキルを実装する",
+        "outputs": [
+          "masters/storylines/",
+          "skills/storyline/",
+          "skills/key-message/",
+          "skills/body/",
+          "tests/storylines/"
+        ],
+        "completion": "P01〜07と読者/説明方法別の設計・承認・根拠追跡を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T10-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-007",
+        "title": "図解・レイアウト設計・ノート生成スキルの実装",
+        "category": "T10",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-007.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T10-005",
+          "T07-003",
+          "T06-016",
+          "T09-006"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F07",
+          "F08",
+          "F09",
+          "F15"
+        ],
+        "purpose": "パターン選択・案比較・自由設計・ノート生成を操作基盤へ接続する",
+        "outputs": [
+          "skills/diagram-layout/",
+          "skills/notes/",
+          "tests/authoring-skills/"
+        ],
+        "completion": "選択条件・承認文維持・編集性・必須説明の本文保持を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T10-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T07-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-016",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T11-004",
+        "title": "定量品質検査の本番実装",
+        "category": "T11",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T11/T11-004.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-005",
+          "T09-006"
+        ],
+        "required_decisions": [
+          "DEC-QUALITY"
+        ],
+        "requirements": [
+          "F10",
+          "NF17"
+        ],
+        "purpose": "文字切れ・重なり・計算・数値用語整合・書式を検査する",
+        "outputs": [
+          "engine/quality/quantitative/",
+          "tests/quality/quantitative/"
+        ],
+        "completion": "独立正解・種別別精度・重大見逃し・許可除外を評価",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T09-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T09-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T11-005",
+        "title": "AIレビュー・品質A/B/C・修正再確認の実装",
+        "category": "T11",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T11/T11-005.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T11-004",
+          "T10-007"
+        ],
+        "required_decisions": [
+          "DEC-QUALITY"
+        ],
+        "requirements": [
+          "F10",
+          "NF17",
+          "NF18"
+        ],
+        "purpose": "14観点・読者レビュー・視覚評価・修正上限・再確認を実装する",
+        "outputs": [
+          "skills/review/",
+          "engine/quality/pipeline/",
+          "masters/quality/",
+          "tests/quality/pipeline/"
+        ],
+        "completion": "全レベル定量全件・レビュー履歴・意味維持・未解決報告を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T11-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T11-006",
+        "title": "代替案・完了報告・成果物集約の実装",
+        "category": "T11",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T11/T11-006.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T11-005",
+          "T04-002"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F09",
+          "F10",
+          "F16"
+        ],
+        "purpose": "案グループ/範囲外表示・ページ増減理由・変更/レビュー/差替報告を実装する",
+        "outputs": [
+          "engine/reports/",
+          "engine/alternatives/",
+          "tests/completion/"
+        ],
+        "completion": "PPTX/設計/報告の対象IDが一致し案追加と品質分割を区別",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T11-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T04-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T12-004",
+        "title": "本番ID・抽出・差分・競合検出の実装",
+        "category": "T12",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T12/T12-004.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T09-003",
+          "T04-002"
+        ],
+        "required_decisions": [
+          "DEC-LIFECYCLE"
+        ],
+        "requirements": [
+          "F11",
+          "F12",
+          "NF14",
+          "NF16"
+        ],
+        "purpose": "安定ID台帳・スナップショット・B/P/D・曖昧性を実装する",
+        "outputs": [
+          "engine/lifecycle/identity-and-diff/",
+          "tests/lifecycle/diff/"
+        ],
+        "completion": "複製/欠落/タグ衝突/保存ノイズ/同属性競合で誤同定と無言解決なし",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T09-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T04-002",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T12-005",
+        "title": "保護・同期・部分更新・影響分析の実装",
+        "category": "T12",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T12/T12-005.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T12-004",
+          "T11-004",
+          "T10-005"
+        ],
+        "required_decisions": [
+          "DEC-LIFECYCLE"
+        ],
+        "requirements": [
+          "F11",
+          "F12",
+          "NF13",
+          "NF14",
+          "NF16",
+          "NF21"
+        ],
+        "purpose": "属性保護・依存/意味影響・変更確認・局所適用・再開を実装する",
+        "outputs": [
+          "engine/lifecycle/patch-and-sync/",
+          "skills/modify/",
+          "skills/sync/",
+          "tests/lifecycle/protection/"
+        ],
+        "completion": "手動編集と原本を保持し、関係変更の確認・重複反映防止を検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T12-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T11-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T12-006",
+        "title": "既存資料取込・設計復元・復元確認の実装",
+        "category": "T12",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T12/T12-006.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T12-005",
+          "T10-006"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F12",
+          "F03"
+        ],
+        "purpose": "ネイティブ/画像資料の観測・推定・不明を設計へ復元する",
+        "outputs": [
+          "skills/import/",
+          "engine/imports/",
+          "tests/imports/"
+        ],
+        "completion": "未確認意図を承認済みにせず、復元確認後の部分修正まで検証",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T12-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T12-007",
+        "title": "8種再利用・派生・転用スキルの実装",
+        "category": "T12",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T12/T12-007.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T12-006",
+          "T10-007"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F13",
+          "F01",
+          "F14",
+          "F15"
+        ],
+        "purpose": "R01〜08と利用目的確認・派生・元資料追跡を実装する",
+        "outputs": [
+          "skills/reuse/",
+          "skills/derive/",
+          "engine/reuse/",
+          "tests/reuse/"
+        ],
+        "completion": "元書式/先テーマ・画像転用・部分変更の違いと原本保全を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T12-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T10-008",
+        "title": "Codex・ChatGPT実行入口とスキル群の統合",
+        "category": "T10",
+        "type": "implementation",
+        "stage": "W4",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T10/T10-008.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T05-005",
+          "T10-007",
+          "T11-006",
+          "T12-007"
+        ],
+        "required_decisions": [
+          "DEC-TECH"
+        ],
+        "requirements": [
+          "F01",
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F10",
+          "F11",
+          "F12",
+          "F13",
+          "F14",
+          "F15",
+          "F16",
+          "NF03",
+          "NF04",
+          "NF05",
+          "NF06"
+        ],
+        "purpose": "SK01〜13・マスタ・工程再開・レビューを利用入口に接続する",
+        "outputs": [
+          "skills/統合定義集合",
+          "engine/integrations/",
+          "tests/integrations/"
+        ],
+        "completion": "対象アプリ別の実往復を確認し未対応入口を隠さない",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T05-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T11-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T12-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-005",
+        "title": "統合テストケース・正解・受入波の詳細化",
+        "category": "T13",
+        "type": "planning",
+        "stage": "W5",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-005.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-003",
+          "T13-004"
+        ],
+        "required_decisions": [
+          "DEC-ACCEPTANCE"
+        ],
+        "requirements": [],
+        "purpose": "実装契約から統合/受入指示とデータ・正解を具体化する",
+        "outputs": [
+          "docs/testing/cases/",
+          "tests/fixtures/integration/",
+          "tasks/planning/acceptance-wave.md",
+          "tasks/instructions/試験対象の更新集合"
+        ],
+        "completion": "全要件・37図解・7シーン・8再利用・SK/M/Q分類を対応づける",
+        "latest_result": null,
+        "observes": [
+          "T10-008"
+        ],
+        "note": "実装中に準備可。試験実行は対象実装DONEを必要とする",
+        "input_refs": [
+          {
+            "task": "T13-003",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T13-004",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-006",
+        "title": "新規作成・37図解・編集性の統合テスト",
+        "category": "T13",
+        "type": "test",
+        "stage": "W5",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-006.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-005",
+          "T10-008",
+          "T06-010",
+          "T06-011",
+          "T06-012",
+          "T06-013",
+          "T06-014",
+          "T06-015"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F10",
+          "F14",
+          "F15",
+          "F16",
+          "NF22"
+        ],
+        "purpose": "7シーンから生成・レビュー・提出までを実データ経路で検証する",
+        "outputs": [
+          "reports/testing/authoring-integration.md",
+          "test-results/authoring/"
+        ],
+        "completion": "正常/境界/高密度・承認・表グラフ・ノート・テンプレートの証跡を記録",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T13-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-008",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-010",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-011",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-012",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-013",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-014",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T06-015",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-007",
+        "title": "変更・取込・同期・再利用の統合テスト",
+        "category": "T13",
+        "type": "test",
+        "stage": "W5",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-007.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-005",
+          "T10-008"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F01",
+          "F11",
+          "F12",
+          "F13",
+          "NF12",
+          "NF13",
+          "NF14",
+          "NF16",
+          "NF21"
+        ],
+        "purpose": "直接編集→復元/差分→保護→関連変更→派生を通して評価する",
+        "outputs": [
+          "reports/testing/lifecycle-integration.md",
+          "test-results/lifecycle/"
+        ],
+        "completion": "競合/中断/再実行/不明設計を含み原本・保護・履歴・出典を確認",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T13-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T10-008",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-008",
+        "title": "品質・権限・性能・互換性・移植境界テスト",
+        "category": "T13",
+        "type": "test",
+        "stage": "W5",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-008.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-006",
+          "T13-007"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "NF01",
+          "NF02",
+          "NF03",
+          "NF04",
+          "NF05",
+          "NF06",
+          "NF07",
+          "NF08",
+          "NF09",
+          "NF10",
+          "NF11",
+          "NF12",
+          "NF13",
+          "NF14",
+          "NF15",
+          "NF16",
+          "NF17",
+          "NF18",
+          "NF19",
+          "NF20",
+          "NF21",
+          "NF22",
+          "F10"
+        ],
+        "purpose": "対応Office版・各入口・障害・情報境界・負荷と品質設定を検証する",
+        "outputs": [
+          "reports/testing/nonfunctional.md",
+          "test-results/nonfunctional/"
+        ],
+        "completion": "未検証環境を明示し、macOSは依存境界確認と将来課題に限定",
+        "latest_result": null,
+        "split_review": "詳細化時に実機互換/連携と負荷/情報境界の分割を検討",
+        "input_refs": [
+          {
+            "task": "T13-006",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T13-007",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T14-001",
+        "title": "配布・セットアップ・利用/開発手順の整備",
+        "category": "T14",
+        "type": "documentation",
+        "stage": "W5",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T14/T14-001.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T10-008"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F01",
+          "F15",
+          "NF01",
+          "NF02",
+          "NF03",
+          "NF04",
+          "NF06"
+        ],
+        "purpose": "選定方式の導入・依存・権限・マスタ・利用例・開発手順を整える",
+        "outputs": [
+          "docs/manuals/installation.md",
+          "docs/manuals/user-guide.md",
+          "docs/manuals/developer-guide.md",
+          "packaging/配布候補"
+        ],
+        "completion": "専用UIやアドイン不要を無検証で断言せず対応版と制約を明記",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T10-008",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T14-002",
+        "title": "新規環境セットアップ・利用手順の再現テスト",
+        "category": "T14",
+        "type": "test",
+        "stage": "W5",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T14/T14-002.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T14-001",
+          "T13-005"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "NF01",
+          "NF02",
+          "NF03",
+          "NF04",
+          "NF06",
+          "NF22"
+        ],
+        "purpose": "配布候補を新規相当環境に導入し代表作成・修正を再現する",
+        "outputs": [
+          "reports/testing/installation.md",
+          "test-results/installation/"
+        ],
+        "completion": "既存開発環境依存を区別し利用者操作・未確認の導入条件を記録",
+        "latest_result": null,
+        "input_refs": [
+          {
+            "task": "T14-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T13-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T13-009",
+        "title": "不具合是正と受入結果・要件対応の最終集約",
+        "category": "T13",
+        "type": "review",
+        "stage": "W5",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T13/T13-009.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-005"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F01",
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F10",
+          "F11",
+          "F12",
+          "F13",
+          "F14",
+          "F15",
+          "F16"
+        ],
+        "purpose": "試験結果・是正履歴・残存制約を要件ごとに判断材料へまとめる",
+        "outputs": [
+          "reports/testing/テスト結果報告書.md",
+          "docs/traceability.md",
+          "reports/remaining-issues.md"
+        ],
+        "completion": "必須試験の結果/未実施理由・是正/再試験証跡・重大欠陥を全件記録する",
+        "latest_result": null,
+        "observes": [
+          "T13-006",
+          "T13-007",
+          "T13-008",
+          "T14-002"
+        ],
+        "start_condition": "観測対象すべての結果または未実施・阻害理由が記録されている",
+        "note": "小修正は原因タスク内再試験、大きい修正は新タスクを起票して実行依頼を待つ。別機能をこの集約で実装しない",
+        "input_refs": [
+          {
+            "task": "T13-005",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      },
+      {
+        "id": "T14-003",
+        "title": "リリース準備・既知制約・引き渡し資料の整理",
+        "category": "T14",
+        "type": "documentation",
+        "stage": "W6",
+        "detail_level": "outline",
+        "status": "TODO",
+        "instruction_path": "tasks/instructions/T14/T14-003.md",
+        "instruction_exists": false,
+        "depends_on": [
+          "T13-009",
+          "T14-001"
+        ],
+        "required_decisions": [],
+        "requirements": [
+          "F16",
+          "NF22"
+        ],
+        "purpose": "候補版・手順・テスト・未解決をまとめ提供可能範囲を示す",
+        "outputs": [
+          "reports/release/readiness.md",
+          "CHANGELOG.md",
+          "docs/release/known-limitations.md"
+        ],
+        "completion": "未合格や未検証を完成扱いせず、既存承認範囲の内外を識別する",
+        "latest_result": null,
+        "observes": [
+          "T14-002"
+        ],
+        "note": "公開・push・配布の実行は本一覧に含めない。範囲変更・重要仕様変更は追加の明示承認",
+        "input_refs": [
+          {
+            "task": "T13-009",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          },
+          {
+            "task": "T14-001",
+            "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+          }
+        ],
+        "source_refs": [
+          "docs/planning/task-management-policy.md",
+          "T00-002の正式要件・確定状態"
+        ]
+      }
+    ],
+    "artifact_candidates": [
+      {
+        "id": "A01",
+        "task_ids": [
+          "T00-001",
+          "T01-001"
+        ],
+        "note": "既存実行指示書を移設・参照。再作成しない"
+      },
+      {
+        "id": "A02",
+        "task_ids": [
+          "T01-002",
+          "T01-004",
+          "T01-005",
+          "T01-006",
+          "T01-007",
+          "T01-011",
+          "T01-023"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A03",
+        "task_ids": [
+          "T01-001",
+          "T01-002",
+          "T01-004",
+          "T01-005",
+          "T01-006",
+          "T01-009",
+          "T01-011",
+          "T01-012",
+          "T01-014",
+          "T01-016",
+          "T01-017",
+          "T01-018",
+          "T01-019",
+          "T01-020",
+          "T01-021"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A04",
+        "task_ids": [
+          "T01-024"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A05",
+        "task_ids": [
+          "T01-025"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A06",
+        "task_ids": [
+          "T01-024"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A07",
+        "task_ids": [
+          "T02-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A08",
+        "task_ids": [
+          "T02-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A09",
+        "task_ids": [
+          "T03-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A10",
+        "task_ids": [
+          "T04-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A11",
+        "task_ids": [
+          "T10-002",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A12",
+        "task_ids": [
+          "T02-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A13",
+        "task_ids": [
+          "T02-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A14",
+        "task_ids": [
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A15",
+        "task_ids": [
+          "T10-001",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A16",
+        "task_ids": [
+          "T05-004",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A17",
+        "task_ids": [
+          "T05-004",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A18",
+        "task_ids": [
+          "T05-004",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A19",
+        "task_ids": [
+          "T06-009",
+          "T09-002",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A20",
+        "task_ids": [
+          "T10-001",
+          "T12-003",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A21",
+        "task_ids": [
+          "T10-003",
+          "T09-001",
+          "T10-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A22",
+        "task_ids": [
+          "T08-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A23",
+        "task_ids": [
+          "T05-001",
+          "T05-002",
+          "T05-003",
+          "T05-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A24",
+        "task_ids": [
+          "T06-001",
+          "T06-002",
+          "T06-003",
+          "T06-004",
+          "T06-005",
+          "T06-006",
+          "T06-007",
+          "T06-008",
+          "T06-009"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A25",
+        "task_ids": [
+          "T07-001",
+          "T09-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A26",
+        "task_ids": [
+          "T07-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A27",
+        "task_ids": [
+          "T07-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A28",
+        "task_ids": [
+          "T07-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A29",
+        "task_ids": [
+          "T09-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A30",
+        "task_ids": [
+          "T09-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A31",
+        "task_ids": [
+          "T09-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A32",
+        "task_ids": [
+          "T09-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A33",
+        "task_ids": [
+          "T09-002",
+          "T06-009"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A34",
+        "task_ids": [
+          "T09-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A35",
+        "task_ids": [
+          "T09-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A36",
+        "task_ids": [
+          "T12-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A37",
+        "task_ids": [
+          "T12-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A38",
+        "task_ids": [
+          "T12-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A39",
+        "task_ids": [
+          "T12-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A40",
+        "task_ids": [
+          "T12-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A41",
+        "task_ids": [
+          "T04-001",
+          "T12-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A42",
+        "task_ids": [
+          "T11-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A43",
+        "task_ids": [
+          "T11-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A44",
+        "task_ids": [
+          "T11-001",
+          "T11-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A45",
+        "task_ids": [
+          "T11-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A46",
+        "task_ids": [
+          "T11-002",
+          "T11-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A47",
+        "task_ids": [
+          "T11-002",
+          "T11-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A48",
+        "task_ids": [
+          "T13-002",
+          "T13-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A49",
+        "task_ids": [
+          "T00-003",
+          "T13-002",
+          "T13-003",
+          "T13-005"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A50",
+        "task_ids": [
+          "T13-004"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A51",
+        "task_ids": [
+          "T13-005"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A52",
+        "task_ids": [
+          "T00-004",
+          "T13-009"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A53",
+        "task_ids": [
+          "T00-003",
+          "T13-002",
+          "T13-003",
+          "T13-005"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A54",
+        "task_ids": [
+          "T00-001",
+          "T00-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A55",
+        "task_ids": [
+          "T03-002",
+          "T09-003",
+          "T04-002",
+          "T08-003",
+          "T09-004",
+          "T09-005",
+          "T09-006",
+          "T07-003",
+          "T06-010",
+          "T06-011",
+          "T06-012",
+          "T06-013",
+          "T06-014",
+          "T06-015",
+          "T06-016",
+          "T10-005",
+          "T10-006",
+          "T05-005",
+          "T10-007",
+          "T11-004",
+          "T11-005",
+          "T11-006",
+          "T12-004",
+          "T12-005",
+          "T12-006",
+          "T12-007",
+          "T10-008"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A56",
+        "task_ids": [
+          "T10-005",
+          "T10-006",
+          "T05-005",
+          "T10-007",
+          "T11-005",
+          "T12-005",
+          "T12-006",
+          "T12-007",
+          "T10-008"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A57",
+        "task_ids": [
+          "T07-003",
+          "T06-010",
+          "T06-011",
+          "T06-012",
+          "T06-013",
+          "T06-014",
+          "T06-015",
+          "T06-016",
+          "T05-005",
+          "T11-005"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A58",
+        "task_ids": [
+          "T00-004",
+          "T03-002",
+          "T09-003",
+          "T04-002",
+          "T08-003",
+          "T09-004",
+          "T09-005",
+          "T09-006",
+          "T07-003",
+          "T06-010",
+          "T06-011",
+          "T06-012",
+          "T06-013",
+          "T06-014",
+          "T06-015",
+          "T06-016",
+          "T10-005",
+          "T10-006",
+          "T05-005",
+          "T10-007",
+          "T11-004",
+          "T11-005",
+          "T11-006",
+          "T12-004",
+          "T12-005",
+          "T12-006",
+          "T12-007",
+          "T10-008",
+          "T13-005"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A59",
+        "task_ids": [
+          "T13-006",
+          "T13-007",
+          "T13-008",
+          "T13-009",
+          "T14-002"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A60",
+        "task_ids": [
+          "T14-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A61",
+        "task_ids": [
+          "T14-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A62",
+        "task_ids": [
+          "T14-001"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      },
+      {
+        "id": "A63",
+        "task_ids": [
+          "T14-003"
+        ],
+        "note": "独立文書を強制せず、関連成果物の節・集合として扱う"
+      }
+    ],
+    "poc_mapping": [
+      {
+        "id": "PoC01",
+        "tasks": [
+          "T01-002"
+        ]
+      },
+      {
+        "id": "PoC02",
+        "tasks": [
+          "T01-003",
+          "T01-022"
+        ]
+      },
+      {
+        "id": "PoC03",
+        "tasks": [
+          "T01-004"
+        ]
+      },
+      {
+        "id": "PoC04",
+        "tasks": [
+          "T01-009"
+        ]
+      },
+      {
+        "id": "PoC05",
+        "tasks": [
+          "T01-010"
+        ]
+      },
+      {
+        "id": "PoC06",
+        "tasks": [
+          "T01-011"
+        ]
+      },
+      {
+        "id": "PoC07",
+        "tasks": [
+          "T01-012"
+        ]
+      },
+      {
+        "id": "PoC08",
+        "tasks": [
+          "T01-013"
+        ]
+      },
+      {
+        "id": "PoC09",
+        "tasks": [
+          "T01-018"
+        ]
+      },
+      {
+        "id": "PoC10",
+        "tasks": [
+          "T01-005"
+        ]
+      },
+      {
+        "id": "PoC11",
+        "tasks": [
+          "T01-006"
+        ]
+      },
+      {
+        "id": "PoC12",
+        "tasks": [
+          "T01-007"
+        ]
+      },
+      {
+        "id": "PoC13",
+        "tasks": [
+          "T01-015"
+        ]
+      },
+      {
+        "id": "PoC14",
+        "tasks": [
+          "T01-014"
+        ]
+      },
+      {
+        "id": "PoC15",
+        "tasks": [
+          "T01-016"
+        ]
+      },
+      {
+        "id": "PoC16",
+        "tasks": [
+          "T01-017"
+        ]
+      },
+      {
+        "id": "PoC17",
+        "tasks": [
+          "T01-019"
+        ]
+      },
+      {
+        "id": "PoC18",
+        "tasks": [
+          "T01-020"
+        ]
+      },
+      {
+        "id": "X01",
+        "tasks": [
+          "T01-021"
+        ]
+      },
+      {
+        "id": "X02",
+        "tasks": [
+          "T01-021"
+        ]
+      },
+      {
+        "id": "X03",
+        "tasks": [
+          "T01-021"
+        ]
+      },
+      {
+        "id": "X04",
+        "tasks": [
+          "T01-021"
+        ]
+      }
+    ],
+    "initial_detailed_ids": [
+      "T00-001",
+      "T00-002",
+      "T00-003",
+      "T00-004",
+      "T00-005",
+      "T01-001",
+      "T01-002",
+      "T01-003",
+      "T01-004",
+      "T01-005",
+      "T01-006",
+      "T01-007",
+      "T01-008"
+    ]
+  },
+  "files": [
+    {
+      "path": "issues/ISSUE-T01-003-01.md",
+      "sha256": "3f7dc3c01e29b082ec787f8ae598dc01ebe7c28fcafc91e653ee76878a19d172"
+    },
+    {
+      "path": "poc/environment/chatgpt-capabilities.json",
+      "sha256": "9f4617bd10ebdc96ed47c6bfb2270175462db4f45ae28255dcc7cc65771e1e89"
+    },
+    {
+      "path": "poc/reports/PoC02-initial.md",
+      "sha256": "ac8a7314cecb0014824c63dc82400aaa314dc612845e2216d41ece1781f7fd0a"
+    },
+    {
+      "path": "poc/src/integrations/file-handoff/README.md",
+      "sha256": "8eccc9f0081e42e40f946ac8b8758c14eff4327f472c2e2a3bbb8eded2ed1fda"
+    },
+    {
+      "path": "poc/src/integrations/file-handoff/baseline.json",
+      "sha256": "c0050314ed0f61babfb741f21addbba74919ee5a6256b5ab702fcc9e380fa1f0"
+    },
+    {
+      "path": "poc/src/integrations/file-handoff/bridge.mjs",
+      "sha256": "8216e67dfd0ea67dfebe13980ce6634dc62f1c0e5414d6e32d5369933bf0c4b6"
+    },
+    {
+      "path": "poc/src/integrations/file-handoff/pipe-client.mjs",
+      "sha256": "4b97af5539b46781114c7179ad5807ed35f71eb1df12cb39fa14e0a8daf7f6a3"
+    },
+    {
+      "path": "poc/src/integrations/file-handoff/remaining-cases.mjs",
+      "sha256": "3a9f519b6cf0d97244685247bd22753e352d90b201ffcfc95e191de70aa810bd"
+    },
+    {
+      "path": "poc/src/integrations/file-handoff/stdio-server.mjs",
+      "sha256": "39f9efb5f583f5bfd078e0f3be41db5f135deed533173c3ede886f718164d359"
+    },
+    {
+      "path": "poc/tests/integrations/file-handoff.test.mjs",
+      "sha256": "329639759b08896bfc1b2be35f80221c4f7a38ec2ec09c5d9d38243b35cf48e0"
+    },
+    {
+      "path": "poc/tests/integrations/pipe.test.mjs",
+      "sha256": "43e081a55ed00d51c2db91859f9c631085c18ff2fb43a6d5341f38850a929b63"
+    },
+    {
+      "path": "tasks/finish/T01-003.md",
+      "sha256": "b752c577492acc6e5b50af89e94146de17c862abb38d248524d674823b27b0a1"
+    },
+    {
+      "path": "tasks/results/T01-003/attempt-001.md",
+      "sha256": "d7833d774aabeb44114be8623d9810318b2b558ec0988ef2e185625085704c6f"
+    },
+    {
+      "path": "tasks/results/T01-003/attempt-002.md",
+      "sha256": "e5f6d31ab5fd506a63cb962cc9bffc5993093a707ac2ff7d15e25943b56025d9"
+    },
+    {
+      "path": "tasks/results/T01-003/input-snapshot-002.json",
+      "sha256": "e20221744d84c43cdfc32ec68aa4d2ffe5351b11a2b04b3a1346e7327a913404"
+    },
+    {
+      "path": "tasks/results/T01-003/input-snapshot.json",
+      "sha256": "a08005c5e19f43de83238a118ce23b1a64c050e73c98a5c670a143fed817923c"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "613e98b350f88f6f67a0d0740b26af75c8649cc8c3a2325abedd68ea9f4ca7fb"
+    },
+    {
+      "path": "AGENTS-draft.md",
+      "sha256": "be6418b992fd963d06b8d5d308c3c2aba619713a6132da632f8dc43eeb434a32"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "e30f0c1c88df6babec748c251081f8c29db4657d6c3a4d763066006612110028"
+    },
+    {
+      "path": "HANDOFF-README.md",
+      "sha256": "30bc6d42752223a8e683aef30ad4177fe07eac634cd029bcbab49250a04b6b3d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "65a41a91c91a6f5f6b483fa277e16d48b5ca7315c36869b74d3d18dcd2c2e487"
+    },
+    {
+      "path": "docs/development/environment-and-git.md",
+      "sha256": "6afa0f88f258dcd2f37e53e6957d12ec40a30315fb2f8c052756a047c2b2d964"
+    },
+    {
+      "path": "docs/development/evidence-policy.md",
+      "sha256": "64ad34f836b49fa0faab88008b8f517a1ea2b05c7a0af6a62b0865177c2ff4c2"
+    },
+    {
+      "path": "docs/planning/initial-wave-review.md",
+      "sha256": "92ceefd959d6a3821eff53a23f8f4b79600885b174437f7a0d0ed374cc7e46a2"
+    },
+    {
+      "path": "docs/planning/initial-wave-validation.json",
+      "sha256": "96815e8669786d02fee9e1f5e049e37d3aa32296eeed8e07e75537d6d6de766c"
+    },
+    {
+      "path": "docs/planning/session-agreements.md",
+      "sha256": "7db612c531494432a1b6739b2cb2e2e817c583ed73b05033ea6e8eda7800690d"
+    },
+    {
+      "path": "docs/planning/source-notes.md",
+      "sha256": "9ba5c939f1cb4431761f3fd36121ff28e181bf0fec37a26334a34d7de220b4fc"
+    },
+    {
+      "path": "docs/planning/task-management-policy.md",
+      "sha256": "33094e4fd6e4b9cb615224c876ad28ffbf63bd600c061f5224ad233cd10f9fe4"
+    },
+    {
+      "path": "docs/planning/task-plan-review.md",
+      "sha256": "18e151b4e4debd58dbb006d2fd8c2dc56055a49753af5d4974bbe4fa67e133fc"
+    },
+    {
+      "path": "docs/requirements/build-requirements.mjs",
+      "sha256": "27d41577c92d5759bb5eddf14bcde7444a059cc6259bfbfecf8735f234253444"
+    },
+    {
+      "path": "docs/requirements/open-items.md",
+      "sha256": "70b5fdb62da4cd9d5f888c3f56c84b7c6adda59aa51d803dcc447b748346015b"
+    },
+    {
+      "path": "docs/requirements/requirements.md",
+      "sha256": "d7183cac0ba587a81c93a6a88500ffc0c172d6f83a33fdbe19ff1e324de611f7"
+    },
+    {
+      "path": "docs/requirements/requirements.yaml",
+      "sha256": "7f42b71c5e254a87af35cb2f1ac0cdac8f4a06bdd1fd98b38bceb8a436b7ccff"
+    },
+    {
+      "path": "docs/sources/manifest.yaml",
+      "sha256": "acae5fb5cb608b167b620ec56923da48ee44e641783b3ca6cc23455e39a468e3"
+    },
+    {
+      "path": "docs/sources/path-mapping.md",
+      "sha256": "661e28e7d55354936fbdce47277e7e2b9e6cff6d3df7e8fd264adb3790f4be56"
+    },
+    {
+      "path": "docs/sources/workshop-requirements-preview.md",
+      "sha256": "0392402f7d0477245f94ddcf8244bdf9c334bac3262376cc258de0b14ed93199"
+    },
+    {
+      "path": "docs/traceability.md",
+      "sha256": "73fbde2ec6574c219321c5196981b4705fba373f75e27f96f6497ff3c9b6f119"
+    },
+    {
+      "path": "handoff-manifest.json",
+      "sha256": "512634403f54594527fb1c0228469dfd2b67af37e08835247681ae4cc7d400c4"
+    },
+    {
+      "path": "poc/README.md",
+      "sha256": "c81db14250f8927e0cdc458ee6ea11325caf729d3fdbb48607d3155fda281729"
+    },
+    {
+      "path": "poc/cases/manifest.yaml",
+      "sha256": "929867486d32770f52a37beb693cd2fcc4c438e4ce124a6c759cbb9ea01551e4"
+    },
+    {
+      "path": "poc/config/README.md",
+      "sha256": "d01cc1265104d0becb16c168ae645455f8a3c2b053ecaff5cfe6583da027cab9"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/config/execution.yaml",
+      "sha256": "1d06d32b420695daf21825ce3e98bc20a03207ac713f9e926861b7b22c428918"
+    },
+    {
+      "path": "poc/environment/environment.json",
+      "sha256": "faf0fa5e7dd602ebfc7e0455f86663c17d4e3af054cfe008a1554ab5b1b92d16"
+    },
+    {
+      "path": "poc/environment/manual-actions.md",
+      "sha256": "11ac14465e8e6ac07bb036bafd4e631618526db74281dc4349b84d66f3b82e1d"
+    },
+    {
+      "path": "poc/expected/FX01/confirmation.md",
+      "sha256": "63d70bb86f9f0470ca9def407767bf8435f3de19843fa7eb355a9cd072adff2e"
+    },
+    {
+      "path": "poc/expected/FX01/expected.json",
+      "sha256": "9846270cc35fba8f42ae7ea07efbdb74adc79a2e6fc12ffa1d389824b41cb772"
+    },
+    {
+      "path": "poc/fixtures/FX01/design.json",
+      "sha256": "9b85e64186fe28eced52787d35683b22a05151ffcb32d81cc3144fcd6ba9b43d"
+    },
+    {
+      "path": "poc/fixtures/manifest.json",
+      "sha256": "3acbaa1e100249d1325424ef0a8fa4a8187007242a6c804db4b58d77776c4761"
+    },
+    {
+      "path": "poc/reports/PoC01.md",
+      "sha256": "624413c6a6524139481b80462d78c798c2982ac265376ac0a2e4111c60eaf76a"
+    },
+    {
+      "path": "poc/schemas/design.schema.json",
+      "sha256": "3b1b8f771760da92c7fd1ae88c6a2922a2dba074f7b9983fb63a4e2c375f9a8f"
+    },
+    {
+      "path": "poc/schemas/result.schema.json",
+      "sha256": "6fe0559a6955c351d6b2a3d06652235066644af8663167ab6eb0d88a1328fb33"
+    },
+    {
+      "path": "poc/schemas/state.schema.json",
+      "sha256": "4f1320076c135448e0b4464bbd927ef1f58ecf99303bcef11ba4db8d4a4dd5c6"
+    },
+    {
+      "path": "poc/src/adapters/com-powershell/runtime.json",
+      "sha256": "34e55bdf20e5e3edc1690248554e534b5c321e9710e4ba424b54b13596924af0"
+    },
+    {
+      "path": "poc/src/adapters/com-powershell/worker.ps1",
+      "sha256": "e16ffb61ed1c1453539c3d99d35301d139009a1826329d5c58e8b86857d31bb1"
+    },
+    {
+      "path": "poc/src/core/model.mjs",
+      "sha256": "c628630d3759a6e958c6a5986b022824e06b4899580f8f3b1aa632ea55ec329e"
+    },
+    {
+      "path": "poc/src/runner/cli.mjs",
+      "sha256": "ba152c5d93290555fbb5edbe2c8848ddc9a6b5e1e971359248a22369a92585f0"
+    },
+    {
+      "path": "poc/tests/runner/core.test.mjs",
+      "sha256": "c46dc9eaba0385171c1a131fdef9ccf36dcec2ae882e5a02940dfd33c23a649b"
+    },
+    {
+      "path": "poc/tests/runner/run-suite.mjs",
+      "sha256": "f08219e3ea1b9850d9fae6950087e3b375453e48e6852ee55501ce3ffaa9495f"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "tasks/dependencies.md",
+      "sha256": "a917368bcbab3e664a597ab6cf00b541cb4603b9f70c3111fcc975d0e4eb86e4"
+    },
+    {
+      "path": "tasks/finish/T00-001.md",
+      "sha256": "93f12ab53a7f1fa4e0fc323de11184ab9b99085d3e7b1561b4f3c52b91fc2063"
+    },
+    {
+      "path": "tasks/finish/T00-002.md",
+      "sha256": "496aae7b0eb0298b8e6d8cdcdddc5c55e4dcf8d54e3f4f935cdf382f9b1aa193"
+    },
+    {
+      "path": "tasks/finish/T00-003.md",
+      "sha256": "cd5b20a30e2c26bfac1c414dbcff4944844421cadc8ee48bc7fcdd53c4e4c739"
+    },
+    {
+      "path": "tasks/finish/T00-004.md",
+      "sha256": "707aad28fafabe0d19f1477f7927e47d483e17ddb07bbfe1a871a3f9729ec0a3"
+    },
+    {
+      "path": "tasks/finish/T00-005.md",
+      "sha256": "7cc6bfb85fd553a038e825ce52a726968673140f6a9ac06dc67f7574984d75e6"
+    },
+    {
+      "path": "tasks/finish/T01-001.md",
+      "sha256": "62c3c14b5e6f6aaf4e8b99a370329afd0023aff3c05358df6c38bb15622eaa6b"
+    },
+    {
+      "path": "tasks/finish/T01-002.md",
+      "sha256": "b7c96a48b50358b438c32a33954a90ab86ce3e5fc4e6595750286a13a48a4699"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-004.md",
+      "sha256": "106b8a025894b2992e4fb96fb09c6c53672881a73b480153fb9729b6caa269a2"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-005.md",
+      "sha256": "4e26ff7af5cf584c6574177c96132026fa9e335e89475225f79811e1771282ed"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-006.md",
+      "sha256": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-007.md",
+      "sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011"
+    },
+    {
+      "path": "tasks/instructions/T01/T01-008.md",
+      "sha256": "77e9ae38384ce943c55ad694c670f1286c7bb44d084dc55103fdaaa90403a764"
+    },
+    {
+      "path": "tasks/results/T00-001/attempt-001.md",
+      "sha256": "bba366e92b14c181e3578bce23fb65a896bbc8b78e7741877bc4f78f0311a421"
+    },
+    {
+      "path": "tasks/results/T00-002/attempt-001.md",
+      "sha256": "7fe99ca4ceb62f145f1d7009c623e703b75b63e4887e7851af64e3c854c215a5"
+    },
+    {
+      "path": "tasks/results/T00-003/attempt-001.md",
+      "sha256": "3f2dd20252bce9433c3e91997b7f0cd16545309daf0ccc6018041f9a7478f72c"
+    },
+    {
+      "path": "tasks/results/T00-003/input-snapshot.json",
+      "sha256": "63f86b171aed10aa6eb94658e39bf7ac5d6f657d0a8a40ff0ee66c2b53c02eeb"
+    },
+    {
+      "path": "tasks/results/T00-003/verification.json",
+      "sha256": "f61c2a2d31f8266e37e7f37b3c0e1cef99ae4c6299337a8fd927a216115ef178"
+    },
+    {
+      "path": "tasks/results/T00-004/attempt-001.md",
+      "sha256": "26d7e1031c91bae0966ac5730e6fb71cf15e60414557b0e7ed15086374133e56"
+    },
+    {
+      "path": "tasks/results/T00-004/check.json",
+      "sha256": "1087344f7fcf0d4d90c06049fa8f030e9b5c4314ebfadb73fa64e3f92579b5db"
+    },
+    {
+      "path": "tasks/results/T00-004/generation.txt",
+      "sha256": "59bd9e00824ed765fb8a973dc5e63a1fdd8eeb88bfec3fcaac9f6c60c7ee9d9d"
+    },
+    {
+      "path": "tasks/results/T00-004/input-snapshot.json",
+      "sha256": "e6bc12eac8b3f07c3a9fa7c6798bf7bc49117849e2e3bb06d642ccad22e61b09"
+    },
+    {
+      "path": "tasks/results/T00-004/tests.tap",
+      "sha256": "5ca62f9944be469988d24a0ba67f129139498e5528e5c62af441e8ae698cb9c8"
+    },
+    {
+      "path": "tasks/results/T00-004/verification.json",
+      "sha256": "7c7e052c31552c8f3f8858c9b72103cec39ed90b57fcf74e8885e5c6a082d5d9"
+    },
+    {
+      "path": "tasks/results/T00-005/attempt-001.md",
+      "sha256": "1d4fe09f80f00c54beec555237e0f50ddbbc1ded206b71a8270e9ea38cb79fdf"
+    },
+    {
+      "path": "tasks/results/T00-005/check.json",
+      "sha256": "ca3f50909f9f6529179b646f913b109ddcae51fec1a20ef701cd8974973972f1"
+    },
+    {
+      "path": "tasks/results/T00-005/environment-observations.json",
+      "sha256": "6e85a2e4fabc9222199c1e6dd1f8b8d5df8b3d2dc175597f344f7597344a5d21"
+    },
+    {
+      "path": "tasks/results/T00-005/generation.txt",
+      "sha256": "64d6e5d934871f6b386ebc7c711d64ecdbd91b88bee6ad294571e714a9e3aedd"
+    },
+    {
+      "path": "tasks/results/T00-005/input-snapshot.json",
+      "sha256": "cd79c2c0212ef8cfed3bf8567eab941ea7b85a73c28ae8615b6dbbc02a00605e"
+    },
+    {
+      "path": "tasks/results/T00-005/verification.json",
+      "sha256": "862f7c91006ea967a57b29cbb1b46d0b02cac4431e6e02880f845f4b2cc88a0f"
+    },
+    {
+      "path": "tasks/results/T01-001/attempt-001.md",
+      "sha256": "48477c900c6034e6daf7064506a724acbad271470f827968ab94c1b50d05c827"
+    },
+    {
+      "path": "tasks/results/T01-001/build-preparation.mjs",
+      "sha256": "e4482fc6b609e840e89d5d904e925e6810169bcf15f463ade635b34c90605e36"
+    },
+    {
+      "path": "tasks/results/T01-001/check.json",
+      "sha256": "8a8e68c7f6646e1b54d310f6eced159aa23fe3d8c466642dba3c06cf4e546d25"
+    },
+    {
+      "path": "tasks/results/T01-001/generation.txt",
+      "sha256": "64d6e5d934871f6b386ebc7c711d64ecdbd91b88bee6ad294571e714a9e3aedd"
+    },
+    {
+      "path": "tasks/results/T01-001/independent-check.json",
+      "sha256": "98b8829cd79c1a97980f2d0ab60f50b6aa01665853b64693cae22b561cb294c4"
+    },
+    {
+      "path": "tasks/results/T01-001/input-snapshot.json",
+      "sha256": "757e4f9ee862755902d468813c1a237eb6a3dbc8a916a896f4beea5cf159dbcf"
+    },
+    {
+      "path": "tasks/results/T01-001/preparation-check.txt",
+      "sha256": "ea6b6bda46a25251f3e987671bfcfd9d82acbd40aaee16fd0cd72a05cf75896e"
+    },
+    {
+      "path": "tasks/results/T01-001/verification.json",
+      "sha256": "0ea910722163b299d8309da515763edf04e6ca1a1b9fb874a4e8c98172e01ab1"
+    },
+    {
+      "path": "tasks/results/T01-001/verify-preparation.mjs",
+      "sha256": "53dd978a67b28f7a48348bc072f4074cf3df297efc6aea6bde70f91a9ef32723"
+    },
+    {
+      "path": "tasks/results/T01-002/attempt-001.md",
+      "sha256": "92c22355fffb767e98153767e0c4bfe46cef176cf8893d45d327d1bd57975856"
+    },
+    {
+      "path": "tasks/results/T01-002/input-snapshot.json",
+      "sha256": "80266ac87566e7a5bd2b47361757686705570977d83e9dcf43c7267a83ca3b19"
+    },
+    {
+      "path": "tasks/task-index.md",
+      "sha256": "2a217f0170bcb2e18d74779ebd1414b4ac01ee607568c012dc913c5483a01452"
+    },
+    {
+      "path": "tasks/task-index.yaml",
+      "sha256": "230936a4e787dc9ab7083b2c99159fb092f0ec73c62d54c3b8ed8558032f2a31"
+    },
+    {
+      "path": "tasks/templates/task-instruction-template.md",
+      "sha256": "e1f4a734d1ddd51b0ec1ad3e7b862a8d72fe830d8d92209e4499248271aac2a1"
+    },
+    {
+      "path": "tasks/templates/task-result-template.md",
+      "sha256": "358fb3bd448623fc9f157a71a9cbbb3b6de9a8387d76762784763fde7ad3cd95"
+    },
+    {
+      "path": "tasks/templates/task-type-checklists.md",
+      "sha256": "e636de67e937a7a2ee07716ec8949a0fc51acffa7267b5074a6cf187a7ac7093"
+    },
+    {
+      "path": "tools/task-management/README.md",
+      "sha256": "c0e999c9b2829f5ba84e745bf60e59b3f70fabad3b30cdb3bbb2eeb84b06be08"
+    },
+    {
+      "path": "tools/task-management/cli.mjs",
+      "sha256": "422405828036d9af41916fd5a47f7b678ce4694f253e29c33da1aecb32563159"
+    },
+    {
+      "path": "tools/task-management/model.mjs",
+      "sha256": "037355e2706d61a9eef58cca74174dbd92ffadcca537097ed66616b67736757d"
+    },
+    {
+      "path": "tools/task-management/render.mjs",
+      "sha256": "ba7ef673fd8443d14e583e2b3acaf358d597850ef911fb1e4962b04dfea2fe6f"
+    },
+    {
+      "path": "tools/task-management/tests/task-management.test.mjs",
+      "sha256": "96c822ffb05edc1feec6b47f8c9fa81473b66530a176f8e13ad65bfe09837fde"
+    }
+  ]
+}

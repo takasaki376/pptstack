@@ -1,0 +1,10 @@
+{
+  "fixed_before_execution": true,
+  "case_source": "poc/expected/FX05/alternatives/cases.json",
+  "SRC": "actual P=content-normal manual text; D=baseline with entity103 name PROVENANCE-APPROVED-NAME; protection=[]; current manual text must survive name-only design; C01 snapshot B, C02 package B, C03 both B with forged declared real P hash; C04 real D whitespace update after validation",
+  "PUB": "content-normal protected text, approved x update; D01 append unvalidated bytes after validation; D02 rename validated stage then replace with real B.pptx; D03 actual exit99 after public file exists before receipt; D04 inconsistent receipt then replay",
+  "regression": "same12 main +10 additional; faults expect5 for3 recovery,4 for7 stops; original c.expected.exit_code only valid for main, as old evaluate.mjs establishes",
+  "normal_operation": "pending; not substitutable with automated scores",
+  "candidate_trials": 1,
+  "performance": false
+}

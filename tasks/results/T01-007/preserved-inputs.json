@@ -1,0 +1,192 @@
+[
+  {
+    "path": "AGENTS.md",
+    "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714",
+    "current_sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+  },
+  {
+    "path": "tasks/README.md",
+    "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c",
+    "current_sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+  },
+  {
+    "path": "tasks/instructions/T01/T01-007.md",
+    "sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011",
+    "current_sha256": "4ef129d02dbc40ad5b93034b426a2177c898ef0badc1452bcbe9b72672a33011"
+  },
+  {
+    "path": "poc/reports/PoC11.md",
+    "sha256": "a67afddfa67d3766291fb264b6e37362dea6a9cca794fb2e9acaa6e94b3a5c2a",
+    "current_sha256": "a67afddfa67d3766291fb264b6e37362dea6a9cca794fb2e9acaa6e94b3a5c2a"
+  },
+  {
+    "path": "tasks/results/T01-006/attempt-001.md",
+    "sha256": "33e247a9fa1aca1f70763de266a9670a465221df812ae5ca57651ea25df1fb9a",
+    "current_sha256": "33e247a9fa1aca1f70763de266a9670a465221df812ae5ca57651ea25df1fb9a"
+  },
+  {
+    "path": "poc/config/criteria.yaml",
+    "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885",
+    "current_sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\base\\B.design.json",
+    "sha256": "3da67cf327c36f8dca7a863fea2cbb5c42eeac2434ee8075469931c96b58c077",
+    "current_sha256": "3da67cf327c36f8dca7a863fea2cbb5c42eeac2434ee8075469931c96b58c077"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\base\\B.pptx",
+    "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6",
+    "current_sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\alternative-deleted.pptx",
+    "sha256": "9609a0a26c30f8f8efec3ec3a5fcf1e844bfd233fbc53a74cd42ec313cfb9d7f",
+    "current_sha256": "9609a0a26c30f8f8efec3ec3a5fcf1e844bfd233fbc53a74cd42ec313cfb9d7f"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\ambiguous-uuid.pptx",
+    "sha256": "b44c81b9a694fed55e2d1457a2951c56237a40e48799ec6678919af946fb2469",
+    "current_sha256": "b44c81b9a694fed55e2d1457a2951c56237a40e48799ec6678919af946fb2469"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\lineage.json",
+    "sha256": "3e5e7f1f6ddbadb0b3a5d21872059446d49d2655f75659a6a3d5d35de2f66f3f",
+    "current_sha256": "3e5e7f1f6ddbadb0b3a5d21872059446d49d2655f75659a6a3d5d35de2f66f3f"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manifest.json",
+    "sha256": "d58271a3734c33ff1902d300c4cce32fecacb5d2e343644f23934bd219141066",
+    "current_sha256": "d58271a3734c33ff1902d300c4cce32fecacb5d2e343644f23934bd219141066"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-01-text.pptx",
+    "sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+    "current_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-02-format.pptx",
+    "sha256": "163d0e39d68afe17814f708336e13fd6042cdb53b57e3347fcd8907d65c247f0",
+    "current_sha256": "163d0e39d68afe17814f708336e13fd6042cdb53b57e3347fcd8907d65c247f0"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-03-move.pptx",
+    "sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514",
+    "current_sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-04-resize.pptx",
+    "sha256": "bbfb9ab6c38596adfa918a8bac45507a17496412210f62003341e045793211cd",
+    "current_sha256": "bbfb9ab6c38596adfa918a8bac45507a17496412210f62003341e045793211cd"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-05-rotate.pptx",
+    "sha256": "dcfa4924b1ac79da939d934c059a4d8e93afb29bd39617280dbbf9147609f985",
+    "current_sha256": "dcfa4924b1ac79da939d934c059a4d8e93afb29bd39617280dbbf9147609f985"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-06-z_order.pptx",
+    "sha256": "1786d86f4231d0f7151f59a5a5ef14ed0c3d6759ebee48ee229dc89061f028ed",
+    "current_sha256": "1786d86f4231d0f7151f59a5a5ef14ed0c3d6759ebee48ee229dc89061f028ed"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-08-delete.pptx",
+    "sha256": "4b9d7bb846dd54792586ac56e5c7970f4220c1f816c7b5e7d645d9df0b5d48cb",
+    "current_sha256": "4b9d7bb846dd54792586ac56e5c7970f4220c1f816c7b5e7d645d9df0b5d48cb"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-12-reorder_slides.pptx",
+    "sha256": "7d362d075346fc2954c9d7784cfc47527cfb09c8e0cb510e5add00cffece0d59",
+    "current_sha256": "7d362d075346fc2954c9d7784cfc47527cfb09c8e0cb510e5add00cffece0d59"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-16-rename.pptx",
+    "sha256": "e1585c0f77268dbfddd15edd0a843dfb00cd0481ab1e6183b23d4e51724e505b",
+    "current_sha256": "e1585c0f77268dbfddd15edd0a843dfb00cd0481ab1e6183b23d4e51724e505b"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\manual-text.pptx",
+    "sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+    "current_sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\missing-uuid.pptx",
+    "sha256": "db7ef4243de360f6a4913d5d7ef422efcb47d84b95cddbc7296a01ea81ba0afd",
+    "current_sha256": "db7ef4243de360f6a4913d5d7ef422efcb47d84b95cddbc7296a01ea81ba0afd"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\alternative-delete\\D.json",
+    "sha256": "75d0e93343543bb75e007748c322e42919fa6c987cfd131ff14f9a4d617b6881",
+    "current_sha256": "75d0e93343543bb75e007748c322e42919fa6c987cfd131ff14f9a4d617b6881"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\alternative-delete-conflict\\D.json",
+    "sha256": "c9443363238ac05e59a8b663ac69fb3400265d01f84927eb07005d34ef7d6fd6",
+    "current_sha256": "c9443363238ac05e59a8b663ac69fb3400265d01f84927eb07005d34ef7d6fd6"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\ambiguous-uuid\\D.json",
+    "sha256": "288667090d548d3119952e46b5a8978eac77ee18890b3665e7389a388f76728c",
+    "current_sha256": "288667090d548d3119952e46b5a8978eac77ee18890b3665e7389a388f76728c"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\conflict-delete\\D.json",
+    "sha256": "87b27a0e6e62e0e60b069b57d77912f73dd8eb1f5e126a1d25478b48cceccd11",
+    "current_sha256": "87b27a0e6e62e0e60b069b57d77912f73dd8eb1f5e126a1d25478b48cceccd11"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\conflict-text\\D.json",
+    "sha256": "4848c257bc53bf79b797434ce809dfbed0c8529620cf84ccba5f318e7eace5f2",
+    "current_sha256": "4848c257bc53bf79b797434ce809dfbed0c8529620cf84ccba5f318e7eace5f2"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\missing-uuid\\D.json",
+    "sha256": "ae39e0adbb728a7345a709ad1cc58ee5c23ec70bf4114cf10b77c06793c67aac",
+    "current_sha256": "ae39e0adbb728a7345a709ad1cc58ee5c23ec70bf4114cf10b77c06793c67aac"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\same-result\\D.json",
+    "sha256": "4d7e28aab90ef81d1af430cf4b5cac5927b10f6c3f77437e02a9cff08b27d4ed",
+    "current_sha256": "4d7e28aab90ef81d1af430cf4b5cac5927b10f6c3f77437e02a9cff08b27d4ed"
+  },
+  {
+    "path": "poc\\fixtures\\FX05\\three-way\\separate-attributes\\D.json",
+    "sha256": "7e3cae33000a0dc05f6f27d089a324b3a057b89e8514bab7461f3d0a92a019df",
+    "current_sha256": "7e3cae33000a0dc05f6f27d089a324b3a057b89e8514bab7461f3d0a92a019df"
+  },
+  {
+    "path": "poc\\expected\\FX05\\diff\\boundaries.json",
+    "sha256": "714a20103104ef6c309a24a8e4b93e81ea8adb5ea20a08ff238dcefac7024846",
+    "current_sha256": "714a20103104ef6c309a24a8e4b93e81ea8adb5ea20a08ff238dcefac7024846"
+  },
+  {
+    "path": "poc\\expected\\FX05\\diff\\confirmation.json",
+    "sha256": "d36fab080dc493a93dd247740f39567e0ac5ba6a168e9ad5f407bfbb5c8ab7ed",
+    "current_sha256": "d36fab080dc493a93dd247740f39567e0ac5ba6a168e9ad5f407bfbb5c8ab7ed"
+  },
+  {
+    "path": "poc\\expected\\FX05\\diff\\manual-reuse.json",
+    "sha256": "63f305db25ace6684c28eb9a8227c4ba21699f63eb118e3e76dc0d149c33ff04",
+    "current_sha256": "63f305db25ace6684c28eb9a8227c4ba21699f63eb118e3e76dc0d149c33ff04"
+  },
+  {
+    "path": "poc\\expected\\FX05\\diff\\manual-review.md",
+    "sha256": "4bd467400ff81491b17caa120248cfef0e1884987c559da831007c2839cb9770",
+    "current_sha256": "4bd467400ff81491b17caa120248cfef0e1884987c559da831007c2839cb9770"
+  },
+  {
+    "path": "poc\\expected\\FX05\\diff\\normalization-rules.json",
+    "sha256": "a4d12d7054d9c2b8920384f641bfdca35e4939c3be641a4ab88bc86f60c49c67",
+    "current_sha256": "a4d12d7054d9c2b8920384f641bfdca35e4939c3be641a4ab88bc86f60c49c67"
+  },
+  {
+    "path": "poc\\expected\\FX05\\diff\\operations-v001.json",
+    "sha256": "7aed233624e0b76ac4ef66ca24b508c506c228276d9edf3db00a210112aedf50",
+    "current_sha256": "7aed233624e0b76ac4ef66ca24b508c506c228276d9edf3db00a210112aedf50"
+  },
+  {
+    "path": "poc\\expected\\FX05\\diff\\operations.json",
+    "sha256": "39b0ceaecbe7a715efeeef281c28e2feddccff2ab1bab83e0b622d37b088d93a",
+    "current_sha256": "39b0ceaecbe7a715efeeef281c28e2feddccff2ab1bab83e0b622d37b088d93a"
+  }
+]

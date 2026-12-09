@@ -1,0 +1,37 @@
+{
+  "before": {
+    "objects": [
+      {
+        "name": "original",
+        "logical_id": "original",
+        "physical_id": 2,
+        "com_shape_id": 2,
+        "slide_id": 256,
+        "part_uri": "ppt/slides/slide1.xml",
+        "uuid_tag": "abcdef01-2345-4000-8000-000000000001",
+        "custom_uuid": "UUID=abcdef01-2345-4000-8000-000000000001",
+        "logical_tag": "original"
+      }
+    ]
+  },
+  "after": {
+    "objects": [
+      {
+        "name": "original",
+        "logical_id": "original",
+        "physical_id": 2,
+        "com_shape_id": 2,
+        "slide_id": 256,
+        "part_uri": "ppt/slides/slide1.xml",
+        "uuid_tag": "abcdef01-2345-4000-8000-000000000001",
+        "custom_uuid": "UUID=abcdef01-2345-4000-8000-000000000001",
+        "logical_tag": "original"
+      }
+    ]
+  },
+  "context": {
+    "verifiedLineage": true,
+    "beforeDocument": "doc-one",
+    "afterDocument": "doc-two"
+  }
+}

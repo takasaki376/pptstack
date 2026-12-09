@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "path": "poc/fixtures/FX05/alternatives/ID-A01/input.json",
+      "sha256": "efddd4eeffaaf81964eaa2f7cd2439352ba9d1fdc60bf5569f39ba78e04f2cd7"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/ID-A02/input.json",
+      "sha256": "d95d784f03f011f6c8a52c8b2ebd05fd41a324119ad61860e7d4ebfe5037b0ea"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/ID-A03/input.json",
+      "sha256": "97a9048e2b25074672aa624bcb909c529b88443e677ff8298714f61c366e339d"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/ID-A04/input.json",
+      "sha256": "c3043e07280665220b374b28e5c91ca6b411dfa0ab0af4fa93adf26757783d5d"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B01/before-package.json",
+      "sha256": "4b7b50e1311a2cae0c55682094aee0b772740f9124ffebfff4f01f75d7aba813"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B01/after-package.json",
+      "sha256": "db5a4191bd9f796db3e090842bc3f21e4fee360c656076ee5eb842bba5ab4613"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B02/before-package.json",
+      "sha256": "e8a861e9d06517233316fd4c5b919451175d020e354b00c8c03de199b05e5e1e"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B02/after-package.json",
+      "sha256": "9af0a157fd8460ce0bfa057a6fe0b31769d5ffcf880ba5a6c7b29190569a8e2b"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B03/before-package.json",
+      "sha256": "f42feb11a006c1ca839c4175c133b9eb42617356760e65784a4a62e40ceaecfc"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B03/after-package.json",
+      "sha256": "420b29daae68de066039bef6f8c07a75ef26af66d3aec2516417dcdf770e83b3"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B04/before-package.json",
+      "sha256": "d9027ad0ae359d912a6991c4de3391f21e5cc1ddcb9fe2d52310f72a2d8f9e70"
+    },
+    {
+      "path": "poc/fixtures/FX05/alternatives/FMT-B04/after-package.json",
+      "sha256": "5436117b16b1be9817760ec7ec3fd19755fbb31803ff99dd9ab1484659d33eb5"
+    }
+  ],
+  "baseline_package": "poc/fixtures/FX05/protection/content-normal/P-package.json",
+  "baseline_sha256": "4e38c2f3d1890b30f0f52e45d4ea071869c2e97397c59aed130cc41a05b36296"
+}

@@ -1,0 +1,30 @@
+{
+  "task": "T01-008",
+  "state": "DONE",
+  "validated_at": "2026-12-08T14:27:27.304Z",
+  "sample_review": {
+    "samples": 14,
+    "assertions": 67,
+    "failed": []
+  },
+  "local_links_checked": 35,
+  "broken_links": 0,
+  "issue_records": 8,
+  "new_static_issues": 3,
+  "new_experiments_executed": false,
+  "application_code_modified": false,
+  "formal_technology_selected": false,
+  "protected_input_files": 28,
+  "other_task_rows_preserved": 119,
+  "decisions_unchanged": true,
+  "instruction_moved_with_identical_hash": true,
+  "instruction_sha256": "77e9ae38384ce943c55ad694c670f1286c7bb44d084dc55103fdaaa90403a764",
+  "management": {
+    "errors": 0,
+    "warnings": 0,
+    "generated_files_match": true
+  },
+  "requirements_check": "PASS",
+  "next_candidate": "T01-023 instruction elaboration only; not executed",
+  "tests": "No application tests rerun for review-only changes; existing evidence audited and management checks executed"
+}

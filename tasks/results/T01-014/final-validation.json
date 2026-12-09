@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "task_status": "BLOCKED",
+  "reason": "Initial fixture normal-operation review required by instruction section 3-1 is pending",
+  "fixture_slides_created_and_reopened": 3,
+  "initial_notes_xml_text_matches": 3,
+  "main_native_cases_planned": 9,
+  "main_native_cases_executed": 0,
+  "main_native_case_status": "not_run; not a measured failure count",
+  "tests": {"notes": 9, "management": 43, "passed": 52, "failed": 0, "notes_rerun_after_reader_change": "9 passed"},
+  "management_check": {"exit_code": 0, "tasks": 121, "warnings": 0},
+  "management_generate": {"exit_code": 0, "files": 3},
+  "management_generate_check": {"exit_code": 0, "matches": true},
+  "requirements_check": {"exit_code": 0},
+  "other_task_rows_unchanged": true,
+  "instruction_moved": false,
+  "formal_adoption": false,
+  "commit_push": false
+}

@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-12-08T22:15:03.337Z",
+  "scope": [
+    "T01-023",
+    "T01-009",
+    "T01-011",
+    "T01-014"
+  ],
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "tasks/templates/task-instruction-template.md",
+      "sha256": "e1f4a734d1ddd51b0ec1ad3e7b862a8d72fe830d8d92209e4499248271aac2a1"
+    },
+    {
+      "path": "tasks/templates/task-type-checklists.md",
+      "sha256": "e636de67e937a7a2ee07716ec8949a0fc51acffa7267b5074a6cf187a7ac7093"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/reports/core-risk-review.md",
+      "sha256": "793e1a928c989ba271d6d6cccf649684faf205c722229acc2e8164e9e3b1298c"
+    },
+    {
+      "path": "tasks/planning/core-risk-followups.md",
+      "sha256": "2738aa694b48f563659d0443e733328006015da92f9a4e75189d45c1bce53a0b"
+    },
+    {
+      "path": "tasks/results/T01-008/attempt-001.md",
+      "sha256": "eb02d7bdbc3cddd003777c0bbc14fa47cdf480bcc44a80edec6443b035fa740d"
+    }
+  ],
+  "git_status": " M .gitignore\n M AGENTS.md\n M README.md\n M docs/requirements/build-requirements.mjs\n M docs/requirements/open-items.md\n M docs/requirements/requirements.md\n M docs/requirements/requirements.yaml\n M docs/sources/manifest.yaml\n M docs/traceability.md\n M poc/cases/manifest.yaml\n M poc/config/execution.yaml\n M poc/environment/manual-actions.md\n M poc/fixtures/manifest.json\n M tasks/dependencies.md\n D tasks/instructions/T01/T01-003.md\n D tasks/instructions/T01/T01-004.md\n D tasks/instructions/T01/T01-005.md\n D tasks/instructions/T01/T01-006.md\n D tasks/instructions/T01/T01-007.md\n D tasks/instructions/T01/T01-008.md\n M tasks/task-index.md\n M tasks/task-index.yaml\n M tools/task-management/render.mjs\n M tools/task-management/tests/task-management.test.mjs\n?? docs/planning/additional-poc-plan.md\n?? docs/planning/architecture-direction.md\n?? docs/planning/development-roadmap.md\n?? docs/requirements/direction-changes.json\n?? docs/sources/development-direction-change-2026-12-07.md\n?? issues/\n?? poc/environment/chatgpt-capabilities.json\n?? poc/expected/FX02/\n?? poc/expected/FX04/\n?? poc/expected/FX05/\n?? poc/fixtures/FX04/\n?? poc/fixtures/FX05/\n?? poc/reports/PoC02-initial.md\n?? poc/reports/PoC03.md\n?? poc/reports/PoC10.md\n?? poc/reports/PoC11.md\n?? poc/reports/PoC12.md\n?? poc/reports/core-risk-review.md\n?? poc/src/adapters/com-powershell/template-analysis/\n?? poc/src/core/diff/\n?? poc/src/core/identity/\n?? poc/src/core/patch/\n?? poc/src/core/protection/\n?? poc/src/core/snapshots/\n?? poc/src/integrations/\n?? poc/tests/diff/\n?? poc/tests/identity/\n?? poc/tests/integrations/\n?? poc/tests/protection/\n?? poc/tests/templates/\n?? tasks/finish/T00-006.md\n?? tasks/finish/T01-003.md\n?? tasks/finish/T01-004.md\n?? tasks/finish/T01-005.md\n?? tasks/finish/T01-006.md\n?? tasks/finish/T01-007.md\n?? tasks/finish/T01-008.md\n?? tasks/planning/\n?? tasks/results/T00-006/\n?? tasks/results/T01-003/\n?? tasks/results/T01-004/\n?? tasks/results/T01-005/\n?? tasks/results/T01-006/\n?? tasks/results/T01-007/\n?? tasks/results/T01-008/\n"
+}

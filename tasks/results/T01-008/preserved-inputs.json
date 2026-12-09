@@ -1,0 +1,170 @@
+[
+  {
+    "path": "AGENTS.md",
+    "current_path": "AGENTS.md",
+    "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714",
+    "current_sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+  },
+  {
+    "path": "tasks/README.md",
+    "current_path": "tasks/README.md",
+    "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c",
+    "current_sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+  },
+  {
+    "path": "tasks/instructions/T01/T01-008.md",
+    "current_path": "tasks/finish/T01-008.md",
+    "sha256": "77e9ae38384ce943c55ad694c670f1286c7bb44d084dc55103fdaaa90403a764",
+    "current_sha256": "77e9ae38384ce943c55ad694c670f1286c7bb44d084dc55103fdaaa90403a764"
+  },
+  {
+    "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+    "current_path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+    "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+    "current_sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+  },
+  {
+    "path": "docs/sources/技術選定判定基準.md",
+    "current_path": "docs/sources/技術選定判定基準.md",
+    "sha256": "ccbf0d83f52a1e2024aa70ad1e5a84c14dcb96101ebf4f843818888db5e485e7",
+    "current_sha256": "ccbf0d83f52a1e2024aa70ad1e5a84c14dcb96101ebf4f843818888db5e485e7"
+  },
+  {
+    "path": "poc/config/criteria.yaml",
+    "current_path": "poc/config/criteria.yaml",
+    "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885",
+    "current_sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+  },
+  {
+    "path": "docs/planning/development-roadmap.md",
+    "current_path": "docs/planning/development-roadmap.md",
+    "sha256": "722c9af5e3248f9cedca856b95b5aab51fa2ba220846ec7260546ff0f93d42db",
+    "current_sha256": "722c9af5e3248f9cedca856b95b5aab51fa2ba220846ec7260546ff0f93d42db"
+  },
+  {
+    "path": "docs/planning/additional-poc-plan.md",
+    "current_path": "docs/planning/additional-poc-plan.md",
+    "sha256": "9659dce45b7d29324238d51a33dcfa03ee8f9774af2a96ef36b06b430a4348bb",
+    "current_sha256": "9659dce45b7d29324238d51a33dcfa03ee8f9774af2a96ef36b06b430a4348bb"
+  },
+  {
+    "path": "poc/reports/PoC02-initial.md",
+    "current_path": "poc/reports/PoC02-initial.md",
+    "sha256": "ac8a7314cecb0014824c63dc82400aaa314dc612845e2216d41ece1781f7fd0a",
+    "current_sha256": "ac8a7314cecb0014824c63dc82400aaa314dc612845e2216d41ece1781f7fd0a"
+  },
+  {
+    "path": "poc/reports/PoC03.md",
+    "current_path": "poc/reports/PoC03.md",
+    "sha256": "da5a990fda936cb5c385ef6489794a6bd9875b13dd89db56a447ea67b907929d",
+    "current_sha256": "da5a990fda936cb5c385ef6489794a6bd9875b13dd89db56a447ea67b907929d"
+  },
+  {
+    "path": "poc/reports/PoC10.md",
+    "current_path": "poc/reports/PoC10.md",
+    "sha256": "8394fe041b45755e9925131fc19299116604dbbd5256c2cf59ac442dfc6b57c9",
+    "current_sha256": "8394fe041b45755e9925131fc19299116604dbbd5256c2cf59ac442dfc6b57c9"
+  },
+  {
+    "path": "poc/reports/PoC11.md",
+    "current_path": "poc/reports/PoC11.md",
+    "sha256": "a67afddfa67d3766291fb264b6e37362dea6a9cca794fb2e9acaa6e94b3a5c2a",
+    "current_sha256": "a67afddfa67d3766291fb264b6e37362dea6a9cca794fb2e9acaa6e94b3a5c2a"
+  },
+  {
+    "path": "poc/reports/PoC12.md",
+    "current_path": "poc/reports/PoC12.md",
+    "sha256": "2dda4a8c590b2ab5f707c94b14132ea8a997eda05770bb78546ef5a5f157e98a",
+    "current_sha256": "2dda4a8c590b2ab5f707c94b14132ea8a997eda05770bb78546ef5a5f157e98a"
+  },
+  {
+    "path": "tasks/results/T01-003/attempt-002.md",
+    "current_path": "tasks/results/T01-003/attempt-002.md",
+    "sha256": "e5f6d31ab5fd506a63cb962cc9bffc5993093a707ac2ff7d15e25943b56025d9",
+    "current_sha256": "e5f6d31ab5fd506a63cb962cc9bffc5993093a707ac2ff7d15e25943b56025d9"
+  },
+  {
+    "path": "tasks/results/T01-004/attempt-001.md",
+    "current_path": "tasks/results/T01-004/attempt-001.md",
+    "sha256": "3fed939f7734dfd1dfebd22e5019739d404b6e7cdd010ee9d935dd9995e8faf4",
+    "current_sha256": "3fed939f7734dfd1dfebd22e5019739d404b6e7cdd010ee9d935dd9995e8faf4"
+  },
+  {
+    "path": "tasks/results/T01-005/attempt-002.md",
+    "current_path": "tasks/results/T01-005/attempt-002.md",
+    "sha256": "143ac9fae8ab0c237410d3f0db13de9741b5a60940a71d5b13bfb9ef5c792fad",
+    "current_sha256": "143ac9fae8ab0c237410d3f0db13de9741b5a60940a71d5b13bfb9ef5c792fad"
+  },
+  {
+    "path": "tasks/results/T01-006/attempt-001.md",
+    "current_path": "tasks/results/T01-006/attempt-001.md",
+    "sha256": "33e247a9fa1aca1f70763de266a9670a465221df812ae5ca57651ea25df1fb9a",
+    "current_sha256": "33e247a9fa1aca1f70763de266a9670a465221df812ae5ca57651ea25df1fb9a"
+  },
+  {
+    "path": "tasks/results/T01-007/attempt-002.md",
+    "current_path": "tasks/results/T01-007/attempt-002.md",
+    "sha256": "2849a8fd64354ee93499c4bf83256b7c21f5dd7e8f4105b059ade9a48c5b4a24",
+    "current_sha256": "2849a8fd64354ee93499c4bf83256b7c21f5dd7e8f4105b059ade9a48c5b4a24"
+  },
+  {
+    "path": "issues/ISSUE-T01-003-01.md",
+    "current_path": "issues/ISSUE-T01-003-01.md",
+    "sha256": "3f7dc3c01e29b082ec787f8ae598dc01ebe7c28fcafc91e653ee76878a19d172",
+    "current_sha256": "3f7dc3c01e29b082ec787f8ae598dc01ebe7c28fcafc91e653ee76878a19d172"
+  },
+  {
+    "path": "issues/ISSUE-T01-005-01.md",
+    "current_path": "issues/ISSUE-T01-005-01.md",
+    "sha256": "71a99c284807c20827629aeef4d25c32b250a5d4199e0c08faba1b7b489f61bc",
+    "current_sha256": "71a99c284807c20827629aeef4d25c32b250a5d4199e0c08faba1b7b489f61bc"
+  },
+  {
+    "path": "issues/ISSUE-T01-006-01.md",
+    "current_path": "issues/ISSUE-T01-006-01.md",
+    "sha256": "0375d170068e8e1d71209bca91920f431bf981e599d48c1785a754683703fd01",
+    "current_sha256": "0375d170068e8e1d71209bca91920f431bf981e599d48c1785a754683703fd01"
+  },
+  {
+    "path": "issues/ISSUE-T01-007-01.md",
+    "current_path": "issues/ISSUE-T01-007-01.md",
+    "sha256": "691079e02d2e9a152523a427d5623c8b3297ca7b179dab054c5c20e716f6ebd2",
+    "current_sha256": "691079e02d2e9a152523a427d5623c8b3297ca7b179dab054c5c20e716f6ebd2"
+  },
+  {
+    "path": "issues/ISSUE-T01-007-02.md",
+    "current_path": "issues/ISSUE-T01-007-02.md",
+    "sha256": "69c57fd9df1baf704ae74ccb00d01c1398d4ef333beff6431be6be160151d1cf",
+    "current_sha256": "69c57fd9df1baf704ae74ccb00d01c1398d4ef333beff6431be6be160151d1cf"
+  },
+  {
+    "path": "poc/src/core/snapshots/normalize.mjs",
+    "current_path": "poc/src/core/snapshots/normalize.mjs",
+    "sha256": "d945b6e5d724fa0abbc5a7e050ba1e46acf5927ed1e401544797d9320cb9b90d",
+    "current_sha256": "d945b6e5d724fa0abbc5a7e050ba1e46acf5927ed1e401544797d9320cb9b90d"
+  },
+  {
+    "path": "poc/src/core/diff/compare.mjs",
+    "current_path": "poc/src/core/diff/compare.mjs",
+    "sha256": "f2b2491396746654908bf5297088bce39db10cc4fbebb520f83e4b8fb2cdc740",
+    "current_sha256": "f2b2491396746654908bf5297088bce39db10cc4fbebb520f83e4b8fb2cdc740"
+  },
+  {
+    "path": "poc/src/core/patch/transaction.mjs",
+    "current_path": "poc/src/core/patch/transaction.mjs",
+    "sha256": "18326159d30663cae693af404e0852951124f666b8511b3b42b9abc11443d353",
+    "current_sha256": "18326159d30663cae693af404e0852951124f666b8511b3b42b9abc11443d353"
+  },
+  {
+    "path": "poc/src/core/patch/publish.ps1",
+    "current_path": "poc/src/core/patch/publish.ps1",
+    "sha256": "73b2bb780a776c1022ba080b9d1213f81a3f5d4e016024fc1bbbd2a1b2e99088",
+    "current_sha256": "73b2bb780a776c1022ba080b9d1213f81a3f5d4e016024fc1bbbd2a1b2e99088"
+  },
+  {
+    "path": "poc/src/core/protection/policy.mjs",
+    "current_path": "poc/src/core/protection/policy.mjs",
+    "sha256": "9e533c10313297a5b721b146feab5873e8000e33fb809e48638d86a67e64a84d",
+    "current_sha256": "9e533c10313297a5b721b146feab5873e8000e33fb809e48638d86a67e64a84d"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "status": "confirmed",
+  "recorded_at": "2026-12-09T11:39:37.194Z",
+  "source_confirmation": "poc/expected/FX03/source-confirmation.json",
+  "user_statement": "元のsingle.pptx/batch.pptx/source.pptxは上書き保存してしまいました。最初に別名で保存が合って欲しいです。癖でCrtrl+Sを押してしまいます。挙動には問題ありませんでした。",
+  "review_protocol": "poc/expected/FX03/target-review.md",
+  "routes": [
+    {
+      "route": "single",
+      "selected_user_saved_file": "poc/fixtures/FX03/review/single-edited.pptx",
+      "sha256": "8964fc7da2502e5404e42eb798d03957d461dfe59f7aa29d8c80f1fef8cc7082",
+      "required_edits": {
+        "body": true,
+        "table_121": true,
+        "chart_cache_121": true,
+        "embedded_workbook_121": true,
+        "node_moved_right": true,
+        "connector_follows_connected_shapes": true
+      }
+    },
+    {
+      "route": "batch",
+      "selected_user_saved_file": "poc/fixtures/FX03/review/batch-edited.pptx",
+      "sha256": "2db2c4f584e75c6c5602d10ad93e712bab91c59359adb81f582dce251b8a6f58",
+      "required_edits": {
+        "body": true,
+        "table_121": true,
+        "chart_cache_121": true,
+        "embedded_workbook_121": true,
+        "node_moved_right": true,
+        "connector_follows_connected_shapes": true
+      }
+    }
+  ],
+  "normal_behavior": "user_attested_no_issues",
+  "save_method": "reported overwrite; existing separate saved files observed; initial copy workflow corrected",
+  "repair": "none_reported_in_response_to_explicit_review_question",
+  "auto_reopen": "separately verified on preserved user saved copies",
+  "experiment_source_unchanged": true,
+  "formal_adoption_or_threshold_approval": false
+}

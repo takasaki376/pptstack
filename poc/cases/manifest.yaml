@@ -359,9 +359,9 @@
       },
       "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
       "expected_behavior": "対象アプリ経由3/3で生成・結果取得、入力・エンジン版の一致100%、権限逸脱0、切断時の原本変更0、重複反映0。同一の共通エンジンを使用する。接続機能がない場合は「連携経路なし／未達」と記録し、他アプリの成功で代替しない。",
-      "execution_status": "not_run",
+      "execution_status": "initial_completed_final_not_run",
       "measurements": null,
-      "verdict": "not_evaluated",
+      "verdict": "initial_provisional_pass_final_not_evaluated",
       "manual_actions": [
         "MAN-01",
         "MAN-04",
@@ -392,7 +392,29 @@
       "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
       "output_directory": "poc/runs/<run-id>/PoC02/<case-id>/",
       "approval_status": "proposed_unapproved",
-      "approval_record": null
+      "approval_record": null,
+      "initial_execution": {
+        "task_id": "T01-003",
+        "state": "completed",
+        "normal_planned": 3,
+        "normal_executed": 3,
+        "abnormal_planned": 4,
+        "abnormal_executed": 4,
+        "normal_success": 3,
+        "abnormal_expected_refusals": 3,
+        "verdict": "provisional_pass",
+        "capability_ref": "poc/environment/chatgpt-capabilities.json",
+        "report_ref": "poc/reports/PoC02-initial.md",
+        "fallback_completed": 1,
+        "fallback_is_target_success": false,
+        "issue_ref": "issues/ISSUE-T01-003-01.md",
+        "failed_attempts": 1,
+        "retry": "authorized Work retry succeeded; all initial cases completed",
+        "abnormal_expected_results": 4,
+        "suite_ref": "poc/runs/RUN-PoC02-work-authorized-20261207/PoC02/remaining-suite/suite.json",
+        "disconnect_scope": "actual stdio EOF after accept before commit",
+        "manual_confirmation_ref": "poc/runs/RUN-PoC02-work-authorized-20261207/manual-review/confirmation.json"
+      }
     },
     {
       "id": "PoC03",
@@ -444,8 +466,8 @@
           "planned_independent_cases": 18,
           "enumeration_rule": "3 templates × 6 layouts",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 18,
+          "execution_status": "completed",
           "case_id_template": "PoC03-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
         }
       ],
@@ -490,9 +512,25 @@
       },
       "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
       "expected_behavior": "18/18レイアウトでサイズ・対応関係・テーマ情報・固定要素維持、欠落0、意図しないマスタ増加0。基準画像に対する画像差基準と0.5pt基準を満たす。曖昧領域の未警告誤認0。初回自動認識率は参考測定とし、確認済みマッピング後の成立を必須とする。",
-      "execution_status": "not_run",
-      "measurements": null,
-      "verdict": "not_evaluated",
+      "execution_status": "completed",
+      "measurements": {
+        "layouts": 18,
+        "trials": 36,
+        "addslide_pass": 0,
+        "duplicate_pass": 18,
+        "missing_fixed_elements": 0,
+        "master_growth": 0,
+        "max_geometry_pt": 0,
+        "automatic_recognition": 12,
+        "ambiguous": 6,
+        "image_pass": 18,
+        "max_pixel_delta_rate": 0.007738985592353347,
+        "min_ssim": 0.9906193999981164,
+        "manual_saved_edits": 3,
+        "manual_visual_layouts": 18,
+        "repair_prompts": 0
+      },
+      "verdict": "provisional_pass",
       "manual_actions": [
         "MAN-01",
         "MAN-04",
@@ -522,7 +560,16 @@
       "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
       "output_directory": "poc/runs/<run-id>/PoC03/<case-id>/",
       "approval_status": "proposed_unapproved",
-      "approval_record": null
+      "approval_record": null,
+      "report_ref": "poc/reports/PoC03.md",
+      "evidence_ref": "poc/runs/RUN-PoC03-20261207/PoC03/final-summary.json",
+      "local_concretization": {
+        "reason": "fixed FX02 with 3 sizes, 2 masters and 3 layouts; standard Title/Body types in CustomLayout and ambiguous direct title; fixed masks declared before image assessment",
+        "mapping_ref": "poc/expected/FX02/mapping.json",
+        "normalization": "manual PNG and COM image normalized to 1920-wide matching canvas; raw sizes retained",
+        "ssim": "non-masked 8x8 luminance windows; population variance; C1=6.5025 C2=58.5225"
+      },
+      "manual_confirmation_ref": "poc/expected/FX02/confirmation.md"
     },
     {
       "id": "PoC04",
@@ -1417,21 +1464,46 @@
       "groups": [
         {
           "group_id": "PoC10-main",
-          "planned_independent_cases": null,
-          "enumeration_rule": "one independent copy per FX04 operation; expand group/ungroup and ambiguous identity; resolve operation inventory before execution",
+          "planned_independent_cases": 16,
+          "enumeration_rule": "16 native user edits, one independent copy each",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
-          "case_id_template": "PoC10-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
+          "actual_cases": 16,
+          "execution_status": "completed",
+          "case_id_template": "PoC10-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>",
+          "case_ids": [
+            "01-text",
+            "02-format",
+            "03-move",
+            "04-resize",
+            "05-rotate",
+            "06-z_order",
+            "07-add",
+            "08-delete",
+            "09-duplicate_shape",
+            "10-group",
+            "11-ungroup",
+            "12-reorder_slides",
+            "13-save_as",
+            "14-copy_other_deck",
+            "15-duplicate_slide",
+            "16-rename"
+          ]
         },
         {
           "group_id": "PoC10-boundary_failure",
-          "planned_independent_cases": null,
-          "enumeration_rule": "operationsの境界/曖昧性/競合/失敗群を独立コピーへ展開。主母数との重複を記録してから合計する",
+          "planned_independent_cases": 5,
+          "enumeration_rule": "5 separate automated boundary/native cases; disjoint from 16 manual cases",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
-          "case_id_template": "PoC10-<phase>-boundary_failure-<variant>-trial-<NN>-attempt-<NNN>"
+          "actual_cases": 5,
+          "execution_status": "completed",
+          "case_id_template": "PoC10-<phase>-boundary_failure-<variant>-trial-<NN>-attempt-<NNN>",
+          "case_ids": [
+            "17-missing_tags",
+            "18-duplicate_ids",
+            "19-same_appearance_ambiguity",
+            "20-missing_all_metadata",
+            "21-ungroup_nested"
+          ]
         }
       ],
       "operations": [
@@ -1480,9 +1552,33 @@
       },
       "expected_exit_status": "PLAN§12.2のコード体系を使う局所ケース対応案。複数候補は注入段階を実行前に確定し、成功率の分母を減らさない",
       "expected_behavior": "同一性が明確な存続要素の追跡率100%、誤同定0、重複ID検出100%、新規と複製の区別100%。曖昧ケースの未警告0。曖昧を自動成功に数えず、人手対応が必要な件数を報告する。",
-      "execution_status": "not_run",
-      "measurements": null,
-      "verdict": "not_evaluated",
+      "execution_status": "completed",
+      "measurements": {
+        "tracking": {
+          "numerator": 1593,
+          "denominator": 1594,
+          "met": false
+        },
+        "wrong": {
+          "actual": 0,
+          "met": true
+        },
+        "duplicate_uuid_groups": {
+          "expected": 12,
+          "detected": 12,
+          "met": true
+        },
+        "new_copy": {
+          "correct": 2,
+          "total": 14,
+          "met": false
+        },
+        "unreported_ambiguity": {
+          "actual": 0,
+          "met": true
+        }
+      },
+      "verdict": "proposed_criteria_not_met",
       "manual_actions": [
         "MAN-01",
         "MAN-04",
@@ -1513,7 +1609,13 @@
       "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
       "output_directory": "poc/runs/<run-id>/PoC10/<case-id>/",
       "approval_status": "proposed_unapproved",
-      "approval_record": null
+      "approval_record": null,
+      "report_ref": "poc/reports/PoC10.md",
+      "operation_inventory_ref": "poc/fixtures/FX04/edits.yaml",
+      "evidence_ref": "poc/runs/RUN-PoC10-20261207/PoC10/evidence-final-004/suite.json",
+      "group_overlap": 0,
+      "manual_confirmation_ref": "poc/expected/FX04/confirmation.md",
+      "criterion_note": "Unapproved PLAN proposals; task completion is distinct from functional pass"
     },
     {
       "id": "PoC11",
@@ -1567,8 +1669,8 @@
           "planned_independent_cases": 40,
           "enumeration_rule": "30 changed + 10 unchanged; conflict probes may overlap and are not silently added",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 40,
+          "execution_status": "completed",
           "case_id_template": "PoC11-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
         },
         {
@@ -1576,8 +1678,8 @@
           "planned_independent_cases": null,
           "enumeration_rule": "operationsの境界/曖昧性/競合/失敗群を独立コピーへ展開。主母数との重複を記録してから合計する",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 8,
+          "execution_status": "completed",
           "case_id_template": "PoC11-<phase>-boundary_failure-<variant>-trial-<NN>-attempt-<NNN>"
         }
       ],
@@ -1656,7 +1758,13 @@
       "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
       "output_directory": "poc/runs/<run-id>/PoC11/<case-id>/",
       "approval_status": "proposed_unapproved",
-      "approval_record": null
+      "approval_record": null,
+      "concrete_inventory": "poc/expected/FX05/diff/operations.json",
+      "boundary_inventory": "poc/expected/FX05/diff/boundaries.json",
+      "supplemental_manual_inventory": "poc/expected/FX05/diff/manual-reuse.json",
+      "actual_run": "RUN-PoC11-20261208",
+      "actual_report": "poc/reports/PoC11.md",
+      "supplemental_counting": "9 previous UI-edit packages not added to 30/10 or boundary denominator"
     },
     {
       "id": "PoC12",
@@ -1708,8 +1816,8 @@
           "planned_independent_cases": 12,
           "enumeration_rule": "4 protection scopes × 3 request kinds; additional failure probes separate",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 12,
+          "execution_status": "completed",
           "case_id_template": "PoC12-<phase>-main-<variant>-trial-<NN>-attempt-<NNN>"
         },
         {
@@ -1717,8 +1825,8 @@
           "planned_independent_cases": null,
           "enumeration_rule": "operationsの境界/曖昧性/競合/失敗群を独立コピーへ展開。主母数との重複を記録してから合計する",
           "repetitions": 1,
-          "actual_cases": null,
-          "execution_status": "not_run",
+          "actual_cases": 10,
+          "execution_status": "completed",
           "case_id_template": "PoC12-<phase>-boundary_failure-<variant>-trial-<NN>-attempt-<NNN>"
         }
       ],
@@ -1796,7 +1904,12 @@
       "evidence_na_policy": "適用しない証跡だけ理由付きN/A。未採取・必須手動未確認はN/Aや合格にしない",
       "output_directory": "poc/runs/<run-id>/PoC12/<case-id>/",
       "approval_status": "proposed_unapproved",
-      "approval_record": null
+      "approval_record": null,
+      "concrete_inventory": "poc/expected/FX05/protection/cases.json",
+      "actual_run": "RUN-PoC12-20261208",
+      "actual_report": "poc/reports/PoC12.md",
+      "execution_note": "Automatic experiments and required ordinary UI confirmation completed; user answered 全て問題なしです. PLAN criteria remain proposed/unapproved.",
+      "human_confirmation_ref": "poc/expected/FX05/protection/confirmation.json"
     },
     {
       "id": "PoC13",

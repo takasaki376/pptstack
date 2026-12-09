@@ -1,0 +1,16 @@
+{
+  "fixed_before_execution": true,
+  "trials": 1,
+  "cases": [
+    {
+      "id": "SRC-C04-P",
+      "expected": "refuse publication after external P append; preserve externally updated P and completed D"
+    },
+    {
+      "id": "PUB-D04-MISSING",
+      "expected": "existing published output but absent receipt must stop; no replacement or blind replay"
+    }
+  ],
+  "approval": "proposed_unapproved",
+  "denominator": "2 supplementary cases, not added to the primary16"
+}

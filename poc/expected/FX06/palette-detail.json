@@ -1,0 +1,19 @@
+{
+  "version": "0.1-detail",
+  "fixed_before_palette_trial": true,
+  "base_palette": "initial cases.legend: blue main; orange constraints/decrease; gray auxiliary",
+  "clarification": "previous series/category same-blue distinction is a failed visual candidate, not hidden as content success",
+  "rules": {
+    "native_shapes": "accent1, semantic risk icon accent2",
+    "text": "dark1",
+    "connectors": "accent1, forward arrow",
+    "stacked_series": [
+      "accent1 tint0",
+      "accent1 tint0.55"
+    ],
+    "donut_categories": "accent1 tints 0..0.7 by index, all category colors distinct, white borders",
+    "waterfall": "transparent base; rise accent1; fall accent2; native signed labels"
+  },
+  "data_change": false,
+  "core_change": false
+}

@@ -1,0 +1,19 @@
+param([string]$PlanFile,[string]$InputDirectory,[string]$OutputDirectory)
+$ErrorActionPreference='Stop';$utf8=New-Object Text.UTF8Encoding($false);. (Join-Path $PSScriptRoot '../reuse/snapshot.ps1')
+$InputDirectory=[IO.Path]::GetFullPath($InputDirectory);$OutputDirectory=[IO.Path]::GetFullPath($OutputDirectory);$plan=[IO.File]::ReadAllText([IO.Path]::GetFullPath($PlanFile),$utf8)|ConvertFrom-Json
+function SaveInspect($p,$v){if(Test-Path -LiteralPath $p){throw 'Preserve inspector result'};[IO.File]::WriteAllText($p,($v|ConvertTo-Json -Depth 80),$utf8)}
+function CaptureText($shape,$name,$list){if($shape.HasTextFrame -eq -1 -and $shape.TextFrame.HasText -eq -1){$t=$shape.TextFrame.TextRange;[void]$list.Add([ordered]@{name=$name;text=[string]$t.Text;bound_height=[double]$t.BoundHeight;available_height=[double]($shape.Height-$shape.TextFrame.MarginTop-$shape.TextFrame.MarginBottom);font=[double]$t.Font.Size;outside=($shape.Left -lt 0 -or $shape.Top -lt 0 -or $shape.Left+$shape.Width -gt 960 -or $shape.Top+$shape.Height -gt 540)});ReuseRelease $t}}
+function CaptureShapes($items,$list){for($i=1;$i -le $items.Count;$i++){$s=$items.Item($i);if($s.Type -eq 6){CaptureShapes $s.GroupItems $list};CaptureText $s ([string]$s.Name) $list;if($s.HasTable -eq -1){$table=$s.Table;for($a=1;$a -le $table.Rows.Count;$a++){for($b=1;$b -le $table.Columns.Count;$b++){$cell=$table.Cell($a,$b).Shape;CaptureText $cell ($s.Name+'!'+$a+','+$b) $list;ReuseRelease $cell}};ReuseRelease $table};ReuseRelease $s}}
+$app=$null;$d=$null;$owned=$false;$result=[ordered]@{success=$false;cases=@()}
+try{
+ if(@(Get-Process POWERPNT -ErrorAction SilentlyContinue).Count){throw 'PowerPoint running'}
+ $app=New-Object -ComObject PowerPoint.Application;$app.Visible=-1;$app.DisplayAlerts=2;if(@(Get-Process POWERPNT -ErrorAction SilentlyContinue).Count -ne 1){throw 'Ownership unproved'};$owned=$true
+ foreach($b in $plan.batches){$file=Join-Path (Join-Path $InputDirectory $b.id) 'output.pptx';$d=$app.Presentations.Open($file,-1,0,0)
+  for($i=1;$i -le $b.cases.Count;$i++){$id=$b.cases[$i-1];$s=$d.Slides.Item($i);$rows=New-Object Collections.ArrayList;CaptureShapes $s.Shapes $rows;$c=$plan.plans|Where-Object {$_.case_id -eq $id};$colors=@()
+   foreach($p in $c.primitives|Where-Object {$_.type -eq 'chart'}){$q=$s.Shapes.Item($p.id);$chart=$q.Chart;$series=@();for($j=1;$j -le $chart.SeriesCollection().Count;$j++){$ss=$chart.SeriesCollection().Item($j);$points=@();if($p.data.kind -eq 'donut'){for($k=1;$k -le $p.data.categories.Count;$k++){$pt=$ss.Points($k);$points+=,[ordered]@{index=$k;rgb=[int]$pt.Format.Fill.ForeColor.RGB;theme=[int]$pt.Format.Fill.ForeColor.ObjectThemeColor;tint=[double]$pt.Format.Fill.ForeColor.TintAndShade};ReuseRelease $pt}};$series+=,[ordered]@{index=$j;visible=[int]$ss.Format.Fill.Visible;rgb=[int]$ss.Format.Fill.ForeColor.RGB;theme=[int]$ss.Format.Fill.ForeColor.ObjectThemeColor;tint=[double]$ss.Format.Fill.ForeColor.TintAndShade;points=$points};ReuseRelease $ss};$colors+=,[ordered]@{id=$p.id;kind=$p.data.kind;series=$series};ReuseRelease $chart;ReuseRelease $q}
+   $dir=Join-Path $OutputDirectory $id;[void][IO.Directory]::CreateDirectory($dir);SaveInspect (Join-Path $dir 'text-metrics.json') @($rows.ToArray());SaveInspect (Join-Path $dir 'chart-colors.json') $colors;$result.cases+=,[ordered]@{id=$id;native_reopened=$true;texts=$rows.Count;charts=$colors.Count};ReuseRelease $s
+  };$d.Close();ReuseRelease $d;$d=$null
+ };$result.success=$true
+}catch{$result.error=$_.Exception.Message;$result.position=$_.InvocationInfo.PositionMessage}
+finally{if($null -ne $d){try{$d.Saved=-1;$d.Close()}catch{};ReuseRelease $d};if($null -ne $app){try{if($owned -and $app.Presentations.Count -eq 0){$app.Quit()}}catch{};ReuseRelease $app};[IO.File]::WriteAllText((Join-Path $OutputDirectory 'result.json'),($result|ConvertTo-Json -Depth 20),$utf8)}
+if(!$result.success){exit 5}

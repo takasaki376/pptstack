@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {patchParts} from '../../src/core/patch/xml-patch.mjs';import {parse,descendants,text,canonical} from '../../src/core/snapshots/xml.mjs';
+const uuid='00000000-0000-4000-8000-000000000001';
+const xml=bold=>`<p:sld xmlns:p="p" xmlns:a="a"><p:sp><p:nvSpPr><p:cNvPr id="4" descr="UUID=${uuid}"/></p:nvSpPr><p:txBody><a:p><a:r><a:rPr lang="ja-JP"/><a:t>要素 </a:t></a:r><a:r><a:rPr lang="en-US" ${bold?'b="1"':''}/><a:t>04</a:t></a:r></a:p></p:txBody></p:sp></p:sld>`;
+const row={id:'uuid:'+uuid,origin:{part:'s.xml',physical_id:'4'},attribute:'text',after:'許可された新しい内容'};
+test('uniform multi-run replacement retains every run format',()=>{const result=patchParts({parts:{'s.xml':xml(false)}},[row]);const before=parse(xml(false)),after=parse(result['s.xml']);assert.equal(descendants(after,'t').map(text).join(''),row.after);assert.deepEqual(descendants(before,'rPr').map(canonical),descendants(after,'rPr').map(canonical));});
+test('non-uniform styles and mismatched physical identity are rejected',()=>{assert.throws(()=>patchParts({parts:{'s.xml':xml(true)}},[row]));assert.throws(()=>patchParts({parts:{'s.xml':xml(false)}},[{...row,origin:{part:'s.xml',physical_id:'9'}}]));});

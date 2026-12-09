@@ -1,0 +1,20 @@
+{
+  "task": "T01-007",
+  "status": "confirmed",
+  "confirmed_by": "利用者",
+  "recorded_at": "2026-12-08T14:15:39.269Z",
+  "source": "本会話：確認依頼に対する利用者回答「全て問題なしです」",
+  "actual_answer": "全て問題なしです",
+  "confirmed_scope": [
+    "content-before/afterで手動編集文字を維持し位置だけ更新",
+    "layout-before/afterで位置を維持し文字だけ更新",
+    "after確認コピーの通常編集・別名保存・再開封に問題なし"
+  ],
+  "manual_instructions": "poc/expected/FX05/protection/manual-review.md",
+  "not_approval_for": [
+    "正式技術採用",
+    "PLAN閾値の正式承認",
+    "未検証属性や環境の受入"
+  ],
+  "prior_pending_record": "tasks/results/T01-007/confirmation-pending-001.json"
+}

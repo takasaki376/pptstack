@@ -1,0 +1,68 @@
+{
+  "task": "T01-006",
+  "started_at": "2026-12-07T22:29:37.702Z",
+  "git_head": "a31fd21684ac338f18c37ee51d3579480c540f73",
+  "git_status": " M .gitignore\n M AGENTS.md\n M README.md\n M docs/requirements/build-requirements.mjs\n M docs/requirements/open-items.md\n M docs/requirements/requirements.md\n M docs/requirements/requirements.yaml\n M docs/sources/manifest.yaml\n M docs/traceability.md\n M poc/cases/manifest.yaml\n M poc/config/execution.yaml\n M poc/environment/manual-actions.md\n M poc/fixtures/manifest.json\n M tasks/dependencies.md\n D tasks/instructions/T01/T01-003.md\n D tasks/instructions/T01/T01-004.md\n D tasks/instructions/T01/T01-005.md\n M tasks/task-index.md\n M tasks/task-index.yaml\n M tools/task-management/render.mjs\n M tools/task-management/tests/task-management.test.mjs\n?? docs/planning/additional-poc-plan.md\n?? docs/planning/architecture-direction.md\n?? docs/planning/development-roadmap.md\n?? docs/requirements/direction-changes.json\n?? docs/sources/development-direction-change-2026-12-07.md\n?? issues/\n?? poc/environment/chatgpt-capabilities.json\n?? poc/expected/FX02/\n?? poc/expected/FX04/\n?? poc/fixtures/FX04/\n?? poc/reports/PoC02-initial.md\n?? poc/reports/PoC03.md\n?? poc/reports/PoC10.md\n?? poc/src/adapters/com-powershell/template-analysis/\n?? poc/src/core/identity/\n?? poc/src/integrations/\n?? poc/tests/identity/\n?? poc/tests/integrations/\n?? poc/tests/templates/\n?? tasks/finish/T00-006.md\n?? tasks/finish/T01-003.md\n?? tasks/finish/T01-004.md\n?? tasks/finish/T01-005.md\n?? tasks/results/T00-006/\n?? tasks/results/T01-003/\n?? tasks/results/T01-004/\n?? tasks/results/T01-005/\n",
+  "inputs": [
+    {
+      "path": "tasks/instructions/T01/T01-006.md",
+      "sha256": "661e4ef4aecd819eaf2b7ce2d07a87ff177cc1846b40646255512c81951f2537"
+    },
+    {
+      "path": "poc/fixtures/FX04/base.pptx",
+      "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6"
+    },
+    {
+      "path": "poc/fixtures/FX04/edits.yaml",
+      "sha256": "fe6c3e8335d723dae5b1f4c525eb2413c1aae5096ed2d379b09623299dc09404"
+    },
+    {
+      "path": "poc/expected/FX04/spec.json",
+      "sha256": "fd23caa6cce917223dcc2da49246191905229ddaccacfb52af587ee0641e3efe"
+    },
+    {
+      "path": "poc/reports/PoC10.md",
+      "sha256": "8394fe041b45755e9925131fc19299116604dbbd5256c2cf59ac442dfc6b57c9"
+    },
+    {
+      "path": "tasks/results/T01-005/attempt-002.md",
+      "sha256": "143ac9fae8ab0c237410d3f0db13de9741b5a60940a71d5b13bfb9ef5c792fad"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/cases/manifest.yaml",
+      "sha256": "4bf1d0a5c972e890bdbabc522ef787528e6502604595b36e51588e72293b4a80"
+    }
+  ],
+  "ledger_row": {
+    "id": "T01-006",
+    "title": "差分・三者比較の技術検証",
+    "category": "T01",
+    "type": "poc",
+    "stage": "W1",
+    "detail_level": "detailed",
+    "status": "TODO",
+    "instruction_path": "tasks/instructions/T01/T01-006.md",
+    "instruction_exists": true,
+    "depends_on": [
+      "T01-005"
+    ],
+    "required_decisions": [],
+    "latest_result": null,
+    "poc_coverage": [
+      "PoC11"
+    ],
+    "fixture_ownership": [
+      "FX05"
+    ],
+    "plan_refs": [
+      "PLAN §8 PoC11"
+    ],
+    "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+    "contract_ref": "tasks/instructions/T01/T01-006.md#task-contract",
+    "instruction_version": "0.1"
+  }
+}

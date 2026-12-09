@@ -1,0 +1,16 @@
+{
+  "fixed_before_trial": true,
+  "candidate": "COM native copy + one source-master clone + explicit layout/name retention + directed-operation internal-link rebinding",
+  "primary_trial": "poc/runs/RUN-PoC04-20261209/PoC04/native-002",
+  "same_cases": 12,
+  "routes": [
+    "single",
+    "batch"
+  ],
+  "extra_master": "one intentional source master imported, not one per slide",
+  "input_scope": "all source slides use one verified FX02 master/layout; other masters not inferred",
+  "identity": "operation mapping is engine copy provenance, not automatic UUID resolution",
+  "worker_sha256": "1ae77c34e0e148bb4946f3287e5c10ded848c24deed034fe7954b13c69212c52",
+  "new_thresholds": false,
+  "approval": "proposed_unapproved"
+}

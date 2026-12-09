@@ -1,0 +1,14 @@
+import fs from 'node:fs';import path from 'node:path';import {read,hash,put} from './setup.mjs';
+const root='poc/runs/RUN-T01-023-20261209/T01-023';
+const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(p,e.name)):[path.join(p,e.name).replaceAll('\\','/')]);
+const code=[...walk('poc/src/core/alternatives'),...walk('poc/src/adapters/alternatives'),...walk('poc/tests/alternatives')].map(p=>({path:p,sha256:hash(p)}));
+put(root+'/code-manifest-001.json',code);
+const cases=read('poc/expected/FX05/alternatives/cases.json').cases;
+for(const c of cases)for(const candidate of ['A','B']){
+ const model=['identity','format'].includes(c.risk),dir=root+(model?'/comparison-002/':'/transactions-001/boundary/')+c.id+'/'+candidate;
+ const files=walk(dir),inputs=model?[...(c.inputs??[]),...(c.input?[c.input]:[])]:[dir+'/P.pptx',dir+'/D.json',dir+'/P.json',dir+'/P-package.json'];
+ const native=c.risk==='format'?{before:root+'/native-001/'+c.id+'-before',after:root+'/native-001/'+c.id+'-after'}:{status:'N/A',reason:c.risk==='identity'?'structured observation boundary; native21 acquisition reused by hash, fresh operation not claimed':'provenance/publish fault safety evaluated by byte/content hashes; rejected transactions have no accepted output; unsafe A output separately re-extracted'};
+ put(dir+'/manifest.json',{task:'T01-023',case_id:c.id,candidate,environment:{path:'tasks/results/T01-023/environment.json',sha256:hash('tasks/results/T01-023/environment.json')},criteria:{path:'poc/expected/FX05/alternatives/criteria-snapshot.json',sha256:hash('poc/expected/FX05/alternatives/criteria-snapshot.json'),approval:'proposed_unapproved'},truth:{path:'poc/expected/FX05/alternatives/cases.json',sha256:hash('poc/expected/FX05/alternatives/cases.json')},input_manifest:inputs.map(p=>({path:p,sha256:hash(p)})),code_manifest:root+'/code-manifest-001.json',evidence:files.map(p=>({path:p,sha256:hash(p)})),stdout_stderr:model?{status:'N/A',reason:'pure in-process diagnostic; no child process or case-local streams'}:{status:'captured',paths:files.filter(p=>/stdout|stderr|execution/.test(p))},native,overlay:{status:'N/A',reason:'structural/provenance/byte or deliberate formatting-change criterion; no image equivalence metric claimed'},manual:{procedure:'poc/expected/FX05/alternatives/manual-review.md',latest_confirmation:'poc/expected/FX05/alternatives/confirmation.json',old_confirmation_reused:false}});
+}
+put(root+'/evidence-index-001.json',{created_at:new Date().toISOString(),task:'T01-023',case_count:16,trials:32,raw_outputs:walk(root).map(p=>({path:p,sha256:hash(p)})),code,normal_confirmation:'poc/expected/FX05/alternatives/confirmation.json',storage:'local only, Git excluded, retained until selection; no deletion',note:'Current confirmation is resolved separately; early audit human=pending is historical, not overwritten'});
+console.log('32 case manifests and full local evidence index saved');

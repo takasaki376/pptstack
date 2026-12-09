@@ -1,0 +1,156 @@
+{
+  "finished_at": "2026-12-08T22:52:29.528Z",
+  "status": "BLOCKED",
+  "checks": [
+    {
+      "command": "node tools/task-management/cli.mjs check",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/task-management/cli.mjs generate",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings / generated 3 files\n",
+      "stderr": ""
+    },
+    {
+      "command": "node tools/task-management/cli.mjs generate --check",
+      "exit": 0,
+      "stdout": "PASS: 121 tasks (19 detailed / 102 outline), 38 categories, 22 PoC/X, 0 warnings / generated files match\n",
+      "stderr": ""
+    },
+    {
+      "command": "node docs/requirements/build-requirements.mjs --check",
+      "exit": 0,
+      "stdout": "{\"P\":7,\"F\":16,\"F-child\":129,\"D\":7,\"Q\":14,\"R\":8,\"M\":10,\"SK\":13,\"NF\":22,\"CR\":19,\"diagrams\":37,\"top_level\":38}\nPASS: extraction, historical counts, change requirements, current-task reconciliation, source hashes and generated views\n",
+      "stderr": ""
+    }
+  ],
+  "other_120_task_rows_unchanged": true,
+  "original_instruction_bytes_preserved": true,
+  "old_input_files_unchanged": true,
+  "explicitly_updated_input_metadata": [
+    "tasks/task-index.yaml (T01-023 only)",
+    "issues/issue-index.yaml (two new entries only)"
+  ],
+  "tests": {
+    "passed": 77,
+    "total": 77,
+    "skipped": 0,
+    "log": "tasks/results/T01-023/tests-final.txt"
+  },
+  "confirmation": {
+    "status": "pending",
+    "condition": "new8 normal editing/save/reopen"
+  },
+  "primary_case_evidence_index": "poc/runs/RUN-T01-023-20261209/T01-023/evidence-index-001.json",
+  "code": [
+    {
+      "path": "poc/src/core/alternatives/audit.mjs",
+      "sha256": "ac4c3940db879cac9d438c093e8fdb1651a26fe52b926cfcdddb3557a6024bc1"
+    },
+    {
+      "path": "poc/src/core/alternatives/build-manifest.json",
+      "sha256": "437e5f664700cc3a1b9a1a517749609a298795655d878a9333c832a097a3959e"
+    },
+    {
+      "path": "poc/src/core/alternatives/build.mjs",
+      "sha256": "f85d8b52223f66e1427e75ea99916e1910e48fd72acba7b20efe4098b63f9699"
+    },
+    {
+      "path": "poc/src/core/alternatives/candidates.mjs",
+      "sha256": "0494bb8bb3eac3d947dbaf3ba4677b399d610ee2451506e364269c772d92d0d5"
+    },
+    {
+      "path": "poc/src/core/alternatives/compare.mjs",
+      "sha256": "e5f94c2c3894f592ceb6a892e4b15ce5d0d1439786e98b023f3626743b50e6c4"
+    },
+    {
+      "path": "poc/src/core/alternatives/evaluate-native.mjs",
+      "sha256": "e0786c3ccf7abc16414cb90d34598b28e02b77d8e2438ddb521cac0b1f1b3cb0"
+    },
+    {
+      "path": "poc/src/core/alternatives/evaluate-transactions.mjs",
+      "sha256": "76cdf75eb204b1604be1f1520029b3e274d0f448579a039f7559052837566f00"
+    },
+    {
+      "path": "poc/src/core/alternatives/evidence.mjs",
+      "sha256": "c28a3ed90361587be2102195c0377d4a3a42a12c7f3f901feae86a69aed2defd"
+    },
+    {
+      "path": "poc/src/core/alternatives/extra-boundaries.mjs",
+      "sha256": "cc02ab5286a53b882f24adf2fbd6447f1277fd16574c1671cf5a43f0a63d2539"
+    },
+    {
+      "path": "poc/src/core/alternatives/finish.mjs",
+      "sha256": "169d86808b52cdb07993c4744454617838cb8e939a0a471201a8ea13ce966376"
+    },
+    {
+      "path": "poc/src/core/alternatives/prepare-dirty.mjs",
+      "sha256": "649e86ed1af1fe48ed86029fa31a8a12ee195bf0bd742daee7c7a264dbcc8912"
+    },
+    {
+      "path": "poc/src/core/alternatives/prepare-native.mjs",
+      "sha256": "d3290a2235a9c86ad9352b2e73355cda8f44bdcbb71807fb93922ce4f33341fb"
+    },
+    {
+      "path": "poc/src/core/alternatives/prepare-review.mjs",
+      "sha256": "68277f76b54b06cfbcf1039c53bd032e318092d5e7ac0fcbee9edf90bf0775b9"
+    },
+    {
+      "path": "poc/src/core/alternatives/prepare.mjs",
+      "sha256": "9d803f0ea99e709bc554c002a787fc789173c19dbd935c6775c96658ec3b032d"
+    },
+    {
+      "path": "poc/src/core/alternatives/README.md",
+      "sha256": "0de8706d136f403aeb0f9c61b13f20ce0900c037b0dce2657fb3454ca3e9bd90"
+    },
+    {
+      "path": "poc/src/core/alternatives/report.mjs",
+      "sha256": "289121c762ac11165d96e3b973029a195806eb58d80c36a8644d8649bf282c0d"
+    },
+    {
+      "path": "poc/src/core/alternatives/setup.mjs",
+      "sha256": "5aa0bac93b2defa44ea577e5b5d8011bda232cb7b9d4d2df972a03c1d160b820"
+    },
+    {
+      "path": "poc/src/core/alternatives/supplement.mjs",
+      "sha256": "80ce758eae0f009e3d5e7155f12b65058193904c06b0f27cc8ec769265302f78"
+    },
+    {
+      "path": "poc/src/core/alternatives/transaction-a.mjs",
+      "sha256": "2a716855383340c76825061312a151ad95e4982b782fd0dff33d602b2ec80ba4"
+    },
+    {
+      "path": "poc/src/core/alternatives/transaction-b.mjs",
+      "sha256": "3c3252d56bd7d743a2c21c19503f21c45d666810acc436591eefac3634a81200"
+    },
+    {
+      "path": "poc/src/core/alternatives/transactions.mjs",
+      "sha256": "eece1905ae3caa4ac443816b1f1f09164d848fee6d4d807051c923f369623a8c"
+    },
+    {
+      "path": "poc/src/core/alternatives/worker.mjs",
+      "sha256": "3eed9cae5b9e3b5ef73b14f53b2772e3d7943b26470c52db062280373309eae8"
+    },
+    {
+      "path": "poc/src/adapters/alternatives/publish.ps1",
+      "sha256": "94512742cd5aa84072c31cdf2284eba4a4314e41dd854492fc79b3434d5cf240"
+    },
+    {
+      "path": "poc/src/adapters/alternatives/unsaved-probe.ps1",
+      "sha256": "ac78b12b4ae829575bebcf738b40f6056c272738d3c8c597f04a12bb09329169"
+    },
+    {
+      "path": "poc/tests/alternatives/candidates.test.mjs",
+      "sha256": "cf8931451d5066eb6b7af49113faf58ac1198db845f65867d6c705abeaffd848"
+    },
+    {
+      "path": "poc/tests/alternatives/evidence.test.mjs",
+      "sha256": "564734cc83602420f4c989dc918c2c2504e8c26e21d5dc90f24a150ee1b933a7"
+    }
+  ],
+  "formal_adoption": false,
+  "next": "T01-023 manual confirmation then update latest attempt, or if DONE await next specified task"
+}

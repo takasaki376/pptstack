@@ -2,7 +2,7 @@
   "schema_version": "0.1",
   "created_date": "2026-12-07",
   "representation": "YAML 1.2のJSON記法",
-  "scope": "同梱8資料。外部原本の再取得・復元は未実施",
+  "scope": "初期同梱8資料と2026-12-07の追加依頼1資料。既存原資料は履歴として保全",
   "handoff_manifest": "../../handoff-manifest.json",
   "handoff_manifest_sha256": "512634403f54594527fb1c0228469dfd2b67af37e08835247681ae4cc7d400c4",
   "input_integrity": "導入前のhandoff-manifest全36件で相対パス・サイズ・SHA-256一致",
@@ -294,6 +294,13 @@
       "origin": "Workで作成済みの既存6文書。キット同梱コピー。元ファイルURL・元ファイルhashは未収録",
       "acquisition_scope": "キットに同梱された本文全体。元サービス上の原本との独立照合は未実施",
       "role": "未記入のPoC結果様式。実績ではない"
+    },
+    {
+      "path": "docs/sources/development-direction-change-2026-12-07.md",
+      "sha256": "6e24842658c8c485b238bb005163b67a21b567568e58b3694ff3deeaf95e4653",
+      "size_bytes": 42633,
+      "origin": "2026-12-07 利用者が添付した開発方針変更・全体タスク案更新依頼",
+      "scope": "全文。候補・暫定値・未確定仕様は本文の限定を維持"
     }
   ]
 }

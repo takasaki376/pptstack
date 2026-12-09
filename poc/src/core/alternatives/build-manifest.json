@@ -1,0 +1,6 @@
+{
+  "A_original_sha256": "18326159d30663cae693af404e0852951124f666b8511b3b42b9abc11443d353",
+  "A_instrumentation": "actual process.exit(99) after publish before receipt; import path only otherwise",
+  "B_copy_sha256": "3c3252d56bd7d743a2c21c19503f21c45d666810acc436591eefac3634a81200",
+  "old_core_modified": false
+}

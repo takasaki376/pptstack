@@ -1,0 +1,8 @@
+{
+  "reason": "Explicit layout assignment generated two empty placeholders per slide, absent from actual source",
+  "previous": "poc/runs/RUN-PoC04-20261209/PoC04/alternative-001",
+  "cleanup": "only new empty placeholders proved absent by native source inventory; unknown or nonempty new content stops",
+  "same_24_observations": true,
+  "worker_sha256": "f61212a40596f4ea98fe57dea15fa953548d816422a4dfdc45933dfbdc1af149",
+  "threshold_change": false
+}

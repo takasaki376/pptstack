@@ -1,0 +1,3 @@
+import fs from 'node:fs';import {put} from './prepare.mjs';
+let cs=fs.readFileSync('poc/src/adapters/com-powershell/template-analysis/ImageMetrics.cs','utf8');cs=cs.replace(/static bool Mask[^\n]+/,'static bool Mask(int x,int y,int w,int h){return false;}');put('poc/src/adapters/reuse/ImageMetrics.cs',cs);
+let ps=fs.readFileSync('poc/src/adapters/com-powershell/template-analysis/images.ps1','utf8');ps=ps.replace("mask='pre-fixed spec title/body/diagram regions; fixed header/footer/logo/background remain compared'","mask='none; entire slide compared'");put('poc/src/adapters/reuse/images.ps1',ps);

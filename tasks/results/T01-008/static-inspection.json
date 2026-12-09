@@ -1,0 +1,48 @@
+{
+  "task": "T01-008",
+  "inspected_at": "2026-12-08T14:21:12.626Z",
+  "observed_failures_in_new_cases": null,
+  "reason": "Review only. Risks inferred from information flow and unchecked invariants; no new failure rate is claimed.",
+  "rows": [
+    {
+      "issue": "ISSUE-T01-008-01",
+      "file": "poc/src/core/snapshots/normalize.mjs",
+      "sha256": "d945b6e5d724fa0abbc5a7e050ba1e46acf5927ed1e401544797d9320cb9b90d",
+      "line_start": 15,
+      "line_end": 15,
+      "text": "   const props=child(n,'spPr')??child(n,'grpSpPr');const xf=child(props,'xfrm')??child(n,'xfrm');const off=child(xf,'off'),ext=child(xf,'ext');const tx=child(n,'txBody');const attrs={kind:local(n),slide:sid,parent,z_order:z++,name:nv.a.name??'',x:off?.a.x??null,y:off?.a.y??null,w:ext?.a.cx??null,h:ext?.a.cy??null,rotation:xf?.a.rot??'0',geometry:canonical(child(props,'prstGeom')??child(props,'custGeom')),fill:canonical(children(props).find(c=>/^(solidFill|gradFill|pattFill|blipFill|noFill|grpFill)$/.test(local(c)))),line:canonical(child(props,'ln')),text:tx?texts(tx):null,text_format:tx?[...new Set(descendants(tx,'rPr').map(r=>stable(canonical(r))))].sort():null,body_format:tx?canonical(child(tx,'bodyPr')):null,paragraph_format:tx?descendants(tx,'pPr').map(canonical):null,table:null,chart:null,media:null};",
+      "evidence_type": "static_inspection",
+      "new_reproduction_executed": false
+    },
+    {
+      "issue": "ISSUE-T01-008-02",
+      "file": "poc/src/core/patch/transaction.mjs",
+      "sha256": "18326159d30663cae693af404e0852951124f666b8511b3b42b9abc11443d353",
+      "line_start": 28,
+      "line_end": 41,
+      "text": " const B=read(Bfile),D=read(Dfile),P=read(request.Psnapshot),pkg=read(request.Ppackage);\n if(P.source_sha256!==expectedPHash)return finish(4,'stopped_snapshot_hash_mismatch');\n const plan=planPatch(B,P,D,request.protection);write(path.join(dir,'plan.json'),plan);\n if(plan.exit_code)return finish(plan.exit_code,'stopped_policy',{reasons:plan.reasons,allowed_deferred:plan.allowed.length});\n write(path.join(dir,'checkpoint-planned.json'),{completed_design:Dfile,D_sha256:expectedDHash,P_sha256:expectedPHash,plan_hash:hash(path.join(dir,'plan.json')),completed_stage:'design',allowed:plan.allowed.length});\n if(fault==='interrupt_after_plan')return finish(5,'interrupted_after_plan',{completed_stage:'design'});\n beforeStage?.();\n if(hash(Pfile)!==expectedPHash)return finish(4,'stopped_external_before_stage');\n const staged=path.join(dir,'staged.pptx');\n try{\n  if(fault==='save_midway'){fs.copyFileSync(Pfile,staged,fs.constants.COPYFILE_EXCL);fs.truncateSync(staged,200);throw Error('Injected failure after partial staging write');}\n  packageJobs([{action:'write',input:path.resolve(Pfile),output:path.resolve(staged),parts:patchParts(pkg,plan.allowed)},{action:'read',input:path.resolve(staged),output:path.resolve(path.join(dir,'staged-package.json'))}],dir,'stage');\n  const actual=normalize(read(path.join(dir,'staged-package.json')),{source:staged,verifiedLineage:true});const expected=structuredClone(P);for(const r of plan.allowed)expected.entities[r.id].attrs[r.attribute]=r.after;\n  const mismatches=diff(expected,actual);write(path.join(dir,'validation.json'),mismatches);write(path.join(dir,'after.json'),actual);",
+      "evidence_type": "static_inspection",
+      "new_reproduction_executed": false
+    },
+    {
+      "issue": "ISSUE-T01-008-03",
+      "file": "poc/src/core/patch/transaction.mjs",
+      "sha256": "18326159d30663cae693af404e0852951124f666b8511b3b42b9abc11443d353",
+      "line_start": 43,
+      "line_end": 52,
+      "text": "  write(path.join(dir,'checkpoint-validated.json'),{stage:'validated',staged_sha256:hash(staged),completed_design_hash:hash(Dfile)});\n  if(fault==='process_exit_after_validation')process.exit(99);\n  if(fault==='interrupt_after_validation')return finish(5,'interrupted_after_validation',{completed_stage:'design',recoverable_stage:staged});\n  afterStage?.();\n  if(!openProbe())return finish(4,'stopped_open_application_before_publish',{staged_preserved:true});\n  if(hash(Pfile)!==expectedPHash||hash(Dfile)!==expectedDHash)return finish(4,'stopped_external_before_publish',{staged_preserved:true});\n  // Hold OS-level input writer locks while checking hashes and atomically publishing a new output.\n  const publishRequest=path.join(dir,'publish-request.json'),publishResult=path.join(dir,'publish-result.json');\n  write(publishRequest,{Pfile:path.resolve(Pfile),Dfile:path.resolve(Dfile),expectedPHash,expectedDHash,staged:path.resolve(staged),output:path.resolve(output)});\n  const published=spawnSync('C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe',['-NoLogo','-NoProfile','-NonInteractive','-File',path.resolve('poc/src/core/patch/publish.ps1'),'-RequestFile',path.resolve(publishRequest),'-ResultFile',path.resolve(publishResult)],{encoding:'utf8',windowsHide:true,timeout:60000});",
+      "evidence_type": "static_inspection",
+      "new_reproduction_executed": false
+    },
+    {
+      "issue": "ISSUE-T01-008-03",
+      "file": "poc/src/core/patch/publish.ps1",
+      "sha256": "73b2bb780a776c1022ba080b9d1213f81a3f5d4e016024fc1bbbd2a1b2e99088",
+      "line_start": 8,
+      "line_end": 15,
+      "text": " $p=[IO.File]::Open($req.Pfile,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)\n $d=[IO.File]::Open($req.Dfile,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::Read)\n $result.P_sha256=StreamHash $p;$result.D_sha256=StreamHash $d\n if($result.P_sha256 -ne $req.expectedPHash -or $result.D_sha256 -ne $req.expectedDHash){throw 'Input changed before exclusive publish guard'}\n $probe=$null;try{$probe=[IO.File]::Open($req.Pfile,[IO.FileMode]::Open,[IO.FileAccess]::Write,[IO.FileShare]::ReadWrite);$result.competing_write_blocked=$false} catch [IO.IOException] {$result.competing_write_blocked=$true} finally {if($probe){$probe.Dispose()}}\n if(!$result.competing_write_blocked){throw 'Exclusive input writer guard not proved'}\n if(Test-Path -LiteralPath $req.output){throw 'Output already exists'}\n [IO.File]::Move($req.staged,$req.output)",
+      "evidence_type": "static_inspection",
+      "new_reproduction_executed": false
+    }
+  ]
+}

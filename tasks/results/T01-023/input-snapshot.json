@@ -1,0 +1,665 @@
+{
+  "started_at": "2026-12-08T22:27:31.718Z",
+  "instruction_sha256": "8bb1e46655d60955eff05910c33f9af93507d7bb079f4568ce0b3028dcb7b48a",
+  "contract": {
+    "id": "T01-023",
+    "instruction_version": "0.1",
+    "type": "poc",
+    "purpose": "中間レビューのID由来/文字書式/抽出キャッシュ/検査済みステージの4リスクを現行方式と少なくとも1つの代替・併用候補で同条件比較し、既存回帰・適用条件・残存制約を実測する",
+    "inputs": [
+      "AGENTS.md",
+      "tasks/README.md",
+      "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "docs/sources/技術選定判定基準.md",
+      "docs/sources/技術検証実行指示書.md",
+      "poc/config/criteria.yaml",
+      "poc/config/execution.yaml",
+      "poc/cases/manifest.yaml",
+      "poc/reports/core-risk-review.md",
+      "tasks/planning/core-risk-followups.md",
+      "tasks/results/T01-008/attempt-001.md",
+      "poc/reports/PoC03.md",
+      "poc/reports/PoC10.md",
+      "poc/reports/PoC11.md",
+      "poc/reports/PoC12.md",
+      "poc/fixtures/FX04/",
+      "poc/expected/FX04/",
+      "poc/fixtures/FX05/base/",
+      "poc/fixtures/FX05/three-way/",
+      "poc/expected/FX05/diff/",
+      "poc/expected/FX05/protection/",
+      "issues/issue-index.yaml"
+    ],
+    "outputs": [
+      "poc/reports/alternative-comparison.md",
+      "poc/fixtures/FX05/alternatives/",
+      "poc/expected/FX05/alternatives/",
+      "poc/src/adapters/alternatives/",
+      "poc/src/core/alternatives/",
+      "poc/tests/alternatives/",
+      "poc/runs/<run-id>/T01-023/<case-id>/"
+    ],
+    "requirements": [
+      "F09",
+      "F11",
+      "F12",
+      "NF09",
+      "NF10",
+      "NF14",
+      "NF22"
+    ],
+    "acceptance": [
+      {
+        "id": "AC01",
+        "condition": "4リスクに対する候補/不変条件/独立正解・比較ケースと旧評価の対応が固定される",
+        "verification": "候補一覧、16境界ケース台帳、入力/コード/正解hashとCRF対応"
+      },
+      {
+        "id": "AC02",
+        "condition": "現行と少なくとも1代替・併用構成を同条件で実験し、ID/書式/抽出整合/公開復旧を属性別に評価する",
+        "verification": "各候補の全境界ケース、実停止/許可・前後値/由来、原本/保護/完了D/再実行の証拠"
+      },
+      {
+        "id": "AC03",
+        "condition": "必要な旧母集団の回帰・通常操作確認・残存制約と未評価候補を識別する",
+        "verification": "既存21操作/30変更10無変更/12保護10追加への対応と実行または再利用根拠、回帰/人手確認"
+      },
+      {
+        "id": "AC04",
+        "condition": "PoC17/18未完了を理由に独立比較を止めず、最終統合への引継ぎと正式採用未決定を示す",
+        "verification": "observesの参照/未参照理由、後半評価の持越し、G2/G5判断材料・未承認一覧"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/技術選定判定基準.md",
+      "sha256": "ccbf0d83f52a1e2024aa70ad1e5a84c14dcb96101ebf4f843818888db5e485e7"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/config/execution.yaml",
+      "sha256": "a942f0ff34f6bbe2707a9f7329fd9fe213fed134a2b9404637f6fb6f7c856aeb"
+    },
+    {
+      "path": "poc/cases/manifest.yaml",
+      "sha256": "112ad6b294132c79382bc60c076286cdfc261b64bf71c05d9e1acb594e64b8b4"
+    },
+    {
+      "path": "poc/reports/core-risk-review.md",
+      "sha256": "793e1a928c989ba271d6d6cccf649684faf205c722229acc2e8164e9e3b1298c"
+    },
+    {
+      "path": "tasks/planning/core-risk-followups.md",
+      "sha256": "2738aa694b48f563659d0443e733328006015da92f9a4e75189d45c1bce53a0b"
+    },
+    {
+      "path": "tasks/results/T01-008/attempt-001.md",
+      "sha256": "eb02d7bdbc3cddd003777c0bbc14fa47cdf480bcc44a80edec6443b035fa740d"
+    },
+    {
+      "path": "poc/reports/PoC03.md",
+      "sha256": "da5a990fda936cb5c385ef6489794a6bd9875b13dd89db56a447ea67b907929d"
+    },
+    {
+      "path": "poc/reports/PoC10.md",
+      "sha256": "8394fe041b45755e9925131fc19299116604dbbd5256c2cf59ac442dfc6b57c9"
+    },
+    {
+      "path": "poc/reports/PoC11.md",
+      "sha256": "a67afddfa67d3766291fb264b6e37362dea6a9cca794fb2e9acaa6e94b3a5c2a"
+    },
+    {
+      "path": "poc/reports/PoC12.md",
+      "sha256": "2dda4a8c590b2ab5f707c94b14132ea8a997eda05770bb78546ef5a5f157e98a"
+    },
+    {
+      "path": "poc/fixtures/FX04/01-text.pptx",
+      "sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+    },
+    {
+      "path": "poc/fixtures/FX04/02-format.pptx",
+      "sha256": "163d0e39d68afe17814f708336e13fd6042cdb53b57e3347fcd8907d65c247f0"
+    },
+    {
+      "path": "poc/fixtures/FX04/03-move.pptx",
+      "sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514"
+    },
+    {
+      "path": "poc/fixtures/FX04/04-resize.pptx",
+      "sha256": "bbfb9ab6c38596adfa918a8bac45507a17496412210f62003341e045793211cd"
+    },
+    {
+      "path": "poc/fixtures/FX04/05-rotate.pptx",
+      "sha256": "dcfa4924b1ac79da939d934c059a4d8e93afb29bd39617280dbbf9147609f985"
+    },
+    {
+      "path": "poc/fixtures/FX04/06-z_order.pptx",
+      "sha256": "1786d86f4231d0f7151f59a5a5ef14ed0c3d6759ebee48ee229dc89061f028ed"
+    },
+    {
+      "path": "poc/fixtures/FX04/07-add.pptx",
+      "sha256": "726e713b7c20fc333a209760608e8ad58aa4bfef4ba99de6515dda4f922205fb"
+    },
+    {
+      "path": "poc/fixtures/FX04/08-delete.pptx",
+      "sha256": "4b9d7bb846dd54792586ac56e5c7970f4220c1f816c7b5e7d645d9df0b5d48cb"
+    },
+    {
+      "path": "poc/fixtures/FX04/09-duplicate_shape.pptx",
+      "sha256": "d7d80062c79d36d34d947e66ac20c89d2b79cb9d5dd2a52abe30149630d7a905"
+    },
+    {
+      "path": "poc/fixtures/FX04/10-group.pptx",
+      "sha256": "7b13e87a98c870f2bb231177c56a735e235271fdace789fd6b519ca2e9a8f2af"
+    },
+    {
+      "path": "poc/fixtures/FX04/11-ungroup.pptx",
+      "sha256": "2ed660380d0243b1ee7e8d0ead5628ddf72e3300dab982535c5c65a20e77effe"
+    },
+    {
+      "path": "poc/fixtures/FX04/12-reorder_slides.pptx",
+      "sha256": "7d362d075346fc2954c9d7784cfc47527cfb09c8e0cb510e5add00cffece0d59"
+    },
+    {
+      "path": "poc/fixtures/FX04/13-save_as.pptx",
+      "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6"
+    },
+    {
+      "path": "poc/fixtures/FX04/14-copy_other_deck.pptx",
+      "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6"
+    },
+    {
+      "path": "poc/fixtures/FX04/15-duplicate_slide.pptx",
+      "sha256": "11885faee70f7298cc7f727cb4f561e333327dda84507ef37d81d4fcf5ab9067"
+    },
+    {
+      "path": "poc/fixtures/FX04/16-rename.pptx",
+      "sha256": "e1585c0f77268dbfddd15edd0a843dfb00cd0481ab1e6183b23d4e51724e505b"
+    },
+    {
+      "path": "poc/fixtures/FX04/base.pptx",
+      "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6"
+    },
+    {
+      "path": "poc/fixtures/FX04/destination-single.pptx",
+      "sha256": "427845656587a21f0a80d7a1d9d375190297afb4bacf6a8e5bd3986b408bfed7"
+    },
+    {
+      "path": "poc/fixtures/FX04/destination.pptx",
+      "sha256": "14d286d5404a8f529201ab84716012a6df3e2033d24d891ef52960aa39e249a1"
+    },
+    {
+      "path": "poc/fixtures/FX04/edits.yaml",
+      "sha256": "fe6c3e8335d723dae5b1f4c525eb2413c1aae5096ed2d379b09623299dc09404"
+    },
+    {
+      "path": "poc/fixtures/FX04/saved-as.pptx",
+      "sha256": "a5293ddf9154eb2874a239922aa3de10e62aaff7995b7aaf302915fa0709cca6"
+    },
+    {
+      "path": "poc/expected/FX04/confirmation.md",
+      "sha256": "dc5d166a85e1dcaefff0af06a6dde0a3e4b5a7b53e169310b729f560e9ce8675"
+    },
+    {
+      "path": "poc/expected/FX04/manual-actions.md",
+      "sha256": "6856bbaf4bb3b74f49672a9048f8616fac9eba6ccd74cde069083d30c60e930c"
+    },
+    {
+      "path": "poc/expected/FX04/operations.json",
+      "sha256": "ed71dcd8fd142213060e2c7c29cdbf918ad5632fc2de9871f4029a05f4372951"
+    },
+    {
+      "path": "poc/expected/FX04/spec.json",
+      "sha256": "fd23caa6cce917223dcc2da49246191905229ddaccacfb52af587ee0641e3efe"
+    },
+    {
+      "path": "poc/fixtures/FX05/base/B.design.json",
+      "sha256": "3da67cf327c36f8dca7a863fea2cbb5c42eeac2434ee8075469931c96b58c077"
+    },
+    {
+      "path": "poc/fixtures/FX05/base/B.pptx",
+      "sha256": "16662742e38b17376437c3b35f6200d8bb136093b42a032bbaa5f2b498da25e6"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/alternative-delete/D.json",
+      "sha256": "75d0e93343543bb75e007748c322e42919fa6c987cfd131ff14f9a4d617b6881"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/alternative-delete-conflict/D.json",
+      "sha256": "c9443363238ac05e59a8b663ac69fb3400265d01f84927eb07005d34ef7d6fd6"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/alternative-deleted.pptx",
+      "sha256": "9609a0a26c30f8f8efec3ec3a5fcf1e844bfd233fbc53a74cd42ec313cfb9d7f"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/ambiguous-uuid/D.json",
+      "sha256": "288667090d548d3119952e46b5a8978eac77ee18890b3665e7389a388f76728c"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/ambiguous-uuid.pptx",
+      "sha256": "b44c81b9a694fed55e2d1457a2951c56237a40e48799ec6678919af946fb2469"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/conflict-delete/D.json",
+      "sha256": "87b27a0e6e62e0e60b069b57d77912f73dd8eb1f5e126a1d25478b48cceccd11"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/conflict-text/D.json",
+      "sha256": "4848c257bc53bf79b797434ce809dfbed0c8529620cf84ccba5f318e7eace5f2"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/lineage.json",
+      "sha256": "3e5e7f1f6ddbadb0b3a5d21872059446d49d2655f75659a6a3d5d35de2f66f3f"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manifest.json",
+      "sha256": "d58271a3734c33ff1902d300c4cce32fecacb5d2e343644f23934bd219141066"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-01-text.pptx",
+      "sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-02-format.pptx",
+      "sha256": "163d0e39d68afe17814f708336e13fd6042cdb53b57e3347fcd8907d65c247f0"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-03-move.pptx",
+      "sha256": "b69ed168b0725eb8baf9a0d03f1d5f88d83528ff76cc78028245a2b76f732514"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-04-resize.pptx",
+      "sha256": "bbfb9ab6c38596adfa918a8bac45507a17496412210f62003341e045793211cd"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-05-rotate.pptx",
+      "sha256": "dcfa4924b1ac79da939d934c059a4d8e93afb29bd39617280dbbf9147609f985"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-06-z_order.pptx",
+      "sha256": "1786d86f4231d0f7151f59a5a5ef14ed0c3d6759ebee48ee229dc89061f028ed"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-08-delete.pptx",
+      "sha256": "4b9d7bb846dd54792586ac56e5c7970f4220c1f816c7b5e7d645d9df0b5d48cb"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-12-reorder_slides.pptx",
+      "sha256": "7d362d075346fc2954c9d7784cfc47527cfb09c8e0cb510e5add00cffece0d59"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-16-rename.pptx",
+      "sha256": "e1585c0f77268dbfddd15edd0a843dfb00cd0481ab1e6183b23d4e51724e505b"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/manual-text.pptx",
+      "sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/missing-uuid/D.json",
+      "sha256": "ae39e0adbb728a7345a709ad1cc58ee5c23ec70bf4114cf10b77c06793c67aac"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/missing-uuid.pptx",
+      "sha256": "db7ef4243de360f6a4913d5d7ef422efcb47d84b95cddbc7296a01ea81ba0afd"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/same-result/D.json",
+      "sha256": "4d7e28aab90ef81d1af430cf4b5cac5927b10f6c3f77437e02a9cff08b27d4ed"
+    },
+    {
+      "path": "poc/fixtures/FX05/three-way/separate-attributes/D.json",
+      "sha256": "7e3cae33000a0dc05f6f27d089a324b3a057b89e8514bab7461f3d0a92a019df"
+    },
+    {
+      "path": "poc/expected/FX05/diff/boundaries.json",
+      "sha256": "714a20103104ef6c309a24a8e4b93e81ea8adb5ea20a08ff238dcefac7024846"
+    },
+    {
+      "path": "poc/expected/FX05/diff/confirmation.json",
+      "sha256": "d36fab080dc493a93dd247740f39567e0ac5ba6a168e9ad5f407bfbb5c8ab7ed"
+    },
+    {
+      "path": "poc/expected/FX05/diff/manual-reuse.json",
+      "sha256": "63f305db25ace6684c28eb9a8227c4ba21699f63eb118e3e76dc0d149c33ff04"
+    },
+    {
+      "path": "poc/expected/FX05/diff/manual-review.md",
+      "sha256": "4bd467400ff81491b17caa120248cfef0e1884987c559da831007c2839cb9770"
+    },
+    {
+      "path": "poc/expected/FX05/diff/normalization-rules.json",
+      "sha256": "a4d12d7054d9c2b8920384f641bfdca35e4939c3be641a4ab88bc86f60c49c67"
+    },
+    {
+      "path": "poc/expected/FX05/diff/operations-v001.json",
+      "sha256": "7aed233624e0b76ac4ef66ca24b508c506c228276d9edf3db00a210112aedf50"
+    },
+    {
+      "path": "poc/expected/FX05/diff/operations.json",
+      "sha256": "39b0ceaecbe7a715efeeef281c28e2feddccff2ab1bab83e0b622d37b088d93a"
+    },
+    {
+      "path": "poc/expected/FX05/protection/cases.json",
+      "sha256": "ea02665f3c1e99f99c394b0ad33f654e598551d22239acbcfad7ee0b415ca81d"
+    },
+    {
+      "path": "poc/expected/FX05/protection/confirmation.json",
+      "sha256": "8d7f541f3869d24cc207b52f1f5ae9e13942ee1751e903b5e965a22ba17258df"
+    },
+    {
+      "path": "poc/expected/FX05/protection/manual-review.md",
+      "sha256": "2d04dbd1a2c7d7275e20e8d0ec6ff22f33bc75fb9b92b32a2bb19bee80dfadb7"
+    },
+    {
+      "path": "issues/issue-index.yaml",
+      "sha256": "23ea9001aa1cd598df55afc65c5f163c1994bea2958331f2d1f6c27438a1dc1d"
+    },
+    {
+      "path": "tasks/task-index.yaml",
+      "sha256": "23a3b923cf4505175206673127500db481dcd931eb4ce6406bb286498e2949e9"
+    },
+    {
+      "path": "poc/src/core/identity/cli.mjs",
+      "sha256": "5a9695c5caa49b4088715f2f0268c7ebc4ab7d6d9b5aa853d865d9522955673b"
+    },
+    {
+      "path": "poc/src/core/identity/evaluate.mjs",
+      "sha256": "20934be8d309b96bc79528fbaa72600db7773f3ca199a713dc952d17c428e26a"
+    },
+    {
+      "path": "poc/src/core/identity/evidence.mjs",
+      "sha256": "3c6b91ca0aa4e9300745ce2715c323ba8e335af29984fdeaadeb82f3ea710350"
+    },
+    {
+      "path": "poc/src/core/identity/native.ps1",
+      "sha256": "e72a71ef6168e286b2d8e244e93e364ad1158a498383ad6a1d9ed0902d9d431c"
+    },
+    {
+      "path": "poc/src/core/identity/package.ps1",
+      "sha256": "ef1f7057a9d8d58524bea3268524d42cf565b8fbee5f967145c1e3dcf71bd51c"
+    },
+    {
+      "path": "poc/src/core/identity/README.md",
+      "sha256": "6418ac68b295629604412ad4c5df6e0816e309b1539345f4ed5cf0550ca2e478"
+    },
+    {
+      "path": "poc/src/core/identity/resolve.mjs",
+      "sha256": "9b51bbd6fae1e1b64b8596d309b7f4a41db1c3ce5aea99628f7c76ca292c3de9"
+    },
+    {
+      "path": "poc/src/core/diff/compare.mjs",
+      "sha256": "f2b2491396746654908bf5297088bce39db10cc4fbebb520f83e4b8fb2cdc740"
+    },
+    {
+      "path": "poc/src/core/diff/evaluate.mjs",
+      "sha256": "9e00ed8ee1ccb41217f28b7a2dfd4776495d42c4edda77d4115eae75fa526098"
+    },
+    {
+      "path": "poc/src/core/diff/prepare-boundaries.mjs",
+      "sha256": "f51f67b6c65f043f9167e60409f62c2524bb4751da3c4cbde4efd687b0371794"
+    },
+    {
+      "path": "poc/src/core/diff/prepare.mjs",
+      "sha256": "a927901983e8a412022cc629746de6fb4e25642114fdd8f8a06eefb56d742532"
+    },
+    {
+      "path": "poc/src/core/diff/README.md",
+      "sha256": "923b5c953f05e5a4bd32229708a54ed7e2c22057b0ca500f6c472fc1d95ae18e"
+    },
+    {
+      "path": "poc/src/core/snapshots/native.ps1",
+      "sha256": "034695f47f34539dd356e585efdb3fd3e76768e2ee723b19933a0d6f6f092c26"
+    },
+    {
+      "path": "poc/src/core/snapshots/normalize.mjs",
+      "sha256": "d945b6e5d724fa0abbc5a7e050ba1e46acf5927ed1e401544797d9320cb9b90d"
+    },
+    {
+      "path": "poc/src/core/snapshots/package.ps1",
+      "sha256": "e1f5000b158eca3f6422804824c6e3a5d2d2de0c1b1b0e86343c5036b121d9d8"
+    },
+    {
+      "path": "poc/src/core/snapshots/xml.mjs",
+      "sha256": "e5be27e9f26bfdab7218f9c75dd200e875d19166c8e4fa65c9d1ec3f90af17a4"
+    },
+    {
+      "path": "poc/src/core/patch/execute-request.mjs",
+      "sha256": "1d546fb0de5d8da09582d2c4e52817d6f871ff9ae5796cda724150b0b30e2152"
+    },
+    {
+      "path": "poc/src/core/patch/publish.ps1",
+      "sha256": "73b2bb780a776c1022ba080b9d1213f81a3f5d4e016024fc1bbbd2a1b2e99088"
+    },
+    {
+      "path": "poc/src/core/patch/transaction.mjs",
+      "sha256": "18326159d30663cae693af404e0852951124f666b8511b3b42b9abc11443d353"
+    },
+    {
+      "path": "poc/src/core/patch/xml-patch.mjs",
+      "sha256": "1741bd497e71dcfc879672978a53acb663596f446445ebd7277bc52f678cabc3"
+    },
+    {
+      "path": "poc/src/core/protection/alternatives.mjs",
+      "sha256": "764ea6e3313dcf5d93765f40222697ad73ae9c14665846dc2ed79a32e84fc596"
+    },
+    {
+      "path": "poc/src/core/protection/evaluate.mjs",
+      "sha256": "0c98f1709c103d6c8c457d78d0fff708be887ce7f23ce5f52cf3e0e7076cacf5"
+    },
+    {
+      "path": "poc/src/core/protection/policy.mjs",
+      "sha256": "9e533c10313297a5b721b146feab5873e8000e33fb809e48638d86a67e64a84d"
+    },
+    {
+      "path": "poc/src/core/protection/prepare.mjs",
+      "sha256": "1ca48732a7f2f6ddf47099935fa05962a321037b764bb049f8438a09358a54c3"
+    },
+    {
+      "path": "poc/src/core/protection/README.md",
+      "sha256": "3ff42302c783c70c3ac34701cdb283bc2eeaed1b6b767f976fc31e86325a7f54"
+    },
+    {
+      "path": "poc/src/core/protection/recover.mjs",
+      "sha256": "b20dcd3e974d0b28dd56f77639c06598e9fda7d8c8beed2cb0c0eccee26058f3"
+    },
+    {
+      "path": "poc/src/core/protection/run.mjs",
+      "sha256": "21371ad88cf6256f6470322871fb2dd09680beb2ee605737fcdeefe145577e64"
+    },
+    {
+      "path": "poc/src/core/protection/unsaved-probe.ps1",
+      "sha256": "7af8def73c60b646954eecd9075a6afe89be00094dba9e10df319eae4ba254e4"
+    },
+    {
+      "path": "poc/environment/environment.json",
+      "sha256": "faf0fa5e7dd602ebfc7e0455f86663c17d4e3af054cfe008a1554ab5b1b92d16"
+    }
+  ],
+  "predecessors": [
+    {
+      "id": "T01-008",
+      "title": "主要リスクの中間レビュー",
+      "category": "T01",
+      "type": "review",
+      "stage": "W1",
+      "detail_level": "detailed",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-008.md",
+      "instruction_exists": true,
+      "depends_on": [
+        "T01-004",
+        "T01-005",
+        "T01-006",
+        "T01-007"
+      ],
+      "required_decisions": [],
+      "latest_result": "tasks/results/T01-008/attempt-001.md",
+      "observes": [
+        "T01-003"
+      ],
+      "note": "PoC02待ちでも独立した評価は進める。正式採用は行わない",
+      "contract_ref": "tasks/finish/T01-008.md#task-contract",
+      "instruction_version": "0.1"
+    }
+  ],
+  "observes": [
+    {
+      "id": "T01-019",
+      "title": "部分再生成・関連影響の技術検証",
+      "category": "T01",
+      "type": "poc",
+      "stage": "W2",
+      "detail_level": "outline",
+      "status": "TODO",
+      "instruction_path": "tasks/instructions/T01/T01-019.md",
+      "instruction_exists": false,
+      "depends_on": [
+        "T01-007",
+        "T01-016",
+        "T01-017"
+      ],
+      "required_decisions": [],
+      "requirements": [
+        "F09",
+        "F11",
+        "F12",
+        "F16"
+      ],
+      "purpose": "10ケースで依存・確認・局所変更・再実行を評価",
+      "outputs": [
+        "poc/reports/PoC17.md",
+        "poc/runs/PoC17証跡集合",
+        "poc/fixtures/FX13/"
+      ],
+      "completion": "PoC17のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+      "latest_result": null,
+      "poc_coverage": [
+        "PoC17"
+      ],
+      "fixture_ownership": [
+        "FX13"
+      ],
+      "plan_refs": [
+        "PLAN §8 PoC17"
+      ],
+      "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+      "input_refs": [
+        {
+          "task": "T01-007",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        },
+        {
+          "task": "T01-016",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        },
+        {
+          "task": "T01-017",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        }
+      ],
+      "source_refs": [
+        "docs/planning/task-management-policy.md",
+        "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "docs/sources/技術検証実行指示書.md"
+      ],
+      "release_target": "MVP-v1共通基盤"
+    },
+    {
+      "id": "T01-020",
+      "title": "既存資料からの設計復元の技術検証",
+      "category": "T01",
+      "type": "poc",
+      "stage": "W2",
+      "detail_level": "outline",
+      "status": "TODO",
+      "instruction_path": "tasks/instructions/T01/T01-020.md",
+      "instruction_exists": false,
+      "depends_on": [
+        "T01-004",
+        "T01-005",
+        "T01-006",
+        "T01-012",
+        "T01-019"
+      ],
+      "required_decisions": [],
+      "requirements": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F12",
+        "F13"
+      ],
+      "purpose": "12枚の観測・推定・不明を分け確認後の3件修正まで評価",
+      "outputs": [
+        "poc/reports/PoC18.md",
+        "poc/runs/PoC18証跡集合",
+        "poc/fixtures/FX12/"
+      ],
+      "completion": "PoC18のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+      "latest_result": null,
+      "poc_coverage": [
+        "PoC18"
+      ],
+      "fixture_ownership": [
+        "FX12"
+      ],
+      "plan_refs": [
+        "PLAN §8 PoC18"
+      ],
+      "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+      "input_refs": [
+        {
+          "task": "T01-004",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        },
+        {
+          "task": "T01-005",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        },
+        {
+          "task": "T01-006",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        },
+        {
+          "task": "T01-012",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        },
+        {
+          "task": "T01-019",
+          "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+        }
+      ],
+      "source_refs": [
+        "docs/planning/task-management-policy.md",
+        "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+        "docs/sources/技術検証実行指示書.md"
+      ],
+      "release_target": "MVP-v1共通基盤"
+    }
+  ],
+  "storage": "local only; prior consent retained; no deletion/push",
+  "thresholds": "proposed_unapproved"
+}

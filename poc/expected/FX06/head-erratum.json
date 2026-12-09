@@ -1,0 +1,30 @@
+{
+  "changes": [
+    {
+      "id": "D07-N",
+      "before": "受付から承認までの順序をつなげば次の作業を判断できる",
+      "after": "工程の順序を線でつなげば次の作業を判断できる",
+      "reason": "Normal input ends at input stage, not approval; remove overclaim rather than add/drop nodes"
+    },
+    {
+      "id": "D07-H",
+      "before": "受付から承認までの順序をつなげば次の作業を判断できる",
+      "after": "工程の順序を線でつなげば次の作業を判断できる",
+      "reason": "Normal input ends at input stage, not approval; remove overclaim rather than add/drop nodes"
+    },
+    {
+      "id": "D20-N",
+      "before": "画面と処理と保存先を分ければシステムの責務を確認できる",
+      "after": "利用と処理と保存を分ければシステムの責務を確認できる",
+      "reason": "Literal sample depicts user, processing and storage; no explicit screen node"
+    },
+    {
+      "id": "D20-H",
+      "before": "画面と処理と保存先を分ければシステムの責務を確認できる",
+      "after": "利用と処理と保存を分ければシステムの責務を確認できる",
+      "reason": "Literal sample depicts user, processing and storage; no explicit screen node"
+    }
+  ],
+  "node_edge_value_font_density_threshold_change": false,
+  "reason": "Source-authoring logic review before final user review; not changing expectations to hide a rendering failure. Original authored files retained."
+}

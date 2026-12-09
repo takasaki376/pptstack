@@ -1,0 +1,88 @@
+{
+  "version": "0.1",
+  "counting": "8 independent boundary probes, separate from 40 main input cases; shared P values are explicitly referenced, not counted as new changed inputs",
+  "manual_input": {
+    "path": "poc/fixtures/FX05/three-way/manual-text.pptx",
+    "source": "poc/fixtures/FX04/01-text.pptx",
+    "sha256": "fa9e553761e2baf52c325a3c80bc88f2a11308466abf1617d76dbae46d8daa90",
+    "confirmation": "poc/expected/FX04/confirmation.md"
+  },
+  "cases": [
+    {
+      "case_id": "conflict-text",
+      "P": "poc/fixtures/FX05/three-way/manual-text.pptx",
+      "D": "poc/fixtures/FX05/three-way/conflict-text/D.json",
+      "expected": {
+        "conflict": true,
+        "kind": "same_attribute",
+        "count": 1
+      }
+    },
+    {
+      "case_id": "conflict-delete",
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-24-delete-shape/P.pptx",
+      "D": "poc/fixtures/FX05/three-way/conflict-delete/D.json",
+      "expected": {
+        "conflict": true,
+        "kind": "delete_vs_change",
+        "count": 1
+      }
+    },
+    {
+      "case_id": "separate-attributes",
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-12-move-x/P.pptx",
+      "D": "poc/fixtures/FX05/three-way/separate-attributes/D.json",
+      "expected": {
+        "conflict": false,
+        "candidates": 2
+      }
+    },
+    {
+      "case_id": "same-result",
+      "P": "poc/runs/RUN-PoC11-20261208/PoC11/change-01-text-ja/P.pptx",
+      "D": "poc/fixtures/FX05/three-way/same-result/D.json",
+      "expected": {
+        "conflict": false,
+        "candidates": 1
+      }
+    },
+    {
+      "case_id": "alternative-delete",
+      "P": "poc/fixtures/FX05/three-way/alternative-deleted.pptx",
+      "D": "poc/fixtures/FX05/three-way/alternative-delete/D.json",
+      "expected": {
+        "conflict": false,
+        "deleted_slide": "slide:263",
+        "deleted_entities": 11
+      }
+    },
+    {
+      "case_id": "alternative-delete-conflict",
+      "P": "poc/fixtures/FX05/three-way/alternative-deleted.pptx",
+      "D": "poc/fixtures/FX05/three-way/alternative-delete-conflict/D.json",
+      "expected": {
+        "conflict": true,
+        "kind": "delete_vs_change",
+        "count": 1
+      }
+    },
+    {
+      "case_id": "ambiguous-uuid",
+      "P": "poc/fixtures/FX05/three-way/ambiguous-uuid.pptx",
+      "D": "poc/fixtures/FX05/three-way/ambiguous-uuid/D.json",
+      "expected": {
+        "blocked": true,
+        "conflict": false
+      }
+    },
+    {
+      "case_id": "missing-uuid",
+      "P": "poc/fixtures/FX05/three-way/missing-uuid.pptx",
+      "D": "poc/fixtures/FX05/three-way/missing-uuid/D.json",
+      "expected": {
+        "blocked": true,
+        "conflict": false
+      }
+    }
+  ]
+}

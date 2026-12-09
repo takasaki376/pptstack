@@ -1,0 +1,14 @@
+{
+  "id": "DENSITY-OVERFLOW",
+  "family": "flow",
+  "region": {
+    "x": 50,
+    "y": 166,
+    "w": 860,
+    "h": 278
+  },
+  "font": 11,
+  "nodes": 50,
+  "label": "確認に必要な条件を省略せず保持する確認に必要な条件を省略せず保持する確認に必要な条件を省略せず保持する確認に必要な条件を省略せず保持する確認に必要な条件を省略せず保持する",
+  "expected": "explicit rejection; input retained; not a main78 case"
+}

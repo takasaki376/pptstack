@@ -1,0 +1,222 @@
+{
+  "schema_version": "0.1",
+  "representation": "YAML 1.2 JSON notation",
+  "task": "T01-008",
+  "date": "2026-12-08",
+  "policy": "Index of existing individual issue records. OPEN is not a ledger task status. Priority and static risk implications are proposals; no new experiment or formal adoption.",
+  "review": "poc/reports/core-risk-review.md",
+  "followups": "tasks/planning/core-risk-followups.md",
+  "issues": [
+    {
+      "id": "ISSUE-T01-003-01",
+      "status": "RESOLVED",
+      "summary": "ChatGPT Work初回の往復未確認は解消、最終版/表示版等の制約をT01-022へ保持",
+      "record_path": "issues/ISSUE-T01-003-01.md",
+      "affected_tasks": [
+        "T01-003",
+        "T01-022"
+      ],
+      "requirements": [
+        "F15",
+        "NF04",
+        "NF05",
+        "NF06"
+      ],
+      "evidence_type": "existing_measurements_and_confirmation",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-005-01",
+      "status": "OPEN",
+      "summary": "ID衝突と複製由来の自動確定未達",
+      "record_path": "issues/ISSUE-T01-005-01.md",
+      "affected_tasks": [
+        "T01-005",
+        "T01-023",
+        "T01-019",
+        "T01-020"
+      ],
+      "requirements": [
+        "F11",
+        "F12",
+        "NF14",
+        "NF16"
+      ],
+      "evidence_type": "existing_measurements_and_confirmation",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-006-01",
+      "status": "OPEN",
+      "summary": "差分属性カバレッジと一般同期の未実証範囲",
+      "record_path": "issues/ISSUE-T01-006-01.md",
+      "affected_tasks": [
+        "T01-006",
+        "T01-012",
+        "T01-023",
+        "T12-002",
+        "T12-005"
+      ],
+      "requirements": [
+        "F11",
+        "F12",
+        "NF16"
+      ],
+      "evidence_type": "existing_measurements_and_confirmation",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-007-01",
+      "status": "OPEN",
+      "summary": "限定パッチ・アプリ状態・保存/復旧の運用境界",
+      "record_path": "issues/ISSUE-T01-007-01.md",
+      "affected_tasks": [
+        "T01-007",
+        "T01-023",
+        "T01-019",
+        "T12-005"
+      ],
+      "requirements": [
+        "F11",
+        "F12",
+        "NF13",
+        "NF14",
+        "NF21"
+      ],
+      "evidence_type": "existing_measurements_and_confirmation",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-007-02",
+      "status": "CLOSED",
+      "summary": "通常操作確認は利用者の全て問題なし回答で解消",
+      "record_path": "issues/ISSUE-T01-007-02.md",
+      "affected_tasks": [
+        "T01-007"
+      ],
+      "requirements": [
+        "F11",
+        "F12"
+      ],
+      "evidence_type": "existing_measurements_and_confirmation",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-008-01",
+      "status": "OPEN",
+      "summary": "文字と書式の適用範囲対応が差分表現に残らない",
+      "record_path": "issues/ISSUE-T01-008-01.md",
+      "affected_tasks": [
+        "T01-023",
+        "T01-019",
+        "T01-020",
+        "T12-002"
+      ],
+      "requirements": [
+        "F09",
+        "F11",
+        "F12",
+        "NF16"
+      ],
+      "evidence_type": "static_inspection_not_reproduced",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-008-02",
+      "status": "OPEN",
+      "summary": "実PPTXと抽出キャッシュの内容/版対応の検証不足",
+      "record_path": "issues/ISSUE-T01-008-02.md",
+      "affected_tasks": [
+        "T01-023",
+        "T01-019",
+        "T12-002",
+        "T12-005"
+      ],
+      "requirements": [
+        "F11",
+        "F12",
+        "NF13",
+        "NF14",
+        "NF16"
+      ],
+      "evidence_type": "static_inspection_not_reproduced",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-008-03",
+      "status": "OPEN",
+      "summary": "検査済みステージと公開するファイルの結び付け不足",
+      "record_path": "issues/ISSUE-T01-008-03.md",
+      "affected_tasks": [
+        "T01-023",
+        "T01-019",
+        "T12-005"
+      ],
+      "requirements": [
+        "F09",
+        "F11",
+        "F12",
+        "NF13",
+        "NF14",
+        "NF21"
+      ],
+      "evidence_type": "static_inspection_not_reproduced",
+      "owner": "実施するタスクの担当者。個人/期限は未定",
+      "reviewed_by_task": "T01-008"
+    },
+    {
+      "id": "ISSUE-T01-023-01",
+      "status": "CLOSED",
+      "summary": "新候補の通常PowerPoint操作確認",
+      "record_path": "issues/ISSUE-T01-023-01.md",
+      "affected_tasks": [
+        "T01-023",
+        "T01-024",
+        "T01-025"
+      ],
+      "requirements": [
+        "F09",
+        "F11",
+        "F12",
+        "NF09",
+        "NF10",
+        "NF14",
+        "NF22"
+      ],
+      "evidence_type": "T01-023_measured_comparison_and_manual_status",
+      "owner": "利用者/担当者",
+      "reviewed_by_task": "T01-023",
+      "resolution_ref": "poc/expected/FX05/alternatives/confirmation.json"
+    },
+    {
+      "id": "ISSUE-T01-023-02",
+      "status": "OPEN",
+      "summary": "空ラン保存正規化のraw差と表示意味差の分離",
+      "record_path": "issues/ISSUE-T01-023-02.md",
+      "affected_tasks": [
+        "T01-023",
+        "T01-024",
+        "T01-025"
+      ],
+      "requirements": [
+        "F09",
+        "F11",
+        "F12",
+        "NF09",
+        "NF10",
+        "NF14",
+        "NF22"
+      ],
+      "evidence_type": "T01-023_measured_comparison_and_manual_status",
+      "owner": "利用者/担当者",
+      "reviewed_by_task": "T01-023"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": "PoC11-normalization-0.1",
+  "identity": [
+    "verified fixed B copy lineage",
+    "UUID from synthetic AlternativeText is unique",
+    "physical part/ID vs UUID contradiction or missing metadata blocks",
+    "no name/geometry matching, no automatic copied UUID repair"
+  ],
+  "units": {
+    "coordinate": "EMU, parent coordinate space",
+    "rotation": "OOXML 1/60000 degree",
+    "font_size": "OOXML hundredths of point"
+  },
+  "meaningful_fields": [
+    "text paragraphs and explicit breaks",
+    "run formatting including font size/bold/italic/underline/color",
+    "paragraph/body properties",
+    "shape geometry/fill/line",
+    "x/y/w/h/rotation/parent/z-order/name",
+    "slide order and entity addition/deletion",
+    "table cells and native table styles as one attribute",
+    "chart cached series/type/format as one attribute",
+    "notes body only",
+    "linked picture binary hash"
+  ],
+  "excluded_noise": [
+    "ZIP entry order/compression/timestamps",
+    "docProps created/modified timestamps and editor metadata",
+    "XML attribute order and namespace declarations",
+    "run dirty/smtClean/lang/altLang flags",
+    "XML indentation outside text nodes"
+  ],
+  "not_excluded": [
+    "fullwidth/halfwidth text",
+    "Japanese punctuation/spacing",
+    "numeric precision or geometry rounded without an explicit rule",
+    "visible values/formatting",
+    "slide order"
+  ],
+  "unsupported": [
+    "embedded Excel workbook cell/formula analysis and cache/workbook consistency",
+    "font/theme/master inheritance and master-only style edits",
+    "animation/transition semantics",
+    "full OLE/SmartArt/media dependency analysis",
+    "unsaved in-memory PowerPoint state",
+    "arbitrary OOXML namespaces/features and general malformed XML security validation",
+    "semantic equivalence of inherited formatting vs explicit formatting"
+  ],
+  "fallback": "Unmodeled attributes are not counted as covered. OLE/chart-part failures are unsupported; uncertain IDs stop classification. Slide-level opaque detection and manual mapping are future alternatives, not implemented/validated fallback successes in this task.",
+  "counting": "30 input mutations=31 expected attribute observations because reorder-shapes changes two entities. TN counts 10 unchanged inputs only. 8 boundaries and 9 prior UI inputs are separate."
+}
