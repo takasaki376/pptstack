@@ -1,0 +1,66 @@
+{
+  "count": 5,
+  "cases": [
+    {
+      "id": "E01-ZERO",
+      "target": "bar",
+      "actual": [
+        0,
+        125,
+        105,
+        135,
+        138,
+        160
+      ],
+      "expected_total": 663,
+      "expect": "draw real zero"
+    },
+    {
+      "id": "E02-NEGATIVE",
+      "target": "bar",
+      "actual": [
+        -10,
+        125,
+        105,
+        135,
+        138,
+        160
+      ],
+      "expected_total": 653,
+      "expect": "draw signed value; axis includes negative"
+    },
+    {
+      "id": "E03-MISSING",
+      "target": "line",
+      "actual": [
+        90,
+        null,
+        105,
+        135,
+        138,
+        160
+      ],
+      "expected_total": 628,
+      "expect": "blank cell + gap, missing_count1, not zero"
+    },
+    {
+      "id": "E04-LONG",
+      "target": "bar",
+      "label": "確認に必要な長いラベルを省略せず保持する確認に必要な長いラベルを省略せず保持する確認に必要な長いラベルを省略せず保持する",
+      "expect": "explicit capacity refusal beyond 24 chars; full input retained, no drawing success"
+    },
+    {
+      "id": "E05-NEGATIVE-DONUT",
+      "target": "donut",
+      "actual": [
+        -10,
+        125,
+        105,
+        135,
+        138,
+        160
+      ],
+      "expect": "explicit invalid nonnegative composition refusal; full input retained"
+    }
+  ]
+}

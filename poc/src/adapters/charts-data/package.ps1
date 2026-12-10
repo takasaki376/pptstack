@@ -1,0 +1,5 @@
+param([string]$InputFile,[string]$OutputFile)
+$ErrorActionPreference='Stop';$utf8=New-Object Text.UTF8Encoding($false);Add-Type -AssemblyName System.IO.Compression.FileSystem;Add-Type -AssemblyName System.IO.Compression
+if(Test-Path -LiteralPath $OutputFile){throw 'Preserve package'}
+function Parts($zip){$parts=[ordered]@{};foreach($e in $zip.Entries){if($e.FullName -match '\.(xml|rels)$'){$reader=[IO.StreamReader]::new($e.Open());try{$parts[$e.FullName]=$reader.ReadToEnd()}finally{$reader.Dispose()}}};return $parts}
+$zip=[IO.Compression.ZipFile]::OpenRead([IO.Path]::GetFullPath($InputFile));try{$embeds=[ordered]@{};foreach($e in $zip.Entries){if($e.FullName -match '^ppt/embeddings/.*\.xlsx$'){$stream=$e.Open();$ms=New-Object IO.MemoryStream;try{$stream.CopyTo($ms);$ms.Position=0;$inner=[IO.Compression.ZipArchive]::new($ms,[IO.Compression.ZipArchiveMode]::Read,$true);try{$embeds[$e.FullName]=Parts $inner}finally{$inner.Dispose()}}finally{$stream.Dispose();$ms.Dispose()}}};$result=[ordered]@{parts=(Parts $zip);embedded_workbooks=$embeds};[IO.File]::WriteAllText([IO.Path]::GetFullPath($OutputFile),($result|ConvertTo-Json -Depth 20),$utf8)}finally{$zip.Dispose()}

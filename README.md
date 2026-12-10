@@ -6,7 +6,7 @@ MVP-v1はWindows＋インストール済みPowerPointで、比較・評価中心
 
 ## 現在の状態
 
-全122タスク中DONE 20件、TODO 102件。詳細指示書22件、概要100件。T00-008でT01-012/010の詳細化を完了し、両PoCはTODOのまま。現在の進捗・結果は[タスク一覧](tasks/task-index.md)を参照。正式技術採用・本番実装は未実施。生証跡・合成PPTXはローカル保存しGit除外。今回commit・pushは行っていない。
+全122タスク中DONE 21件、TODO 101件。詳細指示書22件、概要100件。T01-012の自動検証・通常編集確認を完了。詳細化済みのT01-010はTODO。現在の進捗・結果は[タスク一覧](tasks/task-index.md)を参照。正式技術採用・本番実装は未実施。生証跡・合成PPTXはローカル保存しGit除外。今回commit・pushは行っていない。
 
 T01-003はWorkの承認付き実行で正常3回・異常4件、同じ入力/エンジンとCodex比較、通常PowerPoint編集保存を確認。[初期報告](poc/reports/PoC02-initial.md)／[実行手順](poc/src/integrations/file-handoff/README.md)／[結果](tasks/results/T01-003/attempt-002.md)。初期権限失敗とBLOCKED時点のattempt-001は保持。Spacesへの保存や実行ポリシー変更は行っていない。T01-022で最終再評価する。
 
@@ -18,7 +18,7 @@ T01-006は30変更/無変更10と三者境界8を評価し、31属性のprecisio
 
 T01-007は自動検証と通常操作確認を完了。基本12/12、保護属性717/717、許可更新4/4、追加10/10、代替8/8。原本/完了設計喪失・強制保存・重複反映0。[PoC12報告](poc/reports/PoC12.md)／[実行結果](tasks/results/T01-007/attempt-002.md)／[確認手順](poc/expected/FX05/protection/manual-review.md)。利用者が全て問題なしと回答しDONE。T01-008で中間レビュー済み。
 
-T01-008の中間レビュー後、T01-023/009/011/014の指定検証を完了。固定集合の成立と未達・制約は各最新結果を参照し、G2の正式Goや技術採用とは区別する。[中間レビュー](poc/reports/core-risk-review.md)／[後続案](tasks/planning/core-risk-followups.md)／[課題索引](issues/issue-index.yaml)。次候補はT01-012またはT01-010の実行前確認。詳細化だけでは実験を開始しない。
+T01-008の中間レビュー後、T01-023/009/011/014の指定検証を完了。固定集合の成立と未達・制約は各最新結果を参照し、G2の正式Goや技術採用とは区別する。[中間レビュー](poc/reports/core-risk-review.md)／[後続案](tasks/planning/core-risk-followups.md)／[課題索引](issues/issue-index.yaml)。T01-012も完了し、次候補はT01-010の実行前確認。詳細化だけでは実験を開始しない。
 
 ## 主要資料
 
@@ -47,7 +47,7 @@ manifestに同梱8資料の出所・SHA-256・サイズ・取得範囲を記録�
 
 > AGENTS.mdとtasks/instructions/T01/T01-023.mdを読み、台帳の前提/入力/環境を確認してT01-023だけ実行してください。後続は実行しないでください。
 
-完了指示書は[T00-001](tasks/finish/T00-001.md)・[T00-002](tasks/finish/T00-002.md)・[T00-003](tasks/finish/T00-003.md)・[T00-004](tasks/finish/T00-004.md)・[T00-005](tasks/finish/T00-005.md)・[T01-001](tasks/finish/T01-001.md)・[T01-002](tasks/finish/T01-002.md)・[T01-003](tasks/finish/T01-003.md)・[T01-004](tasks/finish/T01-004.md)・[T01-005](tasks/finish/T01-005.md)・[T01-006](tasks/finish/T01-006.md)・[T01-007](tasks/finish/T01-007.md)・[T01-008](tasks/finish/T01-008.md)。[PoC01報告](poc/reports/PoC01.md)／[実行方法](poc/README.md)／[T01-002結果](tasks/results/T01-002/attempt-001.md)。次候補は[T01-023](tasks/instructions/T01/T01-023.md)。同時にT01-009/011/014も詳細化済み。後続は未実行。outlineタスクは指示書の詳細化前に実行しない。
+完了指示書は[T00-001](tasks/finish/T00-001.md)・[T00-002](tasks/finish/T00-002.md)・[T00-003](tasks/finish/T00-003.md)・[T00-004](tasks/finish/T00-004.md)・[T00-005](tasks/finish/T00-005.md)・[T01-001](tasks/finish/T01-001.md)・[T01-002](tasks/finish/T01-002.md)・[T01-003](tasks/finish/T01-003.md)・[T01-004](tasks/finish/T01-004.md)・[T01-005](tasks/finish/T01-005.md)・[T01-006](tasks/finish/T01-006.md)・[T01-007](tasks/finish/T01-007.md)・[T01-008](tasks/finish/T01-008.md)。[PoC01報告](poc/reports/PoC01.md)／[実行方法](poc/README.md)／[T01-002結果](tasks/results/T01-002/attempt-001.md)。現在の完了指示書・最新結果は[タスク一覧](tasks/task-index.md)で参照。次候補は[T01-010](tasks/instructions/T01/T01-010.md)で未実行。outlineタスクは指示書の詳細化前に実行しない。
 
 利用者の指示により、完了した指示書はtasks/finish/<ID>.mdへ移動する。結果記録はtasks/results/<ID>/に保持し、現在の指示書所在は台帳で解決する。原資料・導入時manifest・過去結果の旧パスは履歴として保全する。
 

@@ -1,0 +1,166 @@
+{
+  "started_at": "2026-12-09T22:32:06.751Z",
+  "instruction_sha256": "f17dc883f978ed13be1fbef3e67be5ebd31e931d24c26a444c82a9960bb04385",
+  "contract": {
+    "id": "T01-012",
+    "instruction_version": "0.1",
+    "type": "poc",
+    "purpose": "FX07とFX06の定量7種＋通常/結合セル2表で独立計算・埋込データ・表示・通常編集と再開封後の整合を検証する",
+    "inputs": [
+      "AGENTS.md",
+      "tasks/README.md",
+      "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "docs/sources/技術検証実行指示書.md",
+      "poc/config/criteria.yaml",
+      "poc/cases/manifest.yaml",
+      "poc/config/execution.yaml",
+      "poc/reports/PoC06.md",
+      "tasks/results/T01-011/attempt-003.md",
+      "poc/fixtures/FX06/cases.json",
+      "poc/expected/FX06/catalog.json",
+      "poc/expected/FX06/cases.json",
+      "poc/reports/PoC11.md",
+      "poc/expected/FX05/diff/normalization-rules.json",
+      "poc/reports/core-risk-review.md",
+      "tasks/planning/core-risk-followups.md"
+    ],
+    "outputs": [
+      "poc/fixtures/FX07/",
+      "poc/expected/FX07/",
+      "poc/src/core/charts-data/",
+      "poc/src/adapters/charts-data/",
+      "poc/tests/charts-data/",
+      "poc/reports/PoC07.md",
+      "poc/runs/<run-id>/PoC07/<case-id>/"
+    ],
+    "requirements": [
+      "F03",
+      "F07",
+      "F09",
+      "NF22"
+    ],
+    "acceptance": [
+      {
+        "id": "AC01",
+        "condition": "定量7種＋2表とゼロ/負数/欠損/長ラベルの入力・独立数値/表示/更新正解と編集対象が実行前に固定される",
+        "verification": "元CSV、計算/丸め/ビン/欠損規則、ケース/データ対応台帳とhash"
+      },
+      {
+        "id": "AC02",
+        "condition": "全7グラフ＋2表の生成・データ更新・取得・保存再開封と通常編集を独立正解で評価する",
+        "verification": "元/更新データ、埋込ブック/キャッシュ/表示値、軸/凡例/単位、操作記録とPPTX"
+      },
+      {
+        "id": "AC03",
+        "condition": "欠損/外部参照/浮動小数/収容とデータ依存関係の未対応・代替・関連回帰を報告する",
+        "verification": "PoC07全基準、境界/失敗と代替比較、PoC07報告"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/cases/manifest.yaml",
+      "sha256": "112ad6b294132c79382bc60c076286cdfc261b64bf71c05d9e1acb594e64b8b4"
+    },
+    {
+      "path": "poc/config/execution.yaml",
+      "sha256": "a942f0ff34f6bbe2707a9f7329fd9fe213fed134a2b9404637f6fb6f7c856aeb"
+    },
+    {
+      "path": "poc/reports/PoC06.md",
+      "sha256": "0c24d99cfae8188772ac09c633e07ceb0eb0df31c8003793621c0596f52d7fc2"
+    },
+    {
+      "path": "tasks/results/T01-011/attempt-003.md",
+      "sha256": "36fb89a301eabb6705bfe5f8f9f51754db4c5a6ee695ac9b779cacef647867ee"
+    },
+    {
+      "path": "poc/fixtures/FX06/cases.json",
+      "sha256": "8819b2d73c0d2cd5674500c0a55be3364ec75132d6872b8525fdb51785a788a3"
+    },
+    {
+      "path": "poc/expected/FX06/catalog.json",
+      "sha256": "7a1ecfcd1beea21e8c2bfdf2a63082eee6199755a8533eba435da1393410c922"
+    },
+    {
+      "path": "poc/expected/FX06/cases.json",
+      "sha256": "2e5bae2a0b6f33a586ee573a1a2276af338679073af599a0f94b343581ee40bc"
+    },
+    {
+      "path": "poc/reports/PoC11.md",
+      "sha256": "a67afddfa67d3766291fb264b6e37362dea6a9cca794fb2e9acaa6e94b3a5c2a"
+    },
+    {
+      "path": "poc/expected/FX05/diff/normalization-rules.json",
+      "sha256": "a4d12d7054d9c2b8920384f641bfdca35e4939c3be641a4ab88bc86f60c49c67"
+    },
+    {
+      "path": "poc/reports/core-risk-review.md",
+      "sha256": "793e1a928c989ba271d6d6cccf649684faf205c722229acc2e8164e9e3b1298c"
+    },
+    {
+      "path": "tasks/planning/core-risk-followups.md",
+      "sha256": "2738aa694b48f563659d0443e733328006015da92f9a4e75189d45c1bce53a0b"
+    }
+  ],
+  "predecessor": {
+    "id": "T01-011",
+    "title": "共通描画と編集可能図解の技術検証",
+    "category": "T01",
+    "type": "poc",
+    "stage": "W2",
+    "detail_level": "detailed",
+    "status": "DONE",
+    "instruction_path": "tasks/finish/T01-011.md",
+    "instruction_exists": true,
+    "depends_on": [
+      "T01-004"
+    ],
+    "required_decisions": [],
+    "latest_result": "tasks/results/T01-011/attempt-003.md",
+    "poc_coverage": [
+      "PoC06"
+    ],
+    "fixture_ownership": [
+      "FX06"
+    ],
+    "plan_refs": [
+      "PLAN §8 PoC06"
+    ],
+    "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+    "input_refs": [
+      {
+        "task": "T01-004",
+        "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+      }
+    ],
+    "source_refs": [
+      "docs/planning/task-management-policy.md",
+      "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "docs/sources/技術検証実行指示書.md"
+    ],
+    "release_target": "MVP-v1共通基盤",
+    "instruction_version": "0.1",
+    "contract_ref": "tasks/finish/T01-011.md#task-contract"
+  }
+}

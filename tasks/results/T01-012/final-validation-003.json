@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "task_status": "BLOCKED",
+  "reason": "Updated nine-object normal data/axis/unit/table edit and save/reopen review pending",
+  "initial_review": "confirmed_by_user",
+  "updated_002": {"matched": 5, "planned": 9, "reason": "four stale chart caches despite correct workbook"},
+  "updated_003": {"matched": 9, "planned": 9, "method": "explicit SetSourceData refresh plus workbook calculation and explicit table update"},
+  "native_boundaries": {"matched": 3, "planned": 3},
+  "additional_explicit_refusals": 2,
+  "static_structure_preserved": 9,
+  "tests": {"data": 6, "management": 43, "passed": 49, "failed": 0},
+  "management_check": {"exit_code": 0, "tasks": 122, "warnings": 0},
+  "management_generate": {"exit_code": 0, "files": 3},
+  "management_generate_check": {"exit_code": 0, "matches": true},
+  "requirements_check": {"exit_code": 0},
+  "original_pptx_unchanged_after_owned_cleanup": true,
+  "formal_adoption": false,
+  "instruction_moved": false,
+  "commit_push": false
+}

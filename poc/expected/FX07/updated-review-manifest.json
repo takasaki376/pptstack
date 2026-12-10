@@ -1,0 +1,203 @@
+{
+  "status": "confirmed_by_user_and_saved_data",
+  "cases": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "T01",
+    "T02"
+  ],
+  "source": "poc/runs/RUN-PoC07-20261210/PoC07/updated-003/updated.pptx",
+  "editable": "poc/fixtures/FX07/updated-review-editable.pptx",
+  "method": "user normal data/axis/unit/table edit, save and reopen; Ctrl+S allowed",
+  "user_answer": "編集完了しました。問題ありません。",
+  "saved_numeric_edits_verified": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "T01",
+    "T02"
+  ],
+  "pending_saved_numeric_edits": [],
+  "text_edit_markers": "not observed; clarification requested",
+  "evidence": "poc/runs/RUN-PoC07-20261210/PoC07/manual-input-004/verification.json",
+  "clarification": "１枚目のデータのみ編集したら他のスライドにも反映していると認識していました。２から未編集です。",
+  "human_data_edit_confirmed": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "T01",
+    "T02"
+  ],
+  "human_remaining": [],
+  "text_attributes": {
+    "unit": 7,
+    "axis": 6,
+    "table_header": 2,
+    "axis_pending": []
+  },
+  "remaining_instructions": "poc/expected/FX07/remaining-review.md",
+  "confirmation": {
+    "at": "2026-12-10T09:59:15.722Z",
+    "answers": [
+      "編集完了しました。問題ありません。",
+      "２～４を修正しました",
+      "修正しました（単位/見出し）",
+      "修正しました（最後のG07軸）"
+    ],
+    "normal_review": "all nine data objects edited, saved and reopened by user; all saved requested changes verified independently",
+    "saved_evidence": "poc/runs/RUN-PoC07-20261210/PoC07/manual-input-004/verification.json",
+    "edited_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+    "protectedText": [
+      {
+        "slide": 1,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 1,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 1,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 2,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 2,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 2,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 3,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 3,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 3,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 4,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 4,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 4,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 5,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 5,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 5,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 6,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 6,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 6,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 7,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 7,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 7,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 8,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 8,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 8,
+        "id": "CASE",
+        "preserved": true
+      },
+      {
+        "slide": 9,
+        "id": "HEAD",
+        "preserved": true
+      },
+      {
+        "slide": 9,
+        "id": "SOURCE",
+        "preserved": true
+      },
+      {
+        "slide": 9,
+        "id": "CASE",
+        "preserved": true
+      }
+    ],
+    "external_references": [],
+    "initial_unchanged": true
+  }
+}

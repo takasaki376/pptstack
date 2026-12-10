@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "task_status": "BLOCKED",
+  "reason": "Initial nine-object normal display/native-edit-entry review pending",
+  "initial_generated_reopened": 9,
+  "initial_independent_data_matches": 9,
+  "external_references_detected": 0,
+  "updated_native_cases": "not_run",
+  "additional_boundaries": {"core_cases": 5, "expected_behavior_matched": 5, "native_cases_pending": 3, "explicit_refusals": 2},
+  "tests": {"data": 6, "management": 43, "passed": 49, "failed": 0},
+  "management_check": {"exit_code": 0, "tasks": 122, "warnings": 0},
+  "management_generate": {"exit_code": 0, "files": 3},
+  "management_generate_check": {"exit_code": 0, "matches": true},
+  "requirements_check": {"exit_code": 0},
+  "other_task_rows_unchanged": true,
+  "instruction_moved": false,
+  "formal_adoption": false,
+  "commit_push": false
+}

@@ -1,0 +1,605 @@
+{
+  "version": "0.1",
+  "authorship": "literal truth fixed before renderer/calculator; no generated cache used as truth",
+  "cases": [
+    {
+      "id": "G01",
+      "kind": "bar",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": null,
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "G02",
+      "kind": "line",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": null,
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "G03",
+      "kind": "stacked",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": null,
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "G04",
+      "kind": "donut",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": null,
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "G05",
+      "kind": "waterfall",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": {
+        "initial": {
+          "raw": [
+            100,
+            20,
+            -10
+          ],
+          "base": [
+            0,
+            100,
+            110,
+            0
+          ],
+          "rise": [
+            100,
+            20,
+            0,
+            110
+          ],
+          "fall": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "end": 110
+        },
+        "updated": {
+          "raw": [
+            100,
+            30,
+            -10
+          ],
+          "base": [
+            0,
+            100,
+            120,
+            0
+          ],
+          "rise": [
+            100,
+            30,
+            0,
+            120
+          ],
+          "fall": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "end": 120
+        }
+      },
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "G06",
+      "kind": "scatter",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": {
+        "initial": {
+          "x": [
+            1,
+            2,
+            3
+          ],
+          "y": [
+            2,
+            4,
+            5
+          ]
+        },
+        "updated": {
+          "x": [
+            1,
+            2,
+            3
+          ],
+          "y": [
+            2,
+            4,
+            6
+          ]
+        }
+      },
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "G07",
+      "kind": "histogram",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": {
+        "initial": {
+          "raw": [
+            0,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "bins": [
+            3,
+            2,
+            3
+          ]
+        },
+        "updated": {
+          "raw": [
+            0,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            3
+          ],
+          "bins": [
+            3,
+            3,
+            2
+          ]
+        }
+      },
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "T01",
+      "kind": "table",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": null,
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    },
+    {
+      "id": "T02",
+      "kind": "merged",
+      "initial": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          160
+        ],
+        "plan_total": 750,
+        "actual_total": 753,
+        "difference": 3
+      },
+      "updated": {
+        "plan": [
+          100,
+          120,
+          110,
+          130,
+          140,
+          150
+        ],
+        "actual": [
+          90,
+          125,
+          105,
+          135,
+          138,
+          170
+        ],
+        "plan_total": 750,
+        "actual_total": 763,
+        "difference": 13
+      },
+      "special": null,
+      "normal_operation": {
+        "initial": "inspect display/native edit entry then close without saving; separate updated review follows",
+        "updated": "native data edit + axis/label/unit edit or table cell/text edit, Ctrl+S and reopen",
+        "applicable": true
+      }
+    }
+  ],
+  "epsilon": 1e-9,
+  "donut_initial_percent": [
+    "12.0%",
+    "16.6%",
+    "13.9%",
+    "17.9%",
+    "18.3%",
+    "21.2%"
+  ],
+  "donut_updated_percent": [
+    "11.8%",
+    "16.4%",
+    "13.8%",
+    "17.7%",
+    "18.1%",
+    "22.3%"
+  ],
+  "bins": "[0,2),[2,4),[4,6]"
+}
