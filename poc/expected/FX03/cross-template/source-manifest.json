@@ -1,0 +1,74 @@
+{
+  "version": "0.1",
+  "created_before_execution": true,
+  "spec": {
+    "path": "poc/expected/FX03/cross-template/spec.json",
+    "sha256": "9ae25dc1867cd6f6325680fa3bc8fc752a233f51076f03c73efda0adc857f1f7"
+  },
+  "sources": {
+    "A": {
+      "path": "poc/fixtures/FX03/cross-template/source-A.pptx",
+      "sha256": "4e982f5293097d2e7836f883d713d7c78d9470892616fcf0863416faf3d5d9ff",
+      "snapshot": "poc/fixtures/FX03/cross-template/source-A.snapshot.json",
+      "snapshot_sha256": "0d50ec046fafa8600b29cd82968169aaff888a211f4c06d791a041f5f711e7da"
+    },
+    "B": {
+      "path": "poc/fixtures/FX03/cross-template/source-B.pptx",
+      "sha256": "58124c516843c1b22f25bf3c3a5fdf931b3f3281afe73deab1e4168f6e900e3c",
+      "snapshot": "poc/fixtures/FX03/cross-template/source-B.snapshot.json",
+      "snapshot_sha256": "838aa4feff2ca4657ff1d6c3144219dd5907f20498cade83a4a66f46c9601da7"
+    }
+  },
+  "bases": {
+    "FX03_source": {
+      "path": "poc/fixtures/FX03/source.pptx",
+      "sha256": "d2e74dfcee03bb914e20e71c19afa6c171258d8415c61b4cc0557130c8793d3d"
+    },
+    "FX02_A": {
+      "path": "poc/fixtures/FX02/A.pptx",
+      "sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3"
+    },
+    "FX02_B": {
+      "path": "poc/fixtures/FX02/B.pptx",
+      "sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62"
+    },
+    "FX02_C": {
+      "path": "poc/fixtures/FX02/C.pptx",
+      "sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b"
+    }
+  },
+  "logo": {
+    "path": "poc/fixtures/FX03/cross-template/assets/logo.png",
+    "sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4",
+    "provenance": "self-created PNG by poc/src/adapters/cross-template/create-sources.ps1",
+    "license": "synthetic self-created; no external asset"
+  },
+  "creation": {
+    "script": "poc/src/adapters/cross-template/create-sources.ps1",
+    "result": "poc/fixtures/FX03/cross-template/create-result.json",
+    "result_sha256": "722e9ddaba2c5e15648ec20eaaf0ae097d1fe762cca737ffd3479826c0748e33",
+    "note": "A titles normalized after subset; current source-A hash supersedes create-result A hash"
+  },
+  "normalization": {
+    "script": "poc/src/adapters/cross-template/normalize-source-a.ps1",
+    "result": "poc/fixtures/FX03/cross-template/normalize-a-result.json",
+    "result_sha256": "ba10a8a755712be730c41cf3b497ec340965681acf1c68bf13e2d4d5a6d2f0ea"
+  },
+  "previews": [
+    "poc/fixtures/FX03/cross-template/previews-A/",
+    "poc/fixtures/FX03/cross-template/previews-B/"
+  ],
+  "template_fixed_observed": {
+    "path": "poc/fixtures/FX03/cross-template/template-fixed-elements.json",
+    "sha256": "ad728e1cac2ca052f9a0713e345251b522c02bbc9d1645d1d4506ba3ac459b20"
+  },
+  "normal_confirmation": {
+    "status": "confirmed",
+    "confirmed_at": "2026-12-10",
+    "method": "user reviewed previews-A/previews-B PNGs and approved use as PoC05 inputs",
+    "verbatim_reply": "問題なし",
+    "scope": "synthetic cross-template fixtures only"
+  },
+  "license": "all text/vector/raster self-created synthetic; FX02/FX03 are owned synthetic templates; no third-party material",
+  "approval": "proposed_unapproved"
+}

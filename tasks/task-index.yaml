@@ -457,14 +457,14 @@
       "type": "poc",
       "stage": "W2",
       "detail_level": "detailed",
-      "status": "TODO",
-      "instruction_path": "tasks/instructions/T01/T01-010.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-010.md",
       "instruction_exists": true,
       "depends_on": [
         "T01-009"
       ],
       "required_decisions": [],
-      "latest_result": null,
+      "latest_result": "tasks/results/T01-010/attempt-001.md",
       "poc_coverage": [
         "PoC05"
       ],
@@ -486,7 +486,7 @@
       ],
       "release_target": "MVP-v1共通基盤",
       "instruction_version": "0.1",
-      "contract_ref": "tasks/instructions/T01/T01-010.md#task-contract"
+      "contract_ref": "tasks/finish/T01-010.md#task-contract"
     },
     {
       "id": "T01-011",

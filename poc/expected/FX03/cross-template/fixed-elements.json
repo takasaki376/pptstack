@@ -1,0 +1,110 @@
+{
+  "version": "0.1",
+  "created_before_execution": true,
+  "destination_fixed_expected": {
+    "destination": [
+      "FIXED_LOGO",
+      "FIXED_FOOTER",
+      "FIXED_PAGE"
+    ],
+    "expected_counts": {
+      "FIXED_LOGO": 1,
+      "FIXED_FOOTER": 1,
+      "FIXED_PAGE": 1
+    },
+    "source_fixed_page_transferred": false,
+    "master_shape_counts": {
+      "before": 2,
+      "after": 2
+    }
+  },
+  "templates": {
+    "B": {
+      "path": "poc/fixtures/FX02/B.pptx",
+      "sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62",
+      "width": 720,
+      "height": 540,
+      "master1_layout1": "FX02-B-M1-L1",
+      "fixed_shapes_observed": [
+        {
+          "name": "FIXED_LOGO",
+          "type": 1,
+          "x": 21.600000381469727,
+          "y": 12,
+          "w": 110,
+          "h": 28,
+          "text": "FX02 B M1",
+          "placeholder": 0
+        },
+        {
+          "name": "FIXED_FOOTER",
+          "type": 17,
+          "x": 21.600000381469727,
+          "y": 512,
+          "w": 540,
+          "h": 21.810945510864258,
+          "text": "synthetic / B / master 1",
+          "placeholder": 0
+        }
+      ]
+    },
+    "A": {
+      "path": "poc/fixtures/FX02/A.pptx",
+      "sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3",
+      "width": 960,
+      "height": 540,
+      "master1_layout1": "FX02-A-M1-L1",
+      "fixed_shapes_observed": [
+        {
+          "name": "FIXED_LOGO",
+          "type": 1,
+          "x": 28.799999237060547,
+          "y": 12,
+          "w": 110,
+          "h": 28,
+          "text": "FX02 A M1",
+          "placeholder": 0
+        },
+        {
+          "name": "FIXED_FOOTER",
+          "type": 17,
+          "x": 28.799999237060547,
+          "y": 512,
+          "w": 720,
+          "h": 21.810945510864258,
+          "text": "synthetic / A / master 1",
+          "placeholder": 0
+        }
+      ]
+    },
+    "C": {
+      "path": "poc/fixtures/FX02/C.pptx",
+      "sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b",
+      "width": 800,
+      "height": 650,
+      "master1_layout1": "FX02-C-M1-L1",
+      "fixed_shapes_observed": [
+        {
+          "name": "FIXED_LOGO",
+          "type": 1,
+          "x": 24,
+          "y": 12,
+          "w": 110,
+          "h": 28,
+          "text": "FX02 C M1",
+          "placeholder": 0
+        },
+        {
+          "name": "FIXED_FOOTER",
+          "type": 17,
+          "x": 24,
+          "y": 622,
+          "w": 600,
+          "h": 21.810945510864258,
+          "text": "synthetic / C / master 1",
+          "placeholder": 0
+        }
+      ]
+    }
+  }
+}

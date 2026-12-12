@@ -1,0 +1,507 @@
+{
+    "success":  true,
+    "templates":  [
+                      {
+                          "id":  "A",
+                          "width":  960,
+                          "height":  540,
+                          "masters":  [
+                                          {
+                                              "index":  1,
+                                              "design":  "Office テーマ",
+                                              "fixed_shapes":  [
+                                                                   {
+                                                                       "name":  "FIXED_LOGO",
+                                                                       "type":  1,
+                                                                       "x":  28.799999237060547,
+                                                                       "y":  12,
+                                                                       "w":  110,
+                                                                       "h":  28,
+                                                                       "text":  "FX02 A M1",
+                                                                       "placeholder":  0
+                                                                   },
+                                                                   {
+                                                                       "name":  "FIXED_FOOTER",
+                                                                       "type":  17,
+                                                                       "x":  28.799999237060547,
+                                                                       "y":  512,
+                                                                       "w":  720,
+                                                                       "h":  21.810945510864258,
+                                                                       "text":  "synthetic / A / master 1",
+                                                                       "placeholder":  0
+                                                                   }
+                                                               ],
+                                              "layouts":  [
+                                                              {
+                                                                  "name":  "FX02-A-M1-L1",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-A-M1-L2",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-A-M1-L3",
+                                                                  "shapes":  [
+
+                                                                             ]
+                                                              }
+                                                          ]
+                                          },
+                                          {
+                                              "index":  2,
+                                              "design":  "FX02-A-M2",
+                                              "fixed_shapes":  [
+                                                                   {
+                                                                       "name":  "FIXED_LOGO",
+                                                                       "type":  1,
+                                                                       "x":  28.799999237060547,
+                                                                       "y":  12,
+                                                                       "w":  110,
+                                                                       "h":  28,
+                                                                       "text":  "FX02 A M2",
+                                                                       "placeholder":  0
+                                                                   },
+                                                                   {
+                                                                       "name":  "FIXED_FOOTER",
+                                                                       "type":  17,
+                                                                       "x":  28.799999237060547,
+                                                                       "y":  512,
+                                                                       "w":  720,
+                                                                       "h":  21.810945510864258,
+                                                                       "text":  "synthetic / A / master 2",
+                                                                       "placeholder":  0
+                                                                   }
+                                                               ],
+                                              "layouts":  [
+                                                              {
+                                                                  "name":  "FX02-A-M2-L1",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-A-M2-L2",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  67.199996948242188,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  825.5999755859375,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-A-M2-L3",
+                                                                  "shapes":  [
+
+                                                                             ]
+                                                              }
+                                                          ]
+                                          }
+                                      ]
+                      },
+                      {
+                          "id":  "B",
+                          "width":  720,
+                          "height":  540,
+                          "masters":  [
+                                          {
+                                              "index":  1,
+                                              "design":  "Office テーマ",
+                                              "fixed_shapes":  [
+                                                                   {
+                                                                       "name":  "FIXED_LOGO",
+                                                                       "type":  1,
+                                                                       "x":  21.600000381469727,
+                                                                       "y":  12,
+                                                                       "w":  110,
+                                                                       "h":  28,
+                                                                       "text":  "FX02 B M1",
+                                                                       "placeholder":  0
+                                                                   },
+                                                                   {
+                                                                       "name":  "FIXED_FOOTER",
+                                                                       "type":  17,
+                                                                       "x":  21.600000381469727,
+                                                                       "y":  512,
+                                                                       "w":  540,
+                                                                       "h":  21.810945510864258,
+                                                                       "text":  "synthetic / B / master 1",
+                                                                       "placeholder":  0
+                                                                   }
+                                                               ],
+                                              "layouts":  [
+                                                              {
+                                                                  "name":  "FX02-B-M1-L1",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-B-M1-L2",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-B-M1-L3",
+                                                                  "shapes":  [
+
+                                                                             ]
+                                                              }
+                                                          ]
+                                          },
+                                          {
+                                              "index":  2,
+                                              "design":  "FX02-B-M2",
+                                              "fixed_shapes":  [
+                                                                   {
+                                                                       "name":  "FIXED_LOGO",
+                                                                       "type":  1,
+                                                                       "x":  21.600000381469727,
+                                                                       "y":  12,
+                                                                       "w":  110,
+                                                                       "h":  28,
+                                                                       "text":  "FX02 B M2",
+                                                                       "placeholder":  0
+                                                                   },
+                                                                   {
+                                                                       "name":  "FIXED_FOOTER",
+                                                                       "type":  17,
+                                                                       "x":  21.600000381469727,
+                                                                       "y":  512,
+                                                                       "w":  540,
+                                                                       "h":  21.810945510864258,
+                                                                       "text":  "synthetic / B / master 2",
+                                                                       "placeholder":  0
+                                                                   }
+                                                               ],
+                                              "layouts":  [
+                                                              {
+                                                                  "name":  "FX02-B-M2-L1",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-B-M2-L2",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  59.400001525878906,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  91.800003051757813
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  50.400001525878906,
+                                                                                     "y":  172.80000305175781,
+                                                                                     "w":  619.20001220703125,
+                                                                                     "h":  118.80000305175781
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-B-M2-L3",
+                                                                  "shapes":  [
+
+                                                                             ]
+                                                              }
+                                                          ]
+                                          }
+                                      ]
+                      },
+                      {
+                          "id":  "C",
+                          "width":  800,
+                          "height":  650,
+                          "masters":  [
+                                          {
+                                              "index":  1,
+                                              "design":  "Office テーマ",
+                                              "fixed_shapes":  [
+                                                                   {
+                                                                       "name":  "FIXED_LOGO",
+                                                                       "type":  1,
+                                                                       "x":  24,
+                                                                       "y":  12,
+                                                                       "w":  110,
+                                                                       "h":  28,
+                                                                       "text":  "FX02 C M1",
+                                                                       "placeholder":  0
+                                                                   },
+                                                                   {
+                                                                       "name":  "FIXED_FOOTER",
+                                                                       "type":  17,
+                                                                       "x":  24,
+                                                                       "y":  622,
+                                                                       "w":  600,
+                                                                       "h":  21.810945510864258,
+                                                                       "text":  "synthetic / C / master 1",
+                                                                       "placeholder":  0
+                                                                   }
+                                                               ],
+                                              "layouts":  [
+                                                              {
+                                                                  "name":  "FX02-C-M1-L1",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  56,
+                                                                                     "y":  71.5,
+                                                                                     "w":  688,
+                                                                                     "h":  110.5
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  56,
+                                                                                     "y":  208,
+                                                                                     "w":  688,
+                                                                                     "h":  143
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-C-M1-L2",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  56,
+                                                                                     "y":  71.5,
+                                                                                     "w":  688,
+                                                                                     "h":  110.5
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  56,
+                                                                                     "y":  208,
+                                                                                     "w":  688,
+                                                                                     "h":  143
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-C-M1-L3",
+                                                                  "shapes":  [
+
+                                                                             ]
+                                                              }
+                                                          ]
+                                          },
+                                          {
+                                              "index":  2,
+                                              "design":  "FX02-C-M2",
+                                              "fixed_shapes":  [
+                                                                   {
+                                                                       "name":  "FIXED_LOGO",
+                                                                       "type":  1,
+                                                                       "x":  24,
+                                                                       "y":  12,
+                                                                       "w":  110,
+                                                                       "h":  28,
+                                                                       "text":  "FX02 C M2",
+                                                                       "placeholder":  0
+                                                                   },
+                                                                   {
+                                                                       "name":  "FIXED_FOOTER",
+                                                                       "type":  17,
+                                                                       "x":  24,
+                                                                       "y":  622,
+                                                                       "w":  600,
+                                                                       "h":  21.810945510864258,
+                                                                       "text":  "synthetic / C / master 2",
+                                                                       "placeholder":  0
+                                                                   }
+                                                               ],
+                                              "layouts":  [
+                                                              {
+                                                                  "name":  "FX02-C-M2-L1",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  56,
+                                                                                     "y":  71.5,
+                                                                                     "w":  688,
+                                                                                     "h":  110.5
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  56,
+                                                                                     "y":  208,
+                                                                                     "w":  688,
+                                                                                     "h":  143
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-C-M2-L2",
+                                                                  "shapes":  [
+                                                                                 {
+                                                                                     "name":  "TITLE_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  1,
+                                                                                     "x":  56,
+                                                                                     "y":  71.5,
+                                                                                     "w":  688,
+                                                                                     "h":  110.5
+                                                                                 },
+                                                                                 {
+                                                                                     "name":  "BODY_REGION",
+                                                                                     "type":  14,
+                                                                                     "placeholder":  2,
+                                                                                     "x":  56,
+                                                                                     "y":  208,
+                                                                                     "w":  688,
+                                                                                     "h":  143
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                              {
+                                                                  "name":  "FX02-C-M2-L3",
+                                                                  "shapes":  [
+
+                                                                             ]
+                                                              }
+                                                          ]
+                                          }
+                                      ]
+                      }
+                  ],
+    "office_version":  "16.0"
+}

@@ -1,0 +1,486 @@
+{
+    "width":  960,
+    "height":  540,
+    "design_count":  2,
+    "slides":  [
+                   {
+                       "index":  1,
+                       "slide_id":  265,
+                       "name":  "CT-A-TABLE",
+                       "design":  "Office テーマ",
+                       "layout":  "FX02-A-M1-L1",
+                       "follow_background":  -1,
+                       "display_master":  -1,
+                       "notes":  "出典：自作合成FX03。",
+                       "objects":  [
+                                       {
+                                           "name":  "FIXED_PAGE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  910,
+                                           "y":  512,
+                                           "w":  40,
+                                           "h":  21.810945510864258,
+                                           "rotation":  0,
+                                           "z":  1,
+                                           "text":  "1",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  12,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  0
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "CASE_TITLE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  40,
+                                           "y":  70,
+                                           "w":  880,
+                                           "h":  36.3515739440918,
+                                           "rotation":  0,
+                                           "z":  2,
+                                           "text":  "異テンプレート転用：表",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  24,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  2105376
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "TABLE",
+                                           "type":  19,
+                                           "parent":  null,
+                                           "x":  100,
+                                           "y":  180,
+                                           "w":  759.99993896484375,
+                                           "h":  260,
+                                           "rotation":  0,
+                                           "z":  3,
+                                           "text":  null,
+                                           "font":  null,
+                                           "table":  [
+                                                         [
+                                                             "合成収支（万円）",
+                                                             "合成収支（万円）",
+                                                             "合成収支（万円）"
+                                                         ],
+                                                         [
+                                                             "項目",
+                                                             "売上",
+                                                             "費用"
+                                                         ],
+                                                         [
+                                                             "第1期",
+                                                             "120",
+                                                             "80"
+                                                         ],
+                                                         [
+                                                             "第2期",
+                                                             "150",
+                                                             "90"
+                                                         ]
+                                                     ],
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       }
+                                   ],
+                       "effects":  [
+
+                                   ]
+                   },
+                   {
+                       "index":  2,
+                       "slide_id":  266,
+                       "name":  "CT-A-CHART",
+                       "design":  "Office テーマ",
+                       "layout":  "FX02-A-M1-L1",
+                       "follow_background":  -1,
+                       "display_master":  -1,
+                       "notes":  "出典：自作合成FX03。",
+                       "objects":  [
+                                       {
+                                           "name":  "FIXED_PAGE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  910,
+                                           "y":  512,
+                                           "w":  40,
+                                           "h":  21.810945510864258,
+                                           "rotation":  0,
+                                           "z":  1,
+                                           "text":  "2",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  12,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  0
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "CASE_TITLE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  40,
+                                           "y":  70,
+                                           "w":  880,
+                                           "h":  36.3515739440918,
+                                           "rotation":  0,
+                                           "z":  2,
+                                           "text":  "異テンプレート転用：グラフ",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  24,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  2105376
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "CHART",
+                                           "type":  3,
+                                           "parent":  null,
+                                           "x":  100,
+                                           "y":  170,
+                                           "w":  760,
+                                           "h":  270,
+                                           "rotation":  0,
+                                           "z":  3,
+                                           "text":  null,
+                                           "font":  null,
+                                           "table":  null,
+                                           "chart":  {
+                                                         "type":  51,
+                                                         "series":  [
+                                                                        {
+                                                                            "name":  "売上",
+                                                                            "values":  [
+                                                                                           120,
+                                                                                           150,
+                                                                                           180
+                                                                                       ],
+                                                                            "categories":  [
+                                                                                               "第1期",
+                                                                                               "第2期",
+                                                                                               "第3期"
+                                                                                           ]
+                                                                        }
+                                                                    ]
+                                                     },
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       }
+                                   ],
+                       "effects":  [
+
+                                   ]
+                   },
+                   {
+                       "index":  3,
+                       "slide_id":  268,
+                       "name":  "CT-A-COMPARE",
+                       "design":  "Office テーマ",
+                       "layout":  "FX02-A-M1-L1",
+                       "follow_background":  -1,
+                       "display_master":  -1,
+                       "notes":  "出典：自作合成FX03。",
+                       "objects":  [
+                                       {
+                                           "name":  "FIXED_PAGE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  910,
+                                           "y":  512,
+                                           "w":  40,
+                                           "h":  21.810945510864258,
+                                           "rotation":  0,
+                                           "z":  1,
+                                           "text":  "3",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  12,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  0
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "CASE_TITLE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  40,
+                                           "y":  70,
+                                           "w":  880,
+                                           "h":  36.3515739440918,
+                                           "rotation":  0,
+                                           "z":  2,
+                                           "text":  "異テンプレート転用：比較図",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  24,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  2105376
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "NODE_A",
+                                           "type":  1,
+                                           "parent":  null,
+                                           "x":  120,
+                                           "y":  240,
+                                           "w":  180,
+                                           "h":  90,
+                                           "rotation":  0,
+                                           "z":  3,
+                                           "text":  "開始",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  22,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  2105376
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "NODE_B",
+                                           "type":  1,
+                                           "parent":  null,
+                                           "x":  620,
+                                           "y":  240,
+                                           "w":  180,
+                                           "h":  90,
+                                           "rotation":  0,
+                                           "z":  4,
+                                           "text":  "完了",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  22,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  2105376
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "EDGE",
+                                           "type":  1,
+                                           "parent":  null,
+                                           "x":  300,
+                                           "y":  285,
+                                           "w":  320,
+                                           "h":  0,
+                                           "rotation":  0,
+                                           "z":  5,
+                                           "text":  null,
+                                           "font":  null,
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  {
+                                                             "begin_connected":  -1,
+                                                             "end_connected":  -1,
+                                                             "begin_name":  "NODE_A",
+                                                             "end_name":  "NODE_B",
+                                                             "begin_site":  4,
+                                                             "end_site":  2
+                                                         },
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       }
+                                   ],
+                       "effects":  [
+
+                                   ]
+                   },
+                   {
+                       "index":  4,
+                       "slide_id":  269,
+                       "name":  "CT-A-LOGO",
+                       "design":  "Office テーマ",
+                       "layout":  "FX02-A-M1-L1",
+                       "follow_background":  -1,
+                       "display_master":  -1,
+                       "notes":  "出典：自作合成FX03。",
+                       "objects":  [
+                                       {
+                                           "name":  "FIXED_PAGE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  910,
+                                           "y":  512,
+                                           "w":  40,
+                                           "h":  21.810945510864258,
+                                           "rotation":  0,
+                                           "z":  1,
+                                           "text":  "4",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  12,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  0
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "CASE_TITLE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  40,
+                                           "y":  70,
+                                           "w":  880,
+                                           "h":  36.3515739440918,
+                                           "rotation":  0,
+                                           "z":  2,
+                                           "text":  "異テンプレート転用：ロゴ",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  24,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  2105376
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "LOGO_IMG",
+                                           "type":  13,
+                                           "parent":  null,
+                                           "x":  360,
+                                           "y":  170,
+                                           "w":  360,
+                                           "h":  180,
+                                           "rotation":  0,
+                                           "z":  3,
+                                           "text":  null,
+                                           "font":  null,
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  {
+                                                        "left":  0,
+                                                        "right":  0,
+                                                        "top":  0,
+                                                        "bottom":  0
+                                                    },
+                                           "media":  null
+                                       },
+                                       {
+                                           "name":  "LOGO_NOTE",
+                                           "type":  17,
+                                           "parent":  null,
+                                           "x":  160,
+                                           "y":  390,
+                                           "w":  640,
+                                           "h":  26.657794952392578,
+                                           "rotation":  0,
+                                           "z":  4,
+                                           "text":  "ロゴと本文は別要素として編集できる",
+                                           "font":  {
+                                                        "name":  "Yu Gothic",
+                                                        "size":  16,
+                                                        "bold":  0,
+                                                        "italic":  0,
+                                                        "color":  2105376
+                                                    },
+                                           "table":  null,
+                                           "chart":  null,
+                                           "smartart":  null,
+                                           "connector":  null,
+                                           "links":  null,
+                                           "crop":  null,
+                                           "media":  null
+                                       }
+                                   ],
+                       "effects":  [
+
+                                   ]
+                   }
+               ],
+    "source_id":  "A",
+    "path":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\fixtures\\FX03\\cross-template\\source-A.pptx",
+    "sha256":  "4e982f5293097d2e7836f883d713d7c78d9470892616fcf0863416faf3d5d9ff"
+}

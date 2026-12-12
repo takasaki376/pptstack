@@ -1,0 +1,2227 @@
+{
+  "version": "0.1",
+  "created_before_execution": true,
+  "policy": {
+    "name": "ADAPT",
+    "summary": "recreate transferable content on destination master1/layout1 with fixed conversion table; destination theme/regions",
+    "master_mapping": {
+      "A": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-B-M1-L1"
+        }
+      },
+      "B": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-B-M1-L1": "FX02-A-M1-L1"
+        }
+      },
+      "C": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-C-M1-L1"
+        }
+      }
+    },
+    "regions_normalized": {
+      "title": {
+        "x": 0.07,
+        "y": 0.11,
+        "w": 0.86,
+        "h": 0.17
+      },
+      "content": {
+        "x": 0.07,
+        "y": 0.3,
+        "w": 0.86,
+        "h": 0.6
+      }
+    },
+    "attribute_conversion": {
+      "font_name": {
+        "from": "Yu Gothic",
+        "to": "Yu Gothic",
+        "rule": "destination font"
+      },
+      "font_size": {
+        "CASE_TITLE": {
+          "from": 24,
+          "to": 24
+        },
+        "TABLE_CELL": {
+          "from": 20,
+          "to": 14
+        },
+        "NODE": {
+          "from": 22,
+          "to": 20
+        },
+        "LOGO_NOTE": {
+          "from": 24,
+          "to": 16
+        }
+      },
+      "colors": {
+        "title": {
+          "to_theme": "accent1",
+          "hex": "1769AA"
+        },
+        "body_text": {
+          "to_rgb": 0,
+          "hex": "000000"
+        },
+        "node_fill": {
+          "to_theme": "accent1",
+          "hex": "1769AA"
+        },
+        "node_text": {
+          "to_rgb": 0,
+          "hex": "000000"
+        },
+        "edge_line": {
+          "to_theme": "accent1",
+          "hex": "1769AA"
+        },
+        "table_header_fill": {
+          "to_theme": "accent1",
+          "hex": "1769AA"
+        },
+        "table_header_text": {
+          "to_rgb": "FFFFFF"
+        },
+        "table_body_fill": {
+          "to_rgb": "FFFFFF"
+        },
+        "table_body_text": {
+          "to_rgb": "000000"
+        }
+      },
+      "chart": {
+        "type": 51,
+        "title": "合成売上（万円）",
+        "series": "売上",
+        "categories": [
+          "第1期",
+          "第2期",
+          "第3期"
+        ],
+        "values": [
+          120,
+          150,
+          180
+        ],
+        "embedded_workbook": true,
+        "legend": "destination default",
+        "axis": "destination default"
+      },
+      "table": {
+        "merge": "A1:C1",
+        "merged_header": "合成収支（万円）",
+        "values": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ]
+      },
+      "compare": {
+        "nodes": [
+          "NODE_A",
+          "NODE_B"
+        ],
+        "edge": "EDGE",
+        "connector_type": 1,
+        "begin_site": 4,
+        "end_site": 2,
+        "end_arrow": true
+      },
+      "logo": {
+        "image": "same PNG bytes",
+        "internal_edit": "not_applicable",
+        "note_text": "ロゴと本文は別要素として編集できる"
+      },
+      "fixed_elements": {
+        "logo_footer_page": "maintain destination; do not duplicate source",
+        "page_text": "1"
+      }
+    },
+    "kind_regions_normalized": {
+      "TABLE": {
+        "region": "content"
+      },
+      "CHART": {
+        "region": "content"
+      },
+      "COMPARE": {
+        "NODE_A": {
+          "x": 0.1,
+          "y": 0.52,
+          "w": 0.24,
+          "h": 0.2
+        },
+        "NODE_B": {
+          "x": 0.66,
+          "y": 0.52,
+          "w": 0.24,
+          "h": 0.2
+        },
+        "EDGE": {
+          "connect": {
+            "from": "NODE_A",
+            "to": "NODE_B",
+            "begin_site": 4,
+            "end_site": 2
+          }
+        }
+      },
+      "LOGO": {
+        "LOGO_IMG": {
+          "width_fraction_of_slide": 0.4,
+          "aspect": 2,
+          "anchor": "content_center"
+        },
+        "LOGO_NOTE": {
+          "x": 0.2,
+          "y": 0.78,
+          "w": 0.6,
+          "h": 0.1
+        }
+      }
+    },
+    "overflow_rule": "all adapted shapes must remain inside slide bounds and not overlap destination fixed footer/page band (normalized y >= 0.92 for height 540, y >= 0.90 for height 650 is prohibited for content bottom)",
+    "unknown_attribute_policy": "stop and record; do not guess semantic colors or unknown regions"
+  },
+  "cases": {
+    "CT-AB-ADAPT-COMPARE": {
+      "id": "CT-AB-ADAPT-COMPARE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "COMPARE",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-COMPARE",
+      "target_size": [
+        720,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-B-M1-L1": "FX02-A-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 50.4,
+          "y": 59.4,
+          "w": 619.2,
+          "h": 91.8
+        },
+        "NODE_A": {
+          "x": 72,
+          "y": 280.8,
+          "w": 172.8,
+          "h": 108
+        },
+        "NODE_B": {
+          "x": 475.2,
+          "y": 280.8,
+          "w": 172.8,
+          "h": 108
+        },
+        "EDGE": {
+          "connect": {
+            "from": "NODE_A",
+            "to": "NODE_B",
+            "begin_site": 4,
+            "end_site": 2
+          }
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-AB-ADAPT-CHART": {
+      "id": "CT-AB-ADAPT-CHART",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "CHART",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-CHART",
+      "target_size": [
+        720,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-B-M1-L1": "FX02-A-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 50.4,
+          "y": 59.4,
+          "w": 619.2,
+          "h": 91.8
+        },
+        "CHART": {
+          "x": 50.4,
+          "y": 162,
+          "w": 619.2,
+          "h": 324
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-AB-ADAPT-TABLE": {
+      "id": "CT-AB-ADAPT-TABLE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "TABLE",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-TABLE",
+      "target_size": [
+        720,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-B-M1-L1": "FX02-A-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 50.4,
+          "y": 59.4,
+          "w": 619.2,
+          "h": 91.8
+        },
+        "TABLE": {
+          "x": 50.4,
+          "y": 162,
+          "w": 619.2,
+          "h": 324
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-AB-ADAPT-LOGO": {
+      "id": "CT-AB-ADAPT-LOGO",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "LOGO",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-LOGO",
+      "target_size": [
+        720,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-B-M1-L1": "FX02-A-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 50.4,
+          "y": 59.4,
+          "w": 619.2,
+          "h": 91.8
+        },
+        "LOGO_IMG": {
+          "x": 216,
+          "y": 252,
+          "w": 288,
+          "h": 144,
+          "aspect": 2,
+          "anchor": "content_center"
+        },
+        "LOGO_NOTE": {
+          "x": 144,
+          "y": 421.2,
+          "w": 432,
+          "h": 54
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-BA-ADAPT-COMPARE": {
+      "id": "CT-BA-ADAPT-COMPARE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "COMPARE",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-B-COMPARE",
+      "target_size": [
+        960,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-B-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 67.2,
+          "y": 59.4,
+          "w": 825.6,
+          "h": 91.8
+        },
+        "NODE_A": {
+          "x": 96,
+          "y": 280.8,
+          "w": 230.4,
+          "h": 108
+        },
+        "NODE_B": {
+          "x": 633.6,
+          "y": 280.8,
+          "w": 230.4,
+          "h": 108
+        },
+        "EDGE": {
+          "connect": {
+            "from": "NODE_A",
+            "to": "NODE_B",
+            "begin_site": 4,
+            "end_site": 2
+          }
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-BA-ADAPT-CHART": {
+      "id": "CT-BA-ADAPT-CHART",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "CHART",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-B-CHART",
+      "target_size": [
+        960,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-B-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 67.2,
+          "y": 59.4,
+          "w": 825.6,
+          "h": 91.8
+        },
+        "CHART": {
+          "x": 67.2,
+          "y": 162,
+          "w": 825.6,
+          "h": 324
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-BA-ADAPT-TABLE": {
+      "id": "CT-BA-ADAPT-TABLE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "TABLE",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-B-TABLE",
+      "target_size": [
+        960,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-B-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 67.2,
+          "y": 59.4,
+          "w": 825.6,
+          "h": 91.8
+        },
+        "TABLE": {
+          "x": 67.2,
+          "y": 162,
+          "w": 825.6,
+          "h": 324
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-BA-ADAPT-LOGO": {
+      "id": "CT-BA-ADAPT-LOGO",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "LOGO",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-B-LOGO",
+      "target_size": [
+        960,
+        540
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-B-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 67.2,
+          "y": 59.4,
+          "w": 825.6,
+          "h": 91.8
+        },
+        "LOGO_IMG": {
+          "x": 288,
+          "y": 228,
+          "w": 384,
+          "h": 192,
+          "aspect": 2,
+          "anchor": "content_center"
+        },
+        "LOGO_NOTE": {
+          "x": 192,
+          "y": 421.2,
+          "w": 576,
+          "h": 54
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-AC-ADAPT-COMPARE": {
+      "id": "CT-AC-ADAPT-COMPARE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "COMPARE",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-COMPARE",
+      "target_size": [
+        800,
+        650
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-C-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 56,
+          "y": 71.5,
+          "w": 688,
+          "h": 110.5
+        },
+        "NODE_A": {
+          "x": 80,
+          "y": 338,
+          "w": 192,
+          "h": 130
+        },
+        "NODE_B": {
+          "x": 528,
+          "y": 338,
+          "w": 192,
+          "h": 130
+        },
+        "EDGE": {
+          "connect": {
+            "from": "NODE_A",
+            "to": "NODE_B",
+            "begin_site": 4,
+            "end_site": 2
+          }
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-AC-ADAPT-CHART": {
+      "id": "CT-AC-ADAPT-CHART",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "CHART",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-CHART",
+      "target_size": [
+        800,
+        650
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-C-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 56,
+          "y": 71.5,
+          "w": 688,
+          "h": 110.5
+        },
+        "CHART": {
+          "x": 56,
+          "y": 195,
+          "w": 688,
+          "h": 390
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-AC-ADAPT-TABLE": {
+      "id": "CT-AC-ADAPT-TABLE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "TABLE",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-TABLE",
+      "target_size": [
+        800,
+        650
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-C-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 56,
+          "y": 71.5,
+          "w": 688,
+          "h": 110.5
+        },
+        "TABLE": {
+          "x": 56,
+          "y": 195,
+          "w": 688,
+          "h": 390
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    },
+    "CT-AC-ADAPT-LOGO": {
+      "id": "CT-AC-ADAPT-LOGO",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "LOGO",
+      "policy": "ADAPT",
+      "source_slide_name": "CT-A-LOGO",
+      "target_size": [
+        800,
+        650
+      ],
+      "master_layout": {
+        "source_master_index": 1,
+        "target_master_index": 1,
+        "source_design": "Office テーマ",
+        "target_design": "Office テーマ",
+        "layout_map": {
+          "FX02-A-M1-L1": "FX02-C-M1-L1"
+        }
+      },
+      "regions": {
+        "title": {
+          "x": 0.07,
+          "y": 0.11,
+          "w": 0.86,
+          "h": 0.17
+        },
+        "content": {
+          "x": 0.07,
+          "y": 0.3,
+          "w": 0.86,
+          "h": 0.6
+        }
+      },
+      "geometry": {
+        "CASE_TITLE": {
+          "x": 56,
+          "y": 71.5,
+          "w": 688,
+          "h": 110.5
+        },
+        "LOGO_IMG": {
+          "x": 240,
+          "y": 310,
+          "w": 320,
+          "h": 160,
+          "aspect": 2,
+          "anchor": "content_center"
+        },
+        "LOGO_NOTE": {
+          "x": 160,
+          "y": 507,
+          "w": 480,
+          "h": 65
+        }
+      },
+      "attributes": {
+        "font_name": "Yu Gothic",
+        "autosize": "none_for_text_boxes",
+        "colors": {
+          "title": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "body_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "node_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "node_text": {
+            "to_rgb": 0,
+            "hex": "000000"
+          },
+          "edge_line": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_fill": {
+            "to_theme": "accent1",
+            "hex": "1769AA"
+          },
+          "table_header_text": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_fill": {
+            "to_rgb": "FFFFFF"
+          },
+          "table_body_text": {
+            "to_rgb": "000000"
+          }
+        },
+        "font_sizes": {
+          "CASE_TITLE": {
+            "from": 24,
+            "to": 24
+          },
+          "TABLE_CELL": {
+            "from": 20,
+            "to": 14
+          },
+          "NODE": {
+            "from": 22,
+            "to": 20
+          },
+          "LOGO_NOTE": {
+            "from": 24,
+            "to": 16
+          }
+        },
+        "chart": {
+          "type": 51,
+          "title": "合成売上（万円）",
+          "series": "売上",
+          "categories": [
+            "第1期",
+            "第2期",
+            "第3期"
+          ],
+          "values": [
+            120,
+            150,
+            180
+          ],
+          "embedded_workbook": true,
+          "legend": "destination default",
+          "axis": "destination default"
+        },
+        "table": {
+          "merge": "A1:C1",
+          "merged_header": "合成収支（万円）",
+          "values": [
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ]
+        },
+        "compare": {
+          "nodes": [
+            "NODE_A",
+            "NODE_B"
+          ],
+          "edge": "EDGE",
+          "connector_type": 1,
+          "begin_site": 4,
+          "end_site": 2,
+          "end_arrow": true
+        },
+        "logo": {
+          "image": "same PNG bytes",
+          "internal_edit": "not_applicable",
+          "note_text": "ロゴと本文は別要素として編集できる"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "success":  true,
+    "sources":  [
+                    {
+                        "id":  "A",
+                        "slides":  4,
+                        "width":  960,
+                        "height":  540,
+                        "sha256":  "4e982f5293097d2e7836f883d713d7c78d9470892616fcf0863416faf3d5d9ff"
+                    },
+                    {
+                        "id":  "B",
+                        "slides":  4,
+                        "width":  720,
+                        "height":  540,
+                        "sha256":  "58124c516843c1b22f25bf3c3a5fdf931b3f3281afe73deab1e4168f6e900e3c"
+                    }
+                ]
+}

@@ -1,0 +1,20 @@
+{
+    "success":  true,
+    "stage":  "source-B",
+    "files":  [
+                  {
+                      "id":  "A",
+                      "path":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\fixtures\\FX03\\cross-template\\source-A.pptx",
+                      "sha256":  "01078a909294ad77125887d37559ab211183075d2258a4f4d05f340664438d20"
+                  },
+                  {
+                      "id":  "B",
+                      "path":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\fixtures\\FX03\\cross-template\\source-B.pptx",
+                      "sha256":  "58124c516843c1b22f25bf3c3a5fdf931b3f3281afe73deab1e4168f6e900e3c"
+                  }
+              ],
+    "previews":  [
+
+                 ],
+    "logo_sha256":  "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+}

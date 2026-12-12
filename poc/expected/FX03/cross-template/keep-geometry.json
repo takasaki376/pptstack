@@ -1,0 +1,1551 @@
+{
+  "version": "0.1",
+  "created_before_execution": true,
+  "policy": {
+    "name": "KEEP",
+    "summary": "preserve source content formatting; uniform aspect-preserving scale into destination usable rect; destination fixed elements only",
+    "transfer_shapes": "all direct slide shapes except FIXED_PAGE; master shapes are not transferred",
+    "usable_rect_normalized": {
+      "x": 0.07,
+      "y": 0.14,
+      "w": 0.86,
+      "h": 0.74
+    },
+    "scale": "s = min(usable_w / source_content_w, usable_h / source_content_h)",
+    "offset": "new_x = usable_x + (old_x - source_min_x) * s; new_y = usable_y + (old_y - source_min_y) * s; new_w = old_w * s; new_h = old_h * s",
+    "rotation": "unchanged; expected rotation tolerance 0.1 degree",
+    "geometry_tolerance_pt": 0.5,
+    "margin_color": "destination slide background/master background; no letterbox shape added",
+    "overflow_rule": "if transformed content bbox exceeds usable rect or slide bounds, record overflow and fail; no clipping/distortion",
+    "fixed_priority": "destination FIXED_LOGO/FIXED_FOOTER/FIXED_PAGE expected once each; source FIXED_PAGE not transferred"
+  },
+  "cases": {
+    "CT-AB-KEEP-COMPARE": {
+      "id": "CT-AB-KEEP-COMPARE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "COMPARE",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-COMPARE",
+      "target_size": [
+        720,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 50.400000000000006,
+          "y": 75.60000000000001,
+          "w": 619.2,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 260
+        },
+        "scale": 0.703636
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 50.4,
+          "y": 75.6,
+          "w": 619.2,
+          "h": 25.578289,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：比較図",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "NODE_A",
+          "type": 1,
+          "parent": null,
+          "x": 106.690909,
+          "y": 195.218182,
+          "w": 126.654545,
+          "h": 63.327273,
+          "rotation": 0,
+          "z": 3,
+          "text": "開始",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 22,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 120,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "NODE_B",
+          "type": 1,
+          "parent": null,
+          "x": 458.509091,
+          "y": 195.218182,
+          "w": 126.654545,
+          "h": 63.327273,
+          "rotation": 0,
+          "z": 4,
+          "text": "完了",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 22,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 620,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "EDGE",
+          "type": 1,
+          "parent": null,
+          "x": 233.345455,
+          "y": 226.881818,
+          "w": 225.163636,
+          "h": 0,
+          "rotation": 0,
+          "z": 5,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": {
+            "begin_connected": -1,
+            "end_connected": -1,
+            "begin_name": "NODE_A",
+            "end_name": "NODE_B",
+            "begin_site": 4,
+            "end_site": 2
+          },
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 300,
+            "y": 285,
+            "w": 320,
+            "h": 0,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-AB-KEEP-CHART": {
+      "id": "CT-AB-KEEP-CHART",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "CHART",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-CHART",
+      "target_size": [
+        720,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 50.400000000000006,
+          "y": 75.60000000000001,
+          "w": 619.2,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 370
+        },
+        "scale": 0.703636
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 50.4,
+          "y": 75.6,
+          "w": 619.2,
+          "h": 25.578289,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：グラフ",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "CHART",
+          "type": 3,
+          "parent": null,
+          "x": 92.618182,
+          "y": 145.963636,
+          "w": 534.763636,
+          "h": 189.981818,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": {
+            "type": 51,
+            "series": [
+              {
+                "name": "売上",
+                "values": [
+                  120,
+                  150,
+                  180
+                ],
+                "categories": [
+                  "第1期",
+                  "第2期",
+                  "第3期"
+                ]
+              }
+            ]
+          },
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 100,
+            "y": 170,
+            "w": 760,
+            "h": 270,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-AB-KEEP-TABLE": {
+      "id": "CT-AB-KEEP-TABLE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "TABLE",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-TABLE",
+      "target_size": [
+        720,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 50.400000000000006,
+          "y": 75.60000000000001,
+          "w": 619.2,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 370
+        },
+        "scale": 0.703636
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 50.4,
+          "y": 75.6,
+          "w": 619.2,
+          "h": 25.578289,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：表",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "TABLE",
+          "type": 19,
+          "parent": null,
+          "x": 92.618182,
+          "y": 153,
+          "w": 534.763593,
+          "h": 182.945455,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": [
+            [
+              "合成収支（万円）",
+              "合成収支（万円）",
+              "合成収支（万円）"
+            ],
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ],
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 100,
+            "y": 180,
+            "w": 759.9999389648438,
+            "h": 260,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-AB-KEEP-LOGO": {
+      "id": "CT-AB-KEEP-LOGO",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "kind": "LOGO",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-LOGO",
+      "target_size": [
+        720,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 50.400000000000006,
+          "y": 75.60000000000001,
+          "w": 619.2,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 346.6577949523926
+        },
+        "scale": 0.703636
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 50.4,
+          "y": 75.6,
+          "w": 619.2,
+          "h": 25.578289,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：ロゴ",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "LOGO_IMG",
+          "type": 13,
+          "parent": null,
+          "x": 275.563636,
+          "y": 145.963636,
+          "w": 253.309091,
+          "h": 126.654545,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "media": null,
+          "source_geometry": {
+            "x": 360,
+            "y": 170,
+            "w": 360,
+            "h": 180,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "LOGO_NOTE",
+          "type": 17,
+          "parent": null,
+          "x": 134.836364,
+          "y": 300.763636,
+          "w": 450.327273,
+          "h": 18.757394,
+          "rotation": 0,
+          "z": 4,
+          "text": "ロゴと本文は別要素として編集できる",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 16,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 160,
+            "y": 390,
+            "w": 640,
+            "h": 26.657794952392578,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-BA-KEEP-COMPARE": {
+      "id": "CT-BA-KEEP-COMPARE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "COMPARE",
+      "policy": "KEEP",
+      "source_slide_name": "CT-B-COMPARE",
+      "target_size": [
+        960,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 67.2,
+          "y": 75.60000000000001,
+          "w": 825.6,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 30,
+          "y": 70,
+          "w": 660,
+          "h": 260
+        },
+        "scale": 1.250909
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 67.2,
+          "y": 75.6,
+          "w": 825.6,
+          "h": 45.472514,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：比較図",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 30,
+            "y": 70,
+            "w": 660,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "NODE_A",
+          "type": 1,
+          "parent": null,
+          "x": 129.745455,
+          "y": 288.254545,
+          "w": 225.163636,
+          "h": 112.581818,
+          "rotation": 0,
+          "z": 3,
+          "text": "開始",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 22,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 80,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "NODE_B",
+          "type": 1,
+          "parent": null,
+          "x": 605.090909,
+          "y": 288.254545,
+          "w": 225.163636,
+          "h": 112.581818,
+          "rotation": 0,
+          "z": 4,
+          "text": "完了",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 22,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 460,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "EDGE",
+          "type": 1,
+          "parent": null,
+          "x": 354.909091,
+          "y": 344.545455,
+          "w": 250.181818,
+          "h": 0,
+          "rotation": 0,
+          "z": 5,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": {
+            "begin_connected": -1,
+            "end_connected": -1,
+            "begin_name": "NODE_A",
+            "end_name": "NODE_B",
+            "begin_site": 4,
+            "end_site": 2
+          },
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 260,
+            "y": 285,
+            "w": 200,
+            "h": 0,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-BA-KEEP-CHART": {
+      "id": "CT-BA-KEEP-CHART",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "CHART",
+      "policy": "KEEP",
+      "source_slide_name": "CT-B-CHART",
+      "target_size": [
+        960,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 67.2,
+          "y": 75.60000000000001,
+          "w": 825.6,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 30,
+          "y": 70,
+          "w": 660,
+          "h": 370
+        },
+        "scale": 1.08
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 67.2,
+          "y": 75.6,
+          "w": 712.8,
+          "h": 39.2597,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：グラフ",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 30,
+            "y": 70,
+            "w": 660,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "CHART",
+          "type": 3,
+          "parent": null,
+          "x": 115.8,
+          "y": 183.6,
+          "w": 615.6,
+          "h": 291.6,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": {
+            "type": 51,
+            "series": [
+              {
+                "name": "売上",
+                "values": [
+                  120,
+                  150,
+                  180
+                ],
+                "categories": [
+                  "第1期",
+                  "第2期",
+                  "第3期"
+                ]
+              }
+            ]
+          },
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 75,
+            "y": 170,
+            "w": 570,
+            "h": 270,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-BA-KEEP-TABLE": {
+      "id": "CT-BA-KEEP-TABLE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "TABLE",
+      "policy": "KEEP",
+      "source_slide_name": "CT-B-TABLE",
+      "target_size": [
+        960,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 67.2,
+          "y": 75.60000000000001,
+          "w": 825.6,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 30,
+          "y": 70,
+          "w": 660,
+          "h": 370
+        },
+        "scale": 1.08
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 67.2,
+          "y": 75.6,
+          "w": 712.8,
+          "h": 39.2597,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：表",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 30,
+            "y": 70,
+            "w": 660,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "TABLE",
+          "type": 19,
+          "parent": null,
+          "x": 115.8,
+          "y": 194.4,
+          "w": 615.6,
+          "h": 280.8,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": [
+            [
+              "合成収支（万円）",
+              "合成収支（万円）",
+              "合成収支（万円）"
+            ],
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ],
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 75,
+            "y": 180,
+            "w": 570,
+            "h": 260,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-BA-KEEP-LOGO": {
+      "id": "CT-BA-KEEP-LOGO",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "kind": "LOGO",
+      "policy": "KEEP",
+      "source_slide_name": "CT-B-LOGO",
+      "target_size": [
+        960,
+        540
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 67.2,
+          "y": 75.60000000000001,
+          "w": 825.6,
+          "h": 399.6
+        },
+        "source_bbox": {
+          "x": 30,
+          "y": 70,
+          "w": 660,
+          "h": 346.6577949523926
+        },
+        "scale": 1.152722
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 67.2,
+          "y": 75.6,
+          "w": 760.796393,
+          "h": 41.903252,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：ロゴ",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 30,
+            "y": 70,
+            "w": 660,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "LOGO_IMG",
+          "type": 13,
+          "parent": null,
+          "x": 240.108271,
+          "y": 190.872181,
+          "w": 414.979851,
+          "h": 207.489925,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "media": null,
+          "source_geometry": {
+            "x": 180,
+            "y": 170,
+            "w": 360,
+            "h": 180,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "LOGO_NOTE",
+          "type": 17,
+          "parent": null,
+          "x": 217.053835,
+          "y": 444.470978,
+          "w": 461.088723,
+          "h": 30.729022,
+          "rotation": 0,
+          "z": 4,
+          "text": "ロゴと本文は別要素として編集できる",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 16,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 160,
+            "y": 390,
+            "w": 400,
+            "h": 26.657794952392578,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-AC-KEEP-COMPARE": {
+      "id": "CT-AC-KEEP-COMPARE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "COMPARE",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-COMPARE",
+      "target_size": [
+        800,
+        650
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 56.00000000000001,
+          "y": 91.00000000000001,
+          "w": 688,
+          "h": 481
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 260
+        },
+        "scale": 0.781818
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 56,
+          "y": 91,
+          "w": 688,
+          "h": 28.420321,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：比較図",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "NODE_A",
+          "type": 1,
+          "parent": null,
+          "x": 118.545455,
+          "y": 223.909091,
+          "w": 140.727273,
+          "h": 70.363636,
+          "rotation": 0,
+          "z": 3,
+          "text": "開始",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 22,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 120,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "NODE_B",
+          "type": 1,
+          "parent": null,
+          "x": 509.454545,
+          "y": 223.909091,
+          "w": 140.727273,
+          "h": 70.363636,
+          "rotation": 0,
+          "z": 4,
+          "text": "完了",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 22,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 620,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "EDGE",
+          "type": 1,
+          "parent": null,
+          "x": 259.272727,
+          "y": 259.090909,
+          "w": 250.181818,
+          "h": 0,
+          "rotation": 0,
+          "z": 5,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": {
+            "begin_connected": -1,
+            "end_connected": -1,
+            "begin_name": "NODE_A",
+            "end_name": "NODE_B",
+            "begin_site": 4,
+            "end_site": 2
+          },
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 300,
+            "y": 285,
+            "w": 320,
+            "h": 0,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-AC-KEEP-CHART": {
+      "id": "CT-AC-KEEP-CHART",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "CHART",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-CHART",
+      "target_size": [
+        800,
+        650
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 56.00000000000001,
+          "y": 91.00000000000001,
+          "w": 688,
+          "h": 481
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 370
+        },
+        "scale": 0.781818
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 56,
+          "y": 91,
+          "w": 688,
+          "h": 28.420321,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：グラフ",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "CHART",
+          "type": 3,
+          "parent": null,
+          "x": 102.909091,
+          "y": 169.181818,
+          "w": 594.181818,
+          "h": 211.090909,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": {
+            "type": 51,
+            "series": [
+              {
+                "name": "売上",
+                "values": [
+                  120,
+                  150,
+                  180
+                ],
+                "categories": [
+                  "第1期",
+                  "第2期",
+                  "第3期"
+                ]
+              }
+            ]
+          },
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 100,
+            "y": 170,
+            "w": 760,
+            "h": 270,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-AC-KEEP-TABLE": {
+      "id": "CT-AC-KEEP-TABLE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "TABLE",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-TABLE",
+      "target_size": [
+        800,
+        650
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 56.00000000000001,
+          "y": 91.00000000000001,
+          "w": 688,
+          "h": 481
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 370
+        },
+        "scale": 0.781818
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 56,
+          "y": 91,
+          "w": 688,
+          "h": 28.420321,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：表",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "TABLE",
+          "type": 19,
+          "parent": null,
+          "x": 102.909091,
+          "y": 177,
+          "w": 594.18177,
+          "h": 203.272727,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": [
+            [
+              "合成収支（万円）",
+              "合成収支（万円）",
+              "合成収支（万円）"
+            ],
+            [
+              "項目",
+              "売上",
+              "費用"
+            ],
+            [
+              "第1期",
+              "120",
+              "80"
+            ],
+            [
+              "第2期",
+              "150",
+              "90"
+            ]
+          ],
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 100,
+            "y": 180,
+            "w": 759.9999389648438,
+            "h": 260,
+            "rotation": 0
+          }
+        }
+      ]
+    },
+    "CT-AC-KEEP-LOGO": {
+      "id": "CT-AC-KEEP-LOGO",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "kind": "LOGO",
+      "policy": "KEEP",
+      "source_slide_name": "CT-A-LOGO",
+      "target_size": [
+        800,
+        650
+      ],
+      "transform": {
+        "usable_rect": {
+          "x": 56.00000000000001,
+          "y": 91.00000000000001,
+          "w": 688,
+          "h": 481
+        },
+        "source_bbox": {
+          "x": 40,
+          "y": 70,
+          "w": 880,
+          "h": 346.6577949523926
+        },
+        "scale": 0.781818
+      },
+      "shapes": [
+        {
+          "name": "CASE_TITLE",
+          "type": 17,
+          "parent": null,
+          "x": 56,
+          "y": 91,
+          "w": 688,
+          "h": 28.420321,
+          "rotation": 0,
+          "z": 2,
+          "text": "異テンプレート転用：ロゴ",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 24,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "LOGO_IMG",
+          "type": 13,
+          "parent": null,
+          "x": 306.181818,
+          "y": 169.181818,
+          "w": 281.454545,
+          "h": 140.727273,
+          "rotation": 0,
+          "z": 3,
+          "text": null,
+          "font": null,
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "media": null,
+          "source_geometry": {
+            "x": 360,
+            "y": 170,
+            "w": 360,
+            "h": 180,
+            "rotation": 0
+          }
+        },
+        {
+          "name": "LOGO_NOTE",
+          "type": 17,
+          "parent": null,
+          "x": 149.818182,
+          "y": 341.181818,
+          "w": 500.363636,
+          "h": 20.841549,
+          "rotation": 0,
+          "z": 4,
+          "text": "ロゴと本文は別要素として編集できる",
+          "font": {
+            "name": "Yu Gothic",
+            "size": 16,
+            "bold": 0,
+            "italic": 0,
+            "color": 2105376
+          },
+          "table": null,
+          "chart": null,
+          "smartart": null,
+          "connector": null,
+          "links": null,
+          "crop": null,
+          "media": null,
+          "source_geometry": {
+            "x": 160,
+            "y": 390,
+            "w": 640,
+            "h": 26.657794952392578,
+            "rotation": 0
+          }
+        }
+      ]
+    }
+  }
+}

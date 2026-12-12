@@ -1,0 +1,92 @@
+{
+    "success":  true,
+    "cases":  [
+                  {
+                      "id":  "CT-AB-KEEP-COMPARE",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-COMPARE\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-COMPARE\\slide-1.png",
+                      "pptx_sha256":  "152c4dd8b59f2cc27848f064a6cbe09206fc41c5898153d81a7149986c6ddc76",
+                      "png_sha256":  "ed0cc737b649fd14b85b262a3a0e4a56a32a91e265a41625b61128f39673712c",
+                      "skipped":  "already_present"
+                  },
+                  {
+                      "id":  "CT-AB-KEEP-CHART",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-CHART\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-CHART\\slide-1.png",
+                      "pptx_sha256":  "2229b5411d76c36020982ddd6e2320486d09f4a28dd0385ef80c99f5551d974b",
+                      "png_sha256":  "a6fb3616f5018bdeb8a77e05f8e34f5d2025976d0e3093d36cd2c13a410787f1",
+                      "skipped":  "already_present"
+                  },
+                  {
+                      "id":  "CT-AB-KEEP-TABLE",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-TABLE\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-TABLE\\slide-1.png",
+                      "pptx_sha256":  "fcbe3379c9e621e8bb9c901557df6fa35a1d067394ae6fdd80d341da856096d4",
+                      "png_sha256":  "2b1485e5f2156cddd21e41ca1077dc8f60b05e53318869709712e1563c697c49"
+                  },
+                  {
+                      "id":  "CT-AB-KEEP-LOGO",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-LOGO\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AB-KEEP-LOGO\\slide-1.png",
+                      "pptx_sha256":  "7d5896f293cc4a719b7d719fff3bec137bcd254472e0a5b42fb267ec922ca892",
+                      "png_sha256":  "f384de03514bf3dad46a256c48515c9c05e136dd1f02536c9a5c48566d38df33"
+                  },
+                  {
+                      "id":  "CT-BA-KEEP-COMPARE",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-COMPARE\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-COMPARE\\slide-1.png",
+                      "pptx_sha256":  "6b713ed3f8d23d5421df2fe00164bc438c46d99852b197bc0b20e67bf0d895f4",
+                      "png_sha256":  "54344448793546323521a9b2c6b2ddc962b90fe2e3cf6ac634c23706e4f4ba53"
+                  },
+                  {
+                      "id":  "CT-BA-KEEP-CHART",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-CHART\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-CHART\\slide-1.png",
+                      "pptx_sha256":  "255ee554a64605babd8158453d5f6361b62d607a92f13c6f703fc6782ea11b6d",
+                      "png_sha256":  "bc3894d30ccf629980f16163afdf2d2f3d503f6b47bc9284094cf4dc2bb0ed56"
+                  },
+                  {
+                      "id":  "CT-BA-KEEP-TABLE",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-TABLE\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-TABLE\\slide-1.png",
+                      "pptx_sha256":  "8a465883e0279e7aba8b55421e7dea54f2af451e6d67153704944ed36ed52afc",
+                      "png_sha256":  "e3a232b927abbfa38f2d0fdddbae782dbd3931d0d440f2c475934825c38c61b8"
+                  },
+                  {
+                      "id":  "CT-BA-KEEP-LOGO",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-LOGO\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-BA-KEEP-LOGO\\slide-1.png",
+                      "pptx_sha256":  "50b40ce1500c300ac61714ec718d0689f6d1144230df6afc52aa2fef42b47862",
+                      "png_sha256":  "6e04625cf2934a6f37b8631ade7401ffb9271d85dd9c904a453ac6eaa2cd5726"
+                  },
+                  {
+                      "id":  "CT-AC-KEEP-COMPARE",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-COMPARE\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-COMPARE\\slide-1.png",
+                      "pptx_sha256":  "0df21a9b5d2a0db2153d8d2517e14c82bc7437eeab4deea0306e669119131ea6",
+                      "png_sha256":  "2b6fbade0282ce7699742f8d7819d971dcfbb599c7ad6ff1ceb74b546a6a2397"
+                  },
+                  {
+                      "id":  "CT-AC-KEEP-CHART",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-CHART\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-CHART\\slide-1.png",
+                      "pptx_sha256":  "3b48a198c86f1d294797306f07478988608b71ebb3785839b1b3f23ce3452026",
+                      "png_sha256":  "605efb85a40d03d1db03466c975a268c67e3fcf8ed1aca4f984768af9ac753ab"
+                  },
+                  {
+                      "id":  "CT-AC-KEEP-TABLE",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-TABLE\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-TABLE\\slide-1.png",
+                      "pptx_sha256":  "0f0d8707cf9faf1427dcbcf6ca627e989de4e286c41ea3e8e13184ae42544a80",
+                      "png_sha256":  "179cc644f8bf9c62b1fb0e4665e03e4cc9e3582ce0f9ca5a3c4afdcfcdf9801e"
+                  },
+                  {
+                      "id":  "CT-AC-KEEP-LOGO",
+                      "pptx":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-LOGO\\reference.pptx",
+                      "png":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\expected\\FX03\\cross-template\\reference\\CT-AC-KEEP-LOGO\\slide-1.png",
+                      "pptx_sha256":  "c47c8d1b32618cd5a91fb24f815a0e788a67f4e30134b60d7ccc649409eec32f",
+                      "png_sha256":  "df8f28398b158e03b493acd3e3b13d851963bc5b30e71e2d666ee50f8b682724"
+                  }
+              ],
+    "stage":  "CT-AC-KEEP-LOGO"
+}

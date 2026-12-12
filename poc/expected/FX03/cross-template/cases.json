@@ -1,0 +1,1069 @@
+{
+  "version": "0.1",
+  "created_before_execution": true,
+  "count": 24,
+  "cases": [
+    {
+      "id": "CT-AB-KEEP-COMPARE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-COMPARE",
+      "source_slide_index": 3,
+      "kind": "COMPARE",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "node_a": {
+          "name": "NODE_A",
+          "text": "開始",
+          "begin_site": 4
+        },
+        "node_b": {
+          "name": "NODE_B",
+          "text": "完了",
+          "end_site": 2
+        },
+        "edge": {
+          "name": "EDGE",
+          "end_arrow": true
+        },
+        "connector_type": 1
+      },
+      "edit_targets": [
+        "NODE_A move",
+        "NODE_B move",
+        "EDGE follow"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AB-KEEP-CHART",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-CHART",
+      "source_slide_index": 2,
+      "kind": "CHART",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "title": "合成売上（万円）",
+        "series_name": "売上",
+        "categories": [
+          "第1期",
+          "第2期",
+          "第3期"
+        ],
+        "values": [
+          120,
+          150,
+          180
+        ],
+        "chart_type": 51,
+        "embedded_workbook_required": true
+      },
+      "edit_targets": [
+        "chart data edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AB-KEEP-TABLE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-TABLE",
+      "source_slide_index": 1,
+      "kind": "TABLE",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "merged_header": "合成収支（万円）",
+        "rows": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ],
+        "source_font_size": 20,
+        "merge": "A1:C1"
+      },
+      "edit_targets": [
+        "cell edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AB-KEEP-LOGO",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-LOGO",
+      "source_slide_index": 4,
+      "kind": "LOGO",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "shape_name": "LOGO_IMG",
+        "note_name": "LOGO_NOTE",
+        "note_text": "ロゴと本文は別要素として編集できる",
+        "image_editable": "position/size only; internal pixels not edited",
+        "image_sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+      },
+      "edit_targets": [
+        "LOGO_NOTE text edit",
+        "LOGO_IMG move"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AB-ADAPT-COMPARE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-COMPARE",
+      "source_slide_index": 3,
+      "kind": "COMPARE",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "node_a": {
+          "name": "NODE_A",
+          "text": "開始",
+          "begin_site": 4
+        },
+        "node_b": {
+          "name": "NODE_B",
+          "text": "完了",
+          "end_site": 2
+        },
+        "edge": {
+          "name": "EDGE",
+          "end_arrow": true
+        },
+        "connector_type": 1
+      },
+      "edit_targets": [
+        "NODE_A move",
+        "NODE_B move",
+        "EDGE follow"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-AB-ADAPT-CHART",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-CHART",
+      "source_slide_index": 2,
+      "kind": "CHART",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "title": "合成売上（万円）",
+        "series_name": "売上",
+        "categories": [
+          "第1期",
+          "第2期",
+          "第3期"
+        ],
+        "values": [
+          120,
+          150,
+          180
+        ],
+        "chart_type": 51,
+        "embedded_workbook_required": true
+      },
+      "edit_targets": [
+        "chart data edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-AB-ADAPT-TABLE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-TABLE",
+      "source_slide_index": 1,
+      "kind": "TABLE",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "merged_header": "合成収支（万円）",
+        "rows": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ],
+        "source_font_size": 20,
+        "merge": "A1:C1"
+      },
+      "edit_targets": [
+        "cell edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-AB-ADAPT-LOGO",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-LOGO",
+      "source_slide_index": 4,
+      "kind": "LOGO",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "shape_name": "LOGO_IMG",
+        "note_name": "LOGO_NOTE",
+        "note_text": "ロゴと本文は別要素として編集できる",
+        "image_editable": "position/size only; internal pixels not edited",
+        "image_sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+      },
+      "edit_targets": [
+        "LOGO_NOTE text edit",
+        "LOGO_IMG move"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-BA-KEEP-COMPARE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-COMPARE",
+      "source_slide_index": 3,
+      "kind": "COMPARE",
+      "policy": "KEEP",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "node_a": {
+          "name": "NODE_A",
+          "text": "開始",
+          "begin_site": 4
+        },
+        "node_b": {
+          "name": "NODE_B",
+          "text": "完了",
+          "end_site": 2
+        },
+        "edge": {
+          "name": "EDGE",
+          "end_arrow": true
+        },
+        "connector_type": 1
+      },
+      "edit_targets": [
+        "NODE_A move",
+        "NODE_B move",
+        "EDGE follow"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-BA-KEEP-CHART",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-CHART",
+      "source_slide_index": 2,
+      "kind": "CHART",
+      "policy": "KEEP",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "title": "合成売上（万円）",
+        "series_name": "売上",
+        "categories": [
+          "第1期",
+          "第2期",
+          "第3期"
+        ],
+        "values": [
+          120,
+          150,
+          180
+        ],
+        "chart_type": 51,
+        "embedded_workbook_required": true
+      },
+      "edit_targets": [
+        "chart data edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-BA-KEEP-TABLE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-TABLE",
+      "source_slide_index": 1,
+      "kind": "TABLE",
+      "policy": "KEEP",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "merged_header": "合成収支（万円）",
+        "rows": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ],
+        "source_font_size": 20,
+        "merge": "A1:C1"
+      },
+      "edit_targets": [
+        "cell edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-BA-KEEP-LOGO",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-LOGO",
+      "source_slide_index": 4,
+      "kind": "LOGO",
+      "policy": "KEEP",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "shape_name": "LOGO_IMG",
+        "note_name": "LOGO_NOTE",
+        "note_text": "ロゴと本文は別要素として編集できる",
+        "image_editable": "position/size only; internal pixels not edited",
+        "image_sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+      },
+      "edit_targets": [
+        "LOGO_NOTE text edit",
+        "LOGO_IMG move"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-BA-ADAPT-COMPARE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-COMPARE",
+      "source_slide_index": 3,
+      "kind": "COMPARE",
+      "policy": "ADAPT",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "node_a": {
+          "name": "NODE_A",
+          "text": "開始",
+          "begin_site": 4
+        },
+        "node_b": {
+          "name": "NODE_B",
+          "text": "完了",
+          "end_site": 2
+        },
+        "edge": {
+          "name": "EDGE",
+          "end_arrow": true
+        },
+        "connector_type": 1
+      },
+      "edit_targets": [
+        "NODE_A move",
+        "NODE_B move",
+        "EDGE follow"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-BA-ADAPT-CHART",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-CHART",
+      "source_slide_index": 2,
+      "kind": "CHART",
+      "policy": "ADAPT",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "title": "合成売上（万円）",
+        "series_name": "売上",
+        "categories": [
+          "第1期",
+          "第2期",
+          "第3期"
+        ],
+        "values": [
+          120,
+          150,
+          180
+        ],
+        "chart_type": 51,
+        "embedded_workbook_required": true
+      },
+      "edit_targets": [
+        "chart data edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-BA-ADAPT-TABLE",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-TABLE",
+      "source_slide_index": 1,
+      "kind": "TABLE",
+      "policy": "ADAPT",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "merged_header": "合成収支（万円）",
+        "rows": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ],
+        "source_font_size": 20,
+        "merge": "A1:C1"
+      },
+      "edit_targets": [
+        "cell edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-BA-ADAPT-LOGO",
+      "route": "BA",
+      "source": "B",
+      "target": "A",
+      "source_slide_name": "CT-B-LOGO",
+      "source_slide_index": 4,
+      "kind": "LOGO",
+      "policy": "ADAPT",
+      "source_size": [
+        720,
+        540
+      ],
+      "target_size": [
+        960,
+        540
+      ],
+      "content": {
+        "shape_name": "LOGO_IMG",
+        "note_name": "LOGO_NOTE",
+        "note_text": "ロゴと本文は別要素として編集できる",
+        "image_editable": "position/size only; internal pixels not edited",
+        "image_sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+      },
+      "edit_targets": [
+        "LOGO_NOTE text edit",
+        "LOGO_IMG move"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-AC-KEEP-COMPARE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-COMPARE",
+      "source_slide_index": 3,
+      "kind": "COMPARE",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "node_a": {
+          "name": "NODE_A",
+          "text": "開始",
+          "begin_site": 4
+        },
+        "node_b": {
+          "name": "NODE_B",
+          "text": "完了",
+          "end_site": 2
+        },
+        "edge": {
+          "name": "EDGE",
+          "end_arrow": true
+        },
+        "connector_type": 1
+      },
+      "edit_targets": [
+        "NODE_A move",
+        "NODE_B move",
+        "EDGE follow"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AC-KEEP-CHART",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-CHART",
+      "source_slide_index": 2,
+      "kind": "CHART",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "title": "合成売上（万円）",
+        "series_name": "売上",
+        "categories": [
+          "第1期",
+          "第2期",
+          "第3期"
+        ],
+        "values": [
+          120,
+          150,
+          180
+        ],
+        "chart_type": 51,
+        "embedded_workbook_required": true
+      },
+      "edit_targets": [
+        "chart data edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AC-KEEP-TABLE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-TABLE",
+      "source_slide_index": 1,
+      "kind": "TABLE",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "merged_header": "合成収支（万円）",
+        "rows": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ],
+        "source_font_size": 20,
+        "merge": "A1:C1"
+      },
+      "edit_targets": [
+        "cell edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AC-KEEP-LOGO",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-LOGO",
+      "source_slide_index": 4,
+      "kind": "LOGO",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "shape_name": "LOGO_IMG",
+        "note_name": "LOGO_NOTE",
+        "note_text": "ロゴと本文は別要素として編集できる",
+        "image_editable": "position/size only; internal pixels not edited",
+        "image_sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+      },
+      "edit_targets": [
+        "LOGO_NOTE text edit",
+        "LOGO_IMG move"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    },
+    {
+      "id": "CT-AC-ADAPT-COMPARE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-COMPARE",
+      "source_slide_index": 3,
+      "kind": "COMPARE",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "node_a": {
+          "name": "NODE_A",
+          "text": "開始",
+          "begin_site": 4
+        },
+        "node_b": {
+          "name": "NODE_B",
+          "text": "完了",
+          "end_site": 2
+        },
+        "edge": {
+          "name": "EDGE",
+          "end_arrow": true
+        },
+        "connector_type": 1
+      },
+      "edit_targets": [
+        "NODE_A move",
+        "NODE_B move",
+        "EDGE follow"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-AC-ADAPT-CHART",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-CHART",
+      "source_slide_index": 2,
+      "kind": "CHART",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "title": "合成売上（万円）",
+        "series_name": "売上",
+        "categories": [
+          "第1期",
+          "第2期",
+          "第3期"
+        ],
+        "values": [
+          120,
+          150,
+          180
+        ],
+        "chart_type": 51,
+        "embedded_workbook_required": true
+      },
+      "edit_targets": [
+        "chart data edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-AC-ADAPT-TABLE",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-TABLE",
+      "source_slide_index": 1,
+      "kind": "TABLE",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "merged_header": "合成収支（万円）",
+        "rows": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ],
+        "source_font_size": 20,
+        "merge": "A1:C1"
+      },
+      "edit_targets": [
+        "cell edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    },
+    {
+      "id": "CT-AC-ADAPT-LOGO",
+      "route": "AC",
+      "source": "A",
+      "target": "C",
+      "source_slide_name": "CT-A-LOGO",
+      "source_slide_index": 4,
+      "kind": "LOGO",
+      "policy": "ADAPT",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        800,
+        650
+      ],
+      "content": {
+        "shape_name": "LOGO_IMG",
+        "note_name": "LOGO_NOTE",
+        "note_text": "ロゴと本文は別要素として編集できる",
+        "image_editable": "position/size only; internal pixels not edited",
+        "image_sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+      },
+      "edit_targets": [
+        "LOGO_NOTE text edit",
+        "LOGO_IMG move"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "adapt-cases.json",
+      "reference_required": false
+    }
+  ]
+}

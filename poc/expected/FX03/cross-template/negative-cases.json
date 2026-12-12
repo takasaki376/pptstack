@@ -1,0 +1,57 @@
+{
+  "version": "0.1",
+  "created_before_execution": true,
+  "count": 1,
+  "cases": [
+    {
+      "id": "CT-AB-KEEP-TABLE",
+      "route": "AB",
+      "source": "A",
+      "target": "B",
+      "source_slide_name": "CT-A-TABLE",
+      "source_slide_index": 1,
+      "kind": "TABLE",
+      "policy": "KEEP",
+      "source_size": [
+        960,
+        540
+      ],
+      "target_size": [
+        720,
+        540
+      ],
+      "content": {
+        "merged_header": "合成収支（万円）",
+        "rows": [
+          [
+            "項目",
+            "売上",
+            "費用"
+          ],
+          [
+            "第1期",
+            "120",
+            "80"
+          ],
+          [
+            "第2期",
+            "150",
+            "90"
+          ]
+        ],
+        "source_font_size": 20,
+        "merge": "A1:C1"
+      },
+      "edit_targets": [
+        "cell edit"
+      ],
+      "fixed_expected": {
+        "FIXED_LOGO": 1,
+        "FIXED_FOOTER": 1,
+        "FIXED_PAGE": 1
+      },
+      "oracle": "keep-geometry.json",
+      "reference_required": true
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "version": "0.1",
+  "created_before_engine": true,
+  "task_id": "T01-010",
+  "poc_id": "PoC05",
+  "authorship": "Devin directed synthetic fixture for cross-template PoC; authored before transfer execution",
+  "license": "all text/vector/raster self-created synthetic; FX02/FX03 are owned synthetic templates; no third-party material",
+  "approval": "proposed_unapproved",
+  "scope": "synthetic FX03/FX02 only; not a general arbitrary-template guarantee",
+  "logo": {
+    "file": "poc/fixtures/FX03/cross-template/assets/logo.png",
+    "width": 360,
+    "height": 180,
+    "provenance": "self-created PNG by poc/src/adapters/cross-template/create-sources.ps1",
+    "license": "synthetic self-created; no external asset",
+    "editable_internal": "not_applicable"
+  },
+  "sources": {
+    "A": {
+      "path": "poc/fixtures/FX03/cross-template/source-A.pptx",
+      "base": "poc/fixtures/FX03/source.pptx",
+      "width": 960,
+      "height": 540,
+      "master_index": 1,
+      "layout_name": "FX02-A-M1-L1",
+      "slides": [
+        {"kind": "TABLE", "name": "CT-A-TABLE", "fixed_page": "1"},
+        {"kind": "CHART", "name": "CT-A-CHART", "fixed_page": "2"},
+        {"kind": "COMPARE", "name": "CT-A-COMPARE", "fixed_page": "3"},
+        {"kind": "LOGO", "name": "CT-A-LOGO", "fixed_page": "4"}
+      ]
+    },
+    "B": {
+      "path": "poc/fixtures/FX03/cross-template/source-B.pptx",
+      "base": "poc/fixtures/FX02/B.pptx",
+      "width": 720,
+      "height": 540,
+      "master_index": 1,
+      "layout_name": "FX02-B-M1-L1",
+      "slides": [
+        {"kind": "TABLE", "name": "CT-B-TABLE", "fixed_page": "1"},
+        {"kind": "CHART", "name": "CT-B-CHART", "fixed_page": "2"},
+        {"kind": "COMPARE", "name": "CT-B-COMPARE", "fixed_page": "3"},
+        {"kind": "LOGO", "name": "CT-B-LOGO", "fixed_page": "4"}
+      ]
+    }
+  },
+  "routes": [
+    {"id": "AB", "source": "A", "target": "B", "source_size": [960, 540], "target_size": [720, 540]},
+    {"id": "BA", "source": "B", "target": "A", "source_size": [720, 540], "target_size": [960, 540]},
+    {"id": "AC", "source": "A", "target": "C", "source_size": [960, 540], "target_size": [800, 650]}
+  ],
+  "kinds": ["COMPARE", "CHART", "TABLE", "LOGO"],
+  "policies": ["KEEP", "ADAPT"],
+  "case_id_pattern": "CT-<AB|BA|AC>-<KEEP|ADAPT>-<COMPARE|CHART|TABLE|LOGO>",
+  "transfer_scope": {
+    "included_direct_shapes": ["CASE_TITLE", "TABLE", "CHART", "NODE_A", "NODE_B", "EDGE", "LOGO_IMG", "LOGO_NOTE"],
+    "excluded_direct_shapes": ["FIXED_PAGE"],
+    "master_shapes_transferred": false,
+    "notes_transferred": false,
+    "unknown_shape_policy": "stop; do not silently delete or guess"
+  },
+  "content": {
+    "titles": {
+      "TABLE": "異テンプレート転用：表",
+      "CHART": "異テンプレート転用：グラフ",
+      "COMPARE": "異テンプレート転用：比較図",
+      "LOGO": "異テンプレート転用：ロゴ"
+    },
+    "table": {
+      "merged_header": "合成収支（万円）",
+      "rows": [["項目", "売上", "費用"], ["第1期", "120", "80"], ["第2期", "150", "90"]],
+      "source_font_size": 20,
+      "merge": "A1:C1"
+    },
+    "chart": {
+      "title": "合成売上（万円）",
+      "series_name": "売上",
+      "categories": ["第1期", "第2期", "第3期"],
+      "values": [120, 150, 180],
+      "chart_type": 51,
+      "embedded_workbook_required": true
+    },
+    "compare": {
+      "node_a": {"name": "NODE_A", "text": "開始", "begin_site": 4},
+      "node_b": {"name": "NODE_B", "text": "完了", "end_site": 2},
+      "edge": {"name": "EDGE", "end_arrow": true},
+      "connector_type": 1
+    },
+    "logo": {
+      "shape_name": "LOGO_IMG",
+      "note_name": "LOGO_NOTE",
+      "note_text": "ロゴと本文は別要素として編集できる",
+      "image_editable": "position/size only; internal pixels not edited"
+    }
+  },
+  "source_geometry_authored": {
+    "A": {
+      "CASE_TITLE": {"x": 40, "y": 70, "w": 880, "h": 75},
+      "TABLE": {"x": 100, "y": 180, "w": 760, "h": 260},
+      "CHART": {"x": 100, "y": 170, "w": 760, "h": 270},
+      "NODE_A": {"x": 120, "y": 240, "w": 180, "h": 90},
+      "NODE_B": {"x": 620, "y": 240, "w": 180, "h": 90},
+      "EDGE": {"connect": {"from": "NODE_A", "to": "NODE_B", "begin_site": 4, "end_site": 2}},
+      "LOGO_IMG": {"x": 360, "y": 170, "w": 360, "h": 180},
+      "LOGO_NOTE": {"x": 160, "y": 390, "w": 640, "h": 60}
+    },
+    "B": {
+      "CASE_TITLE": {"x": 30, "y": 70, "w": 660, "h": 75},
+      "TABLE": {"x": 75, "y": 180, "w": 570, "h": 260},
+      "CHART": {"x": 75, "y": 170, "w": 570, "h": 270},
+      "NODE_A": {"x": 80, "y": 240, "w": 180, "h": 90},
+      "NODE_B": {"x": 460, "y": 240, "w": 180, "h": 90},
+      "EDGE": {"connect": {"from": "NODE_A", "to": "NODE_B", "begin_site": 4, "end_site": 2}},
+      "LOGO_IMG": {"x": 180, "y": 170, "w": 360, "h": 180},
+      "LOGO_NOTE": {"x": 160, "y": 390, "w": 400, "h": 60}
+    }
+  },
+  "keep_policy": {
+    "name": "KEEP",
+    "summary": "preserve source content formatting; uniform aspect-preserving scale into destination usable rect; destination fixed elements only",
+    "transfer_shapes": "all direct slide shapes except FIXED_PAGE; master shapes are not transferred",
+    "usable_rect_normalized": {"x": 0.07, "y": 0.14, "w": 0.86, "h": 0.74},
+    "scale": "s = min(usable_w / source_content_w, usable_h / source_content_h)",
+    "offset": "new_x = usable_x + (old_x - source_min_x) * s; new_y = usable_y + (old_y - source_min_y) * s; new_w = old_w * s; new_h = old_h * s",
+    "rotation": "unchanged; expected rotation tolerance 0.1 degree",
+    "geometry_tolerance_pt": 0.5,
+    "margin_color": "destination slide background/master background; no letterbox shape added",
+    "overflow_rule": "if transformed content bbox exceeds usable rect or slide bounds, record overflow and fail; no clipping/distortion",
+    "fixed_priority": "destination FIXED_LOGO/FIXED_FOOTER/FIXED_PAGE expected once each; source FIXED_PAGE not transferred"
+  },
+  "adapt_policy": {
+    "name": "ADAPT",
+    "summary": "recreate transferable content on destination master1/layout1 with fixed conversion table; destination theme/regions",
+    "master_mapping": {
+      "A": {"source_master_index": 1, "target_master_index": 1, "source_design": "Office テーマ", "target_design": "Office テーマ", "layout_map": {"FX02-A-M1-L1": "FX02-B-M1-L1"}},
+      "B": {"source_master_index": 1, "target_master_index": 1, "source_design": "Office テーマ", "target_design": "Office テーマ", "layout_map": {"FX02-B-M1-L1": "FX02-A-M1-L1"}},
+      "C": {"source_master_index": 1, "target_master_index": 1, "source_design": "Office テーマ", "target_design": "Office テーマ", "layout_map": {"FX02-A-M1-L1": "FX02-C-M1-L1"}}
+    },
+    "regions_normalized": {
+      "title": {"x": 0.07, "y": 0.11, "w": 0.86, "h": 0.17},
+      "content": {"x": 0.07, "y": 0.30, "w": 0.86, "h": 0.60}
+    },
+    "attribute_conversion": {
+      "font_name": {"from": "Yu Gothic", "to": "Yu Gothic", "rule": "destination font"},
+      "font_size": {"CASE_TITLE": {"from": 24, "to": 24}, "TABLE_CELL": {"from": 20, "to": 14}, "NODE": {"from": 22, "to": 20}, "LOGO_NOTE": {"from": 24, "to": 16}},
+      "colors": {
+        "title": {"to_theme": "accent1", "hex": "1769AA"},
+        "body_text": {"to_rgb": 0, "hex": "000000"},
+        "node_fill": {"to_theme": "accent1", "hex": "1769AA"},
+        "node_text": {"to_rgb": 0, "hex": "000000"},
+        "edge_line": {"to_theme": "accent1", "hex": "1769AA"},
+        "table_header_fill": {"to_theme": "accent1", "hex": "1769AA"},
+        "table_header_text": {"to_rgb": "FFFFFF"},
+        "table_body_fill": {"to_rgb": "FFFFFF"},
+        "table_body_text": {"to_rgb": "000000"}
+      },
+      "chart": {"type": 51, "title": "合成売上（万円）", "series": "売上", "categories": ["第1期", "第2期", "第3期"], "values": [120, 150, 180], "embedded_workbook": true, "legend": "destination default", "axis": "destination default"},
+      "table": {"merge": "A1:C1", "merged_header": "合成収支（万円）", "values": [["項目", "売上", "費用"], ["第1期", "120", "80"], ["第2期", "150", "90"]]},
+      "compare": {"nodes": ["NODE_A", "NODE_B"], "edge": "EDGE", "connector_type": 1, "begin_site": 4, "end_site": 2, "end_arrow": true},
+      "logo": {"image": "same PNG bytes", "internal_edit": "not_applicable", "note_text": "ロゴと本文は別要素として編集できる"},
+      "fixed_elements": {"logo_footer_page": "maintain destination; do not duplicate source", "page_text": "1"}
+    },
+    "kind_regions_normalized": {
+      "TABLE": {"region": "content"},
+      "CHART": {"region": "content"},
+      "COMPARE": {
+        "NODE_A": {"x": 0.10, "y": 0.52, "w": 0.24, "h": 0.20},
+        "NODE_B": {"x": 0.66, "y": 0.52, "w": 0.24, "h": 0.20},
+        "EDGE": {"connect": {"from": "NODE_A", "to": "NODE_B", "begin_site": 4, "end_site": 2}}
+      },
+      "LOGO": {
+        "LOGO_IMG": {"width_fraction_of_slide": 0.40, "aspect": 2.0, "anchor": "content_center"},
+        "LOGO_NOTE": {"x": 0.20, "y": 0.78, "w": 0.60, "h": 0.10}
+      }
+    },
+    "overflow_rule": "all adapted shapes must remain inside slide bounds and not overlap destination fixed footer/page band (normalized y >= 0.92 for height 540, y >= 0.90 for height 650 is prohibited for content bottom)",
+    "unknown_attribute_policy": "stop and record; do not guess semantic colors or unknown regions"
+  },
+  "expected_fixed_elements": {
+    "destination": ["FIXED_LOGO", "FIXED_FOOTER", "FIXED_PAGE"],
+    "expected_counts": {"FIXED_LOGO": 1, "FIXED_FOOTER": 1, "FIXED_PAGE": 1},
+    "source_fixed_page_transferred": false,
+    "master_shape_counts": {"before": 2, "after": 2}
+  },
+  "evaluation": {
+    "criteria_ids": ["PoC05-cases", "PoC05-content", "PoC05-missing", "PoC05-editing", "PoC05-theme", "PoC05-overflow"],
+    "geometry_tolerance_pt": 0.5,
+    "rotation_tolerance_deg": 0.1,
+    "image": {"width": 1920, "height_for_16_9": 1080, "mask": "fixed regions only after pre-registration; no content masking", "changed_rgb_threshold": 8, "max_changed_fraction": 0.01, "min_ssim": 0.99, "note": "KEEP compared to independent converted reference; ADAPT compared by conversion-table attributes, not image equality"},
+    "editing": "editable copies must be created before user opens; Ctrl+S allowed; no later Save-As requirement",
+    "manual_targets": {
+      "COMPARE": ["NODE_A move", "NODE_B move", "EDGE follow"],
+      "CHART": ["chart data edit"],
+      "TABLE": ["cell edit"],
+      "LOGO": ["LOGO_NOTE text edit", "LOGO_IMG move"]
+    }
+  }
+}
