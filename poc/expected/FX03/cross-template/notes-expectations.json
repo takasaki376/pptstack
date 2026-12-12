@@ -1,0 +1,190 @@
+{
+  "version": "0.1",
+  "created_before_remediation_run": true,
+  "task_id": "T01-010",
+  "poc_id": "PoC05",
+  "spec_version": "0.2",
+  "revision": "attempt-003 remediation REV-T010-01: notes transferred verbatim; expected = source slide notes body text",
+  "cases": {
+    "CT-AB-KEEP-COMPARE": {
+      "route": "AB",
+      "policy": "KEEP",
+      "kind": "COMPARE",
+      "source_slide": "A:CT-A-COMPARE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AB-KEEP-CHART": {
+      "route": "AB",
+      "policy": "KEEP",
+      "kind": "CHART",
+      "source_slide": "A:CT-A-CHART",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AB-KEEP-TABLE": {
+      "route": "AB",
+      "policy": "KEEP",
+      "kind": "TABLE",
+      "source_slide": "A:CT-A-TABLE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AB-KEEP-LOGO": {
+      "route": "AB",
+      "policy": "KEEP",
+      "kind": "LOGO",
+      "source_slide": "A:CT-A-LOGO",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AB-ADAPT-COMPARE": {
+      "route": "AB",
+      "policy": "ADAPT",
+      "kind": "COMPARE",
+      "source_slide": "A:CT-A-COMPARE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AB-ADAPT-CHART": {
+      "route": "AB",
+      "policy": "ADAPT",
+      "kind": "CHART",
+      "source_slide": "A:CT-A-CHART",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AB-ADAPT-TABLE": {
+      "route": "AB",
+      "policy": "ADAPT",
+      "kind": "TABLE",
+      "source_slide": "A:CT-A-TABLE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AB-ADAPT-LOGO": {
+      "route": "AB",
+      "policy": "ADAPT",
+      "kind": "LOGO",
+      "source_slide": "A:CT-A-LOGO",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-BA-KEEP-COMPARE": {
+      "route": "BA",
+      "policy": "KEEP",
+      "kind": "COMPARE",
+      "source_slide": "B:CT-B-COMPARE",
+      "expected_notes": ""
+    },
+    "CT-BA-KEEP-CHART": {
+      "route": "BA",
+      "policy": "KEEP",
+      "kind": "CHART",
+      "source_slide": "B:CT-B-CHART",
+      "expected_notes": ""
+    },
+    "CT-BA-KEEP-TABLE": {
+      "route": "BA",
+      "policy": "KEEP",
+      "kind": "TABLE",
+      "source_slide": "B:CT-B-TABLE",
+      "expected_notes": ""
+    },
+    "CT-BA-KEEP-LOGO": {
+      "route": "BA",
+      "policy": "KEEP",
+      "kind": "LOGO",
+      "source_slide": "B:CT-B-LOGO",
+      "expected_notes": ""
+    },
+    "CT-BA-ADAPT-COMPARE": {
+      "route": "BA",
+      "policy": "ADAPT",
+      "kind": "COMPARE",
+      "source_slide": "B:CT-B-COMPARE",
+      "expected_notes": ""
+    },
+    "CT-BA-ADAPT-CHART": {
+      "route": "BA",
+      "policy": "ADAPT",
+      "kind": "CHART",
+      "source_slide": "B:CT-B-CHART",
+      "expected_notes": ""
+    },
+    "CT-BA-ADAPT-TABLE": {
+      "route": "BA",
+      "policy": "ADAPT",
+      "kind": "TABLE",
+      "source_slide": "B:CT-B-TABLE",
+      "expected_notes": ""
+    },
+    "CT-BA-ADAPT-LOGO": {
+      "route": "BA",
+      "policy": "ADAPT",
+      "kind": "LOGO",
+      "source_slide": "B:CT-B-LOGO",
+      "expected_notes": ""
+    },
+    "CT-AC-KEEP-COMPARE": {
+      "route": "AC",
+      "policy": "KEEP",
+      "kind": "COMPARE",
+      "source_slide": "A:CT-A-COMPARE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AC-KEEP-CHART": {
+      "route": "AC",
+      "policy": "KEEP",
+      "kind": "CHART",
+      "source_slide": "A:CT-A-CHART",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AC-KEEP-TABLE": {
+      "route": "AC",
+      "policy": "KEEP",
+      "kind": "TABLE",
+      "source_slide": "A:CT-A-TABLE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AC-KEEP-LOGO": {
+      "route": "AC",
+      "policy": "KEEP",
+      "kind": "LOGO",
+      "source_slide": "A:CT-A-LOGO",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AC-ADAPT-COMPARE": {
+      "route": "AC",
+      "policy": "ADAPT",
+      "kind": "COMPARE",
+      "source_slide": "A:CT-A-COMPARE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AC-ADAPT-CHART": {
+      "route": "AC",
+      "policy": "ADAPT",
+      "kind": "CHART",
+      "source_slide": "A:CT-A-CHART",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AC-ADAPT-TABLE": {
+      "route": "AC",
+      "policy": "ADAPT",
+      "kind": "TABLE",
+      "source_slide": "A:CT-A-TABLE",
+      "expected_notes": "出典：自作合成FX03。"
+    },
+    "CT-AC-ADAPT-LOGO": {
+      "route": "AC",
+      "policy": "ADAPT",
+      "kind": "LOGO",
+      "source_slide": "A:CT-A-LOGO",
+      "expected_notes": "出典：自作合成FX03。"
+    }
+  },
+  "spec_sha256": "798a227631bf25ba3efa4652062f10db182e53a9d3424691a432dd62b679d67b",
+  "source_snapshots": {
+    "A": {
+      "path": "poc/fixtures/FX03/cross-template/source-A.snapshot.json",
+      "sha256": "0d50ec046fafa8600b29cd82968169aaff888a211f4c06d791a041f5f711e7da"
+    },
+    "B": {
+      "path": "poc/fixtures/FX03/cross-template/source-B.snapshot.json",
+      "sha256": "838aa4feff2ca4657ff1d6c3144219dd5907f20498cade83a4a66f46c9601da7"
+    }
+  },
+  "approval": "proposed_unapproved"
+}

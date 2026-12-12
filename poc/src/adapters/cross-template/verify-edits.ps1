@@ -1,4 +1,4 @@
-param([string]$CasesFile,[string]$RunId)
+param([string]$CasesFile,[string]$RunId,[string]$CaseId)
 $ErrorActionPreference='Stop'
 $utf8=New-Object Text.UTF8Encoding($false);[Console]::OutputEncoding=$utf8
 . (Join-Path $PSScriptRoot '..\reuse\snapshot.ps1')
@@ -11,7 +11,8 @@ try{
  if(@(Get-Process POWERPNT -ErrorAction SilentlyContinue).Count){throw 'PowerPoint already running; refusing to attach'}
  $app=New-Object -ComObject PowerPoint.Application;$app.Visible=-1;$app.DisplayAlerts=2
  $pids=@(Get-Process POWERPNT -ErrorAction SilentlyContinue|Select-Object -ExpandProperty Id);if($pids.Count -ne 1){throw 'Ownership not established'};$owned=$true
- foreach($c in $casesDoc.cases){
+ $selected=@($casesDoc.cases);if($CaseId){$selected=@($selected|Where-Object {$_.id -eq $CaseId});if($selected.Count -ne 1){throw "CaseId not found $CaseId"}}
+ foreach($c in $selected){
   $id=$c.id;$dir=Join-Path $runRoot $id;$editable=Join-Path $dir 'editable.pptx';$snapPath=Join-Path $dir 'edited-snapshot.json';$resPath=Join-Path $dir 'edit-result.json'
   if(!(Test-Path -LiteralPath $editable)){throw "Missing editable $editable"}
   $d=$null
@@ -29,6 +30,6 @@ try{
  }
 }finally{
  if($null -ne $app){try{if($owned -and $app.Presentations.Count -eq 0){$app.Quit()}}catch{};Release $app}
- [IO.File]::WriteAllText((Join-Path $runRoot 'edit-run-result.json'),($results|ConvertTo-Json -Depth 40),$utf8)
+ $suffix=if($CaseId){'-'+$CaseId}else{''};[IO.File]::WriteAllText((Join-Path $runRoot "edit-run-result$suffix.json"),($results|ConvertTo-Json -Depth 40),$utf8)
 }
 Write-Output ("verified="+@($results|Where-Object{$_.success}).Count+" failed="+@($results|Where-Object{-not $_.success}).Count)

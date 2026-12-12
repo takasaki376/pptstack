@@ -12,11 +12,14 @@ const accent=rgbInt(spec.adapt_policy.attribute_conversion.colors.node_fill.hex)
 const runResult=read(`${root}/run-result.json`);
 const imageResultsPath=`${root}/image-results.json`;
 const imageResults=fs.existsSync(imageResultsPath)?new Map(read(imageResultsPath).map(r=>[r.id,r])):null;
+const notesPath=`${exp}/notes-expectations.json`;
+const notesExp=fs.existsSync(notesPath)?read(notesPath).cases:null;
 const byId=new Map(cases.cases.map(c=>[c.id,c]));
 const rows=[],plan=[];
 function check(row,name,pass,detail){row.checks.push({name,pass:!!pass,detail});if(!pass)row.failures.push(name);}
 function geom(row,expected,actual,tol=TOL){const f=[];for(const k of ['x','y','w','h'])if(!near(expected[k],actual[k],tol))f.push(`${k}:${expected[k]}!=${actual[k]}`);return f;}
 function eq(a,b){return JSON.stringify(a)===JSON.stringify(b);}
+const slide0notes=s=>s.slides[0]?.notes??'';
 for(const c of cases.cases){
  const id=c.id;
  const dir=`${root}/${id}`;
@@ -25,6 +28,7 @@ for(const c of cases.cases){
  check(row,'execution_success',result.success===true,result.error||'ok');
  check(row,'output_hash',result.output_sha256===hash(result.output)&&result.png_sha256===hash(result.png),'sha256 verified');
  check(row,'reopen_snapshot',snapshot.slides.length===1&&snapshot.width===c.target_size[0]&&snapshot.height===c.target_size[1],`slides=${snapshot.slides.length} ${snapshot.width}x${snapshot.height}`);
+ if(notesExp){const ne=notesExp[id];check(row,'notes_transferred',ne&&slide0notes(snapshot)===ne.expected_notes,`got=${JSON.stringify(slide0notes(snapshot))} exp=${JSON.stringify(ne?.expected_notes)}`)}
  const slide=snapshot.slides[0],objects=slide.objects,auditSlide=audit.slide;
  check(row,'audit_slide_size',auditSlide.width===c.target_size[0]&&auditSlide.height===c.target_size[1]&&auditSlide.objects.length===objects.length,'audit objects='+auditSlide.objects.length);
  check(row,'layout_master1',auditSlide.layout===`FX02-${c.target}-M1-L1`&&snapshot.design_count===2,`${auditSlide.layout} designs=${snapshot.design_count}`);

@@ -464,7 +464,7 @@
         "T01-009"
       ],
       "required_decisions": [],
-      "latest_result": "tasks/results/T01-010/attempt-001.md",
+      "latest_result": "tasks/results/T01-010/attempt-004.md",
       "poc_coverage": [
         "PoC05"
       ],
@@ -574,27 +574,16 @@
       "category": "T01",
       "type": "poc",
       "stage": "W2",
-      "detail_level": "outline",
+      "detail_level": "detailed",
       "status": "TODO",
       "instruction_path": "tasks/instructions/T01/T01-013.md",
-      "instruction_exists": false,
+      "instruction_exists": true,
       "depends_on": [
         "T01-010",
         "T01-011",
         "T01-012"
       ],
       "required_decisions": [],
-      "requirements": [
-        "F09",
-        "F10",
-        "F13"
-      ],
-      "purpose": "代表20枚の3回画像化と別の性能反復を実測",
-      "outputs": [
-        "poc/reports/PoC08.md",
-        "poc/runs/PoC08証跡集合"
-      ],
-      "completion": "PoC08のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
       "latest_result": null,
       "poc_coverage": [
         "PoC08"
@@ -623,7 +612,9 @@
         "docs/sources/PowerPointプラグイン_技術検証計画書.md",
         "docs/sources/技術検証実行指示書.md"
       ],
-      "release_target": "MVP-v1共通基盤"
+      "release_target": "MVP-v1共通基盤",
+      "instruction_version": "0.1",
+      "contract_ref": "tasks/instructions/T01/T01-013.md#task-contract"
     },
     {
       "id": "T01-014",

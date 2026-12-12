@@ -3,7 +3,7 @@
   "created_before_execution": true,
   "spec": {
     "path": "poc/expected/FX03/cross-template/spec.json",
-    "sha256": "9ae25dc1867cd6f6325680fa3bc8fc752a233f51076f03c73efda0adc857f1f7"
+    "sha256": "798a227631bf25ba3efa4652062f10db182e53a9d3424691a432dd62b679d67b"
   },
   "sources": {
     "A": {
@@ -70,5 +70,7 @@
     "scope": "synthetic cross-template fixtures only"
   },
   "license": "all text/vector/raster self-created synthetic; FX02/FX03 are owned synthetic templates; no third-party material",
-  "approval": "proposed_unapproved"
+  "approval": "proposed_unapproved",
+  "spec_version": "0.2",
+  "revision": "attempt-003: spec 0.2 (notes_transferred=true, expanded manual_targets per REV-T010-01/02); sources unchanged"
 }

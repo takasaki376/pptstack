@@ -1,0 +1,10 @@
+import fs from 'node:fs';import crypto from 'node:crypto';
+const p='poc/expected/FX03/cross-template/source-manifest.json';
+const m=JSON.parse(fs.readFileSync(p,'utf8'));
+const specPath='poc/expected/FX03/cross-template/spec.json';
+const spec=JSON.parse(fs.readFileSync(specPath,'utf8'));
+m.spec.sha256=crypto.createHash('sha256').update(fs.readFileSync(specPath)).digest('hex');
+m.spec_version=spec.version;
+m.revision='attempt-003: spec 0.2 (notes_transferred=true, expanded manual_targets per REV-T010-01/02); sources unchanged';
+fs.writeFileSync(p,JSON.stringify(m,null,2)+'\n');
+console.log(JSON.stringify({spec_sha:m.spec.sha256,spec_version:spec.version}));

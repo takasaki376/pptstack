@@ -1,0 +1,23 @@
+{
+  "task_id": "T01-010",
+  "review_date": "2026-12-13",
+  "reviewed_result": "tasks/results/T01-010/attempt-003.md",
+  "judgement": "completion_confirmed",
+  "status": "DONE",
+  "structure_cases_passed": 24,
+  "keep_images_passed": 12,
+  "required_edit_cases_passed": 24,
+  "notes_output_cases_passed": 24,
+  "notes_edited_cases_passed": 24,
+  "chart_workbook_cache_snapshot_matches": 6,
+  "evidence_hashes_matched": 275,
+  "code_hashes_matched": 75,
+  "git_tracked_reference_files": 0,
+  "task_management_check": "PASS",
+  "generated_files_check": "PASS",
+  "task_management_tests": {"passed": 43, "failed": 0},
+  "new_office_ui_operations": false,
+  "technical_adoption_approved": false,
+  "result": "tasks/results/T01-010/attempt-004.md",
+  "evidence_directory": "poc/runs/RUN-PoC05-review-20261213/PoC05"
+}

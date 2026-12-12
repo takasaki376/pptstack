@@ -21,3 +21,6 @@
 # FX07 editable chart/table fixtures remain local.
 /poc/fixtures/FX07/**/*.pptx
 /poc/fixtures/FX07/**/*.xlsx
+
+# FX03 cross-template KEEP reference binaries stay local like other PoC evidence.
+/poc/expected/FX03/cross-template/reference/

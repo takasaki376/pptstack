@@ -1,5 +1,6 @@
 {
-  "version": "0.1",
+  "version": "0.2",
+  "revision": "attempt-003 remediation per review attempt-002 (REV-T010-01/02): slide notes transferred verbatim for both policies; manual_targets expanded to cover instruction section 4-3 for all 24 cases",
   "created_before_engine": true,
   "task_id": "T01-010",
   "poc_id": "PoC05",
@@ -57,7 +58,8 @@
     "included_direct_shapes": ["CASE_TITLE", "TABLE", "CHART", "NODE_A", "NODE_B", "EDGE", "LOGO_IMG", "LOGO_NOTE"],
     "excluded_direct_shapes": ["FIXED_PAGE"],
     "master_shapes_transferred": false,
-    "notes_transferred": false,
+    "notes_transferred": true,
+    "notes_policy": "slide notes body placeholder text transferred verbatim from the source slide for both KEEP and ADAPT; empty source notes yield empty notes",
     "unknown_shape_policy": "stop; do not silently delete or guess"
   },
   "content": {
@@ -190,6 +192,7 @@
     "image": {"width": 1920, "height_for_16_9": 1080, "mask": "fixed regions only after pre-registration; no content masking", "changed_rgb_threshold": 8, "max_changed_fraction": 0.01, "min_ssim": 0.99, "note": "KEEP compared to independent converted reference; ADAPT compared by conversion-table attributes, not image equality"},
     "editing": "editable copies must be created before user opens; Ctrl+S allowed; no later Save-As requirement",
     "manual_targets": {
+      "_all": ["CASE_TITLE text edit", "target shape move"],
       "COMPARE": ["NODE_A move", "NODE_B move", "EDGE follow"],
       "CHART": ["chart data edit"],
       "TABLE": ["cell edit"],

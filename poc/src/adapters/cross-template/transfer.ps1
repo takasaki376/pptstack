@@ -13,6 +13,8 @@ function ClearBase($s,$ops){for($i=$s.Shapes.Count;$i -ge 1;$i--){$q=$s.Shapes.I
 function TransferNames($slide){$names=@();for($i=1;$i -le $slide.Shapes.Count;$i++){$q=$slide.Shapes.Item($i);if([string]$q.Name -ne 'FIXED_PAGE'){$names+=[string]$q.Name};Release $q};return ,$names}
 function CopyTransfer($srcSlide,$dstSlide){$names=TransferNames $srcSlide;if($names.Count -eq 0){throw 'No transfer shapes'};$range=$srcSlide.Shapes.Range([object[]]$names);$range.Copy();Start-Sleep -Milliseconds 150;$pasted=$dstSlide.Shapes.Paste();Release $pasted;Release $range;return $names}
 function FindSlide($deck,$name){for($i=1;$i -le $deck.Slides.Count;$i++){$s=$deck.Slides.Item($i);if([string]$s.Name -eq $name){return $s};Release $s};return $null}
+function GetNotesText($slide){$txt='';for($i=1;$i -le $slide.NotesPage.Shapes.Count;$i++){$n=$slide.NotesPage.Shapes.Item($i);if($n.Type -eq 14 -and $n.PlaceholderFormat.Type -eq 2){$txt=([string]$n.TextFrame.TextRange.Text).Replace("`r","`n")};Release $n};return $txt}
+function SetNotesText($slide,$txt){for($i=1;$i -le $slide.NotesPage.Shapes.Count;$i++){$n=$slide.NotesPage.Shapes.Item($i);if($n.Type -eq 14 -and $n.PlaceholderFormat.Type -eq 2){$n.TextFrame.TextRange.Text=$txt};Release $n}}
 function AddText($s,$name,$text,$g,$size,$color){$q=$s.Shapes.AddTextbox(1,$g.x,$g.y,$g.w,$g.h);$q.Name=$name;try{$q.TextFrame.AutoSize=0}catch{};$q.TextFrame.WordWrap=-1;$q.TextFrame.TextRange.Text=$text;$q.TextFrame.TextRange.Font.Name='Yu Gothic';$q.TextFrame.TextRange.Font.Size=$size;$q.TextFrame.TextRange.Font.Color.RGB=$color;return $q}
 function AddNode($s,$name,$text,$g,$fill,$color){$q=$s.Shapes.AddShape(1,$g.x,$g.y,$g.w,$g.h);$q.Name=$name;$q.Fill.ForeColor.RGB=$fill;try{$q.TextFrame.AutoSize=0}catch{};$q.TextFrame.TextRange.Text=$text;$q.TextFrame.TextRange.Font.Name='Yu Gothic';$q.TextFrame.TextRange.Font.Size=20;$q.TextFrame.TextRange.Font.Color.RGB=$color;return $q}
 function AddEdge($s,$ga,$gb,$fill){$edge=$s.Shapes.AddConnector(1,($ga.x+$ga.w),($ga.y+$ga.h/2),$gb.x,($gb.y+$gb.h/2));$edge.Name='EDGE';$na=$s.Shapes.Item('NODE_A');$nb=$s.Shapes.Item('NODE_B');$edge.ConnectorFormat.BeginConnect($na,4);$edge.ConnectorFormat.EndConnect($nb,2);$edge.Line.EndArrowheadStyle=3;$edge.Line.ForeColor.RGB=$fill;Release $edge;Release $na;Release $nb}
@@ -69,6 +71,7 @@ function Invoke-Case($c){
    elseif($c.kind -eq 'LOGO'){$logo=[IO.Path]::GetFullPath($spec.logo.file);$q=$dst.Shapes.AddPicture($logo,0,-1,$g.LOGO_IMG.x,$g.LOGO_IMG.y,$g.LOGO_IMG.w,$g.LOGO_IMG.h);$q.Name='LOGO_IMG';Release $q;$q=AddText $dst 'LOGO_NOTE' ([string]$spec.content.logo.note_text) $g.LOGO_NOTE 16 $black;Release $q;$ops+='created adapted LOGO image/note'}
    AdaptOverflow $dst $c.kind $W $H;$ops+='ADAPT geometry within slide and outside fixed footer band'
   }
+  $notesText=GetNotesText $srcSlide;SetNotesText $dst $notesText;$ops+=("transferred slide notes verbatim ("+$notesText.Length+" chars)")
   $dstDeck.SaveAs($output,24);$dstDeck.Close();ReuseRelease $dstDeck;$dstDeck=$null
   $dstDeck=$app.Presentations.Open($output,-1,0,-1)
   $snap=ReuseSnapshot $dstDeck;WriteJson $snapPath $snap
