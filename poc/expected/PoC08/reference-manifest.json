@@ -1,0 +1,1109 @@
+{
+  "version": "0.2",
+  "created_before_execution": true,
+  "task": "T01-013",
+  "poc": "PoC08",
+  "method": {
+    "show": "自動スライドショー全画面の画面キャプチャ（CopyFromScreen）。黒レターボックス自動検出でスライド領域を切出。PNG出力を正解に使わない独立経路",
+    "normal": "編集UIを含む全画面キャプチャ＋スライド領域の自動切出（検出不能時はrect=nullでmanualフラグ）。人手比較専用",
+    "operator": "Devin agent (CLI)",
+    "captured_at": null
+  },
+  "environment": {
+    "screen_physical": "1920x1200",
+    "screen_scale": "PowerPoint logical 1440x900 (約133%)",
+    "office_version": "16.0",
+    "fonts": [
+      "Yu Gothic"
+    ],
+    "criteria_sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885",
+    "instruction_sha256": "6657424ba9795e826c9197e5a2ac71ad41f8d347b2069f0466f22fb642d5fe0e",
+    "selection_sha256": "d1d75dcc677b856cd69e83c7f1d29ce2e320f469416323aef1568832d9d3f59f",
+    "note": "Office版・撮影日時はcapture実行時に確定値で上書きせずrun側environment.jsonへ記録し本manifestへ転記",
+    "captured_at": "2026-12-13T01:07:09.2612077+09:00"
+  },
+  "cases": [
+    {
+      "id": "IMG01",
+      "logical_slide_id": "IMG01",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG01/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG01/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "3b58f18eeb5f346b4abbd122c37dfae3483ea5f9e2d5d532707cb646864e358a",
+        "status": "captured",
+        "full_sha256": "54865d942a7b7c843b8877f077612de72ba023fdfaf787e51d5d1e502cf3b1ef",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG01/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG01/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "a4cce5601fb52ff5e8934de85b3b174bce8df8d8b38cca177f26721a9206644d",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "726cd6f917f5e0ae4ec726a513c090bb1858297b2c325a725e108186ed61d572",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG02",
+      "logical_slide_id": "IMG02",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG02/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG02/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "379f10ff655994b1be886b8ed6ff3e432a186206184f7be36bd05f5a7d9cddb7",
+        "status": "captured",
+        "full_sha256": "73f29d98b963f267e9fd353c432387a82ea65a9b640052a3e7eeb245abef899b",
+        "detect": {
+          "rect": [
+            160,
+            0,
+            1600,
+            1200
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.3333,
+          "expected_aspect": 1.3333,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG02/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG02/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          860,
+          414,
+          630,
+          474
+        ],
+        "sha256": "d6adeb6aa17c7a12eb5fe2a43b09946468ec970749561721b3d2aa391202cabb",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "289a69813b05aeb1d140162baec02c28fd513243d68469fe1ae51b72b1642b6f",
+        "detect": {
+          "rect": [
+            860,
+            414,
+            630,
+            474
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.3291,
+          "expected_aspect": 1.3333,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG03",
+      "logical_slide_id": "IMG03",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG03/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG03/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "7080524d1c7c6d3e0f1849c7bc6b2e9611ff8d21e7288a8cca6265ed298299af",
+        "status": "captured",
+        "full_sha256": "2aceda6050f4440aa678dfeb33e0eb10a83c240b727fa5e0d6d4cb7a72b2750b",
+        "detect": {
+          "rect": [
+            222,
+            0,
+            1476,
+            1200
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.23,
+          "expected_aspect": 1.2308,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG03/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG03/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          886,
+          416,
+          578,
+          470
+        ],
+        "sha256": "03dfe34c6efb6fb3e5961415ebc00c6c466fa8e94611b87708b8f50cfc8ac3f6",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "bf88005fa05afb71f6d85a504927df747ad6e087732027a8eda4e9219eb007f9",
+        "detect": {
+          "rect": [
+            886,
+            416,
+            578,
+            470
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.2298,
+          "expected_aspect": 1.2308,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG04",
+      "logical_slide_id": "IMG04",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG04/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG04/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "9f6d3ccc22acdecab21fafe0595f5a511c10d2641570c8e1104c5f1ccad08695",
+        "status": "captured",
+        "full_sha256": "6e222757a92240e81dd0333191d9680543a45dc5a273cb13e2d9224fcfc0170e",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG04/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG04/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "9421f30d7faecc8606474749cc8f4418a0f946eb231c4e608c14b5e1a1bc9ec9",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "a249546ef8d6aaba3e63dffc62a751a996bc86ec53fa2411ac4e9b852150e024",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG05",
+      "logical_slide_id": "IMG05",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG05/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG05/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "7946ccdbdc670d3e29129de0bb55bc7ba2abb6f0ae2cfbd872efc12a09189b2f",
+        "status": "captured",
+        "full_sha256": "c27cc06d4e79bdd2c71c14cfbe90da38209ac1cbb93e7a0004bdcbf9178cc6d8",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG05/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG05/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "7d4b50dc148195d2f189088897a51cc0efe5324d79c56b84ee1d44d35f13bd8a",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "b51dacdff805f91a4145e60ae8356cf5b2061390d7c64bab3da32278a737035b",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG06",
+      "logical_slide_id": "IMG06",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG06/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG06/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "91a655b5086c69b7d26a5a7ff04452c57337aba89bdc7975bc5bbf6af744ff25",
+        "status": "captured",
+        "full_sha256": "30becf1393897dcf84a39eb69f29ddc23468b395e0c4b7ed7afda9cc6c3c7697",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG06/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG06/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "227611d96b304615cf753e35899661beb4bb2923d9e9c2677a6b3cc92341be66",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "435db22bb77bbe8ad128fbc2d9bd0ea30194a0a62eba94ef53756dfe007b7311",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG07",
+      "logical_slide_id": "IMG07",
+      "frame": "show_start_before_any_click",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG07/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG07/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "e20c03bdadd6e7f3072fe8b8ae5f40d8e1de7e48dcde7876ccd667cebd39867b",
+        "status": "captured",
+        "full_sha256": "84359903f44e600b237181d3734787c3b7f977e91c90b0b4dbd7403094fb780e",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG07/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG07/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "340fb6907342bb81e4bd1e3ccae19f4e446184039fc03e1e86d1006313ea22a8",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "d1b3d38283d9fc9f99a0e072def621475c1674b5c33b672d08f683558f2311ca",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": {
+        "spec": {
+          "kind": "dynamic",
+          "frame": "show_start_before_any_click",
+          "trigger": "mouse_click",
+          "order": [
+            "ANIM_A",
+            "ANIM_B"
+          ],
+          "note": "静止PNG期待状態=ショー開始直後・未クリックのフレーム。クリック順再生は静止画合格と別記録"
+        },
+        "records": "poc/runs/<run>/PoC08/dynamic/IMG07.json"
+      }
+    },
+    {
+      "id": "IMG08",
+      "logical_slide_id": "IMG08",
+      "frame": "show_start_before_any_click",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG08/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG08/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "2711d831e45814e275ff6e6e07e5c6c5e1ba01a8d01b8bd4795944b1cd6beaeb",
+        "status": "captured",
+        "full_sha256": "8be1a38a263c0495c101af2f2ddf964ab1d6475bce7eab65bf32f378974a2d4f",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG08/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG08/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "be78011a2e6ea18abb60a720efb1d1266698d5255cb5d02620b32e5122b72aa3",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "033f2e5dff6127db858e6bbf836a4e9d632228966958a109eaf9d86d17db97a0",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": {
+        "spec": {
+          "kind": "dynamic",
+          "frame": "show_start_before_any_click",
+          "trigger": "mouse_click_on_AUDIO_shape",
+          "media": "AUDIO type=2 length_ms=2000 play_on_entry=0 loop=0",
+          "note": "音声はPNGに含まれない。再生有無/約2秒挙動を別記録"
+        },
+        "records": "poc/runs/<run>/PoC08/dynamic/IMG08.json"
+      }
+    },
+    {
+      "id": "IMG09",
+      "logical_slide_id": "IMG09",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG09/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG09/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "f4e8c569a23f0155f4d518d1e4c70c01cb17fa38518140ca9cc3261fc101eb72",
+        "status": "captured",
+        "full_sha256": "f4ae70d61cd194d198df4317b871fa9a74e8bfbb0168324a63b662886ed1c903",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG09/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG09/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "158e83fabf6e75ac229244a7b116946f34ca392d4bc23afcf5fd3014f8dfda22",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "68b45a77b8ef677821f6470f1400e7454bad3087d32b53034ea3dba36183047f",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG10",
+      "logical_slide_id": "IMG10",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG10/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG10/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "b60994af3d3476e608ed1ac7c61e205d413fcc93eb9d55de8252b783e4f8d03f",
+        "status": "captured",
+        "full_sha256": "819cc6d07816635485c19018f3e73ce00357acf6579f271c862bb29012d91f01",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG10/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG10/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "eae930deccdcf6036082da0dd85e09e71ada10669554682216dad6b79ba5de92",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "fb4bfcb4502b8995587d143a9b8e6046c0d184f1d1dbcf343ded9e9c2038eafe",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG11",
+      "logical_slide_id": "IMG11",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG11/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG11/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "31d3a91d7ea0621abc17f97d797bf0aa92db539705c426487861d3dbc0aab5cd",
+        "status": "captured",
+        "full_sha256": "9ccf79ca5d9ff98cfb8280a054e3f98077eab95c874fc58bfbd3fa12fb00158c",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG11/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG11/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "6f8020b1f2d3439b7352c55e19a3da7336526d63911e1fbc4bb3844b7d2eb5cb",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "004b93d992cb168e8a9923e881b73d3f2689ee35dbdca8abd75041d92567890d",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG12",
+      "logical_slide_id": "IMG12",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG12/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG12/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "776952c6cf0bc42b4b9f42f6c92e78b6bf5aefa55d09e00a0877b39664d03c59",
+        "status": "captured",
+        "full_sha256": "d202b90062ddf5a3bc0ea1343c3ab84044abfe79d96b9cee6d92f0d1cd54a7fa",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG12/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG12/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "3954ccf8bbf162054708b72b4978a1c783a3e2f8f093d3dc3e5b50e1150b7c94",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "17b2d827de11fb1719eb58a0e35ed34e6401a316d4f415350d9684cf083863af",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG13",
+      "logical_slide_id": "IMG13",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG13/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG13/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "dd96f9be355c5211f03f771b276d8403444ab0ee0de5fde989b55c25e6170115",
+        "status": "captured",
+        "full_sha256": "725b5701803b314f84a0939395801d9e1963d1eb35c9b97e36650465740507b2",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG13/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG13/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "5d557742a94e7ad0f2007974e4a920352e01a5f42fcc0870c5930b0318097f44",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "8d6a7f20df86c58a43e0118333c9b4325d87ec7e2ff3b581f153b9c95ffe1c23",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG14",
+      "logical_slide_id": "IMG14",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG14/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG14/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "b5ae3b6f417f1bf1136fa70c6399bf9f93abd4aa969bb955f704d630f339c36e",
+        "status": "captured",
+        "full_sha256": "aea967073b2fa01e406cd010e7d7558a5d4a8ea193c3be05400beb541111f8be",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG14/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG14/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "d0f04ea8db4451defea5f0cd92234a039b4465d52d3e84798e9e749e428a8b83",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "3b3f2718fc6e29d5d0f3fef1498feee379dddb34a94c32d6208dd941c72d6aea",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG15",
+      "logical_slide_id": "IMG15",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG15/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG15/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "fe0268d804b0fed2cb38d574aaba4d7b78da4b3e776dd5637bfbfaad943a0bf1",
+        "status": "captured",
+        "full_sha256": "db3689a9ac9eb5771d65a23770063148ad4a0dbbed1fbebd290b5c2d5dad6a49",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG15/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG15/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "79b637f63f173f76d501edb8501b2fe3622408d4581f874e59262e13643f5c3a",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "f504af608fdadbac9bbab729e61b97ef0c705697d3fad91f46174fc0172a88d8",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG16",
+      "logical_slide_id": "IMG16",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG16/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG16/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "cecb759438963762593a9e352b193058a00dc3ed25d0395fcccd71a6100fe7bb",
+        "status": "captured",
+        "full_sha256": "e7dd71763fc78de7a04e2b67355ec228d26aeeb36fe4e87934c15fcbef97d4eb",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG16/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG16/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "3c4754d616e3cccffb820c85ea2ac50f7ad3878f3a5c25c5f696f501d8a17dcf",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "73cb111861c5fe59628bf89608775927f84c1e4d32bbcab9b6c3964f1fefb43b",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG17",
+      "logical_slide_id": "IMG17",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG17/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG17/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "fd17c5d2bcbc188f363bfdbbacaba4279ecbae4ecd35682004cecc216fb5ce1f",
+        "status": "captured",
+        "full_sha256": "77962b0f28a98a44c824406bd2babf9d4d719dc026d35f1c53265ba20a36554f",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG17/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG17/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "6bed32d452034778e260a25f2e58c070133f20953e81c341e6933c951666a8ab",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "e39d8d71091b7823ecfb76ba9d0a140aa2184c5ff3d6470c83148ab202c63d9b",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG18",
+      "logical_slide_id": "IMG18",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG18/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG18/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "c5d9e7bfd086fc161521864db0bf15db5f86e2277cea131805460abf85815beb",
+        "status": "captured",
+        "full_sha256": "8b16f5884ea80bd4a1bf47dcb89072cf79307bfc3971271e31a5b06ca68c9143",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG18/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG18/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "b1245034ff413c6c8583bb54473c34794fbbd888cea78f2144351aeb45ae7b08",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "2178b57c7e4d244dfa05ce1245164592104fce2d836d280d83078d16e3ad1e9e",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG19",
+      "logical_slide_id": "IMG19",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG19/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG19/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "598842a61483b458f207577059cc58b4e2b41664db84e348150fde682b6fc753",
+        "status": "captured",
+        "full_sha256": "1c50356ce9da6b19b431cb77907ab7809b81f19fb4cb8922341281d1b78e3088",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG19/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG19/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "a57f8ba99f92647885b747fb730e31b55b11539567ec66857006ec8b3b1c4e44",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "93bd7def3b7bbb90e8985268097bdeb00e367697b592c6b05df3e35b2ecb76d3",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    },
+    {
+      "id": "IMG20",
+      "logical_slide_id": "IMG20",
+      "frame": "show_start",
+      "show_reference": {
+        "path": "poc/expected/PoC08/reference/IMG20/show.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG20/show-full.png",
+        "crop_rule": "non-black bbox inside 1920x1200 capture (letterbox=RGB 0,0,0)",
+        "sha256": "aabca2257d74080448bc9e3b879887f5bc268bf0dde18e94240b95db93f8dfb9",
+        "status": "captured",
+        "full_sha256": "ea502b20c350d845e1472ab9971e9a21eb8d64dc573a12d35fc0e809536902c9",
+        "detect": {
+          "rect": [
+            0,
+            60,
+            1920,
+            1080
+          ],
+          "method": "non_black_bbox",
+          "aspect": 1.7778,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "normal_reference": {
+        "path": "poc/expected/PoC08/reference/IMG20/normal-slide.png",
+        "full_capture": "poc/expected/PoC08/reference/IMG20/normal-full.png",
+        "crop_rule": "auto-detect slide rect in edit view; recorded rect in capture-log.json",
+        "crop_rect": [
+          754,
+          416,
+          842,
+          472
+        ],
+        "sha256": "2fbd9c5bbe84a27daef23ca7249073f377dc8988f526851fe02a419e5b7d719f",
+        "comparison": "human_visual_only",
+        "status": "captured",
+        "full_sha256": "0d1b86da7224bc1eb1393e88b54d35a00ef37e982c97089f7a73f3460d5b13f5",
+        "detect": {
+          "rect": [
+            754,
+            416,
+            842,
+            472
+          ],
+          "method": "bright_profile_band+aspect_window",
+          "aspect": 1.7839,
+          "expected_aspect": 1.7778,
+          "confidence": "ok"
+        }
+      },
+      "dynamic": null
+    }
+  ],
+  "approval": "proposed_unapproved"
+}

@@ -1,0 +1,4139 @@
+{
+  "version": "0.2",
+  "created_before_execution": true,
+  "task": "T01-013",
+  "poc": "PoC08",
+  "count": 20,
+  "cases": [
+    {
+      "id": "IMG01",
+      "original_id": "FX02-A-M1-L1",
+      "source_group": "FX02",
+      "source_path": "poc/fixtures/FX02/A.pptx",
+      "source_sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3",
+      "slide_index": 1,
+      "slide_name": "FX02-A-M1-L1",
+      "slide_id": 256,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "16:9テンプレート代表（M1-L1標準レイアウト）。3種サイズのうち基準16:9",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX02-A.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG01",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 3,
+        "elements": [
+          {
+            "name": "Title 1",
+            "type": 14,
+            "x": 67.19999694824219,
+            "y": 59.400001525878906,
+            "w": 825.5999755859375,
+            "h": 91.80000305175781,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "Text Placeholder 2",
+            "type": 14,
+            "x": 67.19999694824219,
+            "y": 172.8000030517578,
+            "w": 825.5999755859375,
+            "h": 118.80000305175781,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 910,
+            "y": 512,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG02",
+      "original_id": "FX02-B-M1-L1",
+      "source_group": "FX02",
+      "source_path": "poc/fixtures/FX02/B.pptx",
+      "source_sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62",
+      "slide_index": 1,
+      "slide_name": "FX02-B-M1-L1",
+      "slide_id": 256,
+      "layout": "FX02-B-M1-L1",
+      "slide_size_pt": [
+        720,
+        540
+      ],
+      "aspect": 1.333333,
+      "reason": "4:3テンプレート代表（B.pptx 720x540）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX02-B.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG02",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 3,
+        "elements": [
+          {
+            "name": "Title 1",
+            "type": 14,
+            "x": 50.400001525878906,
+            "y": 59.400001525878906,
+            "w": 619.2000122070312,
+            "h": 91.80000305175781,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "Text Placeholder 2",
+            "type": 14,
+            "x": 50.400001525878906,
+            "y": 172.8000030517578,
+            "w": 619.2000122070312,
+            "h": 118.80000305175781,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 670,
+            "y": 512,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1440,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 720,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1920,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG03",
+      "original_id": "FX02-C-M1-L1",
+      "source_group": "FX02",
+      "source_path": "poc/fixtures/FX02/C.pptx",
+      "source_sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b",
+      "slide_index": 1,
+      "slide_name": "FX02-C-M1-L1",
+      "slide_id": 256,
+      "layout": "FX02-C-M1-L1",
+      "slide_size_pt": [
+        800,
+        650
+      ],
+      "aspect": 1.230769,
+      "reason": "独自比率テンプレート代表（C.pptx 800x650）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX02-C.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG03",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 3,
+        "elements": [
+          {
+            "name": "Title 1",
+            "type": 14,
+            "x": 56,
+            "y": 71.5,
+            "w": 688,
+            "h": 110.5,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "Text Placeholder 2",
+            "type": 14,
+            "x": 56,
+            "y": 208,
+            "w": 688,
+            "h": 143,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 750,
+            "y": 622,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1560,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 780,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 2080,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG04",
+      "original_id": "FX03-S02",
+      "source_group": "FX03",
+      "source_path": "poc/fixtures/FX03/source.pptx",
+      "source_sha256": "577da784ab7cf66eea3cc327bb862534a83ea36f8719b117f28e4d47b7961747",
+      "slide_index": 2,
+      "slide_name": "FX03-S02",
+      "slide_id": 263,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "透過PNG(raster.png RGBA)+トリミング画像（S02）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX03.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG04",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          },
+          {
+            "name": "CASE_TITLE",
+            "text": "トリミング済み画像は元の位置と見える範囲を維持する"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "出典：自作合成FX03。",
+        "effects": [],
+        "media": 0,
+        "pictures": 1,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 3,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 910,
+            "y": 512,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_TITLE",
+            "type": 17,
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "トリミング済み画像は元の位置と見える範囲を維持する",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "RASTER",
+            "type": 13,
+            "x": 239.19725036621094,
+            "y": 200,
+            "w": 441.6055908203125,
+            "h": 240,
+            "rotation": 0,
+            "text": null,
+            "crop": {
+              "left": 11.998675346374512,
+              "right": 11.998675346374512,
+              "top": 0,
+              "bottom": 0
+            },
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG05",
+      "original_id": "FX03-S03",
+      "source_group": "FX03",
+      "source_path": "poc/fixtures/FX03/source.pptx",
+      "source_sha256": "577da784ab7cf66eea3cc327bb862534a83ea36f8719b117f28e4d47b7961747",
+      "slide_index": 3,
+      "slide_name": "FX03-S03",
+      "slide_id": 264,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "SVGベクター素材（S03）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX03.pptx",
+      "review_page": 2,
+      "picture_name": "SLIDE_IMAGE_IMG05",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          },
+          {
+            "name": "CASE_TITLE",
+            "text": "SVGはベクトル素材のまま転用して移動を可能にする"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "出典：自作合成FX03。",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 3,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 910,
+            "y": 512,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_TITLE",
+            "type": 17,
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "SVGはベクトル素材のまま転用して移動を可能にする",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "VECTOR",
+            "type": 28,
+            "x": 160,
+            "y": 200,
+            "w": 640,
+            "h": 256,
+            "rotation": 0,
+            "text": null,
+            "crop": {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0
+            },
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG06",
+      "original_id": "FX03-S07",
+      "source_group": "FX03",
+      "source_path": "poc/fixtures/FX03/source.pptx",
+      "source_sha256": "577da784ab7cf66eea3cc327bb862534a83ea36f8719b117f28e4d47b7961747",
+      "slide_index": 7,
+      "slide_name": "FX03-S07",
+      "slide_id": 268,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "接続線+日本語ノード（S07）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX03.pptx",
+      "review_page": 3,
+      "picture_name": "SLIDE_IMAGE_IMG06",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          },
+          {
+            "name": "CASE_TITLE",
+            "text": "接続線は両端の図形を維持して移動先に追従する"
+          },
+          {
+            "name": "NODE_A",
+            "text": "開始"
+          },
+          {
+            "name": "NODE_B",
+            "text": "完了"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "出典：自作合成FX03。",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 1,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 910,
+            "y": 512,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_TITLE",
+            "type": 17,
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "接続線は両端の図形を維持して移動先に追従する",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "NODE_A",
+            "type": 1,
+            "x": 120,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0,
+            "text": "開始",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "NODE_B",
+            "type": 1,
+            "x": 620,
+            "y": 240,
+            "w": 180,
+            "h": 90,
+            "rotation": 0,
+            "text": "完了",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "EDGE",
+            "type": 1,
+            "x": 300,
+            "y": 285,
+            "w": 320,
+            "h": 0,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "NODE_A",
+              "end_name": "NODE_B",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG07",
+      "original_id": "FX03-S11",
+      "source_group": "FX03",
+      "source_path": "poc/fixtures/FX03/source.pptx",
+      "source_sha256": "577da784ab7cf66eea3cc327bb862534a83ea36f8719b117f28e4d47b7961747",
+      "slide_index": 11,
+      "slide_name": "FX03-S11",
+      "slide_id": 272,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "クリック順アニメーション2件（S11 ANIM_A→ANIM_B）",
+      "expected_state": {
+        "kind": "dynamic",
+        "frame": "show_start_before_any_click",
+        "trigger": "mouse_click",
+        "order": [
+          "ANIM_A",
+          "ANIM_B"
+        ],
+        "note": "静止PNG期待状態=ショー開始直後・未クリックのフレーム。クリック順再生は静止画合格と別記録"
+      },
+      "review_file": "source-FX03.pptx",
+      "review_page": 4,
+      "picture_name": "SLIDE_IMAGE_IMG07",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          },
+          {
+            "name": "CASE_TITLE",
+            "text": "アニメーションは対象と実行順を保ってクリックで進む"
+          },
+          {
+            "name": "ANIM_A",
+            "text": "1回目：準備"
+          },
+          {
+            "name": "ANIM_B",
+            "text": "2回目：確認"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "出典：自作合成FX03。",
+        "effects": [
+          {
+            "target": "ANIM_A",
+            "effect": 10,
+            "trigger": 1,
+            "duration": 0.5
+          },
+          {
+            "target": "ANIM_B",
+            "effect": 10,
+            "trigger": 1,
+            "duration": 0.5
+          }
+        ],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 4,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 910,
+            "y": 512,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_TITLE",
+            "type": 17,
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "アニメーションは対象と実行順を保ってクリックで進む",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "ANIM_A",
+            "type": 1,
+            "x": 150,
+            "y": 230,
+            "w": 180,
+            "h": 90,
+            "rotation": 0,
+            "text": "1回目：準備",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "ANIM_B",
+            "type": 1,
+            "x": 600,
+            "y": 230,
+            "w": 180,
+            "h": 90,
+            "rotation": 0,
+            "text": "2回目：確認",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG08",
+      "original_id": "FX03-S12",
+      "source_group": "FX03",
+      "source_path": "poc/fixtures/FX03/source.pptx",
+      "source_sha256": "577da784ab7cf66eea3cc327bb862534a83ea36f8719b117f28e4d47b7961747",
+      "slide_index": 12,
+      "slide_name": "FX03-S12",
+      "slide_id": 273,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "約2秒合成音声メディア（S12 AUDIO 2000ms）",
+      "expected_state": {
+        "kind": "dynamic",
+        "frame": "show_start_before_any_click",
+        "trigger": "mouse_click_on_AUDIO_shape",
+        "media": "AUDIO type=2 length_ms=2000 play_on_entry=0 loop=0",
+        "note": "音声はPNGに含まれない。再生有無/約2秒挙動を別記録"
+      },
+      "review_file": "source-FX03.pptx",
+      "review_page": 5,
+      "picture_name": "SLIDE_IMAGE_IMG08",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "1"
+          },
+          {
+            "name": "CASE_TITLE",
+            "text": "自作の合成音声は埋込状態を保ってクリックで再生できる"
+          },
+          {
+            "name": "MEDIA_LABEL",
+            "text": "クリックすると自作440Hz音声が約2秒再生される"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "出典：自作合成FX03。",
+        "effects": [],
+        "media": 1,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 4,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 910,
+            "y": 512,
+            "w": 40,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_TITLE",
+            "type": 17,
+            "x": 40,
+            "y": 70,
+            "w": 880,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "自作の合成音声は埋込状態を保ってクリックで再生できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "AUDIO",
+            "type": 16,
+            "x": 400,
+            "y": 230,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": {
+              "type": 2,
+              "length_ms": 2000,
+              "play_on_entry": 0,
+              "loop": 0
+            },
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "MEDIA_LABEL",
+            "type": 17,
+            "x": 140,
+            "y": 360,
+            "w": 730,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "クリックすると自作440Hz音声が約2秒再生される",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG09",
+      "original_id": "FX06-D01-N",
+      "source_group": "FX06",
+      "source_path": "poc/fixtures/FX06/review-editable-001/01-editable.pptx",
+      "source_sha256": "10a507e33f8c386ce498cf677b2808d8287bf24e4507cf33ac9fcfdcf56a2b7d",
+      "slide_index": 1,
+      "slide_name": "FX06-D01-N",
+      "slide_id": 262,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "通常図解 D01-N比較表（review-editable-001/01-editable.pptx）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX06-01.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG09",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "D01-N"
+          },
+          {
+            "name": "CASE_HEAD",
+            "text": "比較軸をそろえれば現行と候補の違いを同じ条件で読める"
+          },
+          {
+            "name": "META_SOURCE",
+            "text": "出所：FX06自作合成。数値は架空の検証値。"
+          },
+          {
+            "name": "META_LEGEND",
+            "text": "青＝主な対象・増加／橙＝制約・減少／灰＝補助"
+          }
+        ],
+        "tables": [
+          {
+            "name": "TABLE",
+            "rows": [
+              [
+                "観点済",
+                "現行",
+                "候補"
+              ],
+              [
+                "速度",
+                "手作業",
+                "定型化"
+              ],
+              [
+                "品質",
+                "都度確認",
+                "基準統一"
+              ],
+              [
+                "費用",
+                "個別見積",
+                "明細化"
+              ]
+            ]
+          }
+        ],
+        "charts": [],
+        "notes": "T01-011の固定例。実データ・採用済み仕様ではない。\nCASE=D01-N\n{\"accepted\":true,\"issues\":[],\"input_retained\":true}",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 1,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 6,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 820,
+            "y": 512,
+            "w": 100,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "D01-N",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_HEAD",
+            "type": 17,
+            "x": 48,
+            "y": 70,
+            "w": 864,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "比較軸をそろえれば現行と候補の違いを同じ条件で読める",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TABLE",
+            "type": 19,
+            "x": 25.3143310546875,
+            "y": 165.08787536621094,
+            "w": 860.0000610351562,
+            "h": 278,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "Group 1",
+            "type": 6,
+            "x": 50,
+            "y": 460,
+            "w": 850,
+            "h": 37.17574691772461,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_SOURCE",
+            "type": 17,
+            "x": 50,
+            "y": 460,
+            "w": 850,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "出所：FX06自作合成。数値は架空の検証値。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_LEGEND",
+            "type": 17,
+            "x": 50,
+            "y": 479,
+            "w": 850,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG10",
+      "original_id": "FX06-D07-H",
+      "source_group": "FX06",
+      "source_path": "poc/fixtures/FX06/review-editable-001/02-editable.pptx",
+      "source_sha256": "f3cd20788feacf66663d00b75db63441fe614f5e76ed76d95ee543b3213f51b5",
+      "slide_index": 1,
+      "slide_name": "FX06-D07-H",
+      "slide_id": 262,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "高密度図解 D07-Hプロセスフロー(21obj/5conn)（02-editable.pptx）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX06-02.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG10",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "D07-H"
+          },
+          {
+            "name": "CASE_HEAD",
+            "text": "工程の順序を線でつなげば次の作業を判断できる"
+          },
+          {
+            "name": "N01",
+            "text": "受付"
+          },
+          {
+            "name": "N02",
+            "text": "振分"
+          },
+          {
+            "name": "N03",
+            "text": "入力"
+          },
+          {
+            "name": "N04",
+            "text": "照合"
+          },
+          {
+            "name": "N05",
+            "text": "承認"
+          },
+          {
+            "name": "N06",
+            "text": "完了"
+          },
+          {
+            "name": "E1-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "E2-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "E3-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "E4-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "E5-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "META_SOURCE",
+            "text": "出所：FX06自作合成。数値は架空の検証値。"
+          },
+          {
+            "name": "META_LEGEND",
+            "text": "青＝主な対象・増加／橙＝制約・減少／灰＝補助"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "T01-011の固定例。実データ・採用済み仕様ではない。\nCASE=D07-H\n{\"accepted\":true,\"issues\":[],\"input_retained\":true}",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 5,
+        "groups": 1,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 21,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 820,
+            "y": 512,
+            "w": 100,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "D07-H",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_HEAD",
+            "type": 17,
+            "x": 48,
+            "y": 70,
+            "w": 864,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "工程の順序を線でつなげば次の作業を判断できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "N01",
+            "type": 1,
+            "x": 54,
+            "y": 273,
+            "w": 127.33330535888672,
+            "h": 64,
+            "rotation": 0,
+            "text": "受付",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "N02",
+            "type": 1,
+            "x": 197.33331298828125,
+            "y": 273,
+            "w": 127.33338928222656,
+            "h": 64,
+            "rotation": 0,
+            "text": "振分",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "N03",
+            "type": 1,
+            "x": 340.66668701171875,
+            "y": 273,
+            "w": 127.33330535888672,
+            "h": 64,
+            "rotation": 0,
+            "text": "入力",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "N04",
+            "type": 1,
+            "x": 484,
+            "y": 273,
+            "w": 127.33330535888672,
+            "h": 64,
+            "rotation": 0,
+            "text": "照合",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "N05",
+            "type": 1,
+            "x": 627.3333129882812,
+            "y": 273,
+            "w": 127.33330535888672,
+            "h": 64,
+            "rotation": 0,
+            "text": "承認",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "N06",
+            "type": 1,
+            "x": 770.6666870117188,
+            "y": 273,
+            "w": 127.33330535888672,
+            "h": 64,
+            "rotation": 0,
+            "text": "完了",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "E1",
+            "type": 1,
+            "x": 181.33331298828125,
+            "y": 305,
+            "w": 16,
+            "h": 1,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "N01",
+              "end_name": "N02",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          },
+          {
+            "name": "E1-LABEL",
+            "type": 17,
+            "x": 159.33331298828125,
+            "y": 291,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "E2",
+            "type": 1,
+            "x": 324.66668701171875,
+            "y": 305,
+            "w": 16,
+            "h": 1,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "N02",
+              "end_name": "N03",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          },
+          {
+            "name": "E2-LABEL",
+            "type": 17,
+            "x": 302.66668701171875,
+            "y": 291,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "E3",
+            "type": 1,
+            "x": 468,
+            "y": 305,
+            "w": 16,
+            "h": 1,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "N03",
+              "end_name": "N04",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          },
+          {
+            "name": "E3-LABEL",
+            "type": 17,
+            "x": 446,
+            "y": 291,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "E4",
+            "type": 1,
+            "x": 611.3333129882812,
+            "y": 305,
+            "w": 16,
+            "h": 1,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "N04",
+              "end_name": "N05",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          },
+          {
+            "name": "E4-LABEL",
+            "type": 17,
+            "x": 589.3333129882812,
+            "y": 291,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "E5",
+            "type": 1,
+            "x": 754.6666259765625,
+            "y": 305,
+            "w": 16.000078201293945,
+            "h": 1,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "N05",
+              "end_name": "N06",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          },
+          {
+            "name": "E5-LABEL",
+            "type": 17,
+            "x": 732.6666870117188,
+            "y": 291,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_GROUP",
+            "type": 6,
+            "x": 50,
+            "y": 460,
+            "w": 850,
+            "h": 37.17574691772461,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_SOURCE",
+            "type": 17,
+            "x": 50,
+            "y": 460,
+            "w": 850,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "出所：FX06自作合成。数値は架空の検証値。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_LEGEND",
+            "type": 17,
+            "x": 50,
+            "y": 479,
+            "w": 850,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "青＝主な対象・増加／橙＝制約・減少／灰＝補助",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG11",
+      "original_id": "FX06-X04",
+      "source_group": "FX06",
+      "source_path": "poc/fixtures/FX06/review-editable-001/06-editable.pptx",
+      "source_sha256": "a5acc84d640ec4efafb5c9b21034199c764208a8a7290658183560a09ca91447",
+      "slide_index": 13,
+      "slide_name": "FX06-X04",
+      "slide_id": 274,
+      "layout": "FX02-A-M1-L1",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "自由/複合配置 X04上下複合(38obj/5conn/4grp)（06-editable.pptx 修正済みX系）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX06-06.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG11",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "FIXED_PAGE",
+            "text": "X04"
+          },
+          {
+            "name": "CASE_HEAD",
+            "text": "構成と実施時期を上下に分ければ役割と順序を同時に確認できる"
+          },
+          {
+            "name": "TOP-TIER_0",
+            "text": "利用・統制"
+          },
+          {
+            "name": "TOP-TIER_1",
+            "text": "処理"
+          },
+          {
+            "name": "TOP-TIER_2",
+            "text": "保存・出力"
+          },
+          {
+            "name": "TOP-N01-LABEL",
+            "text": "利用者"
+          },
+          {
+            "name": "TOP-N02-LABEL",
+            "text": "サーバー"
+          },
+          {
+            "name": "TOP-N03-LABEL",
+            "text": "DB"
+          },
+          {
+            "name": "BOTTOM-PERIOD_0",
+            "text": "時点1"
+          },
+          {
+            "name": "BOTTOM-PERIOD_1",
+            "text": "時点3"
+          },
+          {
+            "name": "BOTTOM-PERIOD_2",
+            "text": "時点5"
+          },
+          {
+            "name": "BOTTOM-N01",
+            "text": "受付"
+          },
+          {
+            "name": "BOTTOM-N02",
+            "text": "振分"
+          },
+          {
+            "name": "BOTTOM-N03",
+            "text": "入力"
+          },
+          {
+            "name": "TOP-E1-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "TOP-E2-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "BOTTOM-E1-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "BOTTOM-E2-LABEL",
+            "text": "次へ"
+          },
+          {
+            "name": "META_SOURCE",
+            "text": "出所：FX06自作合成。実データではない。"
+          },
+          {
+            "name": "META_LEGEND",
+            "text": "青＝主な対象／橙＝注意／灰＝補助"
+          }
+        ],
+        "tables": [],
+        "charts": [],
+        "notes": "独自/自由/複合の追加例。正式マスタ/契約は未確定。\nCASE=X04\n{\"accepted\":true,\"issues\":[],\"input_retained\":true}",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 5,
+        "groups": 4,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 38,
+        "elements": [
+          {
+            "name": "FIXED_PAGE",
+            "type": 17,
+            "x": 820,
+            "y": 512,
+            "w": 100,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "X04",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE_HEAD",
+            "type": 17,
+            "x": 48,
+            "y": 70,
+            "w": 864,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "構成と実施時期を上下に分ければ役割と順序を同時に確認できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-TIER_0",
+            "type": 17,
+            "x": 50,
+            "y": 172,
+            "w": 115,
+            "h": 20.599212646484375,
+            "rotation": 0,
+            "text": "利用・統制",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-TIER_1",
+            "type": 17,
+            "x": 50,
+            "y": 215.33331298828125,
+            "w": 115,
+            "h": 20.599212646484375,
+            "rotation": 0,
+            "text": "処理",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-TIER_2",
+            "type": 17,
+            "x": 50,
+            "y": 258.66668701171875,
+            "w": 115,
+            "h": 20.599212646484375,
+            "rotation": 0,
+            "text": "保存・出力",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N01",
+            "type": 6,
+            "x": 175,
+            "y": 169,
+            "w": 715,
+            "h": 33.33330535888672,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N01-FRAME",
+            "type": 1,
+            "x": 175,
+            "y": 169,
+            "w": 715,
+            "h": 33.33330535888672,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N01-LABEL",
+            "type": 17,
+            "x": 179,
+            "y": 180.33331298828125,
+            "w": 707,
+            "h": 20.599212646484375,
+            "rotation": 0,
+            "text": "利用者",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N01-GLYPH-0",
+            "type": 1,
+            "x": 526.5,
+            "y": 172,
+            "w": 5,
+            "h": 5,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N01-GLYPH-1",
+            "type": 1,
+            "x": 526.8599853515625,
+            "y": 178,
+            "w": 5,
+            "h": 6,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N02",
+            "type": 6,
+            "x": 175,
+            "y": 212.33331298828125,
+            "w": 715,
+            "h": 33.3333854675293,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N02-FRAME",
+            "type": 1,
+            "x": 175,
+            "y": 212.33331298828125,
+            "w": 715,
+            "h": 33.3333854675293,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N02-LABEL",
+            "type": 17,
+            "x": 179,
+            "y": 223.66668701171875,
+            "w": 707,
+            "h": 20.599212646484375,
+            "rotation": 0,
+            "text": "サーバー",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N02-GLYPH-0",
+            "type": 1,
+            "x": 526.5,
+            "y": 215.33331298828125,
+            "w": 12,
+            "h": 3,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N02-GLYPH-1",
+            "type": 1,
+            "x": 526.5,
+            "y": 219.41329956054688,
+            "w": 12,
+            "h": 3,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N02-GLYPH-2",
+            "type": 1,
+            "x": 526.5,
+            "y": 223.49330139160156,
+            "w": 12,
+            "h": 3,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N03",
+            "type": 6,
+            "x": 175,
+            "y": 255.66668701171875,
+            "w": 715,
+            "h": 33.33330535888672,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N03-FRAME",
+            "type": 1,
+            "x": 175,
+            "y": 255.66668701171875,
+            "w": 715,
+            "h": 33.33330535888672,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N03-LABEL",
+            "type": 17,
+            "x": 179,
+            "y": 267,
+            "w": 707,
+            "h": 20.599212646484375,
+            "rotation": 0,
+            "text": "DB",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-N03-GLYPH-0",
+            "type": 1,
+            "x": 526.5,
+            "y": 258.66668701171875,
+            "w": 12,
+            "h": 12,
+            "rotation": 0,
+            "text": "",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-TIME_AXIS",
+            "type": 9,
+            "x": 70,
+            "y": 379,
+            "w": 820,
+            "h": 0,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": 0,
+              "end_connected": 0,
+              "begin_name": null,
+              "end_name": null,
+              "begin_site": -1,
+              "end_site": -1
+            },
+            "links": null
+          },
+          {
+            "name": "BOTTOM-PERIOD_0",
+            "type": 17,
+            "x": 161.33331298828125,
+            "y": 367,
+            "w": 64,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "時点1",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-PERIOD_1",
+            "type": 17,
+            "x": 448,
+            "y": 367,
+            "w": 64,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "時点3",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-PERIOD_2",
+            "type": 17,
+            "x": 734.6666870117188,
+            "y": 367,
+            "w": 64,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "時点5",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-N01",
+            "type": 1,
+            "x": 123.33330535888672,
+            "y": 329.6000061035156,
+            "w": 140,
+            "h": 44,
+            "rotation": 0,
+            "text": "受付",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-N02",
+            "type": 1,
+            "x": 410,
+            "y": 394.6000061035156,
+            "w": 140,
+            "h": 44,
+            "rotation": 0,
+            "text": "振分",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-N03",
+            "type": 1,
+            "x": 696.6666870117188,
+            "y": 329.6000061035156,
+            "w": 140,
+            "h": 44,
+            "rotation": 0,
+            "text": "入力",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-E1",
+            "type": 1,
+            "x": 527.5,
+            "y": 207.33331298828125,
+            "w": 10,
+            "h": 1,
+            "rotation": 90,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "TOP-N01-FRAME",
+              "end_name": "TOP-N02-FRAME",
+              "begin_site": 3,
+              "end_site": 1
+            },
+            "links": null
+          },
+          {
+            "name": "TOP-E1-LABEL",
+            "type": 17,
+            "x": 502.5,
+            "y": 193.33331298828125,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TOP-E2",
+            "type": 1,
+            "x": 527.5,
+            "y": 250.66668701171875,
+            "w": 10,
+            "h": 1,
+            "rotation": 90,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "TOP-N02-FRAME",
+              "end_name": "TOP-N03-FRAME",
+              "begin_site": 3,
+              "end_site": 1
+            },
+            "links": null
+          },
+          {
+            "name": "TOP-E2-LABEL",
+            "type": 17,
+            "x": 502.5,
+            "y": 236.66668701171875,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-E1",
+            "type": 1,
+            "x": 263.33331298828125,
+            "y": 351.6000061035156,
+            "w": 146.66668701171875,
+            "h": 65,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "BOTTOM-N01",
+              "end_name": "BOTTOM-N02",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          },
+          {
+            "name": "BOTTOM-E1-LABEL",
+            "type": 17,
+            "x": 306.66668701171875,
+            "y": 370.1000061035156,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "BOTTOM-E2",
+            "type": 1,
+            "x": 550,
+            "y": 351.6000061035156,
+            "w": 146.66668701171875,
+            "h": 65,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": {
+              "begin_connected": -1,
+              "end_connected": -1,
+              "begin_name": "BOTTOM-N02",
+              "end_name": "BOTTOM-N03",
+              "begin_site": 4,
+              "end_site": 2
+            },
+            "links": null
+          },
+          {
+            "name": "BOTTOM-E2-LABEL",
+            "type": 17,
+            "x": 593.3333129882812,
+            "y": 370.1000061035156,
+            "w": 60,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "次へ",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_GROUP",
+            "type": 6,
+            "x": 50,
+            "y": 460,
+            "w": 850,
+            "h": 37.17574691772461,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_SOURCE",
+            "type": 17,
+            "x": 50,
+            "y": 460,
+            "w": 850,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "出所：FX06自作合成。実データではない。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "META_LEGEND",
+            "type": 17,
+            "x": 50,
+            "y": 479,
+            "w": 850,
+            "h": 18.175748825073242,
+            "rotation": 0,
+            "text": "青＝主な対象／橙＝注意／灰＝補助",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG12",
+      "original_id": "FX07-G01",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 1,
+      "slide_name": "FX07-G01",
+      "slide_id": 256,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "G01棒グラフ（updated-review-editable.pptx=最終データ版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 1,
+      "picture_name": "SLIDE_IMAGE_IMG12",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "計画と実績を比較すれば月別の差を確認できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "合成ポイント（実額ではない）確認済み\n"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "G01"
+          }
+        ],
+        "tables": [],
+        "charts": [
+          {
+            "name": "CHART",
+            "series": [
+              {
+                "name": "Plan",
+                "values": [
+                  100,
+                  120,
+                  110,
+                  130,
+                  140,
+                  150
+                ],
+                "categories": [
+                  "月1",
+                  "月2",
+                  "月3",
+                  "月4",
+                  "月5",
+                  "月6"
+                ]
+              },
+              {
+                "name": "Actual",
+                "values": [
+                  90,
+                  125,
+                  105,
+                  135,
+                  138,
+                  171
+                ],
+                "categories": [
+                  "月1",
+                  "月2",
+                  "月3",
+                  "月4",
+                  "月5",
+                  "月6"
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "計画と実績を比較すれば月別の差を確認できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CHART",
+            "type": 3,
+            "x": 70,
+            "y": 145,
+            "w": 820,
+            "h": 295,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "合成ポイント（実額ではない）確認済み\n",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "G01",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG13",
+      "original_id": "FX07-G02",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 2,
+      "slide_name": "FX07-G02",
+      "slide_id": 257,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "G02折れ線グラフ（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 2,
+      "picture_name": "SLIDE_IMAGE_IMG13",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "推移を線で示せば月ごとの増減を確認できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "合成ポイント（実額ではない）確認済み\n"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "G02"
+          }
+        ],
+        "tables": [],
+        "charts": [
+          {
+            "name": "CHART",
+            "series": [
+              {
+                "name": "Plan",
+                "values": [
+                  100,
+                  120,
+                  110,
+                  130,
+                  140,
+                  150
+                ],
+                "categories": [
+                  "月1",
+                  "月2",
+                  "月3",
+                  "月4",
+                  "月5",
+                  "月6"
+                ]
+              },
+              {
+                "name": "Actual",
+                "values": [
+                  90,
+                  125,
+                  105,
+                  135,
+                  138,
+                  171
+                ],
+                "categories": [
+                  "月1",
+                  "月2",
+                  "月3",
+                  "月4",
+                  "月5",
+                  "月6"
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "推移を線で示せば月ごとの増減を確認できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CHART",
+            "type": 3,
+            "x": 70,
+            "y": 145,
+            "w": 820,
+            "h": 295,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "合成ポイント（実額ではない）確認済み\n",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "G02",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG14",
+      "original_id": "FX07-G03",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 3,
+      "slide_name": "FX07-G03",
+      "slide_id": 258,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "G03積み上げグラフ（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 3,
+      "picture_name": "SLIDE_IMAGE_IMG14",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "計画と実績を積層すれば系列の構成を確認できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "合成ポイント（実額ではない）確認済み\n"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "G03"
+          }
+        ],
+        "tables": [],
+        "charts": [
+          {
+            "name": "CHART",
+            "series": [
+              {
+                "name": "Plan",
+                "values": [
+                  100,
+                  120,
+                  110,
+                  130,
+                  140,
+                  150
+                ],
+                "categories": [
+                  "月1",
+                  "月2",
+                  "月3",
+                  "月4",
+                  "月5",
+                  "月6"
+                ]
+              },
+              {
+                "name": "Actual",
+                "values": [
+                  90,
+                  125,
+                  105,
+                  135,
+                  138,
+                  171
+                ],
+                "categories": [
+                  "月1",
+                  "月2",
+                  "月3",
+                  "月4",
+                  "月5",
+                  "月6"
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "計画と実績を積層すれば系列の構成を確認できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CHART",
+            "type": 3,
+            "x": 70,
+            "y": 145,
+            "w": 820,
+            "h": 295,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "合成ポイント（実額ではない）確認済み\n",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "G03",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG15",
+      "original_id": "FX07-G04",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 4,
+      "slide_name": "FX07-G04",
+      "slide_id": 259,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "G04ドーナツグラフ（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 4,
+      "picture_name": "SLIDE_IMAGE_IMG15",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "月別実績の構成比を示せば内訳を確認できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "合成ポイント（実額ではない）確認済み\n"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "G04"
+          }
+        ],
+        "tables": [],
+        "charts": [
+          {
+            "name": "CHART",
+            "series": [
+              {
+                "name": "Actual",
+                "values": [
+                  90,
+                  125,
+                  105,
+                  135,
+                  138,
+                  171
+                ],
+                "categories": [
+                  "月1",
+                  "月2",
+                  "月3",
+                  "月4",
+                  "月5",
+                  "月6"
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "月別実績の構成比を示せば内訳を確認できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CHART",
+            "type": 3,
+            "x": 70,
+            "y": 145,
+            "w": 820,
+            "h": 295,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "合成ポイント（実額ではない）確認済み\n",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "G04",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG16",
+      "original_id": "FX07-G05",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 5,
+      "slide_name": "FX07-G05",
+      "slide_id": 260,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "G05 WF分解（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 5,
+      "picture_name": "SLIDE_IMAGE_IMG16",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "増減を分解すれば開始値から終値への変化を確認できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "合成ポイント（実額ではない）確認済み\n"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "G05"
+          }
+        ],
+        "tables": [],
+        "charts": [
+          {
+            "name": "CHART",
+            "series": [
+              {
+                "name": "Base",
+                "values": [
+                  0,
+                  100,
+                  121,
+                  0
+                ],
+                "categories": [
+                  "Start",
+                  "Increase",
+                  "Decrease",
+                  "End"
+                ]
+              },
+              {
+                "name": "Rise",
+                "values": [
+                  100,
+                  31,
+                  0,
+                  121
+                ],
+                "categories": [
+                  "Start",
+                  "Increase",
+                  "Decrease",
+                  "End"
+                ]
+              },
+              {
+                "name": "Fall",
+                "values": [
+                  0,
+                  0,
+                  10,
+                  0
+                ],
+                "categories": [
+                  "Start",
+                  "Increase",
+                  "Decrease",
+                  "End"
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "増減を分解すれば開始値から終値への変化を確認できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CHART",
+            "type": 3,
+            "x": 70,
+            "y": 145,
+            "w": 820,
+            "h": 295,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "合成ポイント（実額ではない）確認済み\n",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "G05",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG17",
+      "original_id": "FX07-G06",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 6,
+      "slide_name": "FX07-G06",
+      "slide_id": 261,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "G06散布図（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 6,
+      "picture_name": "SLIDE_IMAGE_IMG17",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "二変数を座標で示せば値の対応を確認できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "X/Y：合成指標確認済み"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "G06"
+          }
+        ],
+        "tables": [],
+        "charts": [
+          {
+            "name": "CHART",
+            "series": [
+              {
+                "name": "Y",
+                "values": [
+                  2,
+                  4,
+                  7
+                ],
+                "categories": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "二変数を座標で示せば値の対応を確認できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CHART",
+            "type": 3,
+            "x": 70,
+            "y": 145,
+            "w": 820,
+            "h": 295,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "X/Y：合成指標確認済み",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "G06",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG18",
+      "original_id": "FX07-G07",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 7,
+      "slide_name": "FX07-G07",
+      "slide_id": 262,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "G07ヒストグラム（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 7,
+      "picture_name": "SLIDE_IMAGE_IMG18",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "区間を固定すれば度数を再現して比較できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "度数：件、観測値：合成指標確認済み"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "G07"
+          }
+        ],
+        "tables": [],
+        "charts": [
+          {
+            "name": "CHART",
+            "series": [
+              {
+                "name": "Count",
+                "values": [
+                  3,
+                  2,
+                  3
+                ],
+                "categories": [
+                  "[0,2)",
+                  "[2,4)",
+                  "[4,6]"
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "区間を固定すれば度数を再現して比較できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CHART",
+            "type": 3,
+            "x": 70,
+            "y": 145,
+            "w": 820,
+            "h": 295,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "度数：件、観測値：合成指標確認済み",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "G07",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG19",
+      "original_id": "FX07-T01",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 8,
+      "slide_name": "FX07-T01",
+      "slide_id": 263,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "T01通常表（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 8,
+      "picture_name": "SLIDE_IMAGE_IMG19",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "合計と差を表に残せば計算結果を追跡できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "合成ポイント（実額ではない）"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "T01"
+          }
+        ],
+        "tables": [
+          {
+            "name": "TABLE",
+            "rows": [
+              [
+                "Monthly data確認済み",
+                "",
+                ""
+              ],
+              [
+                "Month",
+                "Plan",
+                "Actual"
+              ],
+              [
+                "月1",
+                "100",
+                "90"
+              ],
+              [
+                "月2",
+                "120",
+                "125"
+              ],
+              [
+                "月3",
+                "110",
+                "105"
+              ],
+              [
+                "月4",
+                "130",
+                "135"
+              ],
+              [
+                "月5",
+                "140",
+                "138"
+              ],
+              [
+                "月6",
+                "150",
+                "171"
+              ],
+              [
+                "Total",
+                "750",
+                "764"
+              ],
+              [
+                "Difference",
+                "",
+                "14"
+              ]
+            ]
+          }
+        ],
+        "charts": [],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "合計と差を表に残せば計算結果を追跡できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TABLE",
+            "type": 19,
+            "x": 90,
+            "y": 150,
+            "w": 780,
+            "h": 280,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "合成ポイント（実額ではない）",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "T01",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    },
+    {
+      "id": "IMG20",
+      "original_id": "FX07-T02",
+      "source_group": "FX07",
+      "source_path": "poc/fixtures/FX07/updated-review-editable.pptx",
+      "source_sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a",
+      "slide_index": 9,
+      "slide_name": "FX07-T02",
+      "slide_id": 264,
+      "layout": "白紙",
+      "slide_size_pt": [
+        960,
+        540
+      ],
+      "aspect": 1.777778,
+      "reason": "T02結合セル表（updated版）",
+      "expected_state": {
+        "kind": "static",
+        "frame": "show_start",
+        "note": "静止画。ショー開始フレームを独立基準とする"
+      },
+      "review_file": "source-FX07.pptx",
+      "review_page": 9,
+      "picture_name": "SLIDE_IMAGE_IMG20",
+      "fonts": [
+        "Yu Gothic"
+      ],
+      "expected": {
+        "texts": [
+          {
+            "name": "HEAD",
+            "text": "結合見出しとデータを分ければ表を編集できる"
+          },
+          {
+            "name": "UNIT",
+            "text": "合成ポイント（実額ではない）"
+          },
+          {
+            "name": "SOURCE",
+            "text": "FX07自作合成。実データ/外部参照なし。"
+          },
+          {
+            "name": "CASE",
+            "text": "T02"
+          }
+        ],
+        "tables": [
+          {
+            "name": "TABLE",
+            "rows": [
+              [
+                "Monthly data確認済み",
+                "Monthly data確認済み",
+                "Monthly data確認済み"
+              ],
+              [
+                "Month",
+                "Plan",
+                "Actual"
+              ],
+              [
+                "月1",
+                "100",
+                "90"
+              ],
+              [
+                "月2",
+                "120",
+                "125"
+              ],
+              [
+                "月3",
+                "110",
+                "105"
+              ],
+              [
+                "月4",
+                "130",
+                "135"
+              ],
+              [
+                "月5",
+                "140",
+                "138"
+              ],
+              [
+                "月6",
+                "150",
+                "171"
+              ],
+              [
+                "Total",
+                "750",
+                "764"
+              ],
+              [
+                "Difference",
+                "",
+                "14"
+              ]
+            ]
+          }
+        ],
+        "charts": [],
+        "notes": "",
+        "effects": [],
+        "media": 0,
+        "pictures": 0,
+        "connectors": 0,
+        "groups": 0,
+        "smartart": 0,
+        "links": 0,
+        "object_count": 5,
+        "elements": [
+          {
+            "name": "HEAD",
+            "type": 17,
+            "x": 45,
+            "y": 50,
+            "w": 870,
+            "h": 36.3515739440918,
+            "rotation": 0,
+            "text": "結合見出しとデータを分ければ表を編集できる",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "TABLE",
+            "type": 19,
+            "x": 90,
+            "y": 150,
+            "w": 780,
+            "h": 280,
+            "rotation": 0,
+            "text": null,
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "UNIT",
+            "type": 17,
+            "x": 60,
+            "y": 445,
+            "w": 830,
+            "h": 21.810945510864258,
+            "rotation": 0,
+            "text": "合成ポイント（実額ではない）",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "SOURCE",
+            "type": 17,
+            "x": 60,
+            "y": 485,
+            "w": 830,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "FX07自作合成。実データ/外部参照なし。",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          },
+          {
+            "name": "CASE",
+            "type": 17,
+            "x": 850,
+            "y": 510,
+            "w": 70,
+            "h": 19.387479782104492,
+            "rotation": 0,
+            "text": "T02",
+            "crop": null,
+            "media": null,
+            "connector": null,
+            "links": null
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "tag": "main",
+          "width": 1920,
+          "height": 1080,
+          "reps": 3
+        },
+        {
+          "tag": "main",
+          "width": 960,
+          "height": 540,
+          "reps": 1
+        },
+        {
+          "tag": "main",
+          "width": 2560,
+          "height": 1440,
+          "reps": 1
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "poc/fixtures/FX02/A.pptx": {
+      "sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3"
+    },
+    "poc/fixtures/FX02/B.pptx": {
+      "sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62"
+    },
+    "poc/fixtures/FX02/C.pptx": {
+      "sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b"
+    },
+    "poc/fixtures/FX03/source.pptx": {
+      "sha256": "577da784ab7cf66eea3cc327bb862534a83ea36f8719b117f28e4d47b7961747"
+    },
+    "poc/fixtures/FX06/review-editable-001/01-editable.pptx": {
+      "sha256": "10a507e33f8c386ce498cf677b2808d8287bf24e4507cf33ac9fcfdcf56a2b7d"
+    },
+    "poc/fixtures/FX06/review-editable-001/02-editable.pptx": {
+      "sha256": "f3cd20788feacf66663d00b75db63441fe614f5e76ed76d95ee543b3213f51b5"
+    },
+    "poc/fixtures/FX06/review-editable-001/06-editable.pptx": {
+      "sha256": "a5acc84d640ec4efafb5c9b21034199c764208a8a7290658183560a09ca91447"
+    },
+    "poc/fixtures/FX07/updated-review-editable.pptx": {
+      "sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a"
+    }
+  },
+  "review_packaging": {
+    "version": "0.3",
+    "note": "v0.2 grouped by slide size into 3 decks via Slides.Paste; destination Office theme accent1=156082 overwrote source accent1=1769AA for FX02/FX03/FX06 slides (user-reported color diff on IMG09). v0.3 uses per-source subset copies preserving each deck theme/master. Oracle content unchanged."
+  }
+}

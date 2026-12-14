@@ -24,3 +24,11 @@
 
 # FX03 cross-template KEEP reference binaries stay local like other PoC evidence.
 /poc/expected/FX03/cross-template/reference/
+
+# User-provided presentation baseline binary stays local; metadata is versioned.
+/resources/presentation-baselines/**/*.pptx
+
+# PoC08 slide-image evidence binaries stay local (raw PNG/PPTX/PDF must not be committed).
+/poc/expected/PoC08/reference/
+/poc/work/
+/poc/tests/slide-images/_work/

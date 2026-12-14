@@ -1,0 +1,266 @@
+{
+  "task": "T01-013",
+  "created_at": "2026-12-12T15:37:04.618Z",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714"
+    },
+    {
+      "path": "tasks/README.md",
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "poc/config/criteria.yaml",
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885"
+    },
+    {
+      "path": "poc/config/execution.yaml",
+      "sha256": "a942f0ff34f6bbe2707a9f7329fd9fe213fed134a2b9404637f6fb6f7c856aeb"
+    },
+    {
+      "path": "poc/cases/manifest.yaml",
+      "sha256": "112ad6b294132c79382bc60c076286cdfc261b64bf71c05d9e1acb594e64b8b4"
+    },
+    {
+      "path": "tasks/results/T01-010/attempt-004.md",
+      "sha256": "cfc6db4888739a50cad17610cc6915055079c260077d1287603828d5460291cb"
+    },
+    {
+      "path": "tasks/results/T01-011/attempt-003.md",
+      "sha256": "36fb89a301eabb6705bfe5f8f9f51754db4c5a6ee695ac9b779cacef647867ee"
+    },
+    {
+      "path": "tasks/results/T01-012/attempt-007.md",
+      "sha256": "5192acf6999da88e0c794c5ef45dd4d4b9ce2999daedf2616d6c5971160e844b"
+    },
+    {
+      "path": "poc/reports/PoC03.md",
+      "sha256": "da5a990fda936cb5c385ef6489794a6bd9875b13dd89db56a447ea67b907929d"
+    },
+    {
+      "path": "poc/reports/PoC04.md",
+      "sha256": "d0dcf2db9f68b7b909db4331834171bfb5287117f7d8e0d8bfe6c1decc6b6354"
+    },
+    {
+      "path": "poc/reports/PoC05.md",
+      "sha256": "84f98640d8ed8fc0253c66baad369fd02cc877cfca22272a20ca82dd87563f5e"
+    },
+    {
+      "path": "poc/reports/PoC06.md",
+      "sha256": "0c24d99cfae8188772ac09c633e07ceb0eb0df31c8003793621c0596f52d7fc2"
+    },
+    {
+      "path": "poc/reports/PoC07.md",
+      "sha256": "520f2e3212e3e5a6003c75a90ca1ed77f9d323631ef6d10abd56013b7ca23d84"
+    }
+  ],
+  "fixtures": {
+    "FX02": [
+      {
+        "path": "poc/fixtures/FX02/A.pptx",
+        "sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3"
+      },
+      {
+        "path": "poc/fixtures/FX02/B.pptx",
+        "sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62"
+      },
+      {
+        "path": "poc/fixtures/FX02/C.pptx",
+        "sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b"
+      }
+    ],
+    "FX03": [
+      {
+        "path": "poc/fixtures/FX03/assets/raster.png",
+        "sha256": "3ea286ab7cc6c3b9720da0b3bb04365f601d7811d70f428f02b278a4bef3a4a2"
+      },
+      {
+        "path": "poc/fixtures/FX03/assets/tone.wav",
+        "sha256": "a56443892963025017aad379bd0f3a4762b20b48a79d0a182445f3b0a8799b46"
+      },
+      {
+        "path": "poc/fixtures/FX03/assets/vector.svg",
+        "sha256": "e542c75b4a8a92cff5d59a97ef85ed9d4be934e6c3bd9f66fa8a9cad4fdd0ed1"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/assets/logo.png",
+        "sha256": "c3331ab16697b0b0b915b4ff9da4d3d20ba372c892582856249e31b4fb377da4"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/create-result.json",
+        "sha256": "722e9ddaba2c5e15648ec20eaaf0ae097d1fe762cca737ffd3479826c0748e33"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/export-previews-result.json",
+        "sha256": "9103afadf4bba74bd5ed99c6e694d3a44adc350f36fa82567475e075b62fda1d"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/negative-unknown.pptx",
+        "sha256": "b1403251f06eb4600e9138a700d459d84262b530d3c4e5d395beacb602a5282c"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/normalize-a-result.json",
+        "sha256": "ba10a8a755712be730c41cf3b497ec340965681acf1c68bf13e2d4d5a6d2f0ea"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-A/slide-1.png",
+        "sha256": "37a1cbab3c72d800cfdf30641b4c532c1c52c50cc4362bcb77e657e1ec90e29a"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-A/slide-2.png",
+        "sha256": "92b27fdcad13f78725827e3b48b78adb1d17a3f5d98b80622c8f2b66b8068a85"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-A/slide-3.png",
+        "sha256": "3cc79a8c0c4953cfcf9ab24fa6a03335d05f537fa8661151064205d0177ebfc7"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-A/slide-4.png",
+        "sha256": "e4b4e25c829fb805f76905b00ec377828d2c776b2c5132468703f88f66bb83e9"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-B/slide-1.png",
+        "sha256": "fd7c9adf42531dab343f66749a1c71a44a781d772ca195eb2afe22c0d92aa5ec"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-B/slide-2.png",
+        "sha256": "84725e048a6bf72a3b2ca4389747d03963a02931fdbf3c3c3c0d76ae83f0a51b"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-B/slide-3.png",
+        "sha256": "e84f90e63f25a0102607531ff559ee0853314191f35438a0d4529de88f90f013"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/previews-B/slide-4.png",
+        "sha256": "17bf7e1e00f88a16caa6bdb1ee1207745555297e7df291bbc799a605372afae0"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/snapshot-result.json",
+        "sha256": "2db1d2d1a744f3ba41bc6c501b32d9dfd7c985bed3496658e83c6afdce43dba4"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/source-A.pptx",
+        "sha256": "4e982f5293097d2e7836f883d713d7c78d9470892616fcf0863416faf3d5d9ff"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/source-A.snapshot.json",
+        "sha256": "0d50ec046fafa8600b29cd82968169aaff888a211f4c06d791a041f5f711e7da"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/source-B.pptx",
+        "sha256": "58124c516843c1b22f25bf3c3a5fdf931b3f3281afe73deab1e4168f6e900e3c"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/source-B.snapshot.json",
+        "sha256": "838aa4feff2ca4657ff1d6c3144219dd5907f20498cade83a4a66f46c9601da7"
+      },
+      {
+        "path": "poc/fixtures/FX03/cross-template/template-fixed-elements.json",
+        "sha256": "ad728e1cac2ca052f9a0713e345251b522c02bbc9d1645d1d4506ba3ac459b20"
+      },
+      {
+        "path": "poc/fixtures/FX03/review/batch-edited.pptx",
+        "sha256": "2db2c4f584e75c6c5602d10ad93e712bab91c59359adb81f582dce251b8a6f58"
+      },
+      {
+        "path": "poc/fixtures/FX03/review/batch.pptx",
+        "sha256": "1538fc47606ed626835e762f948bc7982117e294ce4397de366a7f66a7fcbdea"
+      },
+      {
+        "path": "poc/fixtures/FX03/review/single-edited.pptx",
+        "sha256": "8964fc7da2502e5404e42eb798d03957d461dfe59f7aa29d8c80f1fef8cc7082"
+      },
+      {
+        "path": "poc/fixtures/FX03/review/single.pptx",
+        "sha256": "4473644e618a0f17ac9c08182b83cf1af34ec69c3f31c7d9717a3e2db51fba16"
+      },
+      {
+        "path": "poc/fixtures/FX03/source-review.pptx",
+        "sha256": "714b1ff712c1c06e89998426ef04855b0d711ef26c5a4a154befb89feeb1a36a"
+      },
+      {
+        "path": "poc/fixtures/FX03/source.pptx",
+        "sha256": "d2e74dfcee03bb914e20e71c19afa6c171258d8415c61b4cc0557130c8793d3d"
+      }
+    ],
+    "FX06": [
+      {
+        "path": "poc/fixtures/FX06/assets/reference.png",
+        "sha256": "4b9c7a4d0b22897a0f0977f8c023cefd9b9d4780ce8eb7184e4deb191fba1bb3"
+      },
+      {
+        "path": "poc/fixtures/FX06/base-masters.json",
+        "sha256": "6385a73dff59e6b34f758d4764081de2a99ef6f39547855211534c7798bd488f"
+      },
+      {
+        "path": "poc/fixtures/FX06/cases-authoring-v0.1.json",
+        "sha256": "109f9e63e9c454f039b3e61ac0528bc46362dbf80bfc7977c5943458a143e7dd"
+      },
+      {
+        "path": "poc/fixtures/FX06/cases.json",
+        "sha256": "8819b2d73c0d2cd5674500c0a55be3364ec75132d6872b8525fdb51785a788a3"
+      },
+      {
+        "path": "poc/fixtures/FX06/review-editable-001/01-editable.pptx",
+        "sha256": "10a507e33f8c386ce498cf677b2808d8287bf24e4507cf33ac9fcfdcf56a2b7d"
+      },
+      {
+        "path": "poc/fixtures/FX06/review-editable-001/02-editable.pptx",
+        "sha256": "f3cd20788feacf66663d00b75db63441fe614f5e76ed76d95ee543b3213f51b5"
+      },
+      {
+        "path": "poc/fixtures/FX06/review-editable-001/03-editable.pptx",
+        "sha256": "8433dc3969d8b3368509fe9cc3403dfefb70f521fda206ed62f6f69f4f405d34"
+      },
+      {
+        "path": "poc/fixtures/FX06/review-editable-001/04-editable.pptx",
+        "sha256": "21538a6235d4ad4a46feb5111996e02210ce2a3ebadfcf46031fce510268df24"
+      },
+      {
+        "path": "poc/fixtures/FX06/review-editable-001/05-editable.pptx",
+        "sha256": "f3b255a37c589f9547e23d426f7f1583374fc7f295eb5e020c10032dfc92c15d"
+      },
+      {
+        "path": "poc/fixtures/FX06/review-editable-001/06-editable-X01-fixed.pptx",
+        "sha256": "b1942b114e70a35c1f59c6187918e54ee750da9593eab9ee8334e6d844c51382"
+      },
+      {
+        "path": "poc/fixtures/FX06/review-editable-001/06-editable.pptx",
+        "sha256": "a5acc84d640ec4efafb5c9b21034199c764208a8a7290658183560a09ca91447"
+      }
+    ],
+    "FX07": [
+      {
+        "path": "poc/fixtures/FX07/charts/data.csv",
+        "sha256": "4f305406d21aad29737dff8480c333a69f84cdab9f2e1407266738c09ad7ee9c"
+      },
+      {
+        "path": "poc/fixtures/FX07/design.json",
+        "sha256": "faf7777dc3705f42504d86c435b36548174c2a38a0d2e17bc2f20253041dcaab"
+      },
+      {
+        "path": "poc/fixtures/FX07/initial-review-editable.pptx",
+        "sha256": "20d6c2cac62b5ff6d87c86bb77d9ea259341237cec1a77b9f6b0a4292d8ac591"
+      },
+      {
+        "path": "poc/fixtures/FX07/updated-review-editable.pptx",
+        "sha256": "efe54bbc4e730f781aba38ee53be8f469e8b9b2f24b262d7dad9bde4aa42ba7a"
+      }
+    ]
+  },
+  "environment": {
+    "node": "v24.22.1",
+    "os": "Windows",
+    "powershell": "5.1.26100.10248",
+    "office_powerpoint": "16.0.20625.20206 (probe at run start)"
+  }
+}

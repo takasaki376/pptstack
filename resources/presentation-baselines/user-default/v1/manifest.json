@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1",
+  "baseline_id": "user-default",
+  "version": "1",
+  "file": "baseline.pptx",
+  "sha256": "e1db0fade43d70f7f8e58c66a8bb21a0afc4c9bd12b16d308dde129e63712397",
+  "bytes": 33785,
+  "registered_date": "2026-12-14",
+  "provenance": {
+    "provider": "user",
+    "original_filename": "プレゼンテーション1.pptx",
+    "historical_source": "poc/work/PoC08/RUN-PoC08-20261213/review/プレゼンテーション1.pptx",
+    "historical_source_required": false
+  },
+  "inspection": {
+    "method": "read-only ZIP inspection; no PowerPoint UI validation",
+    "slide_size_emu": [12192000, 6858000],
+    "slide_size_pt": [960, 540],
+    "aspect_ratio": "16:9",
+    "slide_count": 1,
+    "slide_content": "empty title and subtitle placeholders",
+    "show_properties_explicit": false,
+    "office_version": null
+  },
+  "usage": {
+    "copy_before_edit": true,
+    "overwrite_registered_version": false,
+    "runtime_dependencies": ["baseline.pptx"],
+    "poc_required": false,
+    "binary_storage": "local only; excluded from Git",
+    "application_integration": "planned; not implemented"
+  }
+}

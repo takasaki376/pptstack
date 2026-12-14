@@ -1,0 +1,8 @@
+poc/fixtures/FX02/A.pptx
+poc/fixtures/FX02/B.pptx
+poc/fixtures/FX02/C.pptx
+poc/fixtures/FX03/source.pptx
+poc/fixtures/FX06/review-editable-001/01-editable.pptx
+poc/fixtures/FX06/review-editable-001/02-editable.pptx
+poc/fixtures/FX06/review-editable-001/06-editable.pptx
+poc/fixtures/FX07/updated-review-editable.pptx

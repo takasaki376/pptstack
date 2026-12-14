@@ -1,0 +1,10 @@
+{
+  "T01-013": {
+    "inputs_reviewed": true,
+    "environment_verified": true,
+    "scope_verified": true,
+    "result_conditions_verified": true,
+    "blocked_resolved": true,
+    "evidence": "tasks/results/T01-013/attempt-004.md — REV-T013-01/02/03全件補完（PDF代替60+60比較・負例17件・AND化finalize・強化verify-transfer・証跡index修正・Git除外・設定境界監査）。利用者レビュー attempt-003 の解除条件を充足"
+  }
+}

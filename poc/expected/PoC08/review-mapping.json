@@ -1,0 +1,165 @@
+{
+  "reason": "theme-faithful per-source subset packaging; see selection.json review_packaging",
+  "mapping": [
+    {
+      "id": "IMG01",
+      "old_file": "source-169.pptx",
+      "old_page": 1,
+      "new_file": "source-FX02-A.pptx",
+      "new_page": 1,
+      "src_index": 1
+    },
+    {
+      "id": "IMG02",
+      "old_file": "source-43.pptx",
+      "old_page": 1,
+      "new_file": "source-FX02-B.pptx",
+      "new_page": 1,
+      "src_index": 1
+    },
+    {
+      "id": "IMG03",
+      "old_file": "source-custom.pptx",
+      "old_page": 1,
+      "new_file": "source-FX02-C.pptx",
+      "new_page": 1,
+      "src_index": 1
+    },
+    {
+      "id": "IMG04",
+      "old_file": "source-169.pptx",
+      "old_page": 2,
+      "new_file": "source-FX03.pptx",
+      "new_page": 1,
+      "src_index": 2
+    },
+    {
+      "id": "IMG05",
+      "old_file": "source-169.pptx",
+      "old_page": 3,
+      "new_file": "source-FX03.pptx",
+      "new_page": 2,
+      "src_index": 3
+    },
+    {
+      "id": "IMG06",
+      "old_file": "source-169.pptx",
+      "old_page": 4,
+      "new_file": "source-FX03.pptx",
+      "new_page": 3,
+      "src_index": 7
+    },
+    {
+      "id": "IMG07",
+      "old_file": "source-169.pptx",
+      "old_page": 5,
+      "new_file": "source-FX03.pptx",
+      "new_page": 4,
+      "src_index": 11
+    },
+    {
+      "id": "IMG08",
+      "old_file": "source-169.pptx",
+      "old_page": 6,
+      "new_file": "source-FX03.pptx",
+      "new_page": 5,
+      "src_index": 12
+    },
+    {
+      "id": "IMG09",
+      "old_file": "source-169.pptx",
+      "old_page": 7,
+      "new_file": "source-FX06-01.pptx",
+      "new_page": 1,
+      "src_index": 1
+    },
+    {
+      "id": "IMG10",
+      "old_file": "source-169.pptx",
+      "old_page": 8,
+      "new_file": "source-FX06-02.pptx",
+      "new_page": 1,
+      "src_index": 1
+    },
+    {
+      "id": "IMG11",
+      "old_file": "source-169.pptx",
+      "old_page": 9,
+      "new_file": "source-FX06-06.pptx",
+      "new_page": 1,
+      "src_index": 13
+    },
+    {
+      "id": "IMG12",
+      "old_file": "source-169.pptx",
+      "old_page": 10,
+      "new_file": "source-FX07.pptx",
+      "new_page": 1,
+      "src_index": 1
+    },
+    {
+      "id": "IMG13",
+      "old_file": "source-169.pptx",
+      "old_page": 11,
+      "new_file": "source-FX07.pptx",
+      "new_page": 2,
+      "src_index": 2
+    },
+    {
+      "id": "IMG14",
+      "old_file": "source-169.pptx",
+      "old_page": 12,
+      "new_file": "source-FX07.pptx",
+      "new_page": 3,
+      "src_index": 3
+    },
+    {
+      "id": "IMG15",
+      "old_file": "source-169.pptx",
+      "old_page": 13,
+      "new_file": "source-FX07.pptx",
+      "new_page": 4,
+      "src_index": 4
+    },
+    {
+      "id": "IMG16",
+      "old_file": "source-169.pptx",
+      "old_page": 14,
+      "new_file": "source-FX07.pptx",
+      "new_page": 5,
+      "src_index": 5
+    },
+    {
+      "id": "IMG17",
+      "old_file": "source-169.pptx",
+      "old_page": 15,
+      "new_file": "source-FX07.pptx",
+      "new_page": 6,
+      "src_index": 6
+    },
+    {
+      "id": "IMG18",
+      "old_file": "source-169.pptx",
+      "old_page": 16,
+      "new_file": "source-FX07.pptx",
+      "new_page": 7,
+      "src_index": 7
+    },
+    {
+      "id": "IMG19",
+      "old_file": "source-169.pptx",
+      "old_page": 17,
+      "new_file": "source-FX07.pptx",
+      "new_page": 8,
+      "src_index": 8
+    },
+    {
+      "id": "IMG20",
+      "old_file": "source-169.pptx",
+      "old_page": 18,
+      "new_file": "source-FX07.pptx",
+      "new_page": 9,
+      "src_index": 9
+    }
+  ]
+}
