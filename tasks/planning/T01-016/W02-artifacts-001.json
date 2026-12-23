@@ -1,0 +1,22 @@
+{
+  "task": "T01-016",
+  "work_item": "W02",
+  "operator": "Codex, explicitly authorized by user",
+  "design": "tasks/planning/T01-016/W02-design-001.md",
+  "runbook": "tasks/planning/T01-016/W02-runbook-001.md",
+  "files": [
+    {"path":"poc/fixtures/FX08/text-cases.json","role":"independent authoring input, 100 regions","count":100,"fields":["case_id","region_id","source_text","creation_text","features","intended_class","role","kind","rect","font_name","orientation","rotation","wordwrap","slide"],"ground_truth":false},
+    {"path":"poc/expected/FX08/expected-intent.json","role":"independent intended labels and source text","count":100,"ground_truth":false},
+    {"path":"poc/expected/FX08/coverage.json","role":"region set, 50 defective intent/50 normal intent, 11 mandatory features plus slide boundary"},
+    {"path":"poc/runs/RUN-PoC15-20261220-001/PoC15/W02/input","role":"fixed input versions, calibration hash and archived revisions"},
+    {"path":"poc/runs/RUN-PoC15-20261220-001/PoC15/W02/generate/source.pptx","role":"immutable generated baseline","expected_slides":25,"expected_regions":100,"exists_at_design":false},
+    {"path":"poc/runs/RUN-PoC15-20261220-001/PoC15/W02/generate/png","role":"25 slide PNGs, 1920x1080","count":25,"exists_at_design":false},
+    {"path":"poc/runs/RUN-PoC15-20261220-001/PoC15/W02/generate/generation.json","role":"saved/reopened observations for 100 regions, physical IDs, settings, texts, bounds and hashes","count":100,"exists_at_design":false},
+    {"path":"poc/runs/RUN-PoC15-20261220-001/PoC15/W02/review/review-edit.pptx","role":"precreated user editable copy, Ctrl+S permitted","count":1,"exists_at_design":false},
+    {"path":"poc/runs/RUN-PoC15-20261220-001/PoC15/W02/review/index.html","role":"100 neutral region IDs and source text with unanswered human verdict controls","count":100,"exists_at_design":false},
+    {"path":"poc/runs/RUN-PoC15-20261220-001/PoC15/W02/review/manual-checklist.md","role":"files, all slide/region mappings, exact actions, expected observations and evidence save names","exists_at_design":false}
+  ],
+  "normal_example":{"region_id":"Rxxx","source_text":"表セルの確認です。","creation_text":"表セルの確認です。","human_verdict":null},
+  "negative_example":{"region_id":"Ryyy","source_text":"表セルの確認です。","creation_text":"表セル","intended_class":"missing_text","human_verdict":null},
+  "scope":"generation and human ground truth preparation only; formal candidate scoring waits for human confirmation"
+}

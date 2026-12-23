@@ -1,0 +1,1126 @@
+{
+  "status": "intent_only_not_human_ground_truth",
+  "input_sha256": "94b2eb5ff8254b625a3908de3cab0331cd1ec828b85bb7b8561ff408087caf7f",
+  "cases": [
+    {
+      "case_id": "D037",
+      "region_id": "R001",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（2）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D019",
+      "region_id": "R002",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（4）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N030",
+      "region_id": "R003",
+      "source_text": "表セルの確認です。",
+      "intended_class": null,
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D046",
+      "region_id": "R004",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（1）",
+      "intended_class": "slide_outside",
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D017",
+      "region_id": "R005",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（2）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N003",
+      "region_id": "R006",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（3）",
+      "intended_class": null,
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D039",
+      "region_id": "R007",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（4）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D043",
+      "region_id": "R008",
+      "source_text": "収容境界の確認です。",
+      "intended_class": "frame_overflow",
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D029",
+      "region_id": "R009",
+      "source_text": "表セルの確認です。",
+      "intended_class": "missing_text",
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "D026",
+      "region_id": "R010",
+      "source_text": "表セルの確認です。",
+      "intended_class": "missing_text",
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "D008",
+      "region_id": "R011",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": "frame_overflow",
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N046",
+      "region_id": "R012",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（1）",
+      "intended_class": null,
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N035",
+      "region_id": "R013",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": null,
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D009",
+      "region_id": "R014",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": "frame_overflow",
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D003",
+      "region_id": "R015",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（3）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N041",
+      "region_id": "R016",
+      "source_text": "収容境界の確認です。",
+      "intended_class": null,
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D027",
+      "region_id": "R017",
+      "source_text": "表セルの確認です。",
+      "intended_class": "missing_text",
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "D034",
+      "region_id": "R018",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": "missing_text",
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "N004",
+      "region_id": "R019",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（4）",
+      "intended_class": null,
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D012",
+      "region_id": "R020",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（2）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D028",
+      "region_id": "R021",
+      "source_text": "表セルの確認です。",
+      "intended_class": "missing_text",
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "D030",
+      "region_id": "R022",
+      "source_text": "表セルの確認です。",
+      "intended_class": "missing_text",
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "N028",
+      "region_id": "R023",
+      "source_text": "表セルの確認です。",
+      "intended_class": null,
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D047",
+      "region_id": "R024",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（2）",
+      "intended_class": "slide_outside",
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D036",
+      "region_id": "R025",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（1）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N021",
+      "region_id": "R026",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（1）",
+      "intended_class": null,
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N045",
+      "region_id": "R027",
+      "source_text": "収容境界の確認です。",
+      "intended_class": null,
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N017",
+      "region_id": "R028",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（2）",
+      "intended_class": null,
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N001",
+      "region_id": "R029",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（1）",
+      "intended_class": null,
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D045",
+      "region_id": "R030",
+      "source_text": "収容境界の確認です。",
+      "intended_class": "frame_overflow",
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D010",
+      "region_id": "R031",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": "frame_overflow",
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N047",
+      "region_id": "R032",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（2）",
+      "intended_class": null,
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D001",
+      "region_id": "R033",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（1）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D021",
+      "region_id": "R034",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（1）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N024",
+      "region_id": "R035",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（4）",
+      "intended_class": null,
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D041",
+      "region_id": "R036",
+      "source_text": "収容境界の確認です。",
+      "intended_class": "frame_overflow",
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N044",
+      "region_id": "R037",
+      "source_text": "収容境界の確認です。",
+      "intended_class": null,
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N026",
+      "region_id": "R038",
+      "source_text": "表セルの確認です。",
+      "intended_class": null,
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N039",
+      "region_id": "R039",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（4）",
+      "intended_class": null,
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D016",
+      "region_id": "R040",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（1）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N032",
+      "region_id": "R041",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": null,
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D033",
+      "region_id": "R042",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": "missing_text",
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "D002",
+      "region_id": "R043",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（2）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D048",
+      "region_id": "R044",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（3）",
+      "intended_class": "slide_outside",
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N013",
+      "region_id": "R045",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（3）",
+      "intended_class": null,
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N038",
+      "region_id": "R046",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（3）",
+      "intended_class": null,
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N002",
+      "region_id": "R047",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（2）",
+      "intended_class": null,
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D005",
+      "region_id": "R048",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（5）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D025",
+      "region_id": "R049",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（5）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N006",
+      "region_id": "R050",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": null,
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N015",
+      "region_id": "R051",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（5）",
+      "intended_class": null,
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N048",
+      "region_id": "R052",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（3）",
+      "intended_class": null,
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N016",
+      "region_id": "R053",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（1）",
+      "intended_class": null,
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D020",
+      "region_id": "R054",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（5）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D004",
+      "region_id": "R055",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（4）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N022",
+      "region_id": "R056",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（2）",
+      "intended_class": null,
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N025",
+      "region_id": "R057",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（5）",
+      "intended_class": null,
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D042",
+      "region_id": "R058",
+      "source_text": "収容境界の確認です。",
+      "intended_class": "frame_overflow",
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N033",
+      "region_id": "R059",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": null,
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D006",
+      "region_id": "R060",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": "frame_overflow",
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N012",
+      "region_id": "R061",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（2）",
+      "intended_class": null,
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N020",
+      "region_id": "R062",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（5）",
+      "intended_class": null,
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N010",
+      "region_id": "R063",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": null,
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D049",
+      "region_id": "R064",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（4）",
+      "intended_class": "slide_outside",
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N042",
+      "region_id": "R065",
+      "source_text": "収容境界の確認です。",
+      "intended_class": null,
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D023",
+      "region_id": "R066",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（3）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D022",
+      "region_id": "R067",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（2）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N023",
+      "region_id": "R068",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（3）",
+      "intended_class": null,
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D031",
+      "region_id": "R069",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": "missing_text",
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "D035",
+      "region_id": "R070",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": "missing_text",
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "D032",
+      "region_id": "R071",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": "missing_text",
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": true
+    },
+    {
+      "case_id": "N049",
+      "region_id": "R072",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（4）",
+      "intended_class": null,
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N005",
+      "region_id": "R073",
+      "source_text": "（確認事項）「数値と文章を照合する」。句読点や括弧の位置を保ち、内容を確認します。（5）",
+      "intended_class": null,
+      "features": [
+        "kinsoku_ja"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D018",
+      "region_id": "R074",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（3）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N027",
+      "region_id": "R075",
+      "source_text": "表セルの確認です。",
+      "intended_class": null,
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N018",
+      "region_id": "R076",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（3）",
+      "intended_class": null,
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N008",
+      "region_id": "R077",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": null,
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N007",
+      "region_id": "R078",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": null,
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D015",
+      "region_id": "R079",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（5）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N029",
+      "region_id": "R080",
+      "source_text": "表セルの確認です。",
+      "intended_class": null,
+      "features": [
+        "table_cell"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N036",
+      "region_id": "R081",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（1）",
+      "intended_class": null,
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D038",
+      "region_id": "R082",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（3）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D044",
+      "region_id": "R083",
+      "source_text": "収容境界の確認です。",
+      "intended_class": "frame_overflow",
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D050",
+      "region_id": "R084",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（5）",
+      "intended_class": "slide_outside",
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N014",
+      "region_id": "R085",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（4）",
+      "intended_class": null,
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N040",
+      "region_id": "R086",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（5）",
+      "intended_class": null,
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D014",
+      "region_id": "R087",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（4）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N031",
+      "region_id": "R088",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": null,
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N011",
+      "region_id": "R089",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（1）",
+      "intended_class": null,
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N037",
+      "region_id": "R090",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（2）",
+      "intended_class": null,
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D024",
+      "region_id": "R091",
+      "source_text": "回転文字の確認です。\n文章と図形を保持します。（4）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "rotation"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N050",
+      "region_id": "R092",
+      "source_text": "スライド境界の文章です。\n末尾の内容まで確認します。（5）",
+      "intended_class": null,
+      "features": [
+        "slide_boundary"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D011",
+      "region_id": "R093",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（1）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N043",
+      "region_id": "R094",
+      "source_text": "収容境界の確認です。",
+      "intended_class": null,
+      "features": [
+        "boundary_pm1pt"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D040",
+      "region_id": "R095",
+      "source_text": "代替フォントでも文章を読めるか確認します。\n指定した内容と文字を保持します。（5）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "font_substitution"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N034",
+      "region_id": "R096",
+      "source_text": "グループ内の文章です。\n承認文と出所を保持します。",
+      "intended_class": null,
+      "features": [
+        "group"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N009",
+      "region_id": "R097",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": null,
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "N019",
+      "region_id": "R098",
+      "source_text": "縦書きの文章を読みやすく配置して内容を確認します。（4）",
+      "intended_class": null,
+      "features": [
+        "vertical"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D013",
+      "region_id": "R099",
+      "source_text": "前提を確認する\n数値を照合する\n結果を保存する（3）",
+      "intended_class": "frame_overflow",
+      "features": [
+        "line_break",
+        "bullet"
+      ],
+      "role": "body",
+      "intended_major": false
+    },
+    {
+      "case_id": "D007",
+      "region_id": "R100",
+      "source_text": "参照URL https://example.test/path/A1B2C3D4",
+      "intended_class": "frame_overflow",
+      "features": [
+        "alnum_mix",
+        "long_url"
+      ],
+      "role": "body",
+      "intended_major": false
+    }
+  ]
+}

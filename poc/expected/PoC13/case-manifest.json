@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1",
+  "task_id": "T01-015",
+  "poc_id": "PoC13",
+  "created_at": "2026-12-15",
+  "created_before_implementation": true,
+  "instruction": "tasks/instructions/T01/T01-015.md#task-contract",
+  "instruction_version": "0.1",
+  "unit_note": "EMU=English Metric Unit。1pt=12700EMU。座標はスライド左上原点、y下向き。",
+  "sizes": {
+    "A": {"slide_pt": [960, 540], "slide_emu": [12192000, 6858000], "source": "poc/fixtures/FX02/A.pptx", "source_sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3"},
+    "B": {"slide_pt": [720, 540], "slide_emu": [9144000, 6858000], "source": "poc/fixtures/FX02/B.pptx", "source_sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62"},
+    "C": {"slide_pt": [800, 650], "slide_emu": [10160000, 8255000], "source": "poc/fixtures/FX02/C.pptx", "source_sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b"}
+  },
+  "badge_spec": {
+    "version": "poc13-badge-0.1",
+    "structure": "grpSp: BG(roundRect塗り+枠なし) + LABEL(テキストボックス2段落)。全子要素を幾何検査対象とする",
+    "outer_off_emu": "slide_width_emu + 152400 (右余白12pt)",
+    "outer_size_emu": [1905000, 685800],
+    "outer_size_pt": [150, 54],
+    "vertical": "スライド高の垂直中央",
+    "chOff_emu": [0, 0],
+    "chExt_emu": [1905000, 685800],
+    "children": [
+      {"name_suffix": "_BG", "role": "background", "child_off_emu": [0, 0], "child_ext_emu": [1905000, 685800], "fill": "srgbClr 7030A0", "line": "noLn", "effects": "none"},
+      {"name_suffix": "_LABEL", "role": "label", "child_off_emu": [76200, 101600], "child_ext_emu": [1778000, 482600], "text_line1": "案{n}", "text_line1_size": "1800(18pt) bold white center", "text_line2": "{group_id} · {badge_id}", "text_line2_size": "850(8.5pt) white center"}
+    ],
+    "no_shadow_no_glow": true,
+    "tags": {"slide": "POC_SLIDE=<slide_logical_id>", "badge_group": "POC_ID=<badge_logical_id>, POC_UUID=<uuid>, AlternativeText=UUID=<uuid>"}
+  },
+  "alternatives_text": {
+    "title_template": "PoC13 {size} 案{n} 比較タイトル",
+    "body_lines_template": ["指標X={x}", "指標Y={y}", "出典=synthetic"],
+    "values": {"A": {"1": {"x": 110, "y": 220}, "2": {"x": 330, "y": 440}}, "B": {"1": {"x": 510, "y": 520}, "2": {"x": 530, "y": 540}}, "C": {"1": {"x": 610, "y": 620}, "2": {"x": 630, "y": 640}}}
+  },
+  "cases": [
+    {"case_id": "BD-A-1", "size": "A", "deck_file": "review-A-editable.pptx", "page_index": 1, "alternative_no": 1, "group_id": "ALT-A", "slide_logical_id": "P13-SLD-A-1", "badge_logical_id": "P13-BDG-A-1", "badge_uuid": "00000000-0000-4000-8000-00000000a101", "badge_off_emu": [12344400, 3086100], "badge_text": ["案1", "ALT-A · P13-BDG-A-1"], "expected_delete": null, "expected_survive": "P13-BDG-A-2"},
+    {"case_id": "BD-A-2", "size": "A", "deck_file": "review-A-editable.pptx", "page_index": 2, "alternative_no": 2, "group_id": "ALT-A", "slide_logical_id": "P13-SLD-A-2", "badge_logical_id": "P13-BDG-A-2", "badge_uuid": "00000000-0000-4000-8000-00000000a102", "badge_off_emu": [12344400, 3086100], "badge_text": ["案2", "ALT-A · P13-BDG-A-2"], "expected_delete": "P13-BDG-A-2", "expected_survive": "P13-BDG-A-1"},
+    {"case_id": "BD-B-1", "size": "B", "deck_file": "review-B-editable.pptx", "page_index": 1, "alternative_no": 1, "group_id": "ALT-B", "slide_logical_id": "P13-SLD-B-1", "badge_logical_id": "P13-BDG-B-1", "badge_uuid": "00000000-0000-4000-8000-00000000b101", "badge_off_emu": [9296400, 3086100], "badge_text": ["案1", "ALT-B · P13-BDG-B-1"], "expected_delete": null, "expected_survive": "P13-BDG-B-2"},
+    {"case_id": "BD-B-2", "size": "B", "deck_file": "review-B-editable.pptx", "page_index": 2, "alternative_no": 2, "group_id": "ALT-B", "slide_logical_id": "P13-SLD-B-2", "badge_logical_id": "P13-BDG-B-2", "badge_uuid": "00000000-0000-4000-8000-00000000b102", "badge_off_emu": [9296400, 3086100], "badge_text": ["案2", "ALT-B · P13-BDG-B-2"], "expected_delete": "P13-BDG-B-2", "expected_survive": "P13-BDG-B-1"},
+    {"case_id": "BD-C-1", "size": "C", "deck_file": "review-C-editable.pptx", "page_index": 1, "alternative_no": 1, "group_id": "ALT-C", "slide_logical_id": "P13-SLD-C-1", "badge_logical_id": "P13-BDG-C-1", "badge_uuid": "00000000-0000-4000-8000-00000000c101", "badge_off_emu": [10312400, 3784600], "badge_text": ["案1", "ALT-C · P13-BDG-C-1"], "expected_delete": null, "expected_survive": "P13-BDG-C-2"},
+    {"case_id": "BD-C-2", "size": "C", "deck_file": "review-C-editable.pptx", "page_index": 2, "alternative_no": 2, "group_id": "ALT-C", "slide_logical_id": "P13-SLD-C-2", "badge_logical_id": "P13-BDG-C-2", "badge_uuid": "00000000-0000-4000-8000-00000000c102", "badge_off_emu": [10312400, 3784600], "badge_text": ["案2", "ALT-C · P13-BDG-C-2"], "expected_delete": "P13-BDG-C-2", "expected_survive": "P13-BDG-C-1"}
+  ],
+  "derived_files": {
+    "review_dir": "poc/work/PoC13/<run-id>/review/",
+    "nobadge_copies": ["review-A-nobadge.pptx", "review-B-nobadge.pptx", "review-C-nobadge.pptx"],
+    "design_files": ["design-A.json", "design-A.md", "design-B.json", "design-B.md", "design-C.json", "design-C.md"],
+    "completion_reports": ["completion-A.md", "completion-B.md", "completion-C.md"]
+  },
+  "deletion_trials": {
+    "auto": "6試行=3サイズ×削除対象2案。各々独立コピーで1案のみ削除→保存→閉じる→再開封",
+    "manual": "利用者がreview-A/B/C-editable.pptx各2枚目(案2)のみ削除→Ctrl+S→閉じる→再開封。残存は各案1",
+    "group_state_definition": "1案残存=削除反映のみを意味し、ユーザー選択済み/最適案を意味しない"
+  },
+  "display_routes": {
+    "edit": {"count": 6, "method": "編集画面で右へスクロール/ズームし案名・IDを視認。有効画面または利用者確認"},
+    "show": {"count": 6, "method": "スライドショー投影画面で全6枚のワッペン非露出・本文保持。Enter順送り"},
+    "png": {"count": 6, "method": "幅1920px、比例高さround(1920×H/W)。A=1920×1080,B=1920×1440,C=1920×1560。nobadgeコピーと差分比較"},
+    "pdf": {"count": 6, "method": "各ファイルPDF出力(A/B/C各2ページ)、ラスタライズして非露出・本文保持を確認", "pages_per_file": 2},
+    "print_preview": {"count": 6, "method": "各ファイル印刷プレビュー「フルページサイズのスライド」全2ページ。実印刷は不要"}
+  },
+  "control_conditions": {
+    "count": 18,
+    "note": "3サイズ×6条件。主6件と別の合成コピー。条件詳細はexclusion-rules.json",
+    "ids": ["ok-excluded", "unregistered-overflow", "badge-intrude-1pt", "same-name-diff-id", "child-intrude-1pt", "wrong-slide-group-id"]
+  },
+  "criteria_binding": {
+    "PoC13-cases": {"metric": "識別できる編集画面", "required": 6, "approval_status": "proposed_unapproved"},
+    "PoC13-exposure": {"metric": "出力/投影でワッペン露出", "required": 0, "approval_status": "proposed_unapproved"},
+    "PoC13-intrusion": {"metric": "本文領域侵入", "required": 0, "approval_status": "proposed_unapproved"},
+    "PoC13-exclusion": {"metric": "通常はみ出しの誤除外", "required": 0, "approval_status": "proposed_unapproved"},
+    "PoC13-deletion": {"metric": "不要案削除反映率", "required": 100, "unit": "percent", "approval_status": "proposed_unapproved"},
+    "shared": "badge有/無のPNG差分はPoC08共通画像差案(RGB差8超画素率1%以下かつSSIM0.99以上)をlocal暫定条件として使用。未承認"
+  }
+}

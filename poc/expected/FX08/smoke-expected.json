@@ -1,0 +1,126 @@
+{
+  "schema_version": "0.2",
+  "fixture_id": "FX08",
+  "smoke_id": "W01-smoke",
+  "note": "W01 minimal smoke expectations fixed BEFORE generation. Values are not derived from generated output.",
+  "slide_size_pt": { "width": 960, "height": 540 },
+  "png": { "width": 1920, "height": 1080, "px_per_pt": 2 },
+  "baseline": {
+    "path": "resources/presentation-baselines/user-default/v1/baseline.pptx",
+    "sha256": "e1db0fade43d70f7f8e58c66a8bb21a0afc4c9bd12b16d308dde129e63712397"
+  },
+  "context_placeholders": {
+    "title_text": "FX08 smoke title",
+    "subtitle_text": "FX08 smoke subtitle"
+  },
+  "font": {
+    "name": "Yu Gothic",
+    "name_far_east": "Yu Gothic",
+    "name_ascii": "Yu Gothic",
+    "size_pt": 18,
+    "bold": false,
+    "italic": false
+  },
+  "tolerances": {
+    "bounds_pt": 0.5,
+    "geometry_pt": 0.01,
+    "dark_luminance_max": 128
+  },
+  "cases": [
+    {
+      "case_id": "S001",
+      "run_dir": "smoke-003",
+      "pptx_file": "S001-normal.pptx",
+      "png_file": "slide-1.png",
+      "expect_status": "normal",
+      "expect_defect_class": null,
+      "regions": [
+        {
+          "region_id": "SMOKE-S001-R1",
+          "shape_name": "SMOKE-S001-R1",
+          "inspection_scope": "scored",
+          "creation": {
+            "kind": "textbox",
+            "left": 80,
+            "top": 380,
+            "width": 500,
+            "height": 80,
+            "text": "スモーク正常領域です。\nこの文字列は枠内に収まる想定です。",
+            "margins_pt": { "left": 4, "right": 4, "top": 4, "bottom": 4 },
+            "paragraph": {
+              "alignment": 1,
+              "space_within": 1.0,
+              "line_rule_within": -1,
+              "space_before": 0,
+              "line_rule_before": 0,
+              "space_after": 0,
+              "line_rule_after": 0
+            },
+            "anchor": "top",
+            "vertical_anchor": 1,
+            "autosize": 0,
+            "wordwrap": -1,
+            "orientation": 1
+          },
+          "expect": {
+            "bound_rule": "inside_frame_inner_and_slide",
+            "frame_inner_pt": { "left": 84, "top": 384, "right": 576, "bottom": 456 },
+            "min_region_dark_px": 500
+          }
+        }
+      ],
+      "context_expect": {
+        "shape_count": 3,
+        "placeholder_texts": ["FX08 smoke title", "FX08 smoke subtitle"]
+      }
+    },
+    {
+      "case_id": "S002",
+      "run_dir": "smoke-002",
+      "pptx_file": "S002-defect.pptx",
+      "png_file": "slide-1.png",
+      "expect_status": "defect",
+      "expect_defect_class": "frame_overflow",
+      "regions": [
+        {
+          "region_id": "SMOKE-S002-R1",
+          "shape_name": "SMOKE-S002-R1",
+          "inspection_scope": "scored",
+          "creation": {
+            "kind": "textbox",
+            "left": 600,
+            "top": 300,
+            "width": 120,
+            "height": 40,
+            "text": "これは枠内に収容できない長い検証文字列です。折り返しても枠の下端を超えます。",
+            "margins_pt": { "left": 4, "right": 4, "top": 4, "bottom": 4 },
+            "paragraph": {
+              "alignment": 1,
+              "space_within": 1.0,
+              "line_rule_within": -1,
+              "space_before": 0,
+              "line_rule_before": 0,
+              "space_after": 0,
+              "line_rule_after": 0
+            },
+            "anchor": "top",
+            "vertical_anchor": 1,
+            "autosize": 0,
+            "wordwrap": -1,
+            "orientation": 1
+          },
+          "expect": {
+            "bound_rule": "frame_inner_bottom_overflow_and_inside_slide",
+            "frame_inner_pt": { "left": 604, "top": 304, "right": 716, "bottom": 336 },
+            "overflow_min_pt": 0.5,
+            "min_region_dark_px": 100
+          }
+        }
+      ],
+      "context_expect": {
+        "shape_count": 3,
+        "placeholder_texts": ["FX08 smoke title", "FX08 smoke subtitle"]
+      }
+    }
+  ]
+}

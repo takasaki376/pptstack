@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {spawnSync} from 'node:child_process';
+const base='poc/runs/RUN-PoC15-20261220-001/PoC15/W02',out=`${base}/form-test-002`;
+if(fs.existsSync(out))throw Error('test output exists');fs.mkdirSync(out);
+const source=fs.readFileSync(`${base}/review/index.html`,'utf8');
+const probe=`<script>addEventListener('load',async()=>{const checks=[];try{const assert=(n,v)=>{checks.push({name:n,pass:!!v});if(!v)throw Error(n)};assert('100 unanswered rows',document.querySelectorAll('article').length===100&&collect().length===100);const a=document.querySelector('article');a.querySelector('[data-field="verdict"]').value='normal';a.querySelector('[data-field="major_body_missing"]').value='false';a.querySelector('[data-field="basis"]').value='SYNTHETIC UI TEST ONLY';assert('normal accepted',collect().length===99);a.querySelector('[data-class="missing_text"]').checked=true;assert('normal with defect rejected',collect().length===100);a.querySelector('[data-field="verdict"]').value='defective';assert('defect with class accepted',collect().length===99);a.dispatchEvent(new Event('input',{bubbles:true}));assert('local save keeps 100 IDs',JSON.parse(localStorage.getItem(key)).rows.length===100);let blob=null;URL.createObjectURL=b=>{blob=b;return 'blob:test'};HTMLAnchorElement.prototype.click=function(){};window.confirm=()=>true;q('export').click();const exported=JSON.parse(await blob.text());assert('export 100 IDs and source hash',exported.rows.length===100&&exported.source_sha256===original.source_sha256&&exported.rows[0].verdict==='defective');assert('unanswered remain incomplete',exported.status==='incomplete'&&exported.rows[1].verdict===null);const result={synthetic_ui_test:true,not_human_ground_truth:true,checks,pass:checks.every(x=>x.pass)};const el=document.createElement('pre');el.id='form-test-result';el.textContent=JSON.stringify(result);document.body.append(el);}catch(e){const el=document.createElement('pre');el.id='form-test-result';el.textContent=JSON.stringify({checks,pass:false,error:e.message});document.body.append(el);}});</script>`;
+const url=pathToFileURL(path.resolve(`${base}/review/index.html`)).href;
+fs.writeFileSync(`${out}/probe.html`,source.replace('<meta charset="utf-8">',`<meta charset="utf-8"><base href="${url}">`).replace('</html>',probe+'</html>'));
+const exe='C:/Users/takas/AppData/Local/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-win64/chrome-headless-shell.exe';
+const args=['--headless','--disable-gpu','--disable-background-networking','--no-first-run',`--user-data-dir=${path.resolve(out+'/browser-profile')}`,'--virtual-time-budget=3000','--dump-dom',pathToFileURL(path.resolve(out+'/probe.html')).href];
+const r=spawnSync(exe,args,{encoding:'utf8',windowsHide:true,timeout:45000,maxBuffer:4*1024*1024});
+fs.writeFileSync(`${out}/stdout.html`,r.stdout||'');fs.writeFileSync(`${out}/stderr.log`,r.stderr||'');
+const raw=r.stdout?.match(/<pre id="form-test-result">([\s\S]*?)<\/pre>/)?.[1];
+const result=raw?JSON.parse(raw.replaceAll('&quot;','"').replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>')):{pass:false,error:r.error?.message??'missing result'};
+fs.writeFileSync(`${out}/result.json`,JSON.stringify({command:{exe,args},exitCode:r.status,...result},null,2)+'\n');console.log(JSON.stringify(result));if(!result.pass)process.exitCode=5;

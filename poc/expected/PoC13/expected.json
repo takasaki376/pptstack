@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.1",
+  "task_id": "T01-015",
+  "poc_id": "PoC13",
+  "created_at": "2026-12-15",
+  "created_before_implementation": true,
+  "note": "独立正解。生成物から逆生成しない。幾何はEMU、スライド左上原点。grpSpの子座標はchOff/chExt空間(=親と同スケール1)で記述し、描画座標は group.off + child.off で得る。",
+  "slide_rect_emu": {"A": [0, 0, 12192000, 6858000], "B": [0, 0, 9144000, 6858000], "C": [0, 0, 10160000, 8255000]},
+  "badge": {
+    "name_template": "BADGE_{S}_{n}",
+    "children_name_template": "BADGE_{S}_{n}_BG / BADGE_{S}_{n}_LABEL",
+    "logical_id_template": "P13-BDG-{S}-{n}",
+    "slide_logical_id_template": "P13-SLD-{S}-{n}",
+    "group_id_template": "ALT-{S}",
+    "text": {"line1": "案{n}", "line2": "{group_id} · {logical_id}"},
+    "geometry": {
+      "group_off_emu": {"A": [12344400, 3086100], "B": [9296400, 3086100], "C": [10312400, 3784600]},
+      "group_ext_emu": [1905000, 685800],
+      "group_chOff_emu": [0, 0],
+      "group_chExt_emu": [1905000, 685800],
+      "bg_child": {"off_emu": [0, 0], "ext_emu": [1905000, 685800]},
+      "label_child": {"off_emu": [76200, 101600], "ext_emu": [1778000, 482600]}
+    },
+    "rendered_bounds_emu": {
+      "note": "group.off+child.off、スケール1",
+      "A": {"BG": [12344400, 3086100, 1905000, 685800], "LABEL": [12420600, 3187700, 1778000, 482600]},
+      "B": {"BG": [9296400, 3086100, 1905000, 685800], "LABEL": [9372600, 3187700, 1778000, 482600]},
+      "C": {"BG": [10312400, 3784600, 1905000, 685800], "LABEL": [10388600, 3886200, 1778000, 482600]}
+    },
+    "must_not_intersect_slide_rect": true,
+    "min_right_gap_pt": 12
+  },
+  "per_case": {
+    "BD-A-1": {"slide_logical_id": "P13-SLD-A-1", "badge_logical_id": "P13-BDG-A-1", "group_id": "ALT-A", "badge_uuid": "00000000-0000-4000-8000-00000000a101", "badge_text": ["案1", "ALT-A · P13-BDG-A-1"], "title_text": "PoC13 A 案1 比較タイトル", "body_text": ["指標X=110", "指標Y=220", "出典=synthetic"]},
+    "BD-A-2": {"slide_logical_id": "P13-SLD-A-2", "badge_logical_id": "P13-BDG-A-2", "group_id": "ALT-A", "badge_uuid": "00000000-0000-4000-8000-00000000a102", "badge_text": ["案2", "ALT-A · P13-BDG-A-2"], "title_text": "PoC13 A 案2 比較タイトル", "body_text": ["指標X=330", "指標Y=440", "出典=synthetic"]},
+    "BD-B-1": {"slide_logical_id": "P13-SLD-B-1", "badge_logical_id": "P13-BDG-B-1", "group_id": "ALT-B", "badge_uuid": "00000000-0000-4000-8000-00000000b101", "badge_text": ["案1", "ALT-B · P13-BDG-B-1"], "title_text": "PoC13 B 案1 比較タイトル", "body_text": ["指標X=510", "指標Y=520", "出典=synthetic"]},
+    "BD-B-2": {"slide_logical_id": "P13-SLD-B-2", "badge_logical_id": "P13-BDG-B-2", "group_id": "ALT-B", "badge_uuid": "00000000-0000-4000-8000-00000000b102", "badge_text": ["案2", "ALT-B · P13-BDG-B-2"], "title_text": "PoC13 B 案2 比較タイトル", "body_text": ["指標X=530", "指標Y=540", "出典=synthetic"]},
+    "BD-C-1": {"slide_logical_id": "P13-SLD-C-1", "badge_logical_id": "P13-BDG-C-1", "group_id": "ALT-C", "badge_uuid": "00000000-0000-4000-8000-00000000c101", "badge_text": ["案1", "ALT-C · P13-BDG-C-1"], "title_text": "PoC13 C 案1 比較タイトル", "body_text": ["指標X=610", "指標Y=620", "出典=synthetic"]},
+    "BD-C-2": {"slide_logical_id": "P13-SLD-C-2", "badge_logical_id": "P13-BDG-C-2", "group_id": "ALT-C", "badge_uuid": "00000000-0000-4000-8000-00000000c102", "badge_text": ["案2", "ALT-C · P13-BDG-C-2"], "title_text": "PoC13 C 案2 比較タイトル", "body_text": ["指標X=630", "指標Y=640", "出典=synthetic"]}
+  },
+  "preservation_targets": {
+    "theme_master_layout": "FX02複製由来のテーマ/マスタ/レイアウトを保持。意図しないマスタ増加0",
+    "fixed_elements": "FIXED_PAGE等の固定要素・ロゴ・フッター・背景を保持",
+    "notes_links": "スライドノート/ハイパーリンクの有無を入力スナップショットと照合(新規リンク追加なし)",
+    "show_settings": "レビューコピーは発表者/クリック時を明示設定し、保存再開封後に検査。既存原本設定は変更しない",
+    "original_hashes": "poc/fixtures/FX02/{A,B,C}.pptxのSHA256はcase-manifest記載値と実行後も一致"
+  },
+  "id_truth": {
+    "note": "ページ番号は表示案内のみ。識別はslide/badge/groupの論理IDで行う。複製UUID衝突は停止",
+    "slide_ids": ["P13-SLD-A-1", "P13-SLD-A-2", "P13-SLD-B-1", "P13-SLD-B-2", "P13-SLD-C-1", "P13-SLD-C-2"],
+    "badge_ids": ["P13-BDG-A-1", "P13-BDG-A-2", "P13-BDG-B-1", "P13-BDG-B-2", "P13-BDG-C-1", "P13-BDG-C-2"],
+    "group_ids": ["ALT-A", "ALT-B", "ALT-C"],
+    "active_after_manual_deletion": {"ALT-A": ["P13-BDG-A-1"], "ALT-B": ["P13-BDG-B-1"], "ALT-C": ["P13-BDG-C-1"]},
+    "deleted_after_manual_deletion": ["P13-BDG-A-2", "P13-BDG-B-2", "P13-BDG-C-2"]
+  }
+}

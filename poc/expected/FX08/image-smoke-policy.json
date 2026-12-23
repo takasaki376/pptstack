@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1",
+  "purpose": "W01 image-candidate capability probe ONLY. Not the FX08 main threshold; main thresholds/input design are fixed later in W02/W03 review.",
+  "frozen_before_png_evaluation": true,
+  "render": {
+    "dpi": 144,
+    "px_per_pt": 2,
+    "font_name": "Yu Gothic",
+    "note": "144dpi => 1pt = 2 device px, matching the 1920x1080 slide PNG scale."
+  },
+  "metric": {
+    "name": "dilated_ink_recall",
+    "dark_luminance_max": 128,
+    "dilate_px": 3,
+    "normal_pass_min_recall": 0.5,
+    "normal_pass_min_actual_ink_px": 200,
+    "mutant_reject_max_recall": 0.5
+  },
+  "cases": {
+    "S001": {
+      "crop_px": [160, 760, 1000, 160],
+      "crop_note": "region frame 80,380,500,80pt * 2px/pt",
+      "text_origin_offset_px": [8, 8],
+      "text_origin_note": "frame origin + 4pt margins * 2px/pt; approximate, tolerance via dilation",
+      "mutations": [
+        {
+          "id": "blank_crop",
+          "type": "fill_white",
+          "rect_px": [160, 760, 1000, 160],
+          "expect": "reject"
+        },
+        {
+          "id": "erase_bottom_40pct",
+          "type": "fill_white",
+          "rect_px": [160, 860, 1000, 60],
+          "expect": "reject",
+          "note": "erases lower 40% of the crop covering the second text line area"
+        }
+      ]
+    }
+  },
+  "failure_policy": "If the normal control fails to pass, record image_candidate_status=unsupported_at_smoke, preserve evidence, and do NOT adjust thresholds or use ground truth to pass. COM/XML smoke verdict is judged separately."
+}

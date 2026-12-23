@@ -662,28 +662,17 @@
       "category": "T01",
       "type": "poc",
       "stage": "W2",
-      "detail_level": "outline",
-      "status": "TODO",
-      "instruction_path": "tasks/instructions/T01/T01-015.md",
-      "instruction_exists": false,
+      "detail_level": "detailed",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-015.md",
+      "instruction_exists": true,
       "depends_on": [
         "T01-004",
         "T01-005",
         "T01-013"
       ],
       "required_decisions": [],
-      "requirements": [
-        "F09",
-        "F12",
-        "F16"
-      ],
-      "purpose": "3サイズ6ケースで編集画面・投影・出力と設計同期を確認",
-      "outputs": [
-        "poc/reports/PoC13.md",
-        "poc/runs/PoC13証跡集合"
-      ],
-      "completion": "PoC13のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
-      "latest_result": null,
+      "latest_result": "tasks/results/T01-015/attempt-003.md",
       "poc_coverage": [
         "PoC13"
       ],
@@ -711,7 +700,9 @@
         "docs/sources/PowerPointプラグイン_技術検証計画書.md",
         "docs/sources/技術検証実行指示書.md"
       ],
-      "release_target": "MVP-v1共通基盤"
+      "release_target": "MVP-v1共通基盤",
+      "instruction_version": "0.1",
+      "contract_ref": "tasks/finish/T01-015.md#task-contract"
     },
     {
       "id": "T01-016",
@@ -719,29 +710,17 @@
       "category": "T01",
       "type": "poc",
       "stage": "W2",
-      "detail_level": "outline",
-      "status": "TODO",
+      "detail_level": "detailed",
+      "status": "BLOCKED",
       "instruction_path": "tasks/instructions/T01/T01-016.md",
-      "instruction_exists": false,
+      "instruction_exists": true,
       "depends_on": [
         "T01-011",
         "T01-012",
         "T01-013"
       ],
       "required_decisions": [],
-      "requirements": [
-        "F08",
-        "F10",
-        "NF17"
-      ],
-      "purpose": "100領域の正解で精度と修正10件を評価",
-      "outputs": [
-        "poc/reports/PoC15.md",
-        "poc/runs/PoC15証跡集合",
-        "poc/fixtures/FX08/"
-      ],
-      "completion": "PoC15のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
-      "latest_result": null,
+      "latest_result": "tasks/results/T01-016/attempt-002.md",
       "poc_coverage": [
         "PoC15"
       ],
@@ -771,7 +750,10 @@
         "docs/sources/PowerPointプラグイン_技術検証計画書.md",
         "docs/sources/技術検証実行指示書.md"
       ],
-      "release_target": "MVP-v1共通基盤"
+      "release_target": "MVP-v1共通基盤",
+      "instruction_version": "0.1",
+      "contract_ref": "tasks/instructions/T01/T01-016.md#task-contract",
+      "note": "Codex直接引継。W01 core2/2受入、画像System.Drawing候補不合格。W02生成100/25枚と配布物を検査済み。100領域の利用者正解/保存再開封待ち。W03未開始、DONEではない。"
     },
     {
       "id": "T01-017",

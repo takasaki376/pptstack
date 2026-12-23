@@ -37,7 +37,7 @@ try{
    try{
     $pres=$app.Presentations.Open($deck.pptx,0,0,0)
     foreach($s in $deck.slides){
-     $sl=$pres.Slides.Item($s.index)
+     $sl=$pres.Slides.Item([int]$s.index)
      foreach($o in $batch.outputs){
       $h=[Math]::Round($o.width*$s.H/$s.W)
       for($r=1;$r -le $o.reps;$r++){
@@ -64,7 +64,8 @@ try{
   $batchMs=[Math]::Round(([DateTime]::UtcNow-$batchStart).TotalMilliseconds,1)
   $peakBytes=$null
   if(Test-Path $peakFile){try{$peakBytes=[int64]((Get-Content $peakFile -Raw|ConvertFrom-Json).peak_bytes)}catch{};Remove-Item $peakFile -Force -ErrorAction SilentlyContinue}
-  $manifest=[ordered]@{run_id=$spec.runId;poc='PoC08';batch=$batch.label;office_version=$officeVersion;created_at=(Get-Date).ToString('o');batch_total_ms=$batchMs;export_phase_ms=[Math]::Round($exportPhaseMs,1);peak_workingset64_bytes=$peakBytes;peak_method='background job polling Get-Process POWERPNT WorkingSet64 sum every 200ms';files=$files;errors=$errors}
+  $pocName=if($spec.poc){$spec.poc}else{'PoC08'}
+  $manifest=[ordered]@{run_id=$spec.runId;poc=$pocName;batch=$batch.label;office_version=$officeVersion;created_at=(Get-Date).ToString('o');batch_total_ms=$batchMs;export_phase_ms=[Math]::Round($exportPhaseMs,1);peak_workingset64_bytes=$peakBytes;peak_method='background job polling Get-Process POWERPNT WorkingSet64 sum every 200ms';files=$files;errors=$errors}
   [IO.File]::WriteAllText((Join-Path $outDir 'manifest.json'),($manifest|ConvertTo-Json -Depth 8),$utf8)
   $allFiles+=$files;$allErrors+=$errors
   $batchResults+=[ordered]@{batch=$batch.label;files=$files.Count;errors=$errors.Count;batch_total_ms=$batchMs;export_phase_ms=[Math]::Round($exportPhaseMs,1);peak_workingset64_bytes=$peakBytes}
@@ -77,6 +78,7 @@ try{
   if([Runtime.InteropServices.Marshal]::IsComObject($app)){[void][Runtime.InteropServices.Marshal]::ReleaseComObject($app)}
  }
 }
-$index=[ordered]@{run_id=$spec.runId;poc='PoC08';created_at=(Get-Date).ToString('o');batches=$batchResults;total_files=$allFiles.Count;total_errors=$allErrors.Count}
+$pocName2=if($spec.poc){$spec.poc}else{'PoC08'}
+$index=[ordered]@{run_id=$spec.runId;poc=$pocName2;created_at=(Get-Date).ToString('o');batches=$batchResults;total_files=$allFiles.Count;total_errors=$allErrors.Count}
 [IO.File]::WriteAllText((Join-Path $root 'index.json'),($index|ConvertTo-Json -Depth 6),$utf8)
 Write-Output ("ALL DONE files={0} errors={1}" -f $allFiles.Count,$allErrors.Count)

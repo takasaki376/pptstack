@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const baseline='resources/presentation-baselines/user-default/v1/';
+const b=read(baseline+'manifest.json');
+const files=[{kind:'registered-baseline',path:baseline+b.file,expected:b.sha256}];
+for(const f of read('poc/expected/FX06/review-manifest.json').files)files.push({kind:'PoC06-immutable',path:f.immutable_source,expected:f.sha256});
+for(const p of ['poc/runs/RUN-PoC07-20261210/PoC07/manual-input-004/verification.json','poc/runs/RUN-PoC07-20261210/PoC07/updated-003/updated.pptx','poc/runs/RUN-PoC08-review-005/PoC08/audit.json','poc/runs/RUN-PoC08-20261213/PoC08/image-results/image-results.json','poc/runs/RUN-PoC08-20261213/PoC08/image-results/compare-results.json'])files.push({kind:'prerequisite-evidence',path:p});
+const result={at:new Date().toISOString(),operator:'Codex',officeOperations:false,files:files.map(f=>{if(!fs.existsSync(f.path))return {...f,status:'missing'};const actual=sha(f.path);return {...f,actual,bytes:fs.statSync(f.path).size,status:f.expected&&actual!==f.expected?'hash-mismatch':'present'};}),limitations:['PoC08 image comparison partially below proposed criteria; not reused as visual ground truth','hash presence is not an independent rerun of predecessor experiments']};
+const out='tasks/results/T01-016/prerequisites-001.json';
+if(fs.existsSync(out))throw Error('output exists');
+fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify(result,null,2));

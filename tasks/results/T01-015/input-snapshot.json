@@ -1,0 +1,87 @@
+{
+  "task": "T01-015",
+  "attempt": "001",
+  "created_at": "2026-12-14T15:17:15.835Z",
+  "inputs": {
+    "AGENTS.md": {
+      "sha256": "72163d9cfcd350bb5af1f0f28f98c0cb33b8b42630c995b96c0a8146c7856714",
+      "bytes": 5457
+    },
+    "tasks/README.md": {
+      "sha256": "050d67ededd489fd935e39233fdde6de33782f0d000b8a1806e15dbcab518d0c",
+      "bytes": 10303
+    },
+    "tasks/instructions/T01/T01-015.md": {
+      "sha256": "4445fb1fd9d82a9eda0c1d1208524f8ac2a706132502f626e2ab3948c5d51d93",
+      "bytes": 20766
+    },
+    "tasks/task-index.yaml": {
+      "sha256": "d8b6dfcdc800cfb60063cd85eee727670de3f10fccc657a8fd58066fea9f930a",
+      "bytes": 193558
+    },
+    "docs/sources/PowerPointプラグイン_技術検証計画書.md": {
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24",
+      "bytes": 61636
+    },
+    "docs/sources/技術検証実行指示書.md": {
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512",
+      "bytes": 23267
+    },
+    "poc/config/criteria.yaml": {
+      "sha256": "0c5555ade09977583c24cfda85268c7867bb79a03ffae223cfa08bdb62177885",
+      "bytes": 188330
+    },
+    "poc/config/execution.yaml": {
+      "sha256": "a942f0ff34f6bbe2707a9f7329fd9fe213fed134a2b9404637f6fb6f7c856aeb",
+      "bytes": 8361
+    },
+    "poc/cases/manifest.yaml": {
+      "sha256": "112ad6b294132c79382bc60c076286cdfc261b64bf71c05d9e1acb594e64b8b4",
+      "bytes": 245231
+    },
+    "poc/fixtures/FX02/A.pptx": {
+      "sha256": "cf24799c3dfefb03541b672decfd79ee9b263efa61c6a5a1e8f63c5de46c5fa3",
+      "bytes": 33799
+    },
+    "poc/fixtures/FX02/B.pptx": {
+      "sha256": "396e78cbca467d86dca64bb0633a4d9b31fe550deb0f6abb5fdc4aa8060a2f62",
+      "bytes": 34229
+    },
+    "poc/fixtures/FX02/C.pptx": {
+      "sha256": "739d5b79067725bceb3030569c2859050fa8a5e7b1ff2a38710500ea24cdf40b",
+      "bytes": 34214
+    },
+    "poc/reports/PoC03.md": {
+      "sha256": "da5a990fda936cb5c385ef6489794a6bd9875b13dd89db56a447ea67b907929d",
+      "bytes": 6860
+    },
+    "poc/reports/PoC10.md": {
+      "sha256": "8394fe041b45755e9925131fc19299116604dbbd5256c2cf59ac442dfc6b57c9",
+      "bytes": 8437
+    },
+    "poc/reports/PoC08.md": {
+      "sha256": "5f9da4538b8cc01df797819370db922cfc45c906a9a75318d39e247ec3b9049f",
+      "bytes": 19082
+    },
+    "tasks/results/T01-004/attempt-001.md": {
+      "sha256": "3fed939f7734dfd1dfebd22e5019739d404b6e7cdd010ee9d935dd9995e8faf4",
+      "bytes": 5231
+    },
+    "tasks/results/T01-005/attempt-002.md": {
+      "sha256": "143ac9fae8ab0c237410d3f0db13de9741b5a60940a71d5b13bfb9ef5c792fad",
+      "bytes": 5211
+    },
+    "tasks/results/T01-013/attempt-005.md": {
+      "sha256": "beba463f5ce826aad7d60252b342dafa7640842da413151524b84287605ace17",
+      "bytes": 5855
+    },
+    "tasks/planning/presentation-initialization-proposal.md": {
+      "sha256": "65e4f33e2a83e9dfc351d62345036ed58ddb56f9ceeba3146a971a0bccd77c7f",
+      "bytes": 6254
+    },
+    "resources/presentation-baselines/user-default/v1/manifest.json": {
+      "sha256": "8b1ff283ba068f439305ce12c3ede45d883073ebe4daab3bb026982c7e06e9df",
+      "bytes": 1119
+    }
+  }
+}

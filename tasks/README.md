@@ -2,6 +2,8 @@
 
 T00-003で導入。全体方針は[タスク管理方針](../docs/planning/task-management-policy.md)、現在の管理正本は[task-index.yaml](task-index.yaml)。利用者が指定した1件だけを実行し、後続を自動実行しない。
 
+詳細化・内部作業分割・他AIへの委託と受入は[AGENTS.md](AGENTS.md)を併読する。PoCは[poc/AGENTS.md](../poc/AGENTS.md)、分割指示の作成は[委託指示テンプレート](templates/delegation-work-item-template.md)を参照する。分割の受入記録は親タスクのattempt/台帳状態と区別し、本書の管理正本・採番・終了規約は維持する。
+
 ## 正本と派生物
 
 | 情報 | 正本・保存場所 | 扱い |
