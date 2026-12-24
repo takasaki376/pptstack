@@ -1,0 +1,43 @@
+{
+  "scope": "design-001 coordinates only, independent review; not a PoC experiment",
+  "capturedAt": "2026-12-23T14:50:41.470Z",
+  "results": [
+    {
+      "name": "G07 normal",
+      "intersection_area_pt2": 0
+    },
+    {
+      "name": "S04 intended nonintersection",
+      "intersection_area_pt2": 308.8311754568567
+    },
+    {
+      "name": "C07 before",
+      "intersection_area_pt2": 15144.253366450313
+    },
+    {
+      "name": "C07 after proposed move",
+      "intersection_area_pt2": 24587.178849365067
+    }
+  ],
+  "g05Normal": {
+    "edge_y": 105,
+    "panel_y_min": 140,
+    "panel_y_max": 210,
+    "intersection": false
+  },
+  "g06": {
+    "opacity_normal": 0.95,
+    "transparency_normal": 0.05,
+    "normal_description": "nearly invisible",
+    "contradiction": true
+  },
+  "g09": {
+    "declared_creation_order": [
+      "group",
+      "transform",
+      "label",
+      "edge"
+    ],
+    "group_cannot_occlude_later_label": true
+  }
+}

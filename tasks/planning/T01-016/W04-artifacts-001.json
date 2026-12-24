@@ -1,0 +1,15 @@
+{
+  "task":"T01-016","work_item":"W04","operator":"Codex",
+  "base":"poc/runs/RUN-PoC15-20261220-001/PoC15/W04-final-001",
+  "inputs":["W03/input","W03/evaluation-001","W03/validator-002","W03/validator-corrections-001","W03/corrections-main-001","W03/image-corrected-001","W03/manual-review-001","W03/user-return-001"],
+  "outputs":[
+    {"path":"evidence-manifest-001.json","fields":["files.path","files.bytes","files.sha256","excluded"]},
+    {"path":"code-manifest-001.json","fields":["files.path","files.snapshot","files.bytes","files.sha256"]},
+    {"path":"functional-audit.json","fields":["source","human","detection","corrections","evaluator","AC01","AC02","AC03","AC04"]},
+    {"path":"index-validator-tests.json","cases":["normal_actual_file","missing_file","actual_bytes_changed","wrong_source_or_run"]},
+    {"path":"audit-001.json","fields":["files_checked","hash_errors","pngs","decks","git_tracking","baseline","unrelated_task_rows"]}
+  ],
+  "normal_example":{"path":"W03/user-return-001/user-saved.pptx","sha256":"computed_from_saved_bytes","accepted":true},
+  "negative_example":{"path":"negative-fixture/missing.pptx","expected_reason":"missing_file"},
+  "completion":"All actual AC checks plus final index/management checks pass; candidate failure is reported separately from task completion. No official technology adoption."
+}

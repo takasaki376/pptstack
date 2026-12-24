@@ -1,0 +1,11 @@
+import fs from 'node:fs';import path from 'node:path';import {spawnSync} from 'node:child_process';
+const mode=process.argv[2];if(!['calibrate','smoke','main'].includes(mode))throw Error('mode invalid');
+const base='poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001';
+const script='poc/src/adapters/text-overflow/revise-boundary.ps1';let b=fs.readFileSync(script);if(b[0]!==239)fs.writeFileSync(script,Buffer.concat([Buffer.from([239,187,191]),b]));
+const trial=process.argv.includes('--trial')?process.argv[process.argv.indexOf('--trial')+1]:'001';if(!/^\d{3}$/.test(trial))throw Error('trial invalid');const label=trial==='001'?mode:mode+'-'+trial;
+fs.mkdirSync(base,{recursive:true});const out=`${base}/${label}`;if(fs.existsSync(out))throw Error('output collision');
+const args=['-NoLogo','-NoProfile','-File',path.resolve(script),'-Mode',mode,'-OutputDirectory',path.resolve(out)];if(mode!=='calibrate')args.push('-PlanFile',path.resolve(base+'/plan.json'));
+const r=spawnSync('powershell.exe',args,{encoding:'utf8',windowsHide:true,timeout:240000,maxBuffer:2*1024*1024});
+fs.writeFileSync(`${base}/${label}-stdout.log`,r.stdout||'',{flag:'wx'});fs.writeFileSync(`${base}/${label}-stderr.log`,r.stderr||'',{flag:'wx'});
+let after=null;const end=Date.now()+20000;do{const p=spawnSync('powershell.exe',['-NoLogo','-NoProfile','-File',path.resolve('poc/src/adapters/text-overflow/check-environment.ps1'),'-ProcessesOnly'],{encoding:'utf8',windowsHide:true});after=p.status===0?JSON.parse(p.stdout.replace(/^\uFEFF/,'')):null;if(after?.length===0)break;Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,200)}while(Date.now()<end);
+const result={at:new Date().toISOString(),mode,args,exitCode:r.status,error:r.error?.message??null,afterPids:after};fs.writeFileSync(`${base}/${label}-process.json`,JSON.stringify(result,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(result));if(r.status!==0||after?.length!==0)process.exitCode=5;

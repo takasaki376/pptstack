@@ -1,6 +1,6 @@
 {
   "status": "intent_only_not_human_ground_truth",
-  "input_sha256": "94b2eb5ff8254b625a3908de3cab0331cd1ec828b85bb7b8561ff408087caf7f",
+  "input_sha256": "725eaa33fdc0a8ee09f9a7028588ba77342914fb2c4d1441250a8157b625a97b",
   "cases": [
     {
       "case_id": "D037",
@@ -1122,5 +1122,6 @@
       "role": "body",
       "intended_major": false
     }
-  ]
+  ],
+  "authoring_revision": "0.3"
 }

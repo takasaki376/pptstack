@@ -39,3 +39,19 @@ FX01の入力と独立期待値を検証してから処理する。JSON Schema�
 ハング注入はCOM起動前の子PowerShell待機に限定し、その子だけを終了する。実COMが応答しなくなった場合の強制回復や全条件の障害復旧は未実証。JSON検証・比較は移植可能な候補だが、COMアダプターはWindows固有。macOS・ChatGPT連携・他言語COM・Open XML方式は未検証。
 
 T01-001の準備スナップショットは未実行時点の記録として保持する。旧準備生成器の「FX未作成・srcなし」検査は本実装後の回帰基準に使わず、今回のcore試験・実行suite・タスク/要件検査で検証する。
+
+## 過去PoCを含む一時ファイルの整理（2026-12-24）
+
+利用者の指示により、`poc`全体とリポジトリ内の参照を確認し、現在の処理から呼ばれていない試作・一回限りの補助ファイル76件をGit除外済みの `tmp/poc-workfiles/` へ移動した。
+
+| 移動したもの | 件数 |
+|---|---:|
+| PoC05の `poc/tests/cross-template/_*.mjs` 試作版（正式なevaluate/finalize/verify-editsは維持） | 56 |
+| 適用済みソース修正3件と、画像/画面の一時調査5件 | 8 |
+| PoC08/13の作業用スクリプト・調査出力・Devin会話出力 | 12 |
+
+現在の所在は、旧相対パスの前へ `tmp/poc-workfiles/` を付けて解決する。例えば `poc/tests/cross-template/_vz3.mjs` は `tmp/poc-workfiles/poc/tests/cross-template/_vz3.mjs`。移動対応表と全SHA256は `tmp/poc-workfiles-move-001.json`、全体の分類・参照調査は `tmp/poc-cleanup-audit-001.json` にローカル保存している。
+
+過去のコード索引・snapshot内のパス/hashは実行当時の履歴として保持した。移動した一時ファイルを過去索引から確認する場合は、上記対応表で現在パスへ読み替え、同じhashで確認する。移動したスクリプトは内容を変更せず保全しており、再利用する場合は元の実行場所・相対import/参照先を確認する。
+
+`runs`の成功/失敗を含む証跡、原本・利用者編集物、独立期待値、正式報告、設定/schema/環境記録、再利用コード/テストは維持した。`work`全体は一括移動していない。特に `poc/tests/slide-images/_work/negatives-results.json` は現行評価器・過去レビューの読取先なので保持している。移動だけを理由にPoC合否・タスク状態・旧hashを書き換えない。

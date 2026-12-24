@@ -1,0 +1,23 @@
+{
+  "task":"T01-016","work_item":"W03","operator":"Codex","inventory_timing":"post-implementation inventory; not represented as pre-execution JSON",
+  "design_before_execution":"W03-design-001.md and W03-design-review-001.md; image-design-002.md and smoke review govern later phases",
+  "base":"poc/runs/RUN-PoC15-20261220-001/PoC15/W03",
+  "artifacts":[
+    {"path":"input/ground-truth.json","count":100,"role":"human labels50/50 with explicit A authorization, not candidate input"},
+    {"path":"input/detector-input.json","count":100,"fields":["region_id","source_text","xml_text","frame","com_bound","font_size_pt","orientation","wordwrap","slide_png"],"role":"label-free source input"},
+    {"path":"image-main-001/isolated.pptx","slides":200,"role":"actual/reference pairs from saved native objects"},
+    {"path":"image-main-001/analysis-001/measurements.json","count":100,"role":"actual PNG-derived glyph recall and outer-frame/slide ink"},
+    {"path":"evaluation-001","count":300,"role":"three candidate results and independent truth metrics"},
+    {"path":"validator-002/audit.json","count":14,"role":"complete100 normal input acceptance and13 independent rejection probes"},
+    {"path":"validator-corrections-001/audit.json","count":3,"role":"10-correction complete input acceptance and actual PPTX missing text/17pt rejection"},
+    {"path":"corrections-main-001/corrected-with-snapshots.pptx","slides":45,"role":"25 original slides with10 corrections and20 before/after snapshots; counts kept separate"},
+    {"path":"corrections-main-001/review-source.pptx","slides":20,"role":"10 before/after pairs, native objects"},
+    {"path":"image-corrected-001/analysis-001/measurements.json","count":11,"role":"10 corrected targets including2 native split parts; not main100"},
+    {"path":"manual-review-001/review-edit.pptx","slides":20,"role":"precreated user edit copy; never overwrite after distribution"},
+    {"path":"manual-review-001/operations.json","count":10,"role":"exact slide/target/cell/part/from/to and expected saved text"},
+    {"path":"manual-review-001/index.html","count":10,"role":"normal editing instructions and response export"}
+  ],
+  "normal_example":{"region_id":"R016","prediction":{"classes":[],"has_defect":false}},
+  "negative_example":{"region_id":"R009","prediction":{"classes":["missing_text"],"has_defect":true}},
+  "uncompleted":["user ordinary edits10","Codex direct saved-user-PPTX inspection","post-user after10 native screens","final parent acceptance and audit"]
+}

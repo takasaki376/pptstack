@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-22T14:56:55.422Z",
+  "filesChecked": 185,
+  "errors": [],
+  "freeze": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/freeze-001",
+  "status": "BLOCKED",
+  "oldHumanCounts": {
+    "normal": 55,
+    "defective": 45
+  },
+  "carriedHumanLabels": 90,
+  "pendingHumanLabels": 10,
+  "management": [
+    0,
+    0,
+    0
+  ]
+}

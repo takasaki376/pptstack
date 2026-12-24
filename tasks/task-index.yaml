@@ -5,7 +5,7 @@
   "policy": "docs/planning/task-management-policy.md",
   "representation": "YAML 1.2のJSON記法。閲覧用一覧は台帳とdetailedのtask-contractから生成",
   "all_tasks_unexecuted": false,
-  "readiness": "全122件（詳細22・概要100）。詳細化済みでも実行開始ではなく、READYは入力/結果/環境/承認を確認して算出。現在の状態は各tasks行を参照",
+  "readiness": "全122件（詳細26・概要96）。詳細化済みでも実行開始ではなく、READYは入力/結果/環境/承認を確認して算出。現在の状態は各tasks行を参照",
   "outline_fields": "outlineは台帳の概要、detailedは指示書内task-contractが目的/入力/出力/要件/ACの正本。台帳にはcontract_refと版を置き二重手編集しない",
   "decision_note": "決定IDは予定識別子。提案も承認もまだ行っていない。承認が必要な後続は完了状態とは別にゲート判定する",
   "stages": [
@@ -711,8 +711,8 @@
       "type": "poc",
       "stage": "W2",
       "detail_level": "detailed",
-      "status": "BLOCKED",
-      "instruction_path": "tasks/instructions/T01/T01-016.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-016.md",
       "instruction_exists": true,
       "depends_on": [
         "T01-011",
@@ -720,7 +720,7 @@
         "T01-013"
       ],
       "required_decisions": [],
-      "latest_result": "tasks/results/T01-016/attempt-002.md",
+      "latest_result": "tasks/results/T01-016/attempt-008.md",
       "poc_coverage": [
         "PoC15"
       ],
@@ -752,8 +752,8 @@
       ],
       "release_target": "MVP-v1共通基盤",
       "instruction_version": "0.1",
-      "contract_ref": "tasks/instructions/T01/T01-016.md#task-contract",
-      "note": "Codex直接引継。W01 core2/2受入、画像System.Drawing候補不合格。W02生成100/25枚と配布物を検査済み。100領域の利用者正解/保存再開封待ち。W03未開始、DONEではない。"
+      "contract_ref": "tasks/finish/T01-016.md#task-contract",
+      "note": "規定検証と利用者通常編集10/10・保存実体/画面のCodex最終照合を完了。人手100/50:50、3候補比較、10修正、正常/負例/索引監査済み。幾何/COMは未達、画像は限定合成試験で基準充足。正式採用未承認、後続未実行。"
     },
     {
       "id": "T01-017",
@@ -761,29 +761,17 @@
       "category": "T01",
       "type": "poc",
       "stage": "W2",
-      "detail_level": "outline",
-      "status": "TODO",
+      "detail_level": "detailed",
+      "status": "BLOCKED",
       "instruction_path": "tasks/instructions/T01/T01-017.md",
-      "instruction_exists": false,
+      "instruction_exists": true,
       "depends_on": [
         "T01-011",
         "T01-013",
         "T01-015"
       ],
       "required_decisions": [],
-      "requirements": [
-        "F08",
-        "F10",
-        "NF17"
-      ],
-      "purpose": "100組の許可関係と重大遮蔽を区別し精度を評価",
-      "outputs": [
-        "poc/reports/PoC16.md",
-        "poc/runs/PoC16証跡集合",
-        "poc/fixtures/FX09/"
-      ],
-      "completion": "PoC16のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
-      "latest_result": null,
+      "latest_result": "tasks/results/T01-017/attempt-001.md",
       "poc_coverage": [
         "PoC16"
       ],
@@ -813,7 +801,10 @@
         "docs/sources/PowerPointプラグイン_技術検証計画書.md",
         "docs/sources/技術検証実行指示書.md"
       ],
-      "release_target": "MVP-v1共通基盤"
+      "release_target": "MVP-v1共通基盤",
+      "instruction_version": "0.1",
+      "contract_ref": "tasks/instructions/T01/T01-017.md#task-contract",
+      "note": "W01計画001をCodex差戻し。Devin対話端末の大量再描画で承認対象の全文確認が不安定となり中断。002未保存、全PoC実験未実施。CLI環境復旧又は実行方法の明示変更後に新attemptで再開。"
     },
     {
       "id": "T01-018",

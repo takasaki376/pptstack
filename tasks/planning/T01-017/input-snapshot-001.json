@@ -1,0 +1,414 @@
+{
+  "task_id": "T01-017",
+  "scope": "detail_and_delegation_preparation_only",
+  "captured_at": "2026-12-23T21:21:46.9999612+09:00",
+  "prerequisites": [
+    {
+      "id": "T01-011",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-011.md",
+      "latest_result": "tasks/results/T01-011/attempt-003.md"
+    },
+    {
+      "id": "T01-013",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-013.md",
+      "latest_result": "tasks/results/T01-013/attempt-005.md"
+    },
+    {
+      "id": "T01-015",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-015.md",
+      "latest_result": "tasks/results/T01-015/attempt-003.md"
+    }
+  ],
+  "task_before": {
+    "id": "T01-017",
+    "title": "意図しない重なり検出・修正の技術検証",
+    "category": "T01",
+    "type": "poc",
+    "stage": "W2",
+    "detail_level": "outline",
+    "status": "TODO",
+    "instruction_path": "tasks/instructions/T01/T01-017.md",
+    "instruction_exists": false,
+    "depends_on": [
+      "T01-011",
+      "T01-013",
+      "T01-015"
+    ],
+    "required_decisions": [],
+    "requirements": [
+      "F08",
+      "F10",
+      "NF17"
+    ],
+    "purpose": "100組の許可関係と重大遮蔽を区別し精度を評価",
+    "outputs": [
+      "poc/reports/PoC16.md",
+      "poc/runs/PoC16証跡集合",
+      "poc/fixtures/FX09/"
+    ],
+    "completion": "PoC16のPLAN全ケース・母数・基準を評価し、不合格・制約と必要代替試験を記録する",
+    "latest_result": null,
+    "poc_coverage": [
+      "PoC16"
+    ],
+    "fixture_ownership": [
+      "FX09"
+    ],
+    "plan_refs": [
+      "PLAN §8 PoC16"
+    ],
+    "completion_mode": "規定の実験・分析・必要代替試験・記録を完了。未実施はDONEにしない",
+    "input_refs": [
+      {
+        "task": "T01-011",
+        "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+      },
+      {
+        "task": "T01-013",
+        "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+      },
+      {
+        "task": "T01-015",
+        "source": "成果物と最新実行結果。観測だけの依存はobservesを参照"
+      }
+    ],
+    "source_refs": [
+      "docs/planning/task-management-policy.md",
+      "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "docs/sources/技術検証実行指示書.md"
+    ],
+    "release_target": "MVP-v1共通基盤"
+  },
+  "other_task_rows_sha256": "4329dd6bc4b08ff43f4e2e654930e33d68e23dadb9b8e99fe4a157f46a0780b0",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8436,
+      "sha256": "e48798a3e39157409d260c6c89dd06f5acbb74d319f9a315ade73cda3892779f"
+    },
+    {
+      "path": "tasks/AGENTS.md",
+      "bytes": 8245,
+      "sha256": "7a29222b3bf439290a519eb49e87d21a3e52aeda550eca35982021a0dcb8021f"
+    },
+    {
+      "path": "poc/AGENTS.md",
+      "bytes": 8238,
+      "sha256": "e5a3f0bacf95be295a60399e996afd77a8ce17fc106b2203ab2ba48f2d6e38ee"
+    },
+    {
+      "path": "tasks/README.md",
+      "bytes": 10704,
+      "sha256": "ed8cd4ebcda2896801669b88111d1343b4fef3e10a5c54694646f4d5dbaa4291"
+    },
+    {
+      "path": "docs/planning/task-management-policy.md",
+      "bytes": 26106,
+      "sha256": "33094e4fd6e4b9cb615224c876ad28ffbf63bd600c061f5224ad233cd10f9fe4"
+    },
+    {
+      "path": "docs/sources/PowerPointプラグイン_技術検証計画書.md",
+      "bytes": 61636,
+      "sha256": "5e7f0a25a7865e6ec78074c46f3b0ae68eb5de7a39cd25f1c548ddf86d5cbd24"
+    },
+    {
+      "path": "docs/sources/技術検証実行指示書.md",
+      "bytes": 23267,
+      "sha256": "e0c1243b0be034886e2a83a5c2446b24254ebfbb3a144e7e282a7ca39f283512"
+    },
+    {
+      "path": "docs/requirements/requirements.md",
+      "bytes": 245254,
+      "sha256": "ccca25c151d3d1a2913467b532984d0d46afc6240d95c717bbb7586453a72509"
+    },
+    {
+      "path": "poc/reports/PoC06.md",
+      "bytes": 8143,
+      "sha256": "0c24d99cfae8188772ac09c633e07ceb0eb0df31c8003793621c0596f52d7fc2"
+    },
+    {
+      "path": "poc/reports/PoC08.md",
+      "bytes": 19082,
+      "sha256": "5f9da4538b8cc01df797819370db922cfc45c906a9a75318d39e247ec3b9049f"
+    },
+    {
+      "path": "poc/reports/PoC13.md",
+      "bytes": 9038,
+      "sha256": "5bb98c0bbfd456529ce04d1776c94fdb9eb65072f7a08134fb2aaccd95e4747b"
+    },
+    {
+      "path": "poc/expected/PoC13/exclusion-rules.json",
+      "bytes": 5010,
+      "sha256": "fe9173fbc8f14fd3dafad9f952c866e94a532a84f4bcb336aaf1921fb6609930"
+    },
+    {
+      "path": "poc/expected/FX06/catalog.json",
+      "bytes": 12072,
+      "sha256": "7a1ecfcd1beea21e8c2bfdf2a63082eee6199755a8533eba435da1393410c922"
+    },
+    {
+      "path": "poc/expected/FX06/review-manifest.json",
+      "bytes": 54199,
+      "sha256": "fcad08a3f504b787b73a503509c343cbc541051495f1c9c458afd36cec62d21e"
+    },
+    {
+      "path": "poc/expected/PoC08/reference-manifest.json",
+      "bytes": 37200,
+      "sha256": "0cf2c524bcc191c6dda77a8bc799dc126c5581890481dc5b1ce6bf5f9f83fb19"
+    },
+    {
+      "path": "poc/runs/RUN-PoC13-devin-003/PoC13/audit-003.json",
+      "bytes": 1067,
+      "sha256": "170a7eb6d46bba5f84a5f55271c1404debc83a1f8e923fbde9929acb5d5a7108"
+    },
+    {
+      "path": "resources/presentation-baselines/user-default/v1/manifest.json",
+      "bytes": 1119,
+      "sha256": "8b1ff283ba068f439305ce12c3ede45d883073ebe4daab3bb026982c7e06e9df"
+    },
+    {
+      "path": "resources/presentation-baselines/user-default/v1/baseline.pptx",
+      "bytes": 33785,
+      "sha256": "e1db0fade43d70f7f8e58c66a8bb21a0afc4c9bd12b16d308dde129e63712397"
+    },
+    {
+      "path": "tasks/finish/T01-011.md",
+      "bytes": 9889,
+      "sha256": "3afe41a185ee83117c0c802ccc68a1e0057918cd7fb7db3b8e0df0c5889287a4"
+    },
+    {
+      "path": "tasks/results/T01-011/attempt-003.md",
+      "bytes": 1314,
+      "sha256": "36fb89a301eabb6705bfe5f8f9f51754db4c5a6ee695ac9b779cacef647867ee"
+    },
+    {
+      "path": "tasks/finish/T01-013.md",
+      "bytes": 21283,
+      "sha256": "6657424ba9795e826c9197e5a2ac71ad41f8d347b2069f0466f22fb642d5fe0e"
+    },
+    {
+      "path": "tasks/results/T01-013/attempt-005.md",
+      "bytes": 5855,
+      "sha256": "beba463f5ce826aad7d60252b342dafa7640842da413151524b84287605ace17"
+    },
+    {
+      "path": "tasks/finish/T01-015.md",
+      "bytes": 20766,
+      "sha256": "4445fb1fd9d82a9eda0c1d1208524f8ac2a706132502f626e2ab3948c5d51d93"
+    },
+    {
+      "path": "tasks/results/T01-015/attempt-003.md",
+      "bytes": 5207,
+      "sha256": "8e7d0a3b01c5413af212a11f998357d21307b98e463f385edb31be1f8129847d"
+    }
+  ],
+  "git_status_before": [
+    "M  AGENTS.md",
+    "MM docs/traceability.md",
+    "A  poc/AGENTS.md",
+    "A  poc/expected/FX08/coverage.json",
+    "AM poc/expected/FX08/expected-intent.json",
+    "A  poc/expected/FX08/image-smoke-policy.json",
+    "A  poc/expected/FX08/smoke-expected.json",
+    "A  poc/expected/PoC13/case-manifest.json",
+    "A  poc/expected/PoC13/coverage.json",
+    "A  poc/expected/PoC13/exclusion-rules-v001.json",
+    "A  poc/expected/PoC13/exclusion-rules.json",
+    "A  poc/expected/PoC13/expected.json",
+    "A  poc/expected/PoC13/manual-checklist-devin001.csv",
+    "A  poc/expected/PoC13/manual-checklist-devin001.md",
+    "A  poc/expected/PoC13/manual-checklist.csv",
+    "A  poc/expected/PoC13/manual-checklist.md",
+    "AM poc/fixtures/FX08/text-cases.json",
+    "A  poc/reports/PoC13.md",
+    "AM poc/reports/PoC15.md",
+    "A  poc/src/adapters/offslide-badges/audit-run.mjs",
+    "A  poc/src/adapters/offslide-badges/build-review.ps1",
+    "A  poc/src/adapters/offslide-badges/delete-slide.ps1",
+    "A  poc/src/adapters/offslide-badges/image-check.mjs",
+    "A  poc/src/adapters/offslide-badges/inspect-decks.mjs",
+    "A  poc/src/adapters/offslide-badges/make-compare-plan-pdf.mjs",
+    "A  poc/src/adapters/offslide-badges/make-compare-plan.mjs",
+    "A  poc/src/adapters/offslide-badges/make-controls.mjs",
+    "A  poc/src/adapters/offslide-badges/make-export-spec.mjs",
+    "A  poc/src/adapters/offslide-badges/make-image-variant.ps1",
+    "A  poc/src/adapters/offslide-badges/make-spec.mjs",
+    "A  poc/src/adapters/offslide-badges/preflight.mjs",
+    "A  poc/src/adapters/offslide-badges/review-human.mjs",
+    "A  poc/src/adapters/offslide-badges/scan-badge.ps1",
+    "A  poc/src/adapters/offslide-badges/trial-deletion.mjs",
+    "M  poc/src/adapters/slide-images/export-images.ps1",
+    "A  poc/src/adapters/text-overflow/capability-probe.ps1",
+    "A  poc/src/adapters/text-overflow/check-environment.ps1",
+    "A  poc/src/adapters/text-overflow/fixture.ps1",
+    "A  poc/src/adapters/text-overflow/generate-case.ps1",
+    "A  poc/src/adapters/text-overflow/image-capability.ps1",
+    "A  poc/src/adapters/text-overflow/inspect.ps1",
+    "A  poc/src/adapters/text-overflow/preflight.ps1",
+    "AM poc/src/adapters/text-overflow/review-images.ps1",
+    "A  poc/src/core/offslide-badges/deletion.mjs",
+    "A  poc/src/core/offslide-badges/exclusion.mjs",
+    "A  poc/src/core/offslide-badges/geometry.mjs",
+    "A  poc/src/core/offslide-badges/pptx.mjs",
+    "A  poc/src/core/offslide-badges/verdict.mjs",
+    "A  poc/src/core/offslide-badges/verify.mjs",
+    "A  poc/src/core/offslide-badges/xml.mjs",
+    "A  poc/src/core/offslide-badges/zip.mjs",
+    "A  poc/src/core/text-overflow/audit-fixture.mjs",
+    "A  poc/src/core/text-overflow/check-review-form.mjs",
+    "A  poc/src/core/text-overflow/detector-input.mjs",
+    "A  poc/src/core/text-overflow/inspect-pptx.mjs",
+    "A  poc/src/core/text-overflow/pptx-text.mjs",
+    "A  poc/src/core/text-overflow/prepare-fixture.mjs",
+    "A  poc/src/core/text-overflow/prepare-review.mjs",
+    "A  poc/src/core/text-overflow/revise-fixture.mjs",
+    "A  poc/src/core/text-overflow/run-fixture.mjs",
+    "A  poc/src/core/text-overflow/run-smoke.mjs",
+    "A  poc/src/core/text-overflow/verify-smoke.mjs",
+    "A  poc/tests/offslide-badges/verdict-negatives.mjs",
+    "A  poc/tests/text-overflow/audit-smoke.mjs",
+    "A  poc/tests/text-overflow/detector-input.test.mjs",
+    "A  poc/tests/text-overflow/saved-artifacts.test.mjs",
+    "A  tasks/AGENTS.md",
+    "M  tasks/README.md",
+    "MM tasks/dependencies.md",
+    "A  tasks/finish/T01-015.md",
+    "AD tasks/instructions/T01/T01-016.md",
+    "A  tasks/planning/T01-015-detailing.md",
+    "A  tasks/planning/T01-015-devin-design-prompt.md",
+    "A  tasks/planning/T01-015-devin-prompt.md",
+    "A  tasks/planning/T01-015-supervisor-review.md",
+    "A  tasks/planning/T01-016/W01-design-001.md",
+    "A  tasks/planning/T01-016/W01-design-002.md",
+    "A  tasks/planning/T01-016/W01-design-prompt.md",
+    "A  tasks/planning/T01-016/W01-execution-prompt.md",
+    "A  tasks/planning/T01-016/W01-review-001.md",
+    "A  tasks/planning/T01-016/W01-review-002.md",
+    "A  tasks/planning/T01-016/W01-review-003.md",
+    "A  tasks/planning/T01-016/W01-review-004.md",
+    "A  tasks/planning/T01-016/W01-runbook-001.md",
+    "A  tasks/planning/T01-016/W01.md",
+    "A  tasks/planning/T01-016/W02-artifacts-001.json",
+    "A  tasks/planning/T01-016/W02-design-001.md",
+    "A  tasks/planning/T01-016/W02-prototype-review-001.md",
+    "A  tasks/planning/T01-016/W02-review-001.md",
+    "A  tasks/planning/T01-016/W02-runbook-001.md",
+    "A  tasks/planning/T01-016/W02-runbook-review-001.md",
+    "A  tasks/planning/T01-016/W02-ui-design-001.md",
+    "A  tasks/planning/T01-016/W02.md",
+    "A  tasks/planning/T01-016/W03.md",
+    "A  tasks/planning/T01-016/W04.md",
+    "A  tasks/planning/T01-016/close-blocked.mjs",
+    "A  tasks/planning/T01-016/close-human-wait.mjs",
+    "A  tasks/planning/T01-016/delegation-plan.md",
+    "A  tasks/planning/T01-016/freeze-blocked.mjs",
+    "A  tasks/planning/T01-016/handoff-preflight.md",
+    "A  tasks/planning/T01-016/resume-codex.mjs",
+    "A  tasks/planning/T01-016/runbook-contract.md",
+    "A  tasks/planning/T01-016/start.mjs",
+    "A  tasks/planning/T01-016/verify-prerequisites.mjs",
+    "A  tasks/planning/devin-execution-workflow.md",
+    "A  tasks/results/T01-015/attempt-001.md",
+    "A  tasks/results/T01-015/attempt-002.md",
+    "A  tasks/results/T01-015/attempt-003.md",
+    "A  tasks/results/T01-015/input-snapshot.json",
+    "A  tasks/results/T01-016/attempt-001.md",
+    "A  tasks/results/T01-016/attempt-002.md",
+    "A  tasks/results/T01-016/checkpoint-002.json",
+    "A  tasks/results/T01-016/input-snapshot-001.json",
+    "A  tasks/results/T01-016/input-snapshot-002.json",
+    "A  tasks/results/T01-016/prerequisites-001.json",
+    "A  tasks/results/T01-016/report-before-002.md",
+    "A  tasks/results/T01-016/stop-audit-001.json",
+    "A  tasks/results/T01-016/validation-001.json",
+    "A  tasks/results/T01-016/working-snapshot-002.md",
+    "MM tasks/task-index.md",
+    "MM tasks/task-index.yaml",
+    "A  tasks/templates/delegation-work-item-template.md",
+    "?? poc/expected/FX08/human-ground-truth.json",
+    "?? poc/src/adapters/text-overflow/analyze-images.ps1",
+    "?? poc/src/adapters/text-overflow/audit-boundary-images.ps1",
+    "?? poc/src/adapters/text-overflow/correct-cases.ps1",
+    "?? poc/src/adapters/text-overflow/image-reference.ps1",
+    "?? poc/src/adapters/text-overflow/revise-boundary.ps1",
+    "?? poc/src/core/text-overflow/analyze-image-reference.mjs",
+    "?? poc/src/core/text-overflow/audit-boundary-revision.mjs",
+    "?? poc/src/core/text-overflow/audit-corrections.mjs",
+    "?? poc/src/core/text-overflow/candidates.mjs",
+    "?? poc/src/core/text-overflow/evaluate-candidates.mjs",
+    "?? poc/src/core/text-overflow/run-boundary-revision.mjs",
+    "?? poc/src/core/text-overflow/run-corrections.mjs",
+    "?? poc/src/core/text-overflow/run-image-reference.mjs",
+    "?? poc/src/core/text-overflow/validate-corrections.mjs",
+    "?? poc/src/core/text-overflow/validate-evaluation.mjs",
+    "?? poc/src/core/text-overflow/validate-index.mjs",
+    "?? poc/tests/text-overflow/audit-corrections.mjs",
+    "?? poc/tests/text-overflow/audit-evaluation.mjs",
+    "?? tasks/finish/T01-016.md",
+    "?? tasks/instructions/T01/T01-017.md",
+    "?? tasks/planning/T01-016/W02-boundary-revision-design-001.md",
+    "?? tasks/planning/T01-016/W02-boundary-smoke-review-001.md",
+    "?? tasks/planning/T01-016/W03-acceptance-001.md",
+    "?? tasks/planning/T01-016/W03-artifacts-001.json",
+    "?? tasks/planning/T01-016/W03-correction-smoke-review-001.md",
+    "?? tasks/planning/T01-016/W03-design-001.md",
+    "?? tasks/planning/T01-016/W03-design-review-001.md",
+    "?? tasks/planning/T01-016/W03-image-design-002.md",
+    "?? tasks/planning/T01-016/W03-image-smoke-review-001.md",
+    "?? tasks/planning/T01-016/W03-runbook-001.md",
+    "?? tasks/planning/T01-016/W04-artifacts-001.json",
+    "?? tasks/planning/T01-016/W04-design-001.md",
+    "?? tasks/planning/T01-016/W04-design-review-001.md",
+    "?? tasks/planning/T01-016/W04-runbook-001.md",
+    "?? tasks/planning/T01-016/check-boundary-review.mjs",
+    "?? tasks/planning/T01-016/check-edit-review.mjs",
+    "?? tasks/planning/T01-016/check-recheck-001.mjs",
+    "?? tasks/planning/T01-016/criterion-resolution-001.md",
+    "?? tasks/planning/T01-016/finalize-task.mjs",
+    "?? tasks/planning/T01-016/freeze-W03-human-wait.mjs",
+    "?? tasks/planning/T01-016/freeze-boundary-wait.mjs",
+    "?? tasks/planning/T01-016/prepare-boundary-review.mjs",
+    "?? tasks/planning/T01-016/prepare-correction-image-input.mjs",
+    "?? tasks/planning/T01-016/prepare-corrections.mjs",
+    "?? tasks/planning/T01-016/prepare-edit-review.mjs",
+    "?? tasks/planning/T01-016/prepare-recheck-001.mjs",
+    "?? tasks/planning/T01-016/recompute-metrics.mjs",
+    "?? tasks/planning/T01-016/recover-final-user-edit.mjs",
+    "?? tasks/planning/T01-016/recover-human-001.mjs",
+    "?? tasks/planning/T01-016/recover-human-002.mjs",
+    "?? tasks/planning/T01-016/recover-human-003.mjs",
+    "?? tasks/planning/T01-016/start-W03.mjs",
+    "?? tasks/planning/T01-017/",
+    "?? tasks/results/T01-016/attempt-003.md",
+    "?? tasks/results/T01-016/attempt-004.md",
+    "?? tasks/results/T01-016/attempt-005.md",
+    "?? tasks/results/T01-016/attempt-006.md",
+    "?? tasks/results/T01-016/attempt-007.md",
+    "?? tasks/results/T01-016/attempt-008.md",
+    "?? tasks/results/T01-016/checkpoint-005.json",
+    "?? tasks/results/T01-016/checkpoint-007.json",
+    "?? tasks/results/T01-016/completion-audit-008.json",
+    "?? tasks/results/T01-016/report-before-008.md"
+  ],
+  "permissions": {
+    "rules_path": "C:\\Users\\takas\\.codex\\rules\\default.rules",
+    "read_success": true,
+    "devin_print_allow": true,
+    "devin_cloud_allow_confirmed": false,
+    "environment_permissions_still_apply": true
+  },
+  "environment": {
+    "devin_path": "C:\\Users\\takas\\AppData\\Local\\devin\\cli\\bin\\devin.exe",
+    "help_flags_confirmed": [
+      "-p",
+      "--model",
+      "--prompt-file"
+    ],
+    "model_availability": "not_checked",
+    "powerpoint_capability": "not_checked",
+    "poc_executed": false
+  }
+}

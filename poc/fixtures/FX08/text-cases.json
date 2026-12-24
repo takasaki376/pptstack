@@ -256,7 +256,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": true,
       "variant": 3,
@@ -268,14 +268,16 @@
       "rect": {
         "left": 506,
         "top": 342,
-        "width": 400,
-        "height": 28.600000381469727
+        "width": 171,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": -1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": -1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -527,7 +529,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": false,
       "variant": 1,
@@ -539,14 +541,16 @@
       "rect": {
         "left": 506,
         "top": 342,
-        "width": 400,
-        "height": 30.600000381469727
+        "width": 173,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": 1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": 1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -896,7 +900,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": false,
       "variant": 5,
@@ -908,14 +912,16 @@
       "rect": {
         "left": 38,
         "top": 342,
-        "width": 400,
-        "height": 30.600000381469727
+        "width": 173,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": 1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": 1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -1000,7 +1006,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": true,
       "variant": 5,
@@ -1012,14 +1018,16 @@
       "rect": {
         "left": 506,
         "top": 112,
-        "width": 400,
-        "height": 28.600000381469727
+        "width": 171,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": -1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": -1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -1204,7 +1212,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": true,
       "variant": 1,
@@ -1216,14 +1224,16 @@
       "rect": {
         "left": 506,
         "top": 342,
-        "width": 400,
-        "height": 28.600000381469727
+        "width": 171,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": -1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": -1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -1242,7 +1252,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": false,
       "variant": 4,
@@ -1254,14 +1264,16 @@
       "rect": {
         "left": 38,
         "top": 112,
-        "width": 400,
-        "height": 30.600000381469727
+        "width": 173,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": 1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": 1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -1943,7 +1955,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": true,
       "variant": 2,
@@ -1955,14 +1967,16 @@
       "rect": {
         "left": 506,
         "top": 112,
-        "width": 400,
-        "height": 28.600000381469727
+        "width": 171,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": -1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": -1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -2182,7 +2196,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": false,
       "variant": 2,
@@ -2194,14 +2208,16 @@
       "rect": {
         "left": 38,
         "top": 112,
-        "width": 400,
-        "height": 30.600000381469727
+        "width": 173,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": 1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": 1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -2784,7 +2800,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": true,
       "variant": 4,
@@ -2796,14 +2812,16 @@
       "rect": {
         "left": 38,
         "top": 342,
-        "width": 400,
-        "height": 28.600000381469727
+        "width": 171,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": -1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": -1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -3156,7 +3174,7 @@
       "font_name": "Yu Gothic",
       "orientation": 1,
       "rotation": 0,
-      "wordwrap": -1,
+      "wordwrap": 0,
       "bullet": false,
       "defect_intent": false,
       "variant": 3,
@@ -3168,14 +3186,16 @@
       "rect": {
         "left": 506,
         "top": 112,
-        "width": 400,
-        "height": 30.600000381469727
+        "width": 173,
+        "height": 40
       },
       "calibration_ref": {
-        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/calibrate/generation.json",
-        "sha256": "8a43b5e28db5e8543b3c18bb6ec6287a21197dc57d7b60d7d32edd938c7a1255",
-        "base_height": 29.600000381469727,
-        "delta_pt": 1
+        "path": "poc/runs/RUN-PoC15-20261220-001/PoC15/W02/boundary-revision-001/calibrate-002/calibration.json",
+        "sha256": "605e53fac05cfd3fde1ed28f354c741cbf4ea697015492f1a83779e47aa3dc03",
+        "dimension": "width",
+        "reference_width_pt": 172,
+        "delta_pt": 1,
+        "method": "independent saved PNG actual ink right edge; threshold96"
       }
     },
     {
@@ -3380,5 +3400,7 @@
       "calibration_ref": null
     }
   ],
-  "authoring_revision": "0.2"
+  "authoring_revision": "0.3",
+  "parent_input_sha256": "94b2eb5ff8254b625a3908de3cab0331cd1ec828b85bb7b8561ff408087caf7f",
+  "revision_reason": "Actual ink width boundary pair after human normal labels for prior COM line-height pairs."
 }

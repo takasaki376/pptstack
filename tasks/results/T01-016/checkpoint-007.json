@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-22T22:54:42.075Z",
+  "freeze": "poc/runs/RUN-PoC15-20261220-001/PoC15/W03/manual-wait-002",
+  "files": 1481,
+  "hash_errors": [],
+  "status": "BLOCKED",
+  "pending_normal_edits": 10,
+  "management": [
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-12-23T22:33:22.5223582+09:00",
+  "powershell": "7.6.11",
+  "node": "v24.22.1",
+  "powerpoint_pids": [],
+  "office_version": "16.0.20625.20232",
+  "office_platform": "x64",
+  "powerpoint_activated": false,
+  "model": "swe-2-flash-medium",
+  "model_listing": "confirmed by devin models exit 0 after sandbox connection failure",
+  "permission_mode_changed": false
+}

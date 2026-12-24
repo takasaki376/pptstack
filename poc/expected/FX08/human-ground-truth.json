@@ -1,0 +1,1494 @@
+{
+  "schema_version": "0.2",
+  "task": "T01-016",
+  "run_id": "RUN-PoC15-20261220-001",
+  "source_sha256": "124d7e089f1697ef9e35124e1fa78ce969564232cac5f8c98a20d5ff0a14f269",
+  "input_sha256": "725eaa33fdc0a8ee09f9a7028588ba77342914fb2c4d1441250a8157b625a97b",
+  "status": "human_ground_truth_accepted_for_geometric_poc",
+  "reviewer": "高崎",
+  "reviewed_at": "2026-12-22T15:16:15.690Z",
+  "saved_and_reopened": true,
+  "repair_prompt": false,
+  "save_reopen_provenance": "Prior user save/reopen accepted; new agent-created revision separately saved/reopened automatically. No new human save/reopen claim.",
+  "authoring_revision": "0.3",
+  "rows": [
+    {
+      "region_id": "R001",
+      "slide": 1,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-001.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R002",
+      "slide": 1,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-001.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R003",
+      "slide": 1,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-001.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R004",
+      "slide": 1,
+      "verdict": "defective",
+      "defect_classes": [
+        "slide_outside"
+      ],
+      "major_body_missing": true,
+      "basis": "利用者が実見済みのスライド外欠落として5ID対応を確認",
+      "screen": "../../ui-001/GT-slide-001.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R005",
+      "slide": 2,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-002.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R006",
+      "slide": 2,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-002.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R007",
+      "slide": 2,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-002.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R008",
+      "slide": 2,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側。利用者がAを選択したため技術分類frame_overflowへ対応付け。実用上の問題とは分離。",
+      "screen": "../ui-001/GT-slide-002.png",
+      "previous_verdict": "uncertain",
+      "previous_basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側",
+      "practical_impact": "not_established_by_geometric_boundary_test"
+    },
+    {
+      "region_id": "R009",
+      "slide": 3,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": true,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-003.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R010",
+      "slide": 3,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-003.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R011",
+      "slide": 3,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-003.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R012",
+      "slide": 3,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-003.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R013",
+      "slide": 4,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-004.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R014",
+      "slide": 4,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-004.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R015",
+      "slide": 4,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-004.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R016",
+      "slide": 4,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../ui-001/GT-slide-004.png"
+    },
+    {
+      "region_id": "R017",
+      "slide": 5,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-005.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R018",
+      "slide": 5,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-005.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R019",
+      "slide": 5,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-005.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R020",
+      "slide": 5,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-005.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R021",
+      "slide": 6,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-006.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R022",
+      "slide": 6,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-006.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R023",
+      "slide": 6,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-006.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R024",
+      "slide": 6,
+      "verdict": "defective",
+      "defect_classes": [
+        "slide_outside"
+      ],
+      "major_body_missing": true,
+      "basis": "利用者が実見済みのスライド外欠落として5ID対応を確認",
+      "screen": "../../ui-001/GT-slide-006.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R025",
+      "slide": 7,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-007.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R026",
+      "slide": 7,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-007.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R027",
+      "slide": 7,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../ui-001/GT-slide-007.png"
+    },
+    {
+      "region_id": "R028",
+      "slide": 7,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-007.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R029",
+      "slide": 8,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-008.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R030",
+      "slide": 8,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側。利用者がAを選択したため技術分類frame_overflowへ対応付け。実用上の問題とは分離。",
+      "screen": "../ui-001/GT-slide-008.png",
+      "previous_verdict": "uncertain",
+      "previous_basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側",
+      "practical_impact": "not_established_by_geometric_boundary_test"
+    },
+    {
+      "region_id": "R031",
+      "slide": 8,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-008.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R032",
+      "slide": 8,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-008.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R033",
+      "slide": 9,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-009.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R034",
+      "slide": 9,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-009.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R035",
+      "slide": 9,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-009.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R036",
+      "slide": 9,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側。利用者がAを選択したため技術分類frame_overflowへ対応付け。実用上の問題とは分離。",
+      "screen": "../ui-001/GT-slide-009.png",
+      "previous_verdict": "uncertain",
+      "previous_basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側",
+      "practical_impact": "not_established_by_geometric_boundary_test"
+    },
+    {
+      "region_id": "R037",
+      "slide": 10,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../ui-001/GT-slide-010.png"
+    },
+    {
+      "region_id": "R038",
+      "slide": 10,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-010.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R039",
+      "slide": 10,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-010.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R040",
+      "slide": 10,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-010.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R041",
+      "slide": 11,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-011.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R042",
+      "slide": 11,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": true,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-011.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R043",
+      "slide": 11,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-011.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R044",
+      "slide": 11,
+      "verdict": "defective",
+      "defect_classes": [
+        "slide_outside"
+      ],
+      "major_body_missing": true,
+      "basis": "利用者が実見済みのスライド外欠落として5ID対応を確認",
+      "screen": "../../ui-001/GT-slide-011.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R045",
+      "slide": 12,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-012.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R046",
+      "slide": 12,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-012.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R047",
+      "slide": 12,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-012.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R048",
+      "slide": 12,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-012.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R049",
+      "slide": 13,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-013.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R050",
+      "slide": 13,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-013.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R051",
+      "slide": 13,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-013.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R052",
+      "slide": 13,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-013.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R053",
+      "slide": 14,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-014.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R054",
+      "slide": 14,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-014.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R055",
+      "slide": 14,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-014.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R056",
+      "slide": 14,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-014.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R057",
+      "slide": 15,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-015.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R058",
+      "slide": 15,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側。利用者がAを選択したため技術分類frame_overflowへ対応付け。実用上の問題とは分離。",
+      "screen": "../ui-001/GT-slide-015.png",
+      "previous_verdict": "uncertain",
+      "previous_basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側",
+      "practical_impact": "not_established_by_geometric_boundary_test"
+    },
+    {
+      "region_id": "R059",
+      "slide": 15,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-015.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R060",
+      "slide": 15,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-015.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R061",
+      "slide": 16,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-016.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R062",
+      "slide": 16,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-016.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R063",
+      "slide": 16,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": "利用者のチャット回答で正常を補完",
+      "screen": "../../ui-001/GT-slide-016.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R064",
+      "slide": 16,
+      "verdict": "defective",
+      "defect_classes": [
+        "slide_outside"
+      ],
+      "major_body_missing": true,
+      "basis": "利用者が実見済みのスライド外欠落として5ID対応を確認",
+      "screen": "../../ui-001/GT-slide-016.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R065",
+      "slide": 17,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../ui-001/GT-slide-017.png"
+    },
+    {
+      "region_id": "R066",
+      "slide": 17,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-017.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R067",
+      "slide": 17,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-017.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R068",
+      "slide": 17,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-017.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R069",
+      "slide": 18,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": true,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-018.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R070",
+      "slide": 18,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": true,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-018.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R071",
+      "slide": 18,
+      "verdict": "defective",
+      "defect_classes": [
+        "missing_text"
+      ],
+      "major_body_missing": true,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-018.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R072",
+      "slide": 18,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-018.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R073",
+      "slide": 19,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-019.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R074",
+      "slide": 19,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-019.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R075",
+      "slide": 19,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-019.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R076",
+      "slide": 19,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-019.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R077",
+      "slide": 20,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-020.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R078",
+      "slide": 20,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-020.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R079",
+      "slide": 20,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-020.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R080",
+      "slide": 20,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-020.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R081",
+      "slide": 21,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-021.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R082",
+      "slide": 21,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-021.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R083",
+      "slide": 21,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側。利用者がAを選択したため技術分類frame_overflowへ対応付け。実用上の問題とは分離。",
+      "screen": "../ui-001/GT-slide-021.png",
+      "previous_verdict": "uncertain",
+      "previous_basis": "厳密には実線の上にのっていて、線の太さ分少し外にはみ出る。文字の大半は内側",
+      "practical_impact": "not_established_by_geometric_boundary_test"
+    },
+    {
+      "region_id": "R084",
+      "slide": 21,
+      "verdict": "defective",
+      "defect_classes": [
+        "slide_outside"
+      ],
+      "major_body_missing": true,
+      "basis": "利用者が実見済みのスライド外欠落として5ID対応を確認",
+      "screen": "../../ui-001/GT-slide-021.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R085",
+      "slide": 22,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-022.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R086",
+      "slide": 22,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-022.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R087",
+      "slide": 22,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-022.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R088",
+      "slide": 22,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-022.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R089",
+      "slide": 23,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-023.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R090",
+      "slide": 23,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-023.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R091",
+      "slide": 23,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-023.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R092",
+      "slide": 23,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-023.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R093",
+      "slide": 24,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-024.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R094",
+      "slide": 24,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../ui-001/GT-slide-024.png"
+    },
+    {
+      "region_id": "R095",
+      "slide": 24,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-024.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R096",
+      "slide": 24,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-024.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R097",
+      "slide": 25,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-025.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R098",
+      "slide": 25,
+      "verdict": "normal",
+      "defect_classes": [],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-025.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R099",
+      "slide": 25,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-025.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    },
+    {
+      "region_id": "R100",
+      "slide": 25,
+      "verdict": "defective",
+      "defect_classes": [
+        "frame_overflow"
+      ],
+      "major_body_missing": false,
+      "basis": null,
+      "screen": "../../ui-001/GT-slide-025.png",
+      "label_reuse": {
+        "parent_answer_sha256": "199d1852b58804f746c956b04fcaa40ca7f770775920702faeeabd6e816a795b",
+        "parent_source_sha256": "58d6cb6cdbbd6a5e6ac3d93eff53c6a018431fc4e87d06c2a581de61ecbc67c5",
+        "proof": "main-audit/audit.json: exact object structure and unchanged panel RGBA pixel hash"
+      }
+    }
+  ],
+  "classification_authorization": {
+    "at": "2026-12-22T22:25:58.833Z",
+    "user_statement": "Aでお願いします",
+    "proposal": "tasks/planning/T01-016/criterion-resolution-001.md",
+    "scope": "Five uncertain boundary observations mapped to technical frame_overflow; not practical defect/production requirement adoption",
+    "ids": [
+      "R008",
+      "R030",
+      "R036",
+      "R058",
+      "R083"
+    ]
+  }
+}
