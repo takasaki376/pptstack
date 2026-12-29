@@ -1,7 +1,7 @@
 # PoC13 利用者確認チェックリスト（T01-015 attempt-001）
 
 対象run：RUN-PoC13-devin-001／作成日：2026-12-15
-作業ディレクトリ：`C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\`
+作業ディレクトリ：`poc\work\PoC13\RUN-PoC13-devin-001\review\`
 
 ## 事前説明（依頼文へ転記）
 
@@ -15,9 +15,9 @@
 
 | 記号 | ファイル | サイズ | 案1=1枚目 | 案2=2枚目 |
 |---|---|---|---|---|
-| A | `C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx` | 960×540pt | P13-SLD-A-1 / P13-BDG-A-1 | P13-SLD-A-2 / P13-BDG-A-2 |
-| B | `C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx` | 720×540pt | P13-SLD-B-1 / P13-BDG-B-1 | P13-SLD-B-2 / P13-BDG-B-2 |
-| C | `C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx` | 800×650pt | P13-SLD-C-1 / P13-BDG-C-1 | P13-SLD-C-2 / P13-BDG-C-2 |
+| A | `poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx` | 960×540pt | P13-SLD-A-1 / P13-BDG-A-1 | P13-SLD-A-2 / P13-BDG-A-2 |
+| B | `poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx` | 720×540pt | P13-SLD-B-1 / P13-BDG-B-1 | P13-SLD-B-2 / P13-BDG-B-2 |
+| C | `poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx` | 800×650pt | P13-SLD-C-1 / P13-BDG-C-1 | P13-SLD-C-2 / P13-BDG-C-2 |
 
 比較用PNG：`review\png\`（badge有）と `review\png-nobadge\`（badge無）。PDF：`review\pdf\review-{A,B,C}-editable.pdf`（各2ページ）。
 

@@ -1,6 +1,6 @@
 # W03実行手順（Codex直接担当）
 
-cwd C:/Users/takas/llmPlugin/pptstack。W03-design-001を先に自己レビューし、label-free入力/ID/保存実体と画像能力が成立してから全100へ進む。既存PowerPointへ接続しない。安全な専用PowerPoint操作は利用者から許可済み、実行は環境の権限規則に従う。
+cwd .。W03-design-001を先に自己レビューし、label-free入力/ID/保存実体と画像能力が成立してから全100へ進む。既存PowerPointへ接続しない。安全な専用PowerPoint操作は利用者から許可済み、実行は環境の権限規則に従う。
 
 1. `node tasks/planning/T01-016/start-W03.mjs`（実施済み。再実行禁止、出力衝突）
 2. `node poc/src/core/text-overflow/run-image-reference.mjs smoke` → 保存再開封/PNG/実XML/負例を確認し受入記録。

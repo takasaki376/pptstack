@@ -6,7 +6,7 @@ for(let i=1;i<=4;i++)for(const mode of ['before','after']){const id='FMT-B0'+i,s
 put('poc/expected/FX05/alternatives/review-manifest.json',{status:'pending',files,old_confirmations_not_reused:true});
 put('poc/expected/FX05/alternatives/manual-review.md',`# T01-023 通常PowerPoint操作確認（新候補）
 
-保存先：C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\fixtures\\FX05\\alternatives\\review
+保存先：poc\\fixtures\\FX05\\alternatives\\review
 
 利用者が今回新しく確認する。自動COM再開封/保存/画像は通常操作確認の代用にしない。修復要求や文字/図形の欠落、編集不可、保存/再開封の問題があれば対象名と内容を回答する。
 

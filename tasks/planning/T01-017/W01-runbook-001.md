@@ -2,7 +2,7 @@
 
 - 状態：**PLAN_ONLY 手順書**。実装・PowerPoint操作・FX09生成は未実施。Codex `W01-plan-review-NNN.md` と明示EXECUTE指示を受けるまで全コマンドを実行しない。
 - 対応設計：`tasks/planning/T01-017/W01-design-001.md`（本書と対）。全API根拠・probe・schema・100定義は設計書を正本とし、本書はコマンド工程のみを定める。
-- cwd：`C:\Users\takas\llmPlugin\pptstack`（Git Bash表記 `/c/Users/takas/llmPlugin/pptstack`）。
+- cwd：`.`（Git Bash表記 `.`）。
 - シェル：外側はbash（Git Bash）。PowerShell系は `pwsh.exe` を第一候補（environment-readonly-001.json実測 PS **7.6.11**）。`pwsh.exe` が無い/版不一致なら `powershell.exe` へ無断代替せず停止報告。Node は `node`（実測 v24.22.1）。
 - 本W01にMAIN工程はない。全工程は PLAN_ONLY(済)→REVIEW→EXECUTE(SMOKE範囲のみ)→受入待ち。
 
@@ -23,8 +23,8 @@
 ## 1. 実行前の共通変数（各コマンドブロックの先頭で初期化）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
-ROOT=/c/Users/takas/llmPlugin/pptstack
+cd .
+ROOT=.
 PWSH=pwsh.exe
 DATE=$(date +%Y%m%d)
 RUNROOT="poc/runs/RUN-PoC16-${DATE}-001"
@@ -44,7 +44,7 @@ TESTS=poc/tests/overlap
 ### E0-1 inputChecks全件hash再計算（snapshot-002、24件）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 node -e "const fs=require('fs'),c=require('crypto'),path=require('path');const s=JSON.parse(fs.readFileSync('tasks/planning/T01-017/input-snapshot-002.json','utf8'));let bad=0,miss=0;for(const f of s.inputChecks){const p=path.join(s.root||'.',f.path);if(!fs.existsSync(p)){console.log('MISSING',f.path);miss++;continue}const h=c.createHash('sha256').update(fs.readFileSync(p)).digest('hex');if(h!==f.expected){console.log('MISMATCH',f.path,'expected',f.expected,'actual',h);bad++}}console.log('checked',s.inputChecks.length,'mismatch',bad,'missing',miss);process.exit(bad+miss?5:0)"
 ```
 - 期待：`checked 24 mismatch 0 missing 0`、exit 0。
@@ -53,13 +53,13 @@ node -e "const fs=require('fs'),c=require('crypto'),path=require('path');const s
 ### E0-2 git状態の保全記録
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 git status --porcelain > "${RUNROOT:-poc/runs}/.git-status-pre-$(date +%Y%m%d-%H%M%S).txt" 2>&1 || git status --porcelain
 ```
 - 実際にはrun未作成のため、出力は `poc/runs/` が無ければコンソール記録のみとし、E0-5でrun作成後に `pre-execute` スナップショットを保存する。ここでは `git status --porcelain` を実行して目視記録（stdoutをW01-resultへ転記）。
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 git status --porcelain
 git check-ignore -v poc/runs poc/work poc/fixtures/FX09 poc/expected/FX09 || true
 ```
@@ -68,7 +68,7 @@ git check-ignore -v poc/runs poc/work poc/fixtures/FX09 poc/expected/FX09 || tru
 ### E0-3 ランタイム・PowerPoint・baseline確認
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 node --version
 pwsh.exe -NoLogo -NoProfile -Command "\$PSVersionTable.PSVersion.ToString()"
 node -e "const {execSync}=require('child_process');try{const v=execSync('reg query \"HKLM\\SOFTWARE\\Microsoft\\Office\\ClickToRun\\Configuration\" /v VersionToReport',{encoding:'utf8'});console.log(v)}catch(e){console.log('REG_QUERY_FAIL',e.message)}"
@@ -83,7 +83,7 @@ node -e "const fs=require('fs'),c=require('crypto');const b='resources/presentat
 ### E1-0 出力ディレクトリ作成（既存なら停止）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 for d in poc/fixtures/FX09 poc/expected/FX09 poc/src/core/overlap poc/src/adapters/overlap poc/tests/overlap; do
   if [ -e "$d" ]; then echo "EXISTS $d"; else mkdir -p "$d" && echo "MKDIR $d"; fi
 done
@@ -94,7 +94,7 @@ ls -la poc/fixtures/FX09 poc/expected/FX09
 ### E1-1 author-definitions実行（構成変更案が採用された場合のみ）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 node poc/src/core/overlap/author-definitions.mjs --fixture-dir poc/fixtures/FX09 --expected-dir poc/expected/FX09
 echo "EXIT=$?"
 ```
@@ -104,7 +104,7 @@ echo "EXIT=$?"
 ### E1-2 contracts自己検査（生成直後）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 node poc/src/core/overlap/contracts.mjs \
   --cases poc/fixtures/FX09/overlap-cases.json \
   --expected poc/expected/FX09/expected.json \
@@ -153,7 +153,7 @@ E1-1がauthor-definitionsを必要とするため、実装順は **contracts.mjs
 ### E2-2 構文検査
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 for f in poc/src/core/overlap/contracts.mjs poc/src/core/overlap/author-definitions.mjs poc/src/core/overlap/preflight.mjs poc/src/core/overlap/inspect-pptx.mjs poc/src/core/overlap/verify-smoke.mjs poc/src/core/overlap/run-smoke.mjs poc/tests/overlap/contracts.test.mjs; do
   node --check "$f" && echo "OK $f" || echo "SYNTAX_FAIL $f"
 done
@@ -178,7 +178,7 @@ E1-2通過後、以下をCodexへ提示して確認を取る：
 ### E3-0 runルート作成
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 DATE=$(date +%Y%m%d)
 N=001
 while [ -e "poc/runs/RUN-PoC16-${DATE}-${N}" ]; do N=$((10#$N+1)); done
@@ -191,7 +191,7 @@ echo "RUNROOT=${RUNROOT}"
 ### E3-1 preflight実行（正常＋5負例）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 node poc/src/core/overlap/preflight.mjs \
   --cases poc/fixtures/FX09/overlap-cases.json \
   --expected poc/expected/FX09/expected.json \
@@ -210,7 +210,7 @@ echo "EXIT=$?"
 ### E3-2 contracts単体試験
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 node --test poc/tests/overlap/contracts.test.mjs
 echo "EXIT=$?"
 ```
@@ -221,7 +221,7 @@ echo "EXIT=$?"
 ### E4-0 preflight-only（環境・構文・manifest）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 RUNROOT="poc/runs/RUN-PoC16-$(date +%Y%m%d)-001"   # E3-0で確定した値に置換
 node poc/src/core/overlap/run-smoke.mjs --preflight-only --run-root "${RUNROOT}/PoC16" --trial W01-smoke-001
 echo "EXIT=$?"
@@ -232,7 +232,7 @@ echo "EXIT=$?"
 ### E4-1 スモーク本実行（fixture→inspect→inspect-pptx→verify）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 node poc/src/core/overlap/run-smoke.mjs --run-root "${RUNROOT}/PoC16" --trial W01-smoke-001
 echo "EXIT=$?"
 ```
@@ -247,7 +247,7 @@ echo "EXIT=$?"
 ### E4-2 実体の手動照合（Codex受入の前段）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 SMOKE_DIR="${RUNROOT}/PoC16/W01-smoke-001"
 ls -la "${SMOKE_DIR}" "${SMOKE_DIR}/png"
 node -e "const fs=require('fs');for(const f of ['smoke.pptx','com-observations.json','xml-observations.json','generation.json','process-lease.json','cleanup-result.json','smoke-result.json']){const p='${SMOKE_DIR}/'+f;console.log(f,fs.existsSync(p)?fs.statSync(p).size:'MISSING')}"
@@ -260,7 +260,7 @@ pwsh.exe -NoLogo -NoProfile -Command "\$p=@(Get-Process POWERPNT -ErrorAction Si
 ### E5-1 index.json生成（run内全ファイルhash）
 
 ```bash
-cd /c/Users/takas/llmPlugin/pptstack
+cd .
 SMOKE_DIR="${RUNROOT}/PoC16/W01-smoke-001"
 node -e "const fs=require('fs'),c=require('crypto'),path=require('path');const root='${SMOKE_DIR}';const out=[];function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory())walk(p);else if(e.name!=='index.json'){const b=fs.readFileSync(p);out.push({path:path.relative(root,p).replace(/\\\\/g,'/'),bytes:b.length,sha256:c.createHash('sha256').update(b).digest('hex')})}}}walk(root);fs.writeFileSync(path.join(root,'index.json'),JSON.stringify({root,files:out},null,2));console.log('indexed',out.length)"
 ```

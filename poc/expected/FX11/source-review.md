@@ -1,6 +1,6 @@
 # FX11 初期3枚の確認
 
-対象：`C:\Users\takas\llmPlugin\pptstack\poc\fixtures\FX11\source-review-editable.pptx`
+対象：`poc\fixtures\FX11\source-review-editable.pptx`
 
 最初から確認用コピーです。編集する場合はそのままCtrl+Sで構いません。評価原本は別に保全しています。
 

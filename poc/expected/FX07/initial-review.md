@@ -1,6 +1,6 @@
 # FX07 初期9枚の通常確認
 
-対象：`C:\Users\takas\llmPlugin\pptstack\poc\fixtures\FX07\initial-review-editable.pptx`
+対象：`poc\fixtures\FX07\initial-review-editable.pptx`
 
 初めから確認用コピーで、原本は別保全しています。今回は初期素材の表示と編集入口の確認です。値の変更・保存再開封は更新後の別コピーで確認します。
 

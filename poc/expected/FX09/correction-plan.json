@@ -1,0 +1,246 @@
+{
+  "schema_version": "0.2",
+  "cases": [
+    {
+      "id": "C01",
+      "caseId": "D001",
+      "operation": "move",
+      "target": "FX09-P018-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        96,
+        96,
+        320,
+        110
+      ],
+      "after": [
+        96,
+        340,
+        320,
+        110
+      ],
+      "editTarget": "FX09-P018-A",
+      "editText": "確認 C01",
+      "connectionsRequired": false
+    },
+    {
+      "id": "C02",
+      "caseId": "D006",
+      "operation": "align",
+      "target": "FX09-P088-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        108,
+        104,
+        300,
+        60
+      ],
+      "after": [
+        108,
+        340,
+        300,
+        60
+      ],
+      "editTarget": "FX09-P088-A",
+      "editText": "確認 C02",
+      "connectionsRequired": false
+    },
+    {
+      "id": "C03",
+      "caseId": "D011",
+      "operation": "move",
+      "target": "FX09-P058-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        90,
+        90,
+        420,
+        130
+      ],
+      "after": [
+        90,
+        340,
+        420,
+        130
+      ],
+      "editTarget": "FX09-P058-A",
+      "editText": "確認 C03",
+      "connectionsRequired": false
+    },
+    {
+      "id": "C04",
+      "caseId": "D016",
+      "operation": "align",
+      "target": "FX09-P028-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        96,
+        96,
+        320,
+        110
+      ],
+      "after": [
+        96,
+        340,
+        320,
+        110
+      ],
+      "editTarget": "FX09-P028-A",
+      "editText": "確認 C04",
+      "connectionsRequired": false
+    },
+    {
+      "id": "C05",
+      "caseId": "D021",
+      "operation": "move",
+      "target": "FX09-P098-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        250,
+        112,
+        160,
+        44
+      ],
+      "after": [
+        250,
+        340,
+        160,
+        44
+      ],
+      "editTarget": "FX09-P098-B",
+      "editText": "確認 C05",
+      "connectionsRequired": true
+    },
+    {
+      "id": "C06",
+      "caseId": "D026",
+      "operation": "align",
+      "target": "FX09-P068-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        96,
+        96,
+        340,
+        110
+      ],
+      "after": [
+        96,
+        340,
+        340,
+        110
+      ],
+      "editTarget": "FX09-P068-A",
+      "editText": "確認 C06",
+      "connectionsRequired": false
+    },
+    {
+      "id": "C07",
+      "caseId": "D031",
+      "operation": "move",
+      "target": "FX09-P038-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        240,
+        100,
+        200,
+        120
+      ],
+      "after": [
+        600,
+        340,
+        200,
+        120
+      ],
+      "editTarget": "FX09-P038-A",
+      "editText": "確認 C07",
+      "connectionsRequired": true
+    },
+    {
+      "id": "C08",
+      "caseId": "D036",
+      "operation": "align",
+      "target": "FX09-P008-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        336,
+        100,
+        24,
+        80
+      ],
+      "after": [
+        360,
+        100,
+        24,
+        80
+      ],
+      "editTarget": "FX09-P008-A",
+      "editText": "確認 C08",
+      "connectionsRequired": false
+    },
+    {
+      "id": "C09",
+      "caseId": "D041",
+      "operation": "move",
+      "target": "FX09-P078-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        128,
+        114,
+        300,
+        60
+      ],
+      "after": [
+        600,
+        340,
+        300,
+        60
+      ],
+      "editTarget": "FX09-P078-A",
+      "editText": "確認 C09",
+      "connectionsRequired": true
+    },
+    {
+      "id": "C10",
+      "caseId": "D046",
+      "operation": "align",
+      "target": "FX09-P048-B",
+      "attributes": [
+        "position"
+      ],
+      "before": [
+        790,
+        90,
+        200,
+        90
+      ],
+      "after": [
+        980,
+        90,
+        200,
+        90
+      ],
+      "editTarget": "FX09-P048-A",
+      "editText": "確認 C10",
+      "connectionsRequired": false
+    }
+  ],
+  "correction_revision": "002"
+}

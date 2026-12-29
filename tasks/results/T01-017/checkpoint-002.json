@@ -1,0 +1,210 @@
+{
+  "at": "2026-12-25T23:48:21.717Z",
+  "state": "BLOCKED",
+  "reason": "mandatory_user_normal_operation_pending",
+  "stages": {
+    "root": "poc/runs/RUN-PoC16-20261224-001/PoC16",
+    "smoke": "poc/runs/RUN-PoC16-20261224-001/PoC16/W01-smoke-002",
+    "detectorSmoke": "poc/runs/RUN-PoC16-20261224-001/PoC16/W02-detector-smoke-001",
+    "main": "poc/runs/RUN-PoC16-20261224-001/PoC16/W02-main-001",
+    "correctionSmoke": "poc/runs/RUN-PoC16-20261224-001/PoC16/W03-correction-smoke-001",
+    "corrections": "poc/runs/RUN-PoC16-20261224-001/PoC16/W03-corrections-002",
+    "review": "poc/runs/RUN-PoC16-20261224-001/PoC16/W03-review-001"
+  },
+  "reviewBaselineHash": "5b898e67d41767f99ae81e9c82f677a7db2e612b00bf5201d3c32dfad1ee2fa7",
+  "reviewEditable": "poc/runs/RUN-PoC16-20261224-001/PoC16/W03-review-001/review-edit.pptx",
+  "expected": [
+    {
+      "caseId": "C01",
+      "phase": "after",
+      "slide": 2,
+      "sourceSlide": 1,
+      "slideId": "C01-AFTER",
+      "editTarget": "FX09-P018-A",
+      "originalText": "比較の根拠を確認\n重要な本文を保持",
+      "editText": "確認 C01",
+      "position": [
+        100,
+        100,
+        300,
+        100
+      ],
+      "connectionsRequired": false
+    },
+    {
+      "caseId": "C02",
+      "phase": "after",
+      "slide": 4,
+      "sourceSlide": 11,
+      "slideId": "C02-AFTER",
+      "editTarget": "FX09-P088-A",
+      "originalText": "比較の前提",
+      "editText": "確認 C02",
+      "position": [
+        100,
+        100,
+        400,
+        160
+      ],
+      "connectionsRequired": false
+    },
+    {
+      "caseId": "C03",
+      "phase": "after",
+      "slide": 6,
+      "sourceSlide": 21,
+      "slideId": "C03-AFTER",
+      "editTarget": "FX09-P058-A",
+      "originalText": "比較の根拠を確認\n重要な本文を保持",
+      "editText": "確認 C03",
+      "position": [
+        100,
+        100,
+        300,
+        100
+      ],
+      "connectionsRequired": false
+    },
+    {
+      "caseId": "C04",
+      "phase": "after",
+      "slide": 8,
+      "sourceSlide": 31,
+      "slideId": "C04-AFTER",
+      "editTarget": "FX09-P028-A",
+      "originalText": "比較の根拠を確認\n重要な本文を保持",
+      "editText": "確認 C04",
+      "position": [
+        100,
+        100,
+        300,
+        100
+      ],
+      "connectionsRequired": false
+    },
+    {
+      "caseId": "C05",
+      "phase": "after",
+      "slide": 10,
+      "sourceSlide": 41,
+      "slideId": "C05-AFTER",
+      "editTarget": "FX09-P098-B",
+      "originalText": "干渉ラベル",
+      "editText": "確認 C05",
+      "position": [
+        250,
+        340,
+        160,
+        44
+      ],
+      "connectionsRequired": true
+    },
+    {
+      "caseId": "C06",
+      "phase": "after",
+      "slide": 12,
+      "sourceSlide": 51,
+      "slideId": "C06-AFTER",
+      "editTarget": "FX09-P068-A",
+      "originalText": "比較の根拠を確認\n重要な本文を保持",
+      "editText": "確認 C06",
+      "position": [
+        100,
+        100,
+        300,
+        100
+      ],
+      "connectionsRequired": false
+    },
+    {
+      "caseId": "C07",
+      "phase": "after",
+      "slide": 14,
+      "sourceSlide": 61,
+      "slideId": "C07-AFTER",
+      "editTarget": "FX09-P038-A",
+      "originalText": "重要な判断情報",
+      "editText": "確認 C07",
+      "position": [
+        100,
+        100,
+        200,
+        120
+      ],
+      "connectionsRequired": true
+    },
+    {
+      "caseId": "C08",
+      "phase": "after",
+      "slide": 16,
+      "sourceSlide": 71,
+      "slideId": "C08-AFTER",
+      "editTarget": "FX09-P008-A",
+      "originalText": "限界 M",
+      "editText": "確認 C08",
+      "position": [
+        100,
+        100,
+        240,
+        80
+      ],
+      "connectionsRequired": false
+    },
+    {
+      "caseId": "C09",
+      "phase": "after",
+      "slide": 18,
+      "sourceSlide": 81,
+      "slideId": "C09-AFTER",
+      "editTarget": "FX09-P078-A",
+      "originalText": "比較の前提",
+      "editText": "確認 C09",
+      "position": [
+        120,
+        110,
+        400,
+        160
+      ],
+      "connectionsRequired": true
+    },
+    {
+      "caseId": "C10",
+      "phase": "after",
+      "slide": 20,
+      "sourceSlide": 91,
+      "slideId": "C10-AFTER",
+      "editTarget": "FX09-P048-A",
+      "originalText": "重要本文",
+      "editText": "確認 C10",
+      "position": [
+        800,
+        100,
+        140,
+        60
+      ],
+      "connectionsRequired": false
+    }
+  ],
+  "requiredScreenshots": [
+    "C01-before.png",
+    "C01-after.png",
+    "C02-before.png",
+    "C02-after.png",
+    "C03-before.png",
+    "C03-after.png",
+    "C04-before.png",
+    "C04-after.png",
+    "C05-before.png",
+    "C05-after.png",
+    "C06-before.png",
+    "C06-after.png",
+    "C07-before.png",
+    "C07-after.png",
+    "C08-before.png",
+    "C08-after.png",
+    "C09-before.png",
+    "C09-after.png",
+    "C10-before.png",
+    "C10-after.png"
+  ]
+}

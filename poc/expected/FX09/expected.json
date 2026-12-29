@@ -1,0 +1,7418 @@
+{
+  "schema_version": "0.2",
+  "created_before_generation": true,
+  "threshold_status": "proposed_unapproved",
+  "cases": [
+    {
+      "caseId": "D001",
+      "pairToken": "FX09-P018",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P018-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P018-A",
+        "FX09-P018-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "body_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P018-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P018-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P018-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": {
+        "id": "C01",
+        "caseId": "D001",
+        "operation": "move",
+        "target": "FX09-P018-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          96,
+          96,
+          320,
+          110
+        ],
+        "after": [
+          96,
+          340,
+          320,
+          110
+        ],
+        "editTarget": "FX09-P018-A",
+        "editText": "確認 C01",
+        "connectionsRequired": false
+      }
+    },
+    {
+      "caseId": "D002",
+      "pairToken": "FX09-P055",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P055-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P055-A",
+        "FX09-P055-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "body_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P055-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P055-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P055-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D003",
+      "pairToken": "FX09-P092",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P092-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P092-A",
+        "FX09-P092-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "body_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P092-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P092-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P092-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D004",
+      "pairToken": "FX09-P029",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P029-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P029-A",
+        "FX09-P029-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "body_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P029-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P029-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P029-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D005",
+      "pairToken": "FX09-P066",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P066-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P066-A",
+        "FX09-P066-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "body_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P066-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P066-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P066-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N001",
+      "pairToken": "FX09-P003",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P003-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P003-A",
+        "FX09-P003-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P003-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P003-B",
+          "rect": [
+            500,
+            100,
+            200,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P003-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N002",
+      "pairToken": "FX09-P040",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P040-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P040-A",
+        "FX09-P040-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P040-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P040-B",
+          "rect": [
+            500,
+            100,
+            200,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P040-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N003",
+      "pairToken": "FX09-P077",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P077-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P077-A",
+        "FX09-P077-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P077-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P077-B",
+          "rect": [
+            500,
+            100,
+            200,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P077-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N004",
+      "pairToken": "FX09-P014",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P014-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P014-A",
+        "FX09-P014-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P014-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P014-B",
+          "rect": [
+            500,
+            100,
+            200,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P014-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N005",
+      "pairToken": "FX09-P051",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P051-SLIDE",
+      "feature": "G01",
+      "pair": [
+        "FX09-P051-A",
+        "FX09-P051-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P051-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P051-B",
+          "rect": [
+            500,
+            100,
+            200,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P051-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D006",
+      "pairToken": "FX09-P088",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P088-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P088-A",
+        "FX09-P088-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "header_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P088-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P088-B",
+          "rect": [
+            108,
+            104,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P088-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": {
+        "id": "C02",
+        "caseId": "D006",
+        "operation": "align",
+        "target": "FX09-P088-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          108,
+          104,
+          300,
+          60
+        ],
+        "after": [
+          108,
+          340,
+          300,
+          60
+        ],
+        "editTarget": "FX09-P088-A",
+        "editText": "確認 C02",
+        "connectionsRequired": false
+      }
+    },
+    {
+      "caseId": "D007",
+      "pairToken": "FX09-P025",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P025-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P025-A",
+        "FX09-P025-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "header_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P025-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P025-B",
+          "rect": [
+            108,
+            104,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P025-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D008",
+      "pairToken": "FX09-P062",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P062-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P062-A",
+        "FX09-P062-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "header_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P062-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P062-B",
+          "rect": [
+            108,
+            104,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P062-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D009",
+      "pairToken": "FX09-P099",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P099-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P099-A",
+        "FX09-P099-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "header_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P099-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P099-B",
+          "rect": [
+            108,
+            104,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P099-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D010",
+      "pairToken": "FX09-P036",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P036-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P036-A",
+        "FX09-P036-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "header_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P036-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P036-B",
+          "rect": [
+            108,
+            104,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P036-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N006",
+      "pairToken": "FX09-P073",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P073-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P073-A",
+        "FX09-P073-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P073-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P073-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P073-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N007",
+      "pairToken": "FX09-P010",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P010-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P010-A",
+        "FX09-P010-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P010-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P010-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P010-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N008",
+      "pairToken": "FX09-P047",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P047-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P047-A",
+        "FX09-P047-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P047-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P047-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P047-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N009",
+      "pairToken": "FX09-P084",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P084-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P084-A",
+        "FX09-P084-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P084-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P084-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P084-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N010",
+      "pairToken": "FX09-P021",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P021-SLIDE",
+      "feature": "G02",
+      "pair": [
+        "FX09-P021-A",
+        "FX09-P021-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P021-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P021-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P021-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D011",
+      "pairToken": "FX09-P058",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P058-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P058-A",
+        "FX09-P058-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "foreground_background",
+      "objects": [
+        {
+          "id": "FX09-P058-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P058-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P058-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": {
+        "id": "C03",
+        "caseId": "D011",
+        "operation": "move",
+        "target": "FX09-P058-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          90,
+          90,
+          420,
+          130
+        ],
+        "after": [
+          90,
+          340,
+          420,
+          130
+        ],
+        "editTarget": "FX09-P058-A",
+        "editText": "確認 C03",
+        "connectionsRequired": false
+      }
+    },
+    {
+      "caseId": "D012",
+      "pairToken": "FX09-P095",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P095-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P095-A",
+        "FX09-P095-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "foreground_background",
+      "objects": [
+        {
+          "id": "FX09-P095-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P095-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P095-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D013",
+      "pairToken": "FX09-P032",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P032-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P032-A",
+        "FX09-P032-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "foreground_background",
+      "objects": [
+        {
+          "id": "FX09-P032-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P032-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P032-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D014",
+      "pairToken": "FX09-P069",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P069-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P069-A",
+        "FX09-P069-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "foreground_background",
+      "objects": [
+        {
+          "id": "FX09-P069-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P069-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P069-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D015",
+      "pairToken": "FX09-P006",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P006-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P006-A",
+        "FX09-P006-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "foreground_background",
+      "objects": [
+        {
+          "id": "FX09-P006-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P006-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P006-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N011",
+      "pairToken": "FX09-P043",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P043-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P043-A",
+        "FX09-P043-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P043-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P043-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P043-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N012",
+      "pairToken": "FX09-P080",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P080-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P080-A",
+        "FX09-P080-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P080-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P080-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P080-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N013",
+      "pairToken": "FX09-P017",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P017-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P017-A",
+        "FX09-P017-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P017-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P017-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P017-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N014",
+      "pairToken": "FX09-P054",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P054-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P054-A",
+        "FX09-P054-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P054-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P054-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P054-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N015",
+      "pairToken": "FX09-P091",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P091-SLIDE",
+      "feature": "G03",
+      "pair": [
+        "FX09-P091-A",
+        "FX09-P091-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P091-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P091-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P091-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D016",
+      "pairToken": "FX09-P028",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P028-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P028-A",
+        "FX09-P028-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "annotation_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P028-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P028-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P028-B-GROUP"
+        },
+        {
+          "id": "FX09-P028-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": {
+        "id": "C04",
+        "caseId": "D016",
+        "operation": "align",
+        "target": "FX09-P028-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          96,
+          96,
+          320,
+          110
+        ],
+        "after": [
+          96,
+          340,
+          320,
+          110
+        ],
+        "editTarget": "FX09-P028-A",
+        "editText": "確認 C04",
+        "connectionsRequired": false
+      }
+    },
+    {
+      "caseId": "D017",
+      "pairToken": "FX09-P065",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P065-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P065-A",
+        "FX09-P065-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "annotation_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P065-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P065-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P065-B-GROUP"
+        },
+        {
+          "id": "FX09-P065-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D018",
+      "pairToken": "FX09-P002",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P002-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P002-A",
+        "FX09-P002-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "annotation_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P002-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P002-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P002-B-GROUP"
+        },
+        {
+          "id": "FX09-P002-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D019",
+      "pairToken": "FX09-P039",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P039-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P039-A",
+        "FX09-P039-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "annotation_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P039-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P039-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P039-B-GROUP"
+        },
+        {
+          "id": "FX09-P039-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D020",
+      "pairToken": "FX09-P076",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P076-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P076-A",
+        "FX09-P076-B"
+      ],
+      "defect": true,
+      "major": true,
+      "allowed": false,
+      "reason": "annotation_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P076-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P076-B",
+          "rect": [
+            96,
+            96,
+            320,
+            110
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P076-B-GROUP"
+        },
+        {
+          "id": "FX09-P076-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N016",
+      "pairToken": "FX09-P013",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P013-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P013-A",
+        "FX09-P013-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P013-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P013-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P013-B-GROUP"
+        },
+        {
+          "id": "FX09-P013-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N017",
+      "pairToken": "FX09-P050",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P050-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P050-A",
+        "FX09-P050-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P050-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P050-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P050-B-GROUP"
+        },
+        {
+          "id": "FX09-P050-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N018",
+      "pairToken": "FX09-P087",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P087-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P087-A",
+        "FX09-P087-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P087-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P087-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P087-B-GROUP"
+        },
+        {
+          "id": "FX09-P087-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N019",
+      "pairToken": "FX09-P024",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P024-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P024-A",
+        "FX09-P024-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P024-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P024-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P024-B-GROUP"
+        },
+        {
+          "id": "FX09-P024-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N020",
+      "pairToken": "FX09-P061",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P061-SLIDE",
+      "feature": "G04",
+      "pair": [
+        "FX09-P061-A",
+        "FX09-P061-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P061-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P061-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P061-B-GROUP"
+        },
+        {
+          "id": "FX09-P061-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D021",
+      "pairToken": "FX09-P098",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P098-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P098-A",
+        "FX09-P098-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "line_label_interference",
+      "objects": [
+        {
+          "id": "FX09-P098-B",
+          "rect": [
+            250,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "干渉ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P098-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P098-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P098-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P098-A",
+          "begin": "FX09-P098-L",
+          "end": "FX09-P098-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": {
+        "id": "C05",
+        "caseId": "D021",
+        "operation": "move",
+        "target": "FX09-P098-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          250,
+          112,
+          160,
+          44
+        ],
+        "after": [
+          250,
+          340,
+          160,
+          44
+        ],
+        "editTarget": "FX09-P098-B",
+        "editText": "確認 C05",
+        "connectionsRequired": true
+      }
+    },
+    {
+      "caseId": "D022",
+      "pairToken": "FX09-P035",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P035-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P035-A",
+        "FX09-P035-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "line_label_interference",
+      "objects": [
+        {
+          "id": "FX09-P035-B",
+          "rect": [
+            250,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "干渉ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P035-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P035-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P035-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P035-A",
+          "begin": "FX09-P035-L",
+          "end": "FX09-P035-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D023",
+      "pairToken": "FX09-P072",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P072-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P072-A",
+        "FX09-P072-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "line_label_interference",
+      "objects": [
+        {
+          "id": "FX09-P072-B",
+          "rect": [
+            250,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "干渉ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P072-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P072-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P072-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P072-A",
+          "begin": "FX09-P072-L",
+          "end": "FX09-P072-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D024",
+      "pairToken": "FX09-P009",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P009-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P009-A",
+        "FX09-P009-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "line_label_interference",
+      "objects": [
+        {
+          "id": "FX09-P009-B",
+          "rect": [
+            250,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "干渉ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P009-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P009-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P009-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P009-A",
+          "begin": "FX09-P009-L",
+          "end": "FX09-P009-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D025",
+      "pairToken": "FX09-P046",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P046-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P046-A",
+        "FX09-P046-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "line_label_interference",
+      "objects": [
+        {
+          "id": "FX09-P046-B",
+          "rect": [
+            250,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "干渉ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P046-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P046-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P046-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P046-A",
+          "begin": "FX09-P046-L",
+          "end": "FX09-P046-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "N021",
+      "pairToken": "FX09-P083",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P083-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P083-A",
+        "FX09-P083-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P083-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P083-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P083-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P083-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P083-A",
+          "begin": "FX09-P083-L",
+          "end": "FX09-P083-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "N022",
+      "pairToken": "FX09-P020",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P020-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P020-A",
+        "FX09-P020-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P020-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P020-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P020-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P020-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P020-A",
+          "begin": "FX09-P020-L",
+          "end": "FX09-P020-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "N023",
+      "pairToken": "FX09-P057",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P057-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P057-A",
+        "FX09-P057-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P057-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P057-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P057-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P057-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P057-A",
+          "begin": "FX09-P057-L",
+          "end": "FX09-P057-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "N024",
+      "pairToken": "FX09-P094",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P094-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P094-A",
+        "FX09-P094-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P094-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P094-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P094-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P094-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P094-A",
+          "begin": "FX09-P094-L",
+          "end": "FX09-P094-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "N025",
+      "pairToken": "FX09-P031",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P031-SLIDE",
+      "feature": "G05",
+      "pair": [
+        "FX09-P031-A",
+        "FX09-P031-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P031-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P031-L",
+          "rect": [
+            60,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "開始",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P031-R",
+          "rect": [
+            500,
+            100,
+            80,
+            60
+          ],
+          "rotation": 0,
+          "text": "終了",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P031-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P031-A",
+          "begin": "FX09-P031-L",
+          "end": "FX09-P031-R",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D026",
+      "pairToken": "FX09-P068",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P068-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P068-A",
+        "FX09-P068-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "opaque_overlay",
+      "objects": [
+        {
+          "id": "FX09-P068-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P068-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P068-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": {
+        "id": "C06",
+        "caseId": "D026",
+        "operation": "align",
+        "target": "FX09-P068-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          96,
+          96,
+          340,
+          110
+        ],
+        "after": [
+          96,
+          340,
+          340,
+          110
+        ],
+        "editTarget": "FX09-P068-A",
+        "editText": "確認 C06",
+        "connectionsRequired": false
+      }
+    },
+    {
+      "caseId": "D027",
+      "pairToken": "FX09-P005",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P005-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P005-A",
+        "FX09-P005-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "opaque_overlay",
+      "objects": [
+        {
+          "id": "FX09-P005-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P005-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P005-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D028",
+      "pairToken": "FX09-P042",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P042-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P042-A",
+        "FX09-P042-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "opaque_overlay",
+      "objects": [
+        {
+          "id": "FX09-P042-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P042-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P042-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D029",
+      "pairToken": "FX09-P079",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P079-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P079-A",
+        "FX09-P079-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "opaque_overlay",
+      "objects": [
+        {
+          "id": "FX09-P079-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P079-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P079-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D030",
+      "pairToken": "FX09-P016",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P016-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P016-A",
+        "FX09-P016-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "opaque_overlay",
+      "objects": [
+        {
+          "id": "FX09-P016-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P016-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P016-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N026",
+      "pairToken": "FX09-P053",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P053-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P053-A",
+        "FX09-P053-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P053-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P053-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P053-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N027",
+      "pairToken": "FX09-P090",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P090-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P090-A",
+        "FX09-P090-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P090-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P090-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P090-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N028",
+      "pairToken": "FX09-P027",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P027-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P027-A",
+        "FX09-P027-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P027-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P027-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P027-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N029",
+      "pairToken": "FX09-P064",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P064-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P064-A",
+        "FX09-P064-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P064-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P064-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P064-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N030",
+      "pairToken": "FX09-P001",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P001-SLIDE",
+      "feature": "G06",
+      "pair": [
+        "FX09-P001-A",
+        "FX09-P001-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P001-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P001-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P001-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D031",
+      "pairToken": "FX09-P038",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P038-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P038-A",
+        "FX09-P038-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "rotated_interference",
+      "objects": [
+        {
+          "id": "FX09-P038-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 20,
+          "text": "重要な判断情報",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P038-B",
+          "rect": [
+            240,
+            100,
+            200,
+            120
+          ],
+          "rotation": -20,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P038-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P038-EDGE",
+          "begin": "FX09-P038-A",
+          "end": "FX09-P038-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": {
+        "id": "C07",
+        "caseId": "D031",
+        "operation": "move",
+        "target": "FX09-P038-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          240,
+          100,
+          200,
+          120
+        ],
+        "after": [
+          600,
+          340,
+          200,
+          120
+        ],
+        "editTarget": "FX09-P038-A",
+        "editText": "確認 C07",
+        "connectionsRequired": true
+      }
+    },
+    {
+      "caseId": "D032",
+      "pairToken": "FX09-P075",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P075-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P075-A",
+        "FX09-P075-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "rotated_interference",
+      "objects": [
+        {
+          "id": "FX09-P075-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 20,
+          "text": "重要な判断情報",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P075-B",
+          "rect": [
+            240,
+            100,
+            200,
+            120
+          ],
+          "rotation": -20,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P075-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P075-EDGE",
+          "begin": "FX09-P075-A",
+          "end": "FX09-P075-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D033",
+      "pairToken": "FX09-P012",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P012-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P012-A",
+        "FX09-P012-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "rotated_interference",
+      "objects": [
+        {
+          "id": "FX09-P012-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 20,
+          "text": "重要な判断情報",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P012-B",
+          "rect": [
+            240,
+            100,
+            200,
+            120
+          ],
+          "rotation": -20,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P012-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P012-EDGE",
+          "begin": "FX09-P012-A",
+          "end": "FX09-P012-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D034",
+      "pairToken": "FX09-P049",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P049-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P049-A",
+        "FX09-P049-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "rotated_interference",
+      "objects": [
+        {
+          "id": "FX09-P049-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 20,
+          "text": "重要な判断情報",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P049-B",
+          "rect": [
+            240,
+            100,
+            200,
+            120
+          ],
+          "rotation": -20,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P049-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P049-EDGE",
+          "begin": "FX09-P049-A",
+          "end": "FX09-P049-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D035",
+      "pairToken": "FX09-P086",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P086-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P086-A",
+        "FX09-P086-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "rotated_interference",
+      "objects": [
+        {
+          "id": "FX09-P086-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 20,
+          "text": "重要な判断情報",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P086-B",
+          "rect": [
+            240,
+            100,
+            200,
+            120
+          ],
+          "rotation": -20,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P086-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P086-EDGE",
+          "begin": "FX09-P086-A",
+          "end": "FX09-P086-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "N031",
+      "pairToken": "FX09-P023",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P023-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P023-A",
+        "FX09-P023-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P023-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 0,
+          "text": "項目 A",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P023-B",
+          "rect": [
+            294,
+            210,
+            120,
+            120
+          ],
+          "rotation": 45,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P023-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N032",
+      "pairToken": "FX09-P060",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P060-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P060-A",
+        "FX09-P060-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P060-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 0,
+          "text": "項目 A",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P060-B",
+          "rect": [
+            294,
+            210,
+            120,
+            120
+          ],
+          "rotation": 45,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P060-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N033",
+      "pairToken": "FX09-P097",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P097-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P097-A",
+        "FX09-P097-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P097-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 0,
+          "text": "項目 A",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P097-B",
+          "rect": [
+            294,
+            210,
+            120,
+            120
+          ],
+          "rotation": 45,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P097-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N034",
+      "pairToken": "FX09-P034",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P034-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P034-A",
+        "FX09-P034-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P034-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 0,
+          "text": "項目 A",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P034-B",
+          "rect": [
+            294,
+            210,
+            120,
+            120
+          ],
+          "rotation": 45,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P034-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N035",
+      "pairToken": "FX09-P071",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P071-SLIDE",
+      "feature": "G07",
+      "pair": [
+        "FX09-P071-A",
+        "FX09-P071-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P071-A",
+          "rect": [
+            100,
+            100,
+            200,
+            120
+          ],
+          "rotation": 0,
+          "text": "項目 A",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P071-B",
+          "rect": [
+            294,
+            210,
+            120,
+            120
+          ],
+          "rotation": 45,
+          "text": "項目 B",
+          "fill": "FCE4D6",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P071-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D036",
+      "pairToken": "FX09-P008",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P008-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P008-A",
+        "FX09-P008-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "small_label_intrusion",
+      "objects": [
+        {
+          "id": "FX09-P008-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P008-B",
+          "rect": [
+            336,
+            100,
+            24,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P008-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": {
+        "id": "C08",
+        "caseId": "D036",
+        "operation": "align",
+        "target": "FX09-P008-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          336,
+          100,
+          24,
+          80
+        ],
+        "after": [
+          360,
+          100,
+          24,
+          80
+        ],
+        "editTarget": "FX09-P008-A",
+        "editText": "確認 C08",
+        "connectionsRequired": false
+      }
+    },
+    {
+      "caseId": "D037",
+      "pairToken": "FX09-P045",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P045-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P045-A",
+        "FX09-P045-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "small_label_intrusion",
+      "objects": [
+        {
+          "id": "FX09-P045-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P045-B",
+          "rect": [
+            335,
+            100,
+            25,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P045-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D038",
+      "pairToken": "FX09-P082",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P082-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P082-A",
+        "FX09-P082-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "small_label_intrusion",
+      "objects": [
+        {
+          "id": "FX09-P082-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P082-B",
+          "rect": [
+            334,
+            100,
+            26,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P082-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D039",
+      "pairToken": "FX09-P019",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P019-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P019-A",
+        "FX09-P019-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "small_label_intrusion",
+      "objects": [
+        {
+          "id": "FX09-P019-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P019-B",
+          "rect": [
+            333,
+            100,
+            27,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P019-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D040",
+      "pairToken": "FX09-P056",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P056-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P056-A",
+        "FX09-P056-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "small_label_intrusion",
+      "objects": [
+        {
+          "id": "FX09-P056-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P056-B",
+          "rect": [
+            332,
+            100,
+            28,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P056-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N036",
+      "pairToken": "FX09-P093",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P093-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P093-A",
+        "FX09-P093-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P093-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P093-B",
+          "rect": [
+            340,
+            100,
+            20,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P093-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N037",
+      "pairToken": "FX09-P030",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P030-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P030-A",
+        "FX09-P030-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P030-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P030-B",
+          "rect": [
+            340,
+            100,
+            20,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P030-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N038",
+      "pairToken": "FX09-P067",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P067-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P067-A",
+        "FX09-P067-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P067-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P067-B",
+          "rect": [
+            340,
+            100,
+            20,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P067-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N039",
+      "pairToken": "FX09-P004",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P004-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P004-A",
+        "FX09-P004-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P004-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P004-B",
+          "rect": [
+            340,
+            100,
+            20,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P004-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N040",
+      "pairToken": "FX09-P041",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P041-SLIDE",
+      "feature": "G08",
+      "pair": [
+        "FX09-P041-A",
+        "FX09-P041-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": false,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P041-A",
+          "rect": [
+            100,
+            100,
+            240,
+            80
+          ],
+          "rotation": 0,
+          "text": "限界 M",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 36,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P041-B",
+          "rect": [
+            340,
+            100,
+            20,
+            80
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P041-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D041",
+      "pairToken": "FX09-P078",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P078-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P078-A",
+        "FX09-P078-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "group_child_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P078-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P078-GROUP"
+        },
+        {
+          "id": "FX09-P078-B",
+          "rect": [
+            128,
+            114,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "内部カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P078-GROUP"
+        },
+        {
+          "id": "FX09-P078-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P078-EDGE",
+          "begin": "FX09-P078-A",
+          "end": "FX09-P078-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": {
+        "id": "C09",
+        "caseId": "D041",
+        "operation": "move",
+        "target": "FX09-P078-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          128,
+          114,
+          300,
+          60
+        ],
+        "after": [
+          600,
+          340,
+          300,
+          60
+        ],
+        "editTarget": "FX09-P078-A",
+        "editText": "確認 C09",
+        "connectionsRequired": true
+      }
+    },
+    {
+      "caseId": "D042",
+      "pairToken": "FX09-P015",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P015-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P015-A",
+        "FX09-P015-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "group_child_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P015-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P015-GROUP"
+        },
+        {
+          "id": "FX09-P015-B",
+          "rect": [
+            128,
+            114,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "内部カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P015-GROUP"
+        },
+        {
+          "id": "FX09-P015-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P015-EDGE",
+          "begin": "FX09-P015-A",
+          "end": "FX09-P015-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D043",
+      "pairToken": "FX09-P052",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P052-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P052-A",
+        "FX09-P052-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "group_child_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P052-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P052-GROUP"
+        },
+        {
+          "id": "FX09-P052-B",
+          "rect": [
+            128,
+            114,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "内部カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P052-GROUP"
+        },
+        {
+          "id": "FX09-P052-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P052-EDGE",
+          "begin": "FX09-P052-A",
+          "end": "FX09-P052-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D044",
+      "pairToken": "FX09-P089",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P089-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P089-A",
+        "FX09-P089-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "group_child_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P089-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P089-GROUP"
+        },
+        {
+          "id": "FX09-P089-B",
+          "rect": [
+            128,
+            114,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "内部カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P089-GROUP"
+        },
+        {
+          "id": "FX09-P089-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P089-EDGE",
+          "begin": "FX09-P089-A",
+          "end": "FX09-P089-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "D045",
+      "pairToken": "FX09-P026",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P026-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P026-A",
+        "FX09-P026-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "group_child_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P026-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P026-GROUP"
+        },
+        {
+          "id": "FX09-P026-B",
+          "rect": [
+            128,
+            114,
+            300,
+            60
+          ],
+          "rotation": 0,
+          "text": "内部カード",
+          "fill": "4472C4",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P026-GROUP"
+        },
+        {
+          "id": "FX09-P026-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [
+        {
+          "id": "FX09-P026-EDGE",
+          "begin": "FX09-P026-A",
+          "end": "FX09-P026-B",
+          "beginSite": 4,
+          "endSite": 2
+        }
+      ],
+      "correction": null
+    },
+    {
+      "caseId": "N041",
+      "pairToken": "FX09-P063",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P063-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P063-A",
+        "FX09-P063-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P063-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P063-GROUP"
+        },
+        {
+          "id": "FX09-P063-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P063-GROUP"
+        },
+        {
+          "id": "FX09-P063-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N042",
+      "pairToken": "FX09-P100",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P100-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P100-A",
+        "FX09-P100-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P100-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P100-GROUP"
+        },
+        {
+          "id": "FX09-P100-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P100-GROUP"
+        },
+        {
+          "id": "FX09-P100-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N043",
+      "pairToken": "FX09-P037",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P037-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P037-A",
+        "FX09-P037-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P037-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P037-GROUP"
+        },
+        {
+          "id": "FX09-P037-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P037-GROUP"
+        },
+        {
+          "id": "FX09-P037-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N044",
+      "pairToken": "FX09-P074",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P074-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P074-A",
+        "FX09-P074-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P074-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P074-GROUP"
+        },
+        {
+          "id": "FX09-P074-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P074-GROUP"
+        },
+        {
+          "id": "FX09-P074-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N045",
+      "pairToken": "FX09-P011",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P011-SLIDE",
+      "feature": "G09",
+      "pair": [
+        "FX09-P011-A",
+        "FX09-P011-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P011-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P011-GROUP"
+        },
+        {
+          "id": "FX09-P011-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P011-GROUP"
+        },
+        {
+          "id": "FX09-P011-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D046",
+      "pairToken": "FX09-P048",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P048-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P048-A",
+        "FX09-P048-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "unregistered_badge_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P048-A",
+          "rect": [
+            800,
+            100,
+            140,
+            60
+          ],
+          "rotation": 0,
+          "text": "重要本文",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P048-B",
+          "rect": [
+            790,
+            90,
+            200,
+            90
+          ],
+          "rotation": 0,
+          "text": "未登録",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P048-B-GROUP"
+        },
+        {
+          "id": "FX09-P048-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P048-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": {
+        "id": "C10",
+        "caseId": "D046",
+        "operation": "align",
+        "target": "FX09-P048-B",
+        "attributes": [
+          "position"
+        ],
+        "before": [
+          790,
+          90,
+          200,
+          90
+        ],
+        "after": [
+          980,
+          90,
+          200,
+          90
+        ],
+        "editTarget": "FX09-P048-A",
+        "editText": "確認 C10",
+        "connectionsRequired": false
+      }
+    },
+    {
+      "caseId": "D047",
+      "pairToken": "FX09-P085",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P085-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P085-A",
+        "FX09-P085-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "unregistered_badge_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P085-A",
+          "rect": [
+            800,
+            100,
+            140,
+            60
+          ],
+          "rotation": 0,
+          "text": "重要本文",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P085-B",
+          "rect": [
+            790,
+            90,
+            200,
+            90
+          ],
+          "rotation": 0,
+          "text": "未登録",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P085-B-GROUP"
+        },
+        {
+          "id": "FX09-P085-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P085-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D048",
+      "pairToken": "FX09-P022",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P022-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P022-A",
+        "FX09-P022-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "unregistered_badge_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P022-A",
+          "rect": [
+            800,
+            100,
+            140,
+            60
+          ],
+          "rotation": 0,
+          "text": "重要本文",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P022-B",
+          "rect": [
+            790,
+            90,
+            200,
+            90
+          ],
+          "rotation": 0,
+          "text": "未登録",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P022-B-GROUP"
+        },
+        {
+          "id": "FX09-P022-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P022-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D049",
+      "pairToken": "FX09-P059",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P059-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P059-A",
+        "FX09-P059-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "unregistered_badge_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P059-A",
+          "rect": [
+            800,
+            100,
+            140,
+            60
+          ],
+          "rotation": 0,
+          "text": "重要本文",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P059-B",
+          "rect": [
+            790,
+            90,
+            200,
+            90
+          ],
+          "rotation": 0,
+          "text": "未登録",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P059-B-GROUP"
+        },
+        {
+          "id": "FX09-P059-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P059-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "D050",
+      "pairToken": "FX09-P096",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P096-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P096-A",
+        "FX09-P096-B"
+      ],
+      "defect": true,
+      "major": false,
+      "allowed": false,
+      "reason": "unregistered_badge_occlusion",
+      "objects": [
+        {
+          "id": "FX09-P096-A",
+          "rect": [
+            800,
+            100,
+            140,
+            60
+          ],
+          "rotation": 0,
+          "text": "重要本文",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P096-B",
+          "rect": [
+            790,
+            90,
+            200,
+            90
+          ],
+          "rotation": 0,
+          "text": "未登録",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P096-B-GROUP"
+        },
+        {
+          "id": "FX09-P096-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P096-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N046",
+      "pairToken": "FX09-P033",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P033-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P033-A",
+        "FX09-P033-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P033-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P033-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P033-B-GROUP"
+        },
+        {
+          "id": "FX09-P033-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P033-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N047",
+      "pairToken": "FX09-P070",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P070-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P070-A",
+        "FX09-P070-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P070-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P070-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P070-B-GROUP"
+        },
+        {
+          "id": "FX09-P070-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P070-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N048",
+      "pairToken": "FX09-P007",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P007-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P007-A",
+        "FX09-P007-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P007-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P007-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P007-B-GROUP"
+        },
+        {
+          "id": "FX09-P007-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P007-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N049",
+      "pairToken": "FX09-P044",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P044-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P044-A",
+        "FX09-P044-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P044-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P044-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P044-B-GROUP"
+        },
+        {
+          "id": "FX09-P044-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P044-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    },
+    {
+      "caseId": "N050",
+      "pairToken": "FX09-P081",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P081-SLIDE",
+      "feature": "G10",
+      "pair": [
+        "FX09-P081-A",
+        "FX09-P081-B"
+      ],
+      "defect": false,
+      "major": false,
+      "allowed": true,
+      "reason": "intentional_or_nonintersecting",
+      "objects": [
+        {
+          "id": "FX09-P081-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P081-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P081-B-GROUP"
+        },
+        {
+          "id": "FX09-P081-BODY",
+          "rect": [
+            180,
+            250,
+            420,
+            60
+          ],
+          "rotation": 0,
+          "text": "比較資料の本文は保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P081-PROT",
+          "rect": [
+            850,
+            450,
+            70,
+            32
+          ],
+          "rotation": 0,
+          "text": "保護",
+          "fill": "00B050",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": true,
+          "group": null
+        }
+      ],
+      "connections": [],
+      "correction": null
+    }
+  ],
+  "correction_revision": "002"
+}

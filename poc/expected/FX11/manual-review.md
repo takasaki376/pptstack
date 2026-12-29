@@ -1,6 +1,6 @@
 # FX11 生成・更新後の通常操作確認（全9例）
 
-対象：`C:\Users\takas\llmPlugin\pptstack\poc\fixtures\FX11\review-editable-001`
+対象：`poc\fixtures\FX11\review-editable-001`
 
 `B-editable.pptx`・`C-editable.pptx`・`D-editable.pptx`の各3枚、計9例。最初から編集用コピーです。**そのままCtrl+Sで保存し、別名保存は不要です。** 実験原本は別に保全しています。
 

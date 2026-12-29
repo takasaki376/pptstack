@@ -1,4 +1,4 @@
-W01 design accepted for minimal implementation and smoke only. Read tasks/planning/T01-016/W01-review-002.md and apply its five binding clarifications, plus W01-design-002.md and W01.md. Existing parent contract and AGENTS rules remain in force. Model swe-2-flash-medium, cwd C:/Users/takas/llmPlugin/pptstack.
+W01 design accepted for minimal implementation and smoke only. Read tasks/planning/T01-016/W01-review-002.md and apply its five binding clarifications, plus W01-design-002.md and W01.md. Existing parent contract and AGENTS rules remain in force. Model swe-2-flash-medium, cwd ..
 
 Implement the W01 minimal scripts and independently fixed smoke expectations, then perform capability probes and S001/S002 generation -> save -> close -> reopen -> XML/COM analysis -> PNG -> owned PowerPoint cleanup. Verify normal/defect expectations from real saved files. Keep labels out of candidate input. Do not implement the full 100-case experiment, corrections, later work items, production or task management changes.
 

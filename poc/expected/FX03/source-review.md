@@ -1,6 +1,6 @@
 # FX03 転用元12枚の通常操作確認
 
-対象：C:\Users\takas\llmPlugin\pptstack\poc\fixtures\FX03\source-review.pptx（最初から編集用として用意したコピー）。開いた後はCtrl+Sで保存してよい。source.pptxは転用元原本なので開かない。次回以降はprepare-review.mjsで先に編集用コピーを作り、そのコピーだけを案内する。
+対象：poc\fixtures\FX03\source-review.pptx（最初から編集用として用意したコピー）。開いた後はCtrl+Sで保存してよい。source.pptxは転用元原本なので開かない。次回以降はprepare-review.mjsで先に編集用コピーを作り、そのコピーだけを案内する。
 
 1. 全12枚を表示し、修復要求・欠落・表示異常がないか確認する。フッターの固定番号1はテンプレートから維持した検証用文字で、自動ページ番号ではない。
 2. 1枚目の日本語本文・段落・太字とノートを確認する。

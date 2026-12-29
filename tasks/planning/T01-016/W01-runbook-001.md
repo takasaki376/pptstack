@@ -27,7 +27,7 @@
 
 ## コピー実行コマンド
 
-cwdは `C:\Users\takas\llmPlugin\pptstack`、外側はPowerShell。長い-Commandは使わない。インストール/ExecutionPolicy変更/既存PowerPoint接続/killは禁止。
+cwdは `.`、外側はPowerShell。長い-Commandは使わない。インストール/ExecutionPolicy変更/既存PowerPoint接続/killは禁止。
 
 1. 旧コード保全、新attempt作成（実施済みとなるのは出力を確認してから）。
 

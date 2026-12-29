@@ -8,7 +8,7 @@
 
 | 対象 | 観測結果 | 検証の範囲 |
 |---|---|---|
-| 作業ルート | C:/Users/takas/llmPlugin/pptstack | 指定ルート内の文書読書きが可能 |
+| 作業ルート | . | 指定ルート内の文書読書きが可能 |
 | Windows | OSDescription＝Microsoft Windows 10.0.26300、X64 | OSの報告値。製品名・対応Windows版・更新チャネルの保証とは別 |
 | シェル | PowerShell 7.6.10 | 今回のローカル文書・管理処理で利用 |
 | Git | 2.52.0.windows.1、ブランチmaster | 読取調査。ブランチ作成・切替・commitなし |

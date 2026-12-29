@@ -4,7 +4,7 @@
 
 T01-015の進め方を変更します。今回は「実装設計書を書く」だけを行い、書いたら停止してください。PowerPoint起動、PoC実験、コード修正、台帳DONE化、追加実験は行わないでください。モデルはSWE-2 Flash Mediumのまま。
 
-作業ルート C:\Users\takas\llmPlugin\pptstack。入口 tasks/instructions/T01/T01-015.md とAGENTS.md。指示書は実行契約、今回の文書はその実装設計です。目的・母数を再定義しない。既存実装は poc/src/core/offslide-badges/ と poc/src/adapters/offslide-badges/、期待値は poc/expected/PoC13/。必要な箇所だけまとめて読み、過去の全ログ/前提文書を再読しない。未実装項目は明記。
+作業ルート .。入口 tasks/instructions/T01/T01-015.md とAGENTS.md。指示書は実行契約、今回の文書はその実装設計です。目的・母数を再定義しない。既存実装は poc/src/core/offslide-badges/ と poc/src/adapters/offslide-badges/、期待値は poc/expected/PoC13/。必要な箇所だけまとめて読み、過去の全ログ/前提文書を再読しない。未実装項目は明記。
 
 出力 tasks/planning/T01-015-implementation-design.md（新規）。最低限、次を具体的な表/手順として記述してください。
 1. 契約AC01～04と全母数の対応。主6/編集6/出力24/対照18/自動削除6/人手削除3/評価器負例10種以上。各ケースの入力、期待値、実装モジュール、検証、証跡を結ぶ。

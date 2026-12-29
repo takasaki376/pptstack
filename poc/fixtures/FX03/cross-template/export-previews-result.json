@@ -3,11 +3,11 @@
     "exports":  [
                     {
                         "id":  "A",
-                        "dir":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\fixtures\\FX03\\cross-template\\previews-A"
+                        "dir":  "poc\\fixtures\\FX03\\cross-template\\previews-A"
                     },
                     {
                         "id":  "B",
-                        "dir":  "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\fixtures\\FX03\\cross-template\\previews-B"
+                        "dir":  "poc\\fixtures\\FX03\\cross-template\\previews-B"
                     }
                 ]
 }

@@ -37,7 +37,7 @@
     "reason": "Node/Gitのみ版取得。他候補は所在だけ、導入なし"
   },
   "workspace": {
-    "root": "C:\\Users\\takas\\llmPlugin\\pptstack",
+    "root": ".",
     "head": "abdf8ab5a1c9d2d897aee07fc24e7318a90c2a39",
     "branch": "master",
     "remote_names": [

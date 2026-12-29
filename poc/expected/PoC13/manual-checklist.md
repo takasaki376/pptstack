@@ -1,7 +1,7 @@
 # PoC13 利用者確認チェックリスト（T01-015 attempt-002 / RUN-PoC13-devin-003）
 
 対象run：RUN-PoC13-devin-003／作成日：2026-12-16
-作業ディレクトリ：`C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-003\human-check\`
+作業ディレクトリ：`poc\work\PoC13\RUN-PoC13-devin-003\human-check\`
 
 旧版（RUN-PoC13-devin-001向け）は `manual-checklist-devin001.md` / `manual-checklist-devin001.csv` として別名保全。パス・run・証跡名を最新へ同期したのが本版。
 
@@ -28,9 +28,9 @@ PNG/PDFは実体があるため画面証跡の代替にはなりませんが、�
 
 | 記号 | ファイル | サイズ | 案1=1枚目 | 案2=2枚目 |
 |---|---|---|---|---|
-| A | `C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-003\human-check\review-A-editable.pptx` | 960×540pt | P13-SLD-A-1 / P13-BDG-A-1 | P13-SLD-A-2 / P13-BDG-A-2 |
-| B | `C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-003\human-check\review-B-editable.pptx` | 720×540pt | P13-SLD-B-1 / P13-BDG-B-1 | P13-SLD-B-2 / P13-BDG-B-2 |
-| C | `C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-003\human-check\review-C-editable.pptx` | 800×650pt | P13-SLD-C-1 / P13-BDG-C-1 | P13-SLD-C-2 / P13-BDG-C-2 |
+| A | `poc\work\PoC13\RUN-PoC13-devin-003\human-check\review-A-editable.pptx` | 960×540pt | P13-SLD-A-1 / P13-BDG-A-1 | P13-SLD-A-2 / P13-BDG-A-2 |
+| B | `poc\work\PoC13\RUN-PoC13-devin-003\human-check\review-B-editable.pptx` | 720×540pt | P13-SLD-B-1 / P13-BDG-B-1 | P13-SLD-B-2 / P13-BDG-B-2 |
+| C | `poc\work\PoC13\RUN-PoC13-devin-003\human-check\review-C-editable.pptx` | 800×650pt | P13-SLD-C-1 / P13-BDG-C-1 | P13-SLD-C-2 / P13-BDG-C-2 |
 
 比較用PNG：`poc\runs\RUN-PoC13-devin-003\PoC13\png-002\main1920\`（`BD-{A,B,C}-{1,2}__w1920__r1.png` がbadge有、`*-NB__w1920__r1.png` がbadge無、計12実体）。PDF：`poc\runs\RUN-PoC13-devin-003\PoC13\pdf\review-{A,B,C}-editable.pdf`（各2ページ・計6ページを全ページ確認）。
 

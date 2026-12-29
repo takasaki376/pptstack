@@ -52,17 +52,17 @@
       "method": "read_existing_evidence_only",
       "files": [
         {
-          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC03-20261207\\PoC03\\manual-baseline\\A\\スライド1.PNG",
+          "path": "poc\\runs\\RUN-PoC03-20261207\\PoC03\\manual-baseline\\A\\スライド1.PNG",
           "exists": true,
           "sha256": "d7cea2031ecaf2915b98537f8e166b62fcefcd873c05cd809872c57d22b1d75f"
         },
         {
-          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC03-render001-20261207\\PoC03\\A-duplicate\\slide-1.png",
+          "path": "poc\\runs\\RUN-PoC03-render001-20261207\\PoC03\\A-duplicate\\slide-1.png",
           "exists": true,
           "sha256": "7be6c024934893501ad92ce41ab2931ee699ea4fec93439ebf890f5650731d7f"
         },
         {
-          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC03-render001-20261207\\PoC03\\A-duplicate\\overlay-1.png",
+          "path": "poc\\runs\\RUN-PoC03-render001-20261207\\PoC03\\A-duplicate\\overlay-1.png",
           "exists": true,
           "sha256": "e82f8fc7c95fa6cd8b3251b4bf360a0fcce3fc24c6f39861c719585d3b54d955"
         }
@@ -269,7 +269,7 @@
           "sha256": "515399651cd3d8264060474f6e192295b3a7bbe338a6b2b00f12edfd1bc50fda"
         },
         {
-          "path": "C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\runs\\RUN-PoC11-20261208\\PoC11\\change-17-notes-ja\\native-001\\P.pptx",
+          "path": "poc\\runs\\RUN-PoC11-20261208\\PoC11\\change-17-notes-ja\\native-001\\P.pptx",
           "exists": true,
           "sha256": "baec2016ec567622f0368e29a5cb4ef0b5690c7aa8f37a1e432497d89fffdda3"
         }

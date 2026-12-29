@@ -25,7 +25,7 @@ Windows PowerShell/PowerPoint COMの実行許可が必要。PowerPointで編集�
 
 ```text
 T01-003の連携検証として、既存のPoC専用CLIだけを実行してください。
-作業ルートは C:\Users\takas\llmPlugin\pptstack です。
+作業ルートは . です。
 ファイル変更、台帳更新、インストール、アップロード、外部保存、commit/pushは禁止です。
 PowerPointで編集中の資料を閉じず、既存プロセスがあれば停止してください。
 まず以下を1回だけ実行し、終了コード、入力hash、engine_files、semantic_comparison、output_pathをローカルresult.jsonから読み返して報告してください。

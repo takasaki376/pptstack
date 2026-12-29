@@ -1,0 +1,1215 @@
+{
+  "schema_version": "0.2",
+  "cases": [
+    {
+      "caseId": "D001",
+      "feature": "G01",
+      "major": true,
+      "allowed": false,
+      "correction": "C01",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D002",
+      "feature": "G01",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D003",
+      "feature": "G01",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D004",
+      "feature": "G01",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D005",
+      "feature": "G01",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N001",
+      "feature": "G01",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N002",
+      "feature": "G01",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N003",
+      "feature": "G01",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N004",
+      "feature": "G01",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N005",
+      "feature": "G01",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D006",
+      "feature": "G02",
+      "major": false,
+      "allowed": false,
+      "correction": "C02",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D007",
+      "feature": "G02",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D008",
+      "feature": "G02",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D009",
+      "feature": "G02",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D010",
+      "feature": "G02",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N006",
+      "feature": "G02",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N007",
+      "feature": "G02",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N008",
+      "feature": "G02",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N009",
+      "feature": "G02",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N010",
+      "feature": "G02",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D011",
+      "feature": "G03",
+      "major": false,
+      "allowed": false,
+      "correction": "C03",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D012",
+      "feature": "G03",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D013",
+      "feature": "G03",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D014",
+      "feature": "G03",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D015",
+      "feature": "G03",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N011",
+      "feature": "G03",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N012",
+      "feature": "G03",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N013",
+      "feature": "G03",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N014",
+      "feature": "G03",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N015",
+      "feature": "G03",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D016",
+      "feature": "G04",
+      "major": true,
+      "allowed": false,
+      "correction": "C04",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D017",
+      "feature": "G04",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D018",
+      "feature": "G04",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D019",
+      "feature": "G04",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D020",
+      "feature": "G04",
+      "major": true,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N016",
+      "feature": "G04",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N017",
+      "feature": "G04",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N018",
+      "feature": "G04",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N019",
+      "feature": "G04",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N020",
+      "feature": "G04",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D021",
+      "feature": "G05",
+      "major": false,
+      "allowed": false,
+      "correction": "C05",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D022",
+      "feature": "G05",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D023",
+      "feature": "G05",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D024",
+      "feature": "G05",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D025",
+      "feature": "G05",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N021",
+      "feature": "G05",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N022",
+      "feature": "G05",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N023",
+      "feature": "G05",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N024",
+      "feature": "G05",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N025",
+      "feature": "G05",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D026",
+      "feature": "G06",
+      "major": false,
+      "allowed": false,
+      "correction": "C06",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D027",
+      "feature": "G06",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D028",
+      "feature": "G06",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D029",
+      "feature": "G06",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D030",
+      "feature": "G06",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N026",
+      "feature": "G06",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N027",
+      "feature": "G06",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N028",
+      "feature": "G06",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N029",
+      "feature": "G06",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N030",
+      "feature": "G06",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D031",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": "C07",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D032",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D033",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D034",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D035",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N031",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N032",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N033",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N034",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N035",
+      "feature": "G07",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D036",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": "C08",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D037",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D038",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D039",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D040",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N036",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N037",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N038",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N039",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N040",
+      "feature": "G08",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D041",
+      "feature": "G09",
+      "major": false,
+      "allowed": false,
+      "correction": "C09",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D042",
+      "feature": "G09",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D043",
+      "feature": "G09",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D044",
+      "feature": "G09",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D045",
+      "feature": "G09",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N041",
+      "feature": "G09",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N042",
+      "feature": "G09",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N043",
+      "feature": "G09",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N044",
+      "feature": "G09",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N045",
+      "feature": "G09",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D046",
+      "feature": "G10",
+      "major": false,
+      "allowed": false,
+      "correction": "C10",
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04",
+        "AC03"
+      ]
+    },
+    {
+      "caseId": "D047",
+      "feature": "G10",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D048",
+      "feature": "G10",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D049",
+      "feature": "G10",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "D050",
+      "feature": "G10",
+      "major": false,
+      "allowed": false,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N046",
+      "feature": "G10",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N047",
+      "feature": "G10",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N048",
+      "feature": "G10",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N049",
+      "feature": "G10",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    },
+    {
+      "caseId": "N050",
+      "feature": "G10",
+      "major": false,
+      "allowed": true,
+      "correction": null,
+      "parentAC": [
+        "AC01",
+        "AC02",
+        "AC04"
+      ]
+    }
+  ]
+}

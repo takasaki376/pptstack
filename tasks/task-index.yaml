@@ -762,8 +762,8 @@
       "type": "poc",
       "stage": "W2",
       "detail_level": "detailed",
-      "status": "BLOCKED",
-      "instruction_path": "tasks/instructions/T01/T01-017.md",
+      "status": "DONE",
+      "instruction_path": "tasks/finish/T01-017.md",
       "instruction_exists": true,
       "depends_on": [
         "T01-011",
@@ -771,7 +771,7 @@
         "T01-015"
       ],
       "required_decisions": [],
-      "latest_result": "tasks/results/T01-017/attempt-001.md",
+      "latest_result": "tasks/results/T01-017/attempt-003.md",
       "poc_coverage": [
         "PoC16"
       ],
@@ -803,8 +803,8 @@
       ],
       "release_target": "MVP-v1共通基盤",
       "instruction_version": "0.1",
-      "contract_ref": "tasks/instructions/T01/T01-017.md#task-contract",
-      "note": "W01計画001をCodex差戻し。Devin対話端末の大量再描画で承認対象の全文確認が不安定となり中断。002未保存、全PoC実験未実施。CLI環境復旧又は実行方法の明示変更後に新attemptで再開。"
+      "contract_ref": "tasks/finish/T01-017.md#task-contract",
+      "note": "Codex単独で100組評価・10修正・人手10編集/保存再開封/20画面と戻り実体照合・最終監査を完了。固定合成条件で提案基準達成。正式採用は未承認。"
     },
     {
       "id": "T01-018",

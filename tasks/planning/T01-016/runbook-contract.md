@@ -26,7 +26,7 @@
 |---|---|
 | step_id | 例：W02-S01。一意。ログ/結果と同じキー |
 | 前提 | 受入済み版、前stepの必要結果、実在すべき入力 |
-| cwd/shell | C:/Users/takas/llmPlugin/pptstack、外側shellも明記 |
+| cwd/shell | .、外側shellも明記 |
 | command | コードブロックで完全な実行コマンド。引用符/改行を含めコピー可能 |
 | creates/reads | 実パス、必要件数/ID。作成予定のscriptはそれを先に実装するstepを特定 |
 | success | 期待終了コードと、実ファイルの具体値/ID/件数/比較式。終了0だけで成功にしない |

@@ -1,0 +1,1750 @@
+{
+  "schema_version": "0.2.1",
+  "entries": [
+    {
+      "allowId": "ALLOW-FX09-P073",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P073-SLIDE",
+      "pair": [
+        "FX09-P073-A",
+        "FX09-P073-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "container_padding",
+      "objects": [
+        {
+          "id": "FX09-P073-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P073-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P073-A",
+        "FX09-P073-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P010",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P010-SLIDE",
+      "pair": [
+        "FX09-P010-A",
+        "FX09-P010-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "container_padding",
+      "objects": [
+        {
+          "id": "FX09-P010-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P010-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P010-A",
+        "FX09-P010-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P047",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P047-SLIDE",
+      "pair": [
+        "FX09-P047-A",
+        "FX09-P047-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "container_padding",
+      "objects": [
+        {
+          "id": "FX09-P047-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P047-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P047-A",
+        "FX09-P047-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P084",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P084-SLIDE",
+      "pair": [
+        "FX09-P084-A",
+        "FX09-P084-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "container_padding",
+      "objects": [
+        {
+          "id": "FX09-P084-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P084-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P084-A",
+        "FX09-P084-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P021",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P021-SLIDE",
+      "pair": [
+        "FX09-P021-A",
+        "FX09-P021-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "container_padding",
+      "objects": [
+        {
+          "id": "FX09-P021-A",
+          "rect": [
+            100,
+            100,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P021-B",
+          "rect": [
+            130,
+            190,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部の詳細",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P021-A",
+        "FX09-P021-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P043",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P043-SLIDE",
+      "pair": [
+        "FX09-P043-A",
+        "FX09-P043-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "background_behind_text",
+      "objects": [
+        {
+          "id": "FX09-P043-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P043-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P043-B",
+        "FX09-P043-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P080",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P080-SLIDE",
+      "pair": [
+        "FX09-P080-A",
+        "FX09-P080-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "background_behind_text",
+      "objects": [
+        {
+          "id": "FX09-P080-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P080-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P080-B",
+        "FX09-P080-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P017",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P017-SLIDE",
+      "pair": [
+        "FX09-P017-A",
+        "FX09-P017-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "background_behind_text",
+      "objects": [
+        {
+          "id": "FX09-P017-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P017-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P017-B",
+        "FX09-P017-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P054",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P054-SLIDE",
+      "pair": [
+        "FX09-P054-A",
+        "FX09-P054-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "background_behind_text",
+      "objects": [
+        {
+          "id": "FX09-P054-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P054-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P054-B",
+        "FX09-P054-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P091",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P091-SLIDE",
+      "pair": [
+        "FX09-P091-A",
+        "FX09-P091-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "background_behind_text",
+      "objects": [
+        {
+          "id": "FX09-P091-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P091-B",
+          "rect": [
+            90,
+            90,
+            420,
+            130
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P091-B",
+        "FX09-P091-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P013",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P013-SLIDE",
+      "pair": [
+        "FX09-P013-A",
+        "FX09-P013-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "annotation_padding",
+      "objects": [
+        {
+          "id": "FX09-P013-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P013-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P013-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P013-A",
+        "FX09-P013-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P050",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P050-SLIDE",
+      "pair": [
+        "FX09-P050-A",
+        "FX09-P050-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "annotation_padding",
+      "objects": [
+        {
+          "id": "FX09-P050-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P050-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P050-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P050-A",
+        "FX09-P050-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P087",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P087-SLIDE",
+      "pair": [
+        "FX09-P087-A",
+        "FX09-P087-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "annotation_padding",
+      "objects": [
+        {
+          "id": "FX09-P087-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P087-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P087-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P087-A",
+        "FX09-P087-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P024",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P024-SLIDE",
+      "pair": [
+        "FX09-P024-A",
+        "FX09-P024-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "annotation_padding",
+      "objects": [
+        {
+          "id": "FX09-P024-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P024-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P024-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P024-A",
+        "FX09-P024-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P061",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P061-SLIDE",
+      "pair": [
+        "FX09-P061-A",
+        "FX09-P061-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "annotation_padding",
+      "objects": [
+        {
+          "id": "FX09-P061-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P061-B",
+          "rect": [
+            300,
+            180,
+            120,
+            60
+          ],
+          "rotation": 0,
+          "text": "注記",
+          "fill": "FFF2CC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P061-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P061-A",
+        "FX09-P061-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P083",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P083-SLIDE",
+      "pair": [
+        "FX09-P083-A",
+        "FX09-P083-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "line_over_decoration",
+      "objects": [
+        {
+          "id": "FX09-P083-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P083-A",
+          "kind": "connector",
+          "begin": "FX09-P083-L",
+          "end": "FX09-P083-R",
+          "lineWidth": 1.2,
+          "arrow": 3
+        }
+      ],
+      "zOrder": [
+        "FX09-P083-B",
+        "FX09-P083-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P020",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P020-SLIDE",
+      "pair": [
+        "FX09-P020-A",
+        "FX09-P020-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "line_over_decoration",
+      "objects": [
+        {
+          "id": "FX09-P020-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P020-A",
+          "kind": "connector",
+          "begin": "FX09-P020-L",
+          "end": "FX09-P020-R",
+          "lineWidth": 1.2,
+          "arrow": 3
+        }
+      ],
+      "zOrder": [
+        "FX09-P020-B",
+        "FX09-P020-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P057",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P057-SLIDE",
+      "pair": [
+        "FX09-P057-A",
+        "FX09-P057-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "line_over_decoration",
+      "objects": [
+        {
+          "id": "FX09-P057-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P057-A",
+          "kind": "connector",
+          "begin": "FX09-P057-L",
+          "end": "FX09-P057-R",
+          "lineWidth": 1.2,
+          "arrow": 3
+        }
+      ],
+      "zOrder": [
+        "FX09-P057-B",
+        "FX09-P057-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P094",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P094-SLIDE",
+      "pair": [
+        "FX09-P094-A",
+        "FX09-P094-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "line_over_decoration",
+      "objects": [
+        {
+          "id": "FX09-P094-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P094-A",
+          "kind": "connector",
+          "begin": "FX09-P094-L",
+          "end": "FX09-P094-R",
+          "lineWidth": 1.2,
+          "arrow": 3
+        }
+      ],
+      "zOrder": [
+        "FX09-P094-B",
+        "FX09-P094-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P031",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P031-SLIDE",
+      "pair": [
+        "FX09-P031-A",
+        "FX09-P031-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "line_over_decoration",
+      "objects": [
+        {
+          "id": "FX09-P031-B",
+          "rect": [
+            240,
+            112,
+            160,
+            44
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "F2F6FC",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P031-A",
+          "kind": "connector",
+          "begin": "FX09-P031-L",
+          "end": "FX09-P031-R",
+          "lineWidth": 1.2,
+          "arrow": 3
+        }
+      ],
+      "zOrder": [
+        "FX09-P031-B",
+        "FX09-P031-A"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P053",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P053-SLIDE",
+      "pair": [
+        "FX09-P053-A",
+        "FX09-P053-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "fully_transparent_fill",
+      "objects": [
+        {
+          "id": "FX09-P053-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P053-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P053-A",
+        "FX09-P053-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P090",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P090-SLIDE",
+      "pair": [
+        "FX09-P090-A",
+        "FX09-P090-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "fully_transparent_fill",
+      "objects": [
+        {
+          "id": "FX09-P090-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P090-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P090-A",
+        "FX09-P090-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P027",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P027-SLIDE",
+      "pair": [
+        "FX09-P027-A",
+        "FX09-P027-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "fully_transparent_fill",
+      "objects": [
+        {
+          "id": "FX09-P027-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P027-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P027-A",
+        "FX09-P027-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P064",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P064-SLIDE",
+      "pair": [
+        "FX09-P064-A",
+        "FX09-P064-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "fully_transparent_fill",
+      "objects": [
+        {
+          "id": "FX09-P064-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P064-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P064-A",
+        "FX09-P064-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P001",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P001-SLIDE",
+      "pair": [
+        "FX09-P001-A",
+        "FX09-P001-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "fully_transparent_fill",
+      "objects": [
+        {
+          "id": "FX09-P001-A",
+          "rect": [
+            100,
+            100,
+            300,
+            100
+          ],
+          "rotation": 0,
+          "text": "比較の根拠を確認\n重要な本文を保持",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P001-B",
+          "rect": [
+            96,
+            96,
+            340,
+            110
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "4472C4",
+          "opacity": 0,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        }
+      ],
+      "zOrder": [
+        "FX09-P001-A",
+        "FX09-P001-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P063",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P063-SLIDE",
+      "pair": [
+        "FX09-P063-A",
+        "FX09-P063-B"
+      ],
+      "groupId": "FX09-P063-GROUP",
+      "appliesTo": "overlap_detection",
+      "reason": "group_internal_padding",
+      "objects": [
+        {
+          "id": "FX09-P063-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P063-GROUP"
+        },
+        {
+          "id": "FX09-P063-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P063-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P063-A",
+        "FX09-P063-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P100",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P100-SLIDE",
+      "pair": [
+        "FX09-P100-A",
+        "FX09-P100-B"
+      ],
+      "groupId": "FX09-P100-GROUP",
+      "appliesTo": "overlap_detection",
+      "reason": "group_internal_padding",
+      "objects": [
+        {
+          "id": "FX09-P100-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P100-GROUP"
+        },
+        {
+          "id": "FX09-P100-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P100-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P100-A",
+        "FX09-P100-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P037",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P037-SLIDE",
+      "pair": [
+        "FX09-P037-A",
+        "FX09-P037-B"
+      ],
+      "groupId": "FX09-P037-GROUP",
+      "appliesTo": "overlap_detection",
+      "reason": "group_internal_padding",
+      "objects": [
+        {
+          "id": "FX09-P037-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P037-GROUP"
+        },
+        {
+          "id": "FX09-P037-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P037-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P037-A",
+        "FX09-P037-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P074",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P074-SLIDE",
+      "pair": [
+        "FX09-P074-A",
+        "FX09-P074-B"
+      ],
+      "groupId": "FX09-P074-GROUP",
+      "appliesTo": "overlap_detection",
+      "reason": "group_internal_padding",
+      "objects": [
+        {
+          "id": "FX09-P074-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P074-GROUP"
+        },
+        {
+          "id": "FX09-P074-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P074-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P074-A",
+        "FX09-P074-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P011",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P011-SLIDE",
+      "pair": [
+        "FX09-P011-A",
+        "FX09-P011-B"
+      ],
+      "groupId": "FX09-P011-GROUP",
+      "appliesTo": "overlap_detection",
+      "reason": "group_internal_padding",
+      "objects": [
+        {
+          "id": "FX09-P011-A",
+          "rect": [
+            120,
+            110,
+            400,
+            160
+          ],
+          "rotation": 0,
+          "text": "比較の前提",
+          "fill": "D9E2F3",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P011-GROUP"
+        },
+        {
+          "id": "FX09-P011-B",
+          "rect": [
+            150,
+            200,
+            240,
+            40
+          ],
+          "rotation": 0,
+          "text": "内部ラベル",
+          "fill": null,
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": "FX09-P011-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P011-A",
+        "FX09-P011-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P033",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P033-SLIDE",
+      "pair": [
+        "FX09-P033-A",
+        "FX09-P033-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "registered_offslide_badge",
+      "objects": [
+        {
+          "id": "FX09-P033-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P033-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P033-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P033-A",
+        "FX09-P033-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P070",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P070-SLIDE",
+      "pair": [
+        "FX09-P070-A",
+        "FX09-P070-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "registered_offslide_badge",
+      "objects": [
+        {
+          "id": "FX09-P070-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P070-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P070-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P070-A",
+        "FX09-P070-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P007",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P007-SLIDE",
+      "pair": [
+        "FX09-P007-A",
+        "FX09-P007-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "registered_offslide_badge",
+      "objects": [
+        {
+          "id": "FX09-P007-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P007-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P007-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P007-A",
+        "FX09-P007-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P044",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P044-SLIDE",
+      "pair": [
+        "FX09-P044-A",
+        "FX09-P044-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "registered_offslide_badge",
+      "objects": [
+        {
+          "id": "FX09-P044-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P044-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P044-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P044-A",
+        "FX09-P044-B"
+      ],
+      "noTextOcclusion": true
+    },
+    {
+      "allowId": "ALLOW-FX09-P081",
+      "deckId": "FX09-MAIN",
+      "slideId": "FX09-P081-SLIDE",
+      "pair": [
+        "FX09-P081-A",
+        "FX09-P081-B"
+      ],
+      "groupId": null,
+      "appliesTo": "overlap_detection",
+      "reason": "registered_offslide_badge",
+      "objects": [
+        {
+          "id": "FX09-P081-A",
+          "rect": [
+            940,
+            60,
+            100,
+            100
+          ],
+          "rotation": 0,
+          "text": "",
+          "fill": "D9D9D9",
+          "opacity": 1,
+          "fontSize": 18,
+          "protected": false,
+          "group": null
+        },
+        {
+          "id": "FX09-P081-B",
+          "rect": [
+            920,
+            70,
+            130,
+            80
+          ],
+          "rotation": 0,
+          "text": "案",
+          "fill": "7030A0",
+          "opacity": 1,
+          "fontSize": 14,
+          "protected": false,
+          "group": "FX09-P081-B-GROUP"
+        }
+      ],
+      "zOrder": [
+        "FX09-P081-A",
+        "FX09-P081-B"
+      ],
+      "noTextOcclusion": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # FX07 残りの通常編集確認
 
-対象：`C:\Users\takas\llmPlugin\pptstack\poc\fixtures\FX07\updated-review-editable.pptx`
+対象：`poc\fixtures\FX07\updated-review-editable.pptx`
 
 **各スライドのグラフは独立Workbookです。1枚目を変更しても他のスライドへ反映されません。** 同じ確認用ファイルを続けて編集し、Ctrl+Sで保存してください。
 

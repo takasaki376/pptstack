@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {read,validateDefinitions} from '../../src/core/overlap/contracts.mjs';
+const load=()=>[read('poc/fixtures/FX09/overlap-cases.json'),read('poc/expected/FX09/expected.json'),read('poc/expected/FX09/allow-overlaps.json'),read('poc/expected/FX09/coverage.json'),'e1db0fade43d70f7f8e58c66a8bb21a0afc4c9bd12b16d308dde129e63712397'];
+test('independent complete definitions accepted',()=>assert.equal(validateDefinitions(...load()).total,100));
+for(const [name,mutate,reason] of [
+ ['missing',a=>a[0].cases.pop(),'case_set_mismatch'],['duplicate',a=>a[0].cases[1].caseId=a[0].cases[0].caseId,'duplicate_id'],['wrong allowed slide',a=>a[2].entries[0].slideId='OTHER','allow_slide_mismatch'],['logical tag collision',a=>a[0].cases[1].objects[0].id=a[0].cases[0].objects[0].id,'tag_collision'],['baseline mismatch',a=>a[4]='0'.repeat(64),'baseline_hash_mismatch']])test(name,()=>{const a=load();mutate(a);assert.throws(()=>validateDefinitions(...a),new RegExp(reason));});

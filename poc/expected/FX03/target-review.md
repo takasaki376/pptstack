@@ -1,6 +1,6 @@
 # PoC04 転用後の通常操作確認（2経路）
 
-対象フォルダ：C:\Users\takas\llmPlugin\pptstack\poc\fixtures\FX03\review
+対象フォルダ：poc\fixtures\FX03\review
 
 single.pptx＝単枚転用、batch.pptx＝一括転用。両方ともrun内の評価原本から最初に作った編集用コピー。Ctrl+Sで上書きしてよい。評価原本は別のrunパスに保持しており、このコピーを開いてから別名保存を求めない。転用元の確認を流用しない。
 

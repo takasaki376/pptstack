@@ -5,7 +5,7 @@
   "allow_experiments": true,
   "formal_technology_selected": false,
   "workspace": {
-    "root": "C:/Users/takas/llmPlugin/pptstack",
+    "root": ".",
     "allowed_poc_root": "poc/",
     "run_output": "poc/runs/<run-id>/<PoC-ID-or-X-ID>/<case-id>/",
     "work_output": "poc/work/",

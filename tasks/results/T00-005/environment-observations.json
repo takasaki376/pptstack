@@ -1,6 +1,6 @@
 {
   "observed_at_jst": "2026-12-07T12:22:18.5406917+09:00",
-  "workspace": "C:\\Users\\takas\\llmPlugin\\pptstack",
+  "workspace": ".",
   "os_description": "Microsoft Windows 10.0.26300",
   "os_architecture": "X64",
   "powershell": "7.6.10",

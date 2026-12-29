@@ -1,6 +1,6 @@
 # W04実行手順001
 
-cwd C:/Users/takas/llmPlugin/pptstack。Codex直接実行、通常レビューの追加承認不要。順序は保存物回収→after10表示→最終機能監査→索引/負例→親AC→DONE管理。
+cwd .。Codex直接実行、通常レビューの追加承認不要。順序は保存物回収→after10表示→最終機能監査→索引/負例→親AC→DONE管理。
 
 1. `node tmp/task-workfiles/tasks/planning/T01-016/recover-final-user-edit.mjs`（回収済み、再実行しない。出力衝突）
 2. `powershell.exe -NoLogo -NoProfile -File poc/src/adapters/text-overflow/review-images.ps1 -Root poc/runs/RUN-PoC15-20261220-001/PoC15/W03/user-return-001 -CaptureUI -SlideNumbers '2,4,6,8,10,12,14,16,18,20' -CaptureName ui-001`（今回のafter10を取得。既存PPあれば停止）

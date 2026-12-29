@@ -5,7 +5,7 @@ const files=plan.batches.map((b,i)=>{const source=RUN+'/final-001/'+b.id+'/outpu
 put('poc/expected/FX06/review-manifest.json',{status:'pending',created_at:new Date().toISOString(),workflow:'Editable copies prepared BEFORE opening; normal Ctrl+S accepted; no late Save As required',files,main_cases:78});
 put('poc/expected/FX06/manual-review.md',`# FX06 78例の通常操作確認
 
-対象：C:\\Users\\takas\\llmPlugin\\pptstack\\poc\\fixtures\\FX06\\review-editable-001
+対象：poc\\fixtures\\FX06\\review-editable-001
 
 01-editable.pptx～06-editable.pptx、各13枚、計78枚。**最初から編集用コピーです。そのままCtrl+Sで保存してください。別名保存は不要です。** 評価原本はrun内に別保存し、開かないでください。
 

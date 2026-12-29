@@ -35,7 +35,7 @@ Codexが正本確認、親指示書、独立期待値のレビュー、各分割
 
 ## コマンド・モデルと承認
 
-cwdは `C:\Users\takas\llmPlugin\pptstack`。`devin -p --model swe-2-flash-medium --prompt-file <確定済み依頼ファイル>` を使用する。CLI helpで-p/--model/--prompt-fileの存在は確認済み。モデルの現在の利用可否・認証/通信は未確認で、実委託時に確認する。不可なら別モデルにしない。ログ保存の具体コマンドは実行開始時の手順へ固定する。
+cwdは `.`。`devin -p --model swe-2-flash-medium --prompt-file <確定済み依頼ファイル>` を使用する。CLI helpで-p/--model/--prompt-fileの存在は確認済み。モデルの現在の利用可否・認証/通信は未確認で、実委託時に確認する。不可なら別モデルにしない。ログ保存の具体コマンドは実行開始時の手順へ固定する。
 
 `C:\Users\takas\.codex\rules\default.rules` は詳細化時に読み取り成功。`["devin","-p"]`と`["devin","--print"]`のallowを確認した。コメントにcloudとあるが、確認した実ルールにcloud prefixはない。これはCodex側の実行承認設定であり、Devin内部コマンドの承認や環境権限まで一括免除するものではない。設定内容は変更しない。
 

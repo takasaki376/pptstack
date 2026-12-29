@@ -2,7 +2,7 @@
   "taskId": "T01-017",
   "scope": "execution",
   "capturedAt": "2026-12-23T12:53:17.507Z",
-  "root": "C:\\Users\\takas\\llmPlugin\\pptstack",
+  "root": ".",
   "taskBefore": {
     "id": "T01-017",
     "title": "意図しない重なり検出・修正の技術検証",

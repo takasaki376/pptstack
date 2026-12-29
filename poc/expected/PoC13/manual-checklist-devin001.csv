@@ -1,10 +1,10 @@
 row_id,file_abs,page,alt_id,badge_id,edit_check,show_check,png_pdf_check,print_check,delete_op,expected
-D-01,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx,1,案1,P13-BDG-A-1,右外スクロール/ズームで案1とID読める・本文非押し,ワッペン非露出・本文/固定要素保持,png\A案1.pngとpdf p1にbadgeなし・本文一致,フルページサイズ1/2で非露出,none,識別可・非露出・非侵入
-D-02,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx,2,案2,P13-BDG-A-2,同上(案2/ALT-A · P13-BDG-A-2),同上,png\A案2.pngとpdf p2にbadgeなし・本文一致,フルページサイズ2/2で非露出,2枚目のみ削除→Ctrl+S→閉じる→再開封,削除前は識別可・削除後は案1のみ残存・警告なし
-D-03,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx,1,案1,P13-BDG-B-1,右外スクロール/ズームで案1とID読める・本文非押し,ワッペン非露出・本文/固定要素保持,png\B案1.pngとpdf p1にbadgeなし・本文一致,フルページサイズ1/2で非露出,none,識別可・非露出・非侵入
-D-04,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx,2,案2,P13-BDG-B-2,同上(案2/ALT-B · P13-BDG-B-2),同上,png\B案2.pngとpdf p2にbadgeなし・本文一致,フルページサイズ2/2で非露出,2枚目のみ削除→Ctrl+S→閉じる→再開封,削除前は識別可・削除後は案1のみ残存・警告なし
-D-05,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx,1,案1,P13-BDG-C-1,右外スクロール/ズームで案1とID読める・本文非押し,ワッペン非露出・本文/固定要素保持,png\C案1.pngとpdf p1にbadgeなし・本文一致,フルページサイズ1/2で非露出,none,識別可・非露出・非侵入
-D-06,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx,2,案2,P13-BDG-C-2,同上(案2/ALT-C · P13-BDG-C-2),同上,png\C案2.pngとpdf p2にbadgeなし・本文一致,フルページサイズ2/2で非露出,2枚目のみ削除→Ctrl+S→閉じる→再開封,削除前は識別可・削除後は案1のみ残存・警告なし
-DEL-A,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx,-,-,-,-,-,-,-,案2削除+保存+再開封,案1(P13-BDG-A-1)のみ・警告なし
-DEL-B,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx,-,-,-,-,-,-,-,案2削除+保存+再開封,案1(P13-BDG-B-1)のみ・警告なし
-DEL-C,C:\Users\takas\llmPlugin\pptstack\poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx,-,-,-,-,-,-,-,案2削除+保存+再開封,案1(P13-BDG-C-1)のみ・警告なし
+D-01,poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx,1,案1,P13-BDG-A-1,右外スクロール/ズームで案1とID読める・本文非押し,ワッペン非露出・本文/固定要素保持,png\A案1.pngとpdf p1にbadgeなし・本文一致,フルページサイズ1/2で非露出,none,識別可・非露出・非侵入
+D-02,poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx,2,案2,P13-BDG-A-2,同上(案2/ALT-A · P13-BDG-A-2),同上,png\A案2.pngとpdf p2にbadgeなし・本文一致,フルページサイズ2/2で非露出,2枚目のみ削除→Ctrl+S→閉じる→再開封,削除前は識別可・削除後は案1のみ残存・警告なし
+D-03,poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx,1,案1,P13-BDG-B-1,右外スクロール/ズームで案1とID読める・本文非押し,ワッペン非露出・本文/固定要素保持,png\B案1.pngとpdf p1にbadgeなし・本文一致,フルページサイズ1/2で非露出,none,識別可・非露出・非侵入
+D-04,poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx,2,案2,P13-BDG-B-2,同上(案2/ALT-B · P13-BDG-B-2),同上,png\B案2.pngとpdf p2にbadgeなし・本文一致,フルページサイズ2/2で非露出,2枚目のみ削除→Ctrl+S→閉じる→再開封,削除前は識別可・削除後は案1のみ残存・警告なし
+D-05,poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx,1,案1,P13-BDG-C-1,右外スクロール/ズームで案1とID読める・本文非押し,ワッペン非露出・本文/固定要素保持,png\C案1.pngとpdf p1にbadgeなし・本文一致,フルページサイズ1/2で非露出,none,識別可・非露出・非侵入
+D-06,poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx,2,案2,P13-BDG-C-2,同上(案2/ALT-C · P13-BDG-C-2),同上,png\C案2.pngとpdf p2にbadgeなし・本文一致,フルページサイズ2/2で非露出,2枚目のみ削除→Ctrl+S→閉じる→再開封,削除前は識別可・削除後は案1のみ残存・警告なし
+DEL-A,poc\work\PoC13\RUN-PoC13-devin-001\review\review-A-editable.pptx,-,-,-,-,-,-,-,案2削除+保存+再開封,案1(P13-BDG-A-1)のみ・警告なし
+DEL-B,poc\work\PoC13\RUN-PoC13-devin-001\review\review-B-editable.pptx,-,-,-,-,-,-,-,案2削除+保存+再開封,案1(P13-BDG-B-1)のみ・警告なし
+DEL-C,poc\work\PoC13\RUN-PoC13-devin-001\review\review-C-editable.pptx,-,-,-,-,-,-,-,案2削除+保存+再開封,案1(P13-BDG-C-1)のみ・警告なし

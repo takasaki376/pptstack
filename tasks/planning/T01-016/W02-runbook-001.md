@@ -1,6 +1,6 @@
 # W02 作業手順001（Codex直接担当）
 
-cwd：C:\Users\takas\llmPlugin\pptstack、外側PowerShell。W01-review-004で最小生成/観測を受入。画像System.Drawing方式は不合格のまま残し、人手正解前の正式精度評価はしない。
+cwd：.、外側PowerShell。W01-review-004で最小生成/観測を受入。画像System.Drawing方式は不合格のまま残し、人手正解前の正式精度評価はしない。
 
 ## 固定ファイル/件数
 
