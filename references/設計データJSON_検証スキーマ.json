@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "設計データJSON",
+  "type": "object",
+  "required": ["schema_version", "document", "requirements", "storyline", "slides", "numbers", "sources", "open_items", "approvals", "hearing", "history"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "document": {
+      "type": "object",
+      "required": ["id", "title", "version", "created_at", "updated_at", "status"],
+      "properties": {
+        "id": {"type": "string", "format": "uuid"},
+        "title": {"type": "string"},
+        "version": {"type": "integer", "minimum": 1},
+        "created_at": {"type": "string", "format": "date-time"},
+        "updated_at": {"type": "string", "format": "date-time"},
+        "status": {"enum": ["draft", "approved", "generated"]},
+        "key_message": {"type": "string"}
+      }
+    },
+    "requirements": {
+      "type": "object",
+      "required": ["purpose", "use_scene", "use_method", "audience", "expected_action", "information_certainty", "reference_richness", "speaker_notes_level", "confirmation_mode", "quality_level"],
+      "properties": {
+        "purpose": {"type": "string"},
+        "use_scene": {"enum": ["P01", "P02", "P03", "P04", "P05", "P06", "P07"]},
+        "use_method": {"enum": ["oral", "document_only", "both"]},
+        "audience": {"type": "object"},
+        "expected_action": {"type": "string"},
+        "information_certainty": {"$ref": "#/$defs/level_note"},
+        "reference_richness": {"$ref": "#/$defs/level_note"},
+        "speaker_notes_level": {"enum": ["B", "C", "D"]},
+        "confirmation_mode": {"enum": ["A", "B", "C"]},
+        "quality_level": {"enum": ["A", "B", "C"]}
+      }
+    },
+    "storyline": {
+      "type": "object",
+      "required": ["types"],
+      "properties": {
+        "types": {"type": "array", "items": {"type": "string"}},
+        "chapters": {"type": "array"},
+        "selection_reason": {"type": "string"}
+      }
+    },
+    "slides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "order", "kind", "origin", "key_message_hash", "body_hash", "purpose", "title", "key_message", "body", "expression"],
+        "properties": {
+          "id": {"type": "string", "format": "uuid"},
+          "order": {"type": "integer", "minimum": 1},
+          "chapter_id": {"type": "string"},
+          "kind": {"enum": ["main", "appendix", "alternative"]},
+          "alternative_of": {"type": "string"},
+          "origin": {"enum": ["generated", "manual", "copied"]},
+          "copied_from": {"type": "string"},
+          "generated_order": {"type": "integer", "minimum": 1},
+          "key_message_hash": {"type": "string"},
+          "body_hash": {"type": "string"},
+          "purpose": {
+            "type": "object",
+            "required": ["primary"],
+            "properties": {
+              "primary": {"type": "string", "pattern": "^SP(0[1-9]|1[0-9]|20)$"},
+              "secondary": {"type": ["string", "null"]},
+              "expected_reader_state": {"type": ["string", "null"]}
+            }
+          },
+          "title": {"type": "string"},
+          "key_message": {"type": "string"},
+          "body": {"type": "object"},
+          "number_ids": {"type": "array", "items": {"type": "string"}},
+          "fact_hypothesis": {"type": "array", "minItems": 1, "items": {"enum": ["fact", "hypothesis", "estimate"]}},
+          "notes": {"type": "array"},
+          "source_ids": {"type": "array", "items": {"type": "string"}},
+          "transition": {"type": "string"},
+          "expression": {
+            "type": "object",
+            "required": ["purpose", "source_required", "candidate"],
+            "properties": {
+              "purpose": {"type": "string"},
+              "comparison_axes": {"type": "array"},
+              "emphasis": {"type": "array"},
+              "reader_notice": {"type": "string"},
+              "avoid": {"type": "array"},
+              "source_required": {"type": "boolean"},
+              "candidate": {
+                "type": "object",
+                "required": ["kind", "name"],
+                "properties": {
+                  "kind": {"enum": ["diagram", "graph", "table"]},
+                  "name": {"type": "string"}
+                }
+              },
+              "final_expression_note": {"type": "string"}
+            }
+          },
+          "open_item_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "numbers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "seq", "label", "value", "certainty"],
+        "properties": {
+          "id": {"type": "string", "format": "uuid"},
+          "seq": {"type": "integer", "minimum": 1},
+          "label": {"type": "string"},
+          "value": {"type": ["number", "null"]},
+          "unit": {"type": "string"},
+          "as_of": {"type": "string"},
+          "source_id": {"type": "string"},
+          "denominator": {"type": "string"},
+          "formula": {"type": "string"},
+          "certainty": {"enum": ["confirmed", "estimate", "unconfirmed"]}
+        },
+        "allOf": [
+          {"if": {"properties": {"certainty": {"const": "estimate"}}}, "then": {"required": ["formula"]}}
+        ]
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "seq", "title"],
+        "properties": {
+          "id": {"type": "string", "format": "uuid"},
+          "seq": {"type": "integer", "minimum": 1},
+          "title": {"type": "string"},
+          "locator": {"type": "string"},
+          "accessed_at": {"type": "string"}
+        }
+      }
+    },
+    "open_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "seq", "content", "status"],
+        "properties": {
+          "id": {"type": "string", "format": "uuid"},
+          "seq": {"type": "integer", "minimum": 1},
+          "content": {"type": "string"},
+          "related_slide_ids": {"type": "array", "items": {"type": "string"}},
+          "status": {"enum": ["open", "resolved"]}
+        }
+      }
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["approved_at", "mode", "scope", "document_version"],
+        "properties": {
+          "approved_at": {"type": "string", "format": "date-time"},
+          "mode": {"enum": ["A", "B", "C"]},
+          "scope": {"enum": ["全体構成", "キーメッセージ", "ボディ設計"]},
+          "document_version": {"type": "integer", "minimum": 1}
+        }
+      }
+    },
+    "hearing": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "seq", "asked_at", "question", "answer"],
+        "properties": {
+          "id": {"type": "string", "format": "uuid"},
+          "seq": {"type": "integer", "minimum": 1},
+          "asked_at": {"type": "string", "format": "date-time"},
+          "question": {"type": "string"},
+          "options": {"type": "array"},
+          "answer": {"type": "string"},
+          "reflected_to": {"type": "string"}
+        }
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["changed_at", "version", "summary"],
+        "properties": {
+          "changed_at": {"type": "string", "format": "date-time"},
+          "version": {"type": "integer", "minimum": 1},
+          "summary": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "level_note": {
+      "type": "object",
+      "required": ["level", "note"],
+      "properties": {
+        "level": {"enum": ["high", "medium", "low"]},
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

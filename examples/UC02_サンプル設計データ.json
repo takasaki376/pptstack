@@ -1,0 +1,627 @@
+{
+  "schema_version": "0.1",
+  "document": {
+    "id": "1a10ffd2-b8d5-4b13-bdd4-61f80c713fd1",
+    "title": "UC02 推奨案を持った対応方針議論（サンプル、架空ストーリー・仮データ）",
+    "version": 1,
+    "created_at": "2026-12-30T11:40:00+09:00",
+    "updated_at": "2026-12-30T11:40:00+09:00",
+    "status": "draft",
+    "key_message": "B案を推奨する"
+  },
+  "requirements": {
+    "purpose": "対応方針の決定",
+    "use_scene": "P01",
+    "use_method": "both",
+    "audience": {
+      "readers": "実務担当者",
+      "prerequisite": "前提条件を共有済み"
+    },
+    "expected_action": "前提の認識が合い、対応方針について合意すること",
+    "information_certainty": {
+      "level": "medium",
+      "note": "数値は仮データ"
+    },
+    "reference_richness": {
+      "level": "medium",
+      "note": "サンプル"
+    },
+    "speaker_notes_level": "B",
+    "confirmation_mode": "B",
+    "quality_level": "B",
+    "stakeholders": "現場利用者（製造部課長、繁忙期に止まらないことと操作が変わりすぎないことを優先）、運用保守担当（情報システム部主任、障害対応と保守負荷の削減を優先）、更新プロジェクト推進者（情報システム部長、来年度稼働と投資回収を優先）"
+  },
+  "storyline": {
+    "types": [
+      "ST06"
+    ],
+    "selection_reason": "ステークホルダー（現場利用者、運用保守担当、更新プロジェクト推進者）で優先事項が異なり、意見が分かれて合意に至らないため、何のためにシステム更新をするのかという共通目的から認識を合わせ、現状課題と理想を認識合わせした上で対応案を出す流れが必要（2026-12-30利用者）"
+  },
+  "slides": [
+    {
+      "id": "84e57be6-3913-4439-bc23-61c585220a18",
+      "order": 1,
+      "kind": "main",
+      "origin": "generated",
+      "generated_order": 1,
+      "key_message_hash": "822f28e029d955d72c376f9e3271e5356454a8ff300f1ae643259aab6675df2c",
+      "body_hash": "99c70b01285a48aabc20502034af53a8ab1f4829e590543a67fd113951e45420",
+      "purpose": {
+        "primary": "SP01",
+        "secondary": "SP14",
+        "expected_reader_state": "共通目的に合意している"
+      },
+      "title": "共通目的の確認",
+      "key_message": "システム更新の目的は、生産を止めずに保守可能な状態へ移すことである",
+      "body": {
+        "structure": "分類",
+        "items": [
+          {
+            "heading": "共通目的",
+            "content": "生産を止めずに、保守可能な状態へ移すこと"
+          },
+          {
+            "heading": "現場",
+            "content": "繁忙期に止まらない、操作が変わりすぎない"
+          },
+          {
+            "heading": "運用保守",
+            "content": "障害対応と保守負荷を減らす"
+          },
+          {
+            "heading": "推進者",
+            "content": "来年度稼働と投資回収"
+          }
+        ]
+      },
+      "number_ids": [],
+      "fact_hypothesis": [
+        "fact"
+      ],
+      "expression": {
+        "purpose": "合意形成",
+        "comparison_axes": [
+          "共通目的"
+        ],
+        "emphasis": [
+          "システム更新の目的は、生産を止めずに保守可能な状態へ移すことである"
+        ],
+        "reader_notice": "立場ごとの優先事項を共通目的の下に置く",
+        "avoid": [],
+        "source_required": false,
+        "candidate": {
+          "kind": "table",
+          "name": "比較表"
+        }
+      }
+    },
+    {
+      "id": "ae253e5e-ec03-41f2-b356-e59c55d8431c",
+      "order": 2,
+      "kind": "main",
+      "origin": "generated",
+      "generated_order": 2,
+      "key_message_hash": "cc436e780a9a264d0aa512d4734d76b99962e270bfb59dc46a7c088a554ba195",
+      "body_hash": "652ab2083cb8eaec6e21fc4ba1b9809caf69b5e27e7f17cd6e476bd7fe0885f7",
+      "purpose": {
+        "primary": "SP02",
+        "secondary": null,
+        "expected_reader_state": "不明"
+      },
+      "title": "前提条件の確認",
+      "key_message": "変えられない前提は、来年度中の稼働、既存の受発注システムとの連携、繁忙期の停止不可である",
+      "body": {
+        "structure": "分類",
+        "items": [
+          {
+            "heading": "稼働時期",
+            "content": "来年度中。現行システムの保守終了が迫る"
+          },
+          {
+            "heading": "連携",
+            "content": "受発注システムとの連携は必須"
+          },
+          {
+            "heading": "停止",
+            "content": "繁忙期の長時間停止は不可"
+          }
+        ]
+      },
+      "number_ids": [],
+      "fact_hypothesis": [
+        "estimate"
+      ],
+      "expression": {
+        "purpose": "比較",
+        "comparison_axes": [
+          "前提条件"
+        ],
+        "emphasis": [
+          "変えられない前提は、来年度中の稼働、既存の受発注システムとの連携、繁忙期の停止不可である"
+        ],
+        "reader_notice": "前提が合わなければ議論がかみ合わない",
+        "avoid": [],
+        "source_required": false,
+        "candidate": {
+          "kind": "table",
+          "name": "比較表"
+        }
+      }
+    },
+    {
+      "id": "ec6e78f8-4968-4429-ad1d-1b9306c6c9fb",
+      "order": 3,
+      "kind": "main",
+      "origin": "generated",
+      "generated_order": 3,
+      "key_message_hash": "f413e757ed1077c145642b875a1a431d27e4e0c5824b5cf5807f7ea26689d1ad",
+      "body_hash": "4f65f5b6110f6ff29cc035c1b964d48c969f226517b33f9ead2af5f663b54c44",
+      "purpose": {
+        "primary": "SP05",
+        "secondary": "SP06",
+        "expected_reader_state": "理想像を共有している"
+      },
+      "title": "現行システムの課題",
+      "key_message": "現行システムは保守終了が迫り、障害対応と手作業の負担が増えている",
+      "body": {
+        "structure": "問題解決",
+        "items": [
+          {
+            "heading": "保守終了",
+            "content": "ベンダー保守が来年度で終了"
+          },
+          {
+            "heading": "障害",
+            "content": "月平均2件の障害対応"
+          },
+          {
+            "heading": "手作業",
+            "content": "転記作業が月120時間"
+          }
+        ]
+      },
+      "number_ids": [],
+      "fact_hypothesis": [
+        "estimate"
+      ],
+      "expression": {
+        "purpose": "比較",
+        "comparison_axes": [
+          "課題"
+        ],
+        "emphasis": [
+          "現行システムは保守終了が迫り、障害対応と手作業の負担が増えている"
+        ],
+        "reader_notice": "放置すると稼働継続が難しくなる",
+        "avoid": [],
+        "source_required": false,
+        "candidate": {
+          "kind": "table",
+          "name": "課題一覧表"
+        }
+      }
+    },
+    {
+      "id": "2db7f8e0-110e-4a2f-b99f-940d7f1e6544",
+      "order": 4,
+      "kind": "main",
+      "origin": "generated",
+      "generated_order": 4,
+      "key_message_hash": "3a30827d164a1006412974d02f1666eb7018de204bc84162b62c37ae50b1eda7",
+      "body_hash": "627f0ee97a2c53341dcf79affc8d52fef05ed98c3a41e37915362f70d60cb4a0",
+      "purpose": {
+        "primary": "SP09",
+        "secondary": "SP10",
+        "expected_reader_state": "評価基準に合意している"
+      },
+      "title": "選択肢の概要",
+      "key_message": "必須条件を満たすのはB案（製品導入）とC案（クラウド移行）の2案である",
+      "body": {
+        "structure": "比較",
+        "items": [
+          {
+            "heading": "A案 現行延長",
+            "content": "保守終了のため必須条件を満たさず除外"
+          },
+          {
+            "heading": "B案 製品導入",
+            "content": "初期費用は高いが運用費が安定"
+          },
+          {
+            "heading": "C案 クラウド移行",
+            "content": "初期費用は安いが利用料が逓増"
+          }
+        ]
+      },
+      "number_ids": [],
+      "fact_hypothesis": [
+        "estimate"
+      ],
+      "expression": {
+        "purpose": "比較",
+        "comparison_axes": [
+          "選択肢"
+        ],
+        "emphasis": [
+          "必須条件を満たすのはB案（製品導入）とC案（クラウド移行）の2案である"
+        ],
+        "reader_notice": "A案は除外理由を明示する",
+        "avoid": [],
+        "source_required": false,
+        "candidate": {
+          "kind": "table",
+          "name": "比較表"
+        }
+      }
+    },
+    {
+      "id": "b2861725-bdd9-4a58-a64e-160bb454e166",
+      "order": 5,
+      "kind": "main",
+      "origin": "generated",
+      "generated_order": 5,
+      "key_message_hash": "deb8540921c7e924c37f163e3c8c801bb7ef48bcd295cecec24d4b1a8db9a84c",
+      "body_hash": "b6715a39596f4d02b386513a25d62c7033acf64808af04bfb559e1a36f946c30",
+      "purpose": {
+        "primary": "SP11",
+        "secondary": "SP13",
+        "expected_reader_state": "B案が妥当と納得している"
+      },
+      "title": "投資回収時期の比較",
+      "key_message": "B案は3年目に投資を回収できるが、C案は5年以内に回収できない",
+      "body": {
+        "structure": "比較",
+        "items": [
+          {
+            "heading": "B案",
+            "content": "初期800万円、年間改善650万円、運用300万円"
+          },
+          {
+            "heading": "C案",
+            "content": "初期200万円、年間改善600万円、運用600万円"
+          }
+        ]
+      },
+      "number_ids": [
+        "ccc77a17-3387-4cb2-8715-f66b8eeb3f1a",
+        "6bfb92e0-31b1-4286-80b0-4bac3fa5fae5",
+        "6fac29be-197d-4d54-82f8-1f388c3f8341",
+        "480d186f-39d1-4438-8fe2-daf418f95a49",
+        "a6579407-a01c-4557-8db1-1d36c7420e51",
+        "3e0aefe4-932b-4c4d-a096-4a34e3f4ce07"
+      ],
+      "fact_hypothesis": [
+        "estimate"
+      ],
+      "expression": {
+        "purpose": "比較",
+        "comparison_axes": [
+          "累計費用対効果"
+        ],
+        "emphasis": [
+          "B案は3年目に投資を回収できるが、C案は5年以内に回収できない"
+        ],
+        "reader_notice": "初期費用の安さと回収可能性は別である",
+        "avoid": [],
+        "source_required": false,
+        "candidate": {
+          "kind": "graph",
+          "name": "複数系列の折れ線グラフ"
+        }
+      }
+    },
+    {
+      "id": "85f11dcc-1252-4b95-bd2c-12bdbfa0faef",
+      "order": 6,
+      "kind": "main",
+      "origin": "generated",
+      "generated_order": 6,
+      "key_message_hash": "43f68490f9d6f3cc87f2e91d86c56ae7469406ba1b882c0e638d7ddd7d1b56c5",
+      "body_hash": "2864bf1188d78af986d2c1813c264d35c86741beba37dcefc080ee7d4c63031b",
+      "purpose": {
+        "primary": "SP12",
+        "secondary": "SP14",
+        "expected_reader_state": "反対理由が解消している"
+      },
+      "title": "反対意見への対応",
+      "key_message": "C案推奨の意見には、利用料逓増と連携制約の根拠で対応する",
+      "body": {
+        "structure": "比較",
+        "items": [
+          {
+            "heading": "反対意見",
+            "content": "初期費用が安いC案がよい"
+          },
+          {
+            "heading": "根拠",
+            "content": "5年累計ではB案が有利"
+          },
+          {
+            "heading": "他案優位条件",
+            "content": "利用量が想定の半分以下ならC案が優位"
+          }
+        ]
+      },
+      "number_ids": [],
+      "fact_hypothesis": [
+        "estimate"
+      ],
+      "expression": {
+        "purpose": "比較",
+        "comparison_axes": [
+          "反対意見"
+        ],
+        "emphasis": [
+          "C案推奨の意見には、利用料逓増と連携制約の根拠で対応する"
+        ],
+        "reader_notice": "他案が優位になる条件も示す",
+        "avoid": [],
+        "source_required": false,
+        "candidate": {
+          "kind": "table",
+          "name": "比較表"
+        }
+      }
+    },
+    {
+      "id": "e142342d-8e59-4b86-bfe6-e1e17d5c5e19",
+      "order": 7,
+      "kind": "main",
+      "origin": "generated",
+      "generated_order": 7,
+      "key_message_hash": "267da612db69f2b4a04f7b603f070388f69592debd199c5d2deda0278b0f3f0b",
+      "body_hash": "0f0341ef3636c81d910ea34aa002f35a18bc36f01f7a531f6157d11e331f0cc8",
+      "purpose": {
+        "primary": "SP13",
+        "secondary": "SP15",
+        "expected_reader_state": "対応方針に合意している"
+      },
+      "title": "推奨案と合意事項",
+      "key_message": "B案を推奨する。前提の認識を合わせ、対応方針への合意をお願いしたい",
+      "body": {
+        "structure": "比較",
+        "items": [
+          {
+            "heading": "推奨",
+            "content": "B案 製品導入"
+          },
+          {
+            "heading": "理由",
+            "content": "回収可能性と運用負荷の両面で優れる"
+          },
+          {
+            "heading": "合意事項",
+            "content": "前提条件、除外理由、評価期間5年"
+          }
+        ]
+      },
+      "number_ids": [],
+      "fact_hypothesis": [
+        "estimate"
+      ],
+      "expression": {
+        "purpose": "比較",
+        "comparison_axes": [
+          "推奨理由"
+        ],
+        "emphasis": [
+          "B案を推奨する。前提の認識を合わせ、対応方針への合意をお願いしたい"
+        ],
+        "reader_notice": "合意できれば次工程へ進める",
+        "avoid": [],
+        "source_required": false,
+        "candidate": {
+          "kind": "table",
+          "name": "比較表"
+        }
+      }
+    }
+  ],
+  "numbers": [
+    {
+      "id": "ccc77a17-3387-4cb2-8715-f66b8eeb3f1a",
+      "seq": 1,
+      "label": "B案初期費用",
+      "value": 800,
+      "unit": "万円",
+      "certainty": "estimate",
+      "formula": "架空データ。製品ライセンス500万円＋導入300万円"
+    },
+    {
+      "id": "6bfb92e0-31b1-4286-80b0-4bac3fa5fae5",
+      "seq": 2,
+      "label": "B案年間運用費",
+      "value": 300,
+      "unit": "万円",
+      "certainty": "estimate",
+      "formula": "架空データ"
+    },
+    {
+      "id": "6fac29be-197d-4d54-82f8-1f388c3f8341",
+      "seq": 3,
+      "label": "B案年間改善効果",
+      "value": 650,
+      "unit": "万円",
+      "certainty": "estimate",
+      "formula": "架空データ。手作業削減と障害対応削減"
+    },
+    {
+      "id": "480d186f-39d1-4438-8fe2-daf418f95a49",
+      "seq": 4,
+      "label": "C案初期費用",
+      "value": 200,
+      "unit": "万円",
+      "certainty": "estimate",
+      "formula": "架空データ"
+    },
+    {
+      "id": "a6579407-a01c-4557-8db1-1d36c7420e51",
+      "seq": 5,
+      "label": "C案年間運用費",
+      "value": 600,
+      "unit": "万円",
+      "certainty": "estimate",
+      "formula": "架空データ。利用料が逓増"
+    },
+    {
+      "id": "3e0aefe4-932b-4c4d-a096-4a34e3f4ce07",
+      "seq": 6,
+      "label": "C案年間改善効果",
+      "value": 600,
+      "unit": "万円",
+      "certainty": "estimate",
+      "formula": "架空データ"
+    }
+  ],
+  "sources": [],
+  "open_items": [],
+  "approvals": [],
+  "hearing": [
+    {
+      "id": "79fa4b7d-de5d-4c50-a3bb-7808bb67bb98",
+      "seq": 1,
+      "asked_at": "2026-12-30T15:18:15+09:00",
+      "question": "読み手に期待する行動はどれですか",
+      "options": [
+        "方針を決定してもらう",
+        "推奨案を承認してもらう",
+        "意見を集める"
+      ],
+      "answer": "議論なので、前提の認識が合い、対応方針について合意すること",
+      "reflected_to": "requirements.expected_action"
+    },
+    {
+      "id": "a5684c6e-164f-4e38-b370-56064a01af6a",
+      "seq": 2,
+      "asked_at": "2026-12-30T15:18:27+09:00",
+      "question": "読み手はどちらですか",
+      "options": [
+        "経営層",
+        "実務担当者",
+        "両方"
+      ],
+      "answer": "実務担当者",
+      "reflected_to": "requirements.audience"
+    },
+    {
+      "id": "10f43398-7032-4e05-ae59-282c931b30e3",
+      "seq": 3,
+      "asked_at": "2026-12-30T15:18:37+09:00",
+      "question": "使い方はどれですか",
+      "options": [
+        "口頭説明あり",
+        "資料のみ",
+        "両方"
+      ],
+      "answer": "両方",
+      "reflected_to": "requirements.use_method"
+    },
+    {
+      "id": "8054574b-4e82-4a58-a042-c02d3ee36d3c",
+      "seq": 4,
+      "asked_at": "2026-12-30T15:18:47+09:00",
+      "question": "情報の確定度はどれですか",
+      "options": [
+        "高",
+        "中",
+        "低"
+      ],
+      "answer": "中",
+      "reflected_to": "requirements.information_certainty"
+    },
+    {
+      "id": "7cb5dc4b-a1d7-4032-8937-bd4ed4b6e64d",
+      "seq": 5,
+      "asked_at": "2026-12-30T15:19:01+09:00",
+      "question": "参考資料の充実度はどれですか",
+      "options": [
+        "高",
+        "中",
+        "低"
+      ],
+      "answer": "中",
+      "reflected_to": "requirements.reference_richness"
+    },
+    {
+      "id": "c9d9d199-4349-4296-91cc-5d16408f7e90",
+      "seq": 6,
+      "asked_at": "2026-12-30T15:21:47+09:00",
+      "question": "ストーリーラインはどちらですか（推奨ST01）",
+      "options": [
+        "ST01選択肢比較型",
+        "ST06共通目的・合意形成型"
+      ],
+      "answer": "ST06共通目的・合意形成型",
+      "reflected_to": "storyline.types"
+    },
+    {
+      "id": "aacd787e-027a-4953-924c-6696f211eb4f",
+      "seq": 7,
+      "asked_at": "2026-12-30T15:25:47+09:00",
+      "question": "ST06を選んだ理由",
+      "options": [],
+      "answer": "ステークホルダー（現場利用者、運用保守担当、更新プロジェクト推進者）で優先事項が異なり、意見が分かれて合意に至らないため、何のためにシステム更新をするのかという共通目的から認識を合わせ、現状課題と理想を認識合わせした上で対応案を出す流れが必要（2026-12-30利用者）",
+      "reflected_to": "storyline.selection_reason"
+    },
+    {
+      "id": "c16db42b-85c6-40b3-87ae-4b1268b266ee",
+      "seq": 8,
+      "asked_at": "2026-12-30T15:26:29+09:00",
+      "question": "ステークホルダー定義はこの案でよいですか",
+      "options": [
+        "この定義で進める",
+        "修正する"
+      ],
+      "answer": "現場利用者（製造部課長、繁忙期に止まらないことと操作が変わりすぎないことを優先）、運用保守担当（情報システム部主任、障害対応と保守負荷の削減を優先）、更新プロジェクト推進者（情報システム部長、来年度稼働と投資回収を優先）",
+      "reflected_to": "requirements.stakeholders"
+    },
+    {
+      "id": "e74b8056-4c17-4d87-bd50-247ba136bde5",
+      "seq": 9,
+      "asked_at": "2026-12-30T15:27:06+09:00",
+      "question": "1枚目の副目的と期待状態",
+      "options": [],
+      "answer": "副目的SP14、期待状態は共通目的に合意している",
+      "reflected_to": "slides[0].purpose"
+    },
+    {
+      "id": "b8645543-b8d2-4246-910f-d3e6708acb31",
+      "seq": 10,
+      "asked_at": "2026-12-30T15:54:22+09:00",
+      "question": "2枚目の副目的と期待状態",
+      "options": [],
+      "answer": "副目的を定義しない、期待状態は不明",
+      "reflected_to": "slides[1].purpose"
+    },
+    {
+      "id": "baf3b766-232e-4c23-80a1-2c97d42f949d",
+      "seq": 11,
+      "asked_at": "2026-12-30T15:55:27+09:00",
+      "question": "全体像の案で副目的・期待状態を確定しますか",
+      "options": [],
+      "answer": "全体像の案で確定する",
+      "reflected_to": "slides[].purpose"
+    },
+    {
+      "id": "09f2d939-d10e-4d3f-bfea-3e01ae6d24ab",
+      "seq": 12,
+      "asked_at": "2026-12-30T15:56:14+09:00",
+      "question": "全体キーメッセージはどれですか",
+      "options": [],
+      "answer": "B案を推奨する",
+      "reflected_to": "document.key_message"
+    }
+  ],
+  "history": [
+    {
+      "changed_at": "2026-12-30T11:40:00+09:00",
+      "version": 1,
+      "summary": "サンプル作成"
+    },
+    {
+      "changed_at": "2026-12-30T15:21:05+09:00",
+      "version": 1,
+      "summary": "架空の背景ストーリーを充実させてサンプルを作り直し"
+    }
+  ]
+}
