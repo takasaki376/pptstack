@@ -8,4 +8,4 @@
 
 バイナリはローカル保管・Git除外。別環境への導入・バックアップ時はmanifestだけでなくPPTXも本ディレクトリ構成のまま別途引き継ぐ。Git cloneだけではバイナリがそろわないため、欠落時は明示エラーとし、別の空資料を黙って生成しない。
 
-これはベースラインの登録と保管規則。アプリケーションの初期化処理への組込み、ショー設定の明示・保存再開封検証は未実装。詳細は[tasks/planningの仕様案](../../tasks/planning/presentation-initialization-proposal.md)を参照する。
+これはベースラインの登録と保管規則。アプリケーションの初期化処理への組込み、ショー設定の明示・保存再開封検証は未実装。詳細は[初回編集の共通仕様案](../../docs/planning/presentation-initialization-proposal.md)を参照する。
